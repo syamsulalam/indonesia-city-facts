@@ -1,0 +1,256 @@
+{
+ "kode_wilayah": "12.02",
+ "provinsi": "Sumatera Utara",
+ "nama": "Tapanuli Utara",
+ "jenis": "Kabupaten",
+ "ibu_kota": "Tarutung",
+ "luas_km2": 3793.71,
+ "penduduk": 331475,
+ "kepadatan_per_km2": 87,
+ "pertumbuhan_penduduk_persen": 1.51,
+ "usia_produktif_persen": 64.04,
+ "pdrb_miliar_rupiah": 12052,
+ "pdrb_per_kapita_juta_rupiah": 36.43,
+ "pertumbuhan_ekonomi_persen": 4.58,
+ "tiga_sektor_utama": "Pertanian, Kehutanan dan Perikanan (43.2%); Perdagangan Besar dan Eceran, Reparasi Mobil dan Sepeda Motor (17.4%); Konstruksi (14.2%)",
+ "industri_dan_komoditas": "nenas manis",
+ "pengangguran_persen": 1.1,
+ "umk_rupiah": 3504000,
+ "kemiskinan_persen": 7.47,
+ "pengeluaran_per_kapita_bulanan_rupiah": 1234333,
+ "ipm": 78.09,
+ "tipe_iklim": "Af (hutan hujan tropis)",
+ "suhu_rata2_c": 21.9,
+ "curah_hujan_mm_per_tahun": 4060,
+ "makanan_khas": null,
+ "produk_oleh_oleh": "lonceng gereja",
+ "tempat_wisata": "Salib Kasih; Panatapan Huta Ginjang; Tugu Toga Aritonang; Tugu Bukit Doa; Tempat permandian air soda Sirara",
+ "akses_transportasi": "Bandara: Bandar Udara Sisingamangaraja XII",
+ "kawasan_industri": null,
+ "jumlah_umkm": null,
+ "pasar_dan_mall": null,
+ "akses_internet_persen": null,
+ "apbd_miliar_rupiah": 1454.17,
+ "pad_miliar_rupiah": 172.03,
+ "kunjungan_wisatawan": null,
+ "julukan": "Taput",
+ "bahasa": "Indonesia; Batak; Batak Toba; Batak Angkola",
+ "sumber": {
+  "kode_wilayah": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "",
+    "url": "https://wilayah.id/api/regencies/12.json",
+    "catatan": "Kode wilayah Kemendagri (BPS); sumber wilayah.id"
+   }
+  ],
+  "ibu_kota": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Tapanuli_Utara",
+    "catatan": ""
+   }
+  ],
+  "luas_km2": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Tapanuli_Utara",
+    "catatan": "Kotak info Wikipedia; sumber tidak mencantumkan tahun"
+   }
+  ],
+  "penduduk": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2024",
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Tapanuli_Utara",
+    "catatan": "Artikel Wikipedia"
+   }
+  ],
+  "kepadatan_per_km2": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2024",
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Tapanuli_Utara",
+    "catatan": "Dihitung: penduduk dibagi luas wilayah"
+   }
+  ],
+  "pertumbuhan_penduduk_persen": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2025",
+    "url": "https://sumut.bps.go.id/id/statistics-table/3/V1ZSbFRUY3lTbFpEYTNsVWNGcDZjek53YkhsNFFUMDkjMw%3D%3D/tabel.html?year=2025",
+    "catatan": "BPS Provinsi Penduduk, Laju Pertumbuhan Penduduk, Distribusi Persentase Penduduk Kepadatan Penduduk, Rasio Jenis Kelamin Penduduk Menurut Kabupaten/Kota di Provinsi Sumatera Utara, 2025 - Laju Pertumbuhan Penduduk per Tahun (%); kode wilayah 1205000"
+   }
+  ],
+  "usia_produktif_persen": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2026",
+    "url": "https://www.bps.go.id/id/statistics-table/2/Mjc5MCMy/jumlah-penduduk-menurut-kabupaten-kota-dan-kelompok-umur.html",
+    "catatan": "Persentase penduduk usia 15-64 tahun = jumlah penduduk kelompok umur 15-64 dibagi total penduduk x 100 (BPS, SUPAS 2025, angka 2026); kode BPS 1205"
+   }
+  ],
+  "pdrb_miliar_rupiah": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/publication/2026/06/10/234d5061d35a199c70e77766/produk-domestik-regional-bruto-kabupaten-kota-di-indonesia-2021-2025.html",
+    "catatan": "PDRB atas dasar harga berlaku (miliar rupiah) 2025; angka sangat sementara; BPS, PDRB Kabupaten/Kota 2021-2025, Tabel 2"
+   }
+  ],
+  "pdrb_per_kapita_juta_rupiah": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/publication/2026/06/10/234d5061d35a199c70e77766/produk-domestik-regional-bruto-kabupaten-kota-di-indonesia-2021-2025.html",
+    "catatan": "PDRB per kapita atas dasar harga berlaku (juta rupiah) 2025; angka sangat sementara; BPS, PDRB Kabupaten/Kota 2021-2025, Tabel 154"
+   }
+  ],
+  "pertumbuhan_ekonomi_persen": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/publication/2026/06/10/234d5061d35a199c70e77766/produk-domestik-regional-bruto-kabupaten-kota-di-indonesia-2021-2025.html",
+    "catatan": "Laju pertumbuhan PDRB ADHK 2010 (%) 2025; angka sangat sementara; BPS, PDRB Kabupaten/Kota 2021-2025, Tabel 78"
+   }
+  ],
+  "tiga_sektor_utama": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2026",
+    "url": "https://www.bps.go.id/id/statistics-table/2/Mjc3NiMy/pdrb-triwulanan-atas-dasar-harga-berlaku-menurut-17-kategori-lapangan-usaha-di-kabupaten-kota.html",
+    "catatan": "PDRB ADHB triwulan III 2026 menurut 17 kategori lapangan usaha (BPS): 3 kategori terbesar dan pangsa terhadap total PDRB; kode BPS 1205"
+   }
+  ],
+  "industri_dan_komoditas": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Sabungan_Nihuta_II%2C_Sipahutar%2C_Tapanuli_Utara",
+    "catatan": "Dibaca model AI dari artikel Wikipedia; nama dicocokkan dengan isi artikel"
+   }
+  ],
+  "pengangguran_persen": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/statistics-table/2/MjgyNCMy/tingkat-pengangguran-terbuka-menurut-jenis-kelamin-dan-kabupaten-kota-.html",
+    "catatan": "Tingkat Pengangguran Terbuka menurut Jenis Kelamin dan Kabupaten/Kota (BPS, Sakernas Agustus 2025), kolom Jumlah; kode BPS 1205"
+   }
+  ],
+  "umk_rupiah": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2027",
+    "url": "https://omniflow.id/id/tools/umk",
+    "catatan": "UMK Sumatera Utara 2027 (rekap Omniflow). Angka dibaca dari rekap Omniflow (data 30 Des 2026); belum cocok dengan halaman rujukannya: https://dataloka.id/ekonomi/12084/daftar-umk-sumatera-utara-2027/"
+   }
+  ],
+  "kemiskinan_persen": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/publication/2025/11/28/f7534097ff9c717e794cd6e1/data-dan-informasi-kemiskinan-kabupaten--kota-tahun-2025.html",
+    "catatan": "Persentase Penduduk Miskin (P0) Maret 2025, Tabel 2.1 Data dan Informasi Kemiskinan Kabupaten/Kota 2025 (BPS); jumlah penduduk miskin 23.29 ribu jiwa, P1 0.897, P2 0.166, garis kemiskinan Rp549677.0/kap/bulan"
+   }
+  ],
+  "pengeluaran_per_kapita_bulanan_rupiah": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2025",
+    "url": "https://sumut.bps.go.id/id/statistics-table/3/V1ZKMWVrSTNOek5ZZUZOcVZEZGFValJvV0hWalFUMDkjMw%3D%3D/tabel.html?year=2025",
+    "catatan": "BPS Provinsi Rata-rata Pengeluaran per Kapita Sebulan Makanan dan Bukan Makanan di Daerah Perkotaan dan Perdesaan Menurut Kabupaten/Kota di Provinsi Sumatera Utara (rupiah), 2025 - Rata-rata Pengeluaran per Kapita Sebulan, perkotaan+perdesaan, jumlah (rupiah); kode wilayah 1205000"
+   }
+  ],
+  "ipm": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2025",
+    "url": "https://sumut.bps.go.id/id/statistics-table/3/V25GaFNHaExaMnhITm1sWmRrUlJZelJzYUc1SGR6MDkjMyMxMjAw/tabel.html?year=2025",
+    "catatan": "BPS Provinsi Sumatera Utara - Indeks Pembangunan Manusia Menurut Kabupaten/Kota di Provinsi Sumatera Utara, 2025 (kode wilayah 1205000)"
+   }
+  ],
+  "tipe_iklim": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "klimatologi",
+    "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&latitude=2.003&longitude=99.071&format=JSON",
+    "catatan": "Rata-rata jangka panjang NASA POWER (kisi model sekitar 50 km); tipe Köppen dihitung dari data itu"
+   }
+  ],
+  "suhu_rata2_c": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "klimatologi",
+    "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&latitude=2.003&longitude=99.071&format=JSON",
+    "catatan": "Rata-rata jangka panjang NASA POWER (kisi model sekitar 50 km)"
+   }
+  ],
+  "curah_hujan_mm_per_tahun": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "klimatologi",
+    "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&latitude=2.003&longitude=99.071&format=JSON",
+    "catatan": "Rata-rata jangka panjang NASA POWER (kisi model sekitar 50 km)"
+   }
+  ],
+  "produk_oleh_oleh": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Sitampurung%2C_Siborongborong%2C_Tapanuli_Utara",
+    "catatan": "Dibaca model AI dari artikel Wikipedia; nama dicocokkan dengan isi artikel"
+   }
+  ],
+  "tempat_wisata": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Tapanuli_Utara",
+    "catatan": "Dibaca model AI dari artikel Wikipedia; nama dicocokkan dengan isi artikel"
+   }
+  ],
+  "akses_transportasi": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Tapanuli_Utara",
+    "catatan": "Dibaca model AI dari artikel Wikipedia; nama dicocokkan dengan isi artikel"
+   }
+  ],
+  "apbd_miliar_rupiah": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2026",
+    "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=02&pemda=12",
+    "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
+   }
+  ],
+  "pad_miliar_rupiah": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2026",
+    "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=02&pemda=12",
+    "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
+   }
+  ],
+  "julukan": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Tapanuli_Utara",
+    "catatan": ""
+   }
+  ],
+  "bahasa": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Tapanuli_Utara",
+    "catatan": ""
+   }
+  ]
+ }
+}

@@ -1,0 +1,392 @@
+{
+ "kode_wilayah": "Kota: 13.72; Kabupaten: 13.02",
+ "provinsi": "Sumatera Barat",
+ "nama": "Solok",
+ "jenis": "Kota dan Kabupaten",
+ "ibu_kota": "Kota: Solok; Kabupaten: Arosuka",
+ "luas_km2": 3795.64,
+ "penduduk": 476245,
+ "kepadatan_per_km2": 125,
+ "pertumbuhan_penduduk_persen": "Kota: 2.08; Kabupaten: 1.25",
+ "usia_produktif_persen": "Kota: 67.46; Kabupaten: 67.8",
+ "pdrb_miliar_rupiah": 25292,
+ "pdrb_per_kapita_juta_rupiah": "Kota: 72.53; Kabupaten: 46.73",
+ "pertumbuhan_ekonomi_persen": "Kota: 3.61; Kabupaten: 3.02",
+ "tiga_sektor_utama": "Kota: Perdagangan Besar dan Eceran, Reparasi Mobil dan Sepeda Motor (26.2%); Transportasi dan Pergudangan (13.6%); Konstruksi (13.4%); Kabupaten: Pertanian, Kehutanan dan Perikanan (34.2%); Perdagangan Besar dan Eceran, Reparasi Mobil dan Sepeda Motor (12.3%); Konstruksi (9.4%)",
+ "industri_dan_komoditas": "produksi makanan dan minuman; beras; jagung; bawang merah; kopi arabika; karet",
+ "pengangguran_persen": "Kota: 3.87; Kabupaten: 4.7",
+ "umk_rupiah": 3383258,
+ "kemiskinan_persen": "Kota: 2.91; Kabupaten: 6.52",
+ "pengeluaran_per_kapita_bulanan_rupiah": "Kota: 1902124; Kabupaten: 1349536",
+ "ipm": "Kota: 80.9; Kabupaten: 73.26",
+ "tipe_iklim": "Af (hutan hujan tropis)",
+ "suhu_rata2_c": 23.8,
+ "curah_hujan_mm_per_tahun": 3530,
+ "makanan_khas": "rendang; ikan goreng",
+ "produk_oleh_oleh": null,
+ "tempat_wisata": "Pulau Belibis; Air Terjun Sarasah Batimpo; Puncak Payo; Taman Syekh Kukut; Sawah Solok; Danau Singkarak; Danau Kembar; Gunung Talang",
+ "akses_transportasi": null,
+ "kawasan_industri": null,
+ "jumlah_umkm": null,
+ "pasar_dan_mall": null,
+ "akses_internet_persen": "Kota: 92.68; Kabupaten: 79.58",
+ "apbd_miliar_rupiah": 1872.75,
+ "pad_miliar_rupiah": 208.47,
+ "kunjungan_wisatawan": null,
+ "julukan": "Kota beras; Kota Serambi Madinah; Bareh Solok",
+ "bahasa": null,
+ "sumber": {
+  "kode_wilayah": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "",
+    "url": "https://wilayah.id/api/regencies/13.json",
+    "catatan": "Kode wilayah Kemendagri (BPS); sumber wilayah.id"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "",
+    "url": "https://wilayah.id/api/regencies/13.json",
+    "catatan": "Kode wilayah Kemendagri (BPS); sumber wilayah.id"
+   }
+  ],
+  "ibu_kota": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Solok",
+    "catatan": ""
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kota_Solok",
+    "catatan": ""
+   }
+  ],
+  "luas_km2": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Solok",
+    "catatan": "Kotak info Wikipedia; sumber tidak mencantumkan tahun"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kota_Solok",
+    "catatan": "Kotak info Wikipedia; sumber tidak mencantumkan tahun"
+   }
+  ],
+  "penduduk": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2021",
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Solok",
+    "catatan": "Artikel Wikipedia"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "2024",
+    "url": "https://id.wikipedia.org/wiki/Kota_Solok",
+    "catatan": "Artikel Wikipedia"
+   }
+  ],
+  "kepadatan_per_km2": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2021",
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Solok",
+    "catatan": "Dihitung: penduduk dibagi luas wilayah"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "2024",
+    "url": "https://id.wikipedia.org/wiki/Kota_Solok",
+    "catatan": "Dihitung: penduduk dibagi luas wilayah"
+   }
+  ],
+  "pertumbuhan_penduduk_persen": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2026",
+    "url": "https://sumbar.bps.go.id/id/statistics-table/3/V1ZSbFRUY3lTbFpEYTNsVWNGcDZjek53YkhsNFFUMDkjMw%3D%3D/tabel.html",
+    "catatan": "BPS Provinsi Penduduk, Laju Pertumbuhan Penduduk, Distribusi Persentase Penduduk Kepadatan Penduduk, Rasio Jenis Kelamin Penduduk Menurut Kabupaten/Kota di Provinsi Sumatera Barat, 2026 - Laju Pertumbuhan Penduduk per Tahun (%); kode wilayah 1303000"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "2026",
+    "url": "https://sumbar.bps.go.id/id/statistics-table/3/V1ZSbFRUY3lTbFpEYTNsVWNGcDZjek53YkhsNFFUMDkjMw%3D%3D/tabel.html",
+    "catatan": "BPS Provinsi Penduduk, Laju Pertumbuhan Penduduk, Distribusi Persentase Penduduk Kepadatan Penduduk, Rasio Jenis Kelamin Penduduk Menurut Kabupaten/Kota di Provinsi Sumatera Barat, 2026 - Laju Pertumbuhan Penduduk per Tahun (%); kode wilayah 1372000"
+   }
+  ],
+  "usia_produktif_persen": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2026",
+    "url": "https://www.bps.go.id/id/statistics-table/2/Mjc5MCMy/jumlah-penduduk-menurut-kabupaten-kota-dan-kelompok-umur.html",
+    "catatan": "Persentase penduduk usia 15-64 tahun = jumlah penduduk kelompok umur 15-64 dibagi total penduduk x 100 (BPS, SUPAS 2025, angka 2026); kode BPS 1303"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "2026",
+    "url": "https://www.bps.go.id/id/statistics-table/2/Mjc5MCMy/jumlah-penduduk-menurut-kabupaten-kota-dan-kelompok-umur.html",
+    "catatan": "Persentase penduduk usia 15-64 tahun = jumlah penduduk kelompok umur 15-64 dibagi total penduduk x 100 (BPS, SUPAS 2025, angka 2026); kode BPS 1372"
+   }
+  ],
+  "pdrb_miliar_rupiah": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/publication/2026/06/10/234d5061d35a199c70e77766/produk-domestik-regional-bruto-kabupaten-kota-di-indonesia-2021-2025.html",
+    "catatan": "PDRB atas dasar harga berlaku (miliar rupiah) 2025; angka sangat sementara; BPS, PDRB Kabupaten/Kota 2021-2025, Tabel 3"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/publication/2026/06/10/234d5061d35a199c70e77766/produk-domestik-regional-bruto-kabupaten-kota-di-indonesia-2021-2025.html",
+    "catatan": "PDRB atas dasar harga berlaku (miliar rupiah) 2025; angka sangat sementara; BPS, PDRB Kabupaten/Kota 2021-2025, Tabel 3"
+   }
+  ],
+  "pdrb_per_kapita_juta_rupiah": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/publication/2026/06/10/234d5061d35a199c70e77766/produk-domestik-regional-bruto-kabupaten-kota-di-indonesia-2021-2025.html",
+    "catatan": "PDRB per kapita atas dasar harga berlaku (juta rupiah) 2025; angka sangat sementara; BPS, PDRB Kabupaten/Kota 2021-2025, Tabel 155"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/publication/2026/06/10/234d5061d35a199c70e77766/produk-domestik-regional-bruto-kabupaten-kota-di-indonesia-2021-2025.html",
+    "catatan": "PDRB per kapita atas dasar harga berlaku (juta rupiah) 2025; angka sangat sementara; BPS, PDRB Kabupaten/Kota 2021-2025, Tabel 155"
+   }
+  ],
+  "pertumbuhan_ekonomi_persen": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/publication/2026/06/10/234d5061d35a199c70e77766/produk-domestik-regional-bruto-kabupaten-kota-di-indonesia-2021-2025.html",
+    "catatan": "Laju pertumbuhan PDRB ADHK 2010 (%) 2025; angka sangat sementara; BPS, PDRB Kabupaten/Kota 2021-2025, Tabel 79"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/publication/2026/06/10/234d5061d35a199c70e77766/produk-domestik-regional-bruto-kabupaten-kota-di-indonesia-2021-2025.html",
+    "catatan": "Laju pertumbuhan PDRB ADHK 2010 (%) 2025; angka sangat sementara; BPS, PDRB Kabupaten/Kota 2021-2025, Tabel 79"
+   }
+  ],
+  "tiga_sektor_utama": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2026",
+    "url": "https://www.bps.go.id/id/statistics-table/2/Mjc3NiMy/pdrb-triwulanan-atas-dasar-harga-berlaku-menurut-17-kategori-lapangan-usaha-di-kabupaten-kota.html",
+    "catatan": "PDRB ADHB triwulan III 2026 menurut 17 kategori lapangan usaha (BPS): 3 kategori terbesar dan pangsa terhadap total PDRB; kode BPS 1303"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "2026",
+    "url": "https://www.bps.go.id/id/statistics-table/2/Mjc3NiMy/pdrb-triwulanan-atas-dasar-harga-berlaku-menurut-17-kategori-lapangan-usaha-di-kabupaten-kota.html",
+    "catatan": "PDRB ADHB triwulan III 2026 menurut 17 kategori lapangan usaha (BPS): 3 kategori terbesar dan pangsa terhadap total PDRB; kode BPS 1372"
+   }
+  ],
+  "industri_dan_komoditas": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Solok",
+    "catatan": "Dibaca model AI dari artikel Wikipedia; nama dicocokkan dengan isi artikel"
+   }
+  ],
+  "pengangguran_persen": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/statistics-table/2/MjgyNCMy/tingkat-pengangguran-terbuka-menurut-jenis-kelamin-dan-kabupaten-kota-.html",
+    "catatan": "Tingkat Pengangguran Terbuka menurut Jenis Kelamin dan Kabupaten/Kota (BPS, Sakernas Agustus 2025), kolom Jumlah; kode BPS 1303"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/statistics-table/2/MjgyNCMy/tingkat-pengangguran-terbuka-menurut-jenis-kelamin-dan-kabupaten-kota-.html",
+    "catatan": "Tingkat Pengangguran Terbuka menurut Jenis Kelamin dan Kabupaten/Kota (BPS, Sakernas Agustus 2025), kolom Jumlah; kode BPS 1372"
+   }
+  ],
+  "umk_rupiah": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2027",
+    "url": "https://www.detik.com/sumut/bisnis/d-8763827/ump-sumbar-2027-ditetapkan-naik-6-29-jadi-rp-3-383-258",
+    "catatan": "UMK Sumatera Barat 2027 (rekap Omniflow)"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "2027",
+    "url": "https://www.detik.com/sumut/bisnis/d-8763827/ump-sumbar-2027-ditetapkan-naik-6-29-jadi-rp-3-383-258",
+    "catatan": "UMK Sumatera Barat 2027 (rekap Omniflow)"
+   }
+  ],
+  "kemiskinan_persen": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/publication/2025/11/28/f7534097ff9c717e794cd6e1/data-dan-informasi-kemiskinan-kabupaten--kota-tahun-2025.html",
+    "catatan": "Persentase Penduduk Miskin (P0) Maret 2025, Tabel 2.1 Data dan Informasi Kemiskinan Kabupaten/Kota 2025 (BPS); jumlah penduduk miskin 25.23 ribu jiwa, P1 0.629, P2 0.103, garis kemiskinan Rp579500.0/kap/bulan"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/publication/2025/11/28/f7534097ff9c717e794cd6e1/data-dan-informasi-kemiskinan-kabupaten--kota-tahun-2025.html",
+    "catatan": "Persentase Penduduk Miskin (P0) Maret 2025, Tabel 2.1 Data dan Informasi Kemiskinan Kabupaten/Kota 2025 (BPS); jumlah penduduk miskin 2.31 ribu jiwa, P1 0.35, P2 0.069, garis kemiskinan Rp593520.0/kap/bulan"
+   }
+  ],
+  "pengeluaran_per_kapita_bulanan_rupiah": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2025",
+    "url": "https://sumbar.bps.go.id/id/statistics-table/3/V1ZKMWVrSTNOek5ZZUZOcVZEZGFValJvV0hWalFUMDkjMw%3D%3D/tabel.html?year=2025",
+    "catatan": "BPS Provinsi Rata-rata Pengeluaran per Kapita Sebulan Makanan dan Bukan Makanan di Daerah Perkotaan dan Perdesaan Menurut Kabupaten/Kota di Provinsi Sumatera Barat (rupiah), 2025 - Rata-rata Pengeluaran per Kapita Sebulan, perkotaan+perdesaan, jumlah (rupiah); kode wilayah 1303000"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "2025",
+    "url": "https://sumbar.bps.go.id/id/statistics-table/3/V1ZKMWVrSTNOek5ZZUZOcVZEZGFValJvV0hWalFUMDkjMw%3D%3D/tabel.html?year=2025",
+    "catatan": "BPS Provinsi Rata-rata Pengeluaran per Kapita Sebulan Makanan dan Bukan Makanan di Daerah Perkotaan dan Perdesaan Menurut Kabupaten/Kota di Provinsi Sumatera Barat (rupiah), 2025 - Rata-rata Pengeluaran per Kapita Sebulan, perkotaan+perdesaan, jumlah (rupiah); kode wilayah 1372000"
+   }
+  ],
+  "ipm": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2025",
+    "url": "https://sumbar.bps.go.id/id/statistics-table/3/V25GaFNHaExaMnhITm1sWmRrUlJZelJzYUc1SGR6MDkjMyMxMzAw/tabel.html?year=2025",
+    "catatan": "BPS Provinsi Sumatera Barat - Indeks Pembangunan Manusia Menurut Kabupaten/Kota di Provinsi Sumatera Barat, 2025 (kode wilayah 1303000)"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "2025",
+    "url": "https://sumbar.bps.go.id/id/statistics-table/3/V25GaFNHaExaMnhITm1sWmRrUlJZelJzYUc1SGR6MDkjMyMxMzAw/tabel.html?year=2025",
+    "catatan": "BPS Provinsi Sumatera Barat - Indeks Pembangunan Manusia Menurut Kabupaten/Kota di Provinsi Sumatera Barat, 2025 (kode wilayah 1372000)"
+   }
+  ],
+  "tipe_iklim": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "klimatologi",
+    "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&latitude=-0.967&longitude=100.817&format=JSON",
+    "catatan": "Rata-rata jangka panjang NASA POWER (kisi model sekitar 50 km); tipe Köppen dihitung dari data itu"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "klimatologi",
+    "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&latitude=-0.788&longitude=100.654&format=JSON",
+    "catatan": "Rata-rata jangka panjang NASA POWER (kisi model sekitar 50 km); tipe Köppen dihitung dari data itu"
+   }
+  ],
+  "suhu_rata2_c": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "klimatologi",
+    "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&latitude=-0.967&longitude=100.817&format=JSON",
+    "catatan": "Rata-rata jangka panjang NASA POWER (kisi model sekitar 50 km)"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "klimatologi",
+    "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&latitude=-0.788&longitude=100.654&format=JSON",
+    "catatan": "Rata-rata jangka panjang NASA POWER (kisi model sekitar 50 km)"
+   }
+  ],
+  "curah_hujan_mm_per_tahun": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "klimatologi",
+    "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&latitude=-0.967&longitude=100.817&format=JSON",
+    "catatan": "Rata-rata jangka panjang NASA POWER (kisi model sekitar 50 km)"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "klimatologi",
+    "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&latitude=-0.788&longitude=100.654&format=JSON",
+    "catatan": "Rata-rata jangka panjang NASA POWER (kisi model sekitar 50 km)"
+   }
+  ],
+  "makanan_khas": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Solok",
+    "catatan": "Dibaca model AI dari artikel Wikipedia; nama dicocokkan dengan isi artikel"
+   }
+  ],
+  "tempat_wisata": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Solok",
+    "catatan": "Dibaca model AI dari artikel Wikipedia; nama dicocokkan dengan isi artikel"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kota_Solok",
+    "catatan": "Dibaca model AI dari artikel Wikipedia; nama dicocokkan dengan isi artikel"
+   }
+  ],
+  "akses_internet_persen": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2025",
+    "url": "https://sumbar.bps.go.id/id/statistics-table/2/MzIwIzI=/x.html",
+    "catatan": "BPS table: Persentase Penduduk Usia 5 Tahun Ke Atas yang Mengakses Internet dalam 3 Bulan Terakhir Menurut Kabupaten/Kota di Provinsi Sumatera Barat"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "2025",
+    "url": "https://sumbar.bps.go.id/id/statistics-table/2/MzIwIzI=/x.html",
+    "catatan": "BPS table: Persentase Penduduk Usia 5 Tahun Ke Atas yang Mengakses Internet dalam 3 Bulan Terakhir Menurut Kabupaten/Kota di Provinsi Sumatera Barat"
+   }
+  ],
+  "apbd_miliar_rupiah": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2026",
+    "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=03&pemda=08",
+    "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "2026",
+    "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=03&pemda=15",
+    "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
+   }
+  ],
+  "pad_miliar_rupiah": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2026",
+    "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=03&pemda=08",
+    "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "2026",
+    "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=03&pemda=15",
+    "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
+   }
+  ],
+  "julukan": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Solok",
+    "catatan": ""
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kota_Solok",
+    "catatan": ""
+   }
+  ]
+ }
+}

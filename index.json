@@ -1,0 +1,3425 @@
+[
+ {
+  "provinsi": "Aceh",
+  "nama": "Aceh Barat",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "11.05",
+  "berkas": "aceh/aceh-barat.json"
+ },
+ {
+  "provinsi": "Aceh",
+  "nama": "Aceh Barat Daya",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "11.12",
+  "berkas": "aceh/aceh-barat-daya.json"
+ },
+ {
+  "provinsi": "Aceh",
+  "nama": "Aceh Besar",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "11.06",
+  "berkas": "aceh/aceh-besar.json"
+ },
+ {
+  "provinsi": "Aceh",
+  "nama": "Aceh Jaya",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "11.14",
+  "berkas": "aceh/aceh-jaya.json"
+ },
+ {
+  "provinsi": "Aceh",
+  "nama": "Aceh Selatan",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "11.01",
+  "berkas": "aceh/aceh-selatan.json"
+ },
+ {
+  "provinsi": "Aceh",
+  "nama": "Aceh Singkil",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "11.10",
+  "berkas": "aceh/aceh-singkil.json"
+ },
+ {
+  "provinsi": "Aceh",
+  "nama": "Aceh Tamiang",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "11.16",
+  "berkas": "aceh/aceh-tamiang.json"
+ },
+ {
+  "provinsi": "Aceh",
+  "nama": "Aceh Tengah",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "11.04",
+  "berkas": "aceh/aceh-tengah.json"
+ },
+ {
+  "provinsi": "Aceh",
+  "nama": "Aceh Tenggara",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "11.02",
+  "berkas": "aceh/aceh-tenggara.json"
+ },
+ {
+  "provinsi": "Aceh",
+  "nama": "Aceh Timur",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "11.03",
+  "berkas": "aceh/aceh-timur.json"
+ },
+ {
+  "provinsi": "Aceh",
+  "nama": "Aceh Utara",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "11.08",
+  "berkas": "aceh/aceh-utara.json"
+ },
+ {
+  "provinsi": "Aceh",
+  "nama": "Banda Aceh",
+  "jenis": "Kota",
+  "kode_wilayah": "11.71",
+  "berkas": "aceh/banda-aceh.json"
+ },
+ {
+  "provinsi": "Aceh",
+  "nama": "Bener Meriah",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "11.17",
+  "berkas": "aceh/bener-meriah.json"
+ },
+ {
+  "provinsi": "Aceh",
+  "nama": "Bireuen",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "11.11",
+  "berkas": "aceh/bireuen.json"
+ },
+ {
+  "provinsi": "Aceh",
+  "nama": "Gayo Lues",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "11.13",
+  "berkas": "aceh/gayo-lues.json"
+ },
+ {
+  "provinsi": "Aceh",
+  "nama": "Langsa",
+  "jenis": "Kota",
+  "kode_wilayah": "11.74",
+  "berkas": "aceh/langsa.json"
+ },
+ {
+  "provinsi": "Aceh",
+  "nama": "Lhokseumawe",
+  "jenis": "Kota",
+  "kode_wilayah": "11.73",
+  "berkas": "aceh/lhokseumawe.json"
+ },
+ {
+  "provinsi": "Aceh",
+  "nama": "Nagan Raya",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "11.15",
+  "berkas": "aceh/nagan-raya.json"
+ },
+ {
+  "provinsi": "Aceh",
+  "nama": "Pidie",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "11.07",
+  "berkas": "aceh/pidie.json"
+ },
+ {
+  "provinsi": "Aceh",
+  "nama": "Pidie Jaya",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "11.18",
+  "berkas": "aceh/pidie-jaya.json"
+ },
+ {
+  "provinsi": "Aceh",
+  "nama": "Sabang",
+  "jenis": "Kota",
+  "kode_wilayah": "11.72",
+  "berkas": "aceh/sabang.json"
+ },
+ {
+  "provinsi": "Aceh",
+  "nama": "Simeulue",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "11.09",
+  "berkas": "aceh/simeulue.json"
+ },
+ {
+  "provinsi": "Aceh",
+  "nama": "Subulussalam",
+  "jenis": "Kota",
+  "kode_wilayah": "11.75",
+  "berkas": "aceh/subulussalam.json"
+ },
+ {
+  "provinsi": "Bali",
+  "nama": "Badung",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "51.03",
+  "berkas": "bali/badung.json"
+ },
+ {
+  "provinsi": "Bali",
+  "nama": "Bangli",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "51.06",
+  "berkas": "bali/bangli.json"
+ },
+ {
+  "provinsi": "Bali",
+  "nama": "Buleleng",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "51.08",
+  "berkas": "bali/buleleng.json"
+ },
+ {
+  "provinsi": "Bali",
+  "nama": "Denpasar",
+  "jenis": "Kota",
+  "kode_wilayah": "51.71",
+  "berkas": "bali/denpasar.json"
+ },
+ {
+  "provinsi": "Bali",
+  "nama": "Gianyar",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "51.04",
+  "berkas": "bali/gianyar.json"
+ },
+ {
+  "provinsi": "Bali",
+  "nama": "Jembrana",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "51.01",
+  "berkas": "bali/jembrana.json"
+ },
+ {
+  "provinsi": "Bali",
+  "nama": "Karangasem",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "51.07",
+  "berkas": "bali/karangasem.json"
+ },
+ {
+  "provinsi": "Bali",
+  "nama": "Klungkung",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "51.05",
+  "berkas": "bali/klungkung.json"
+ },
+ {
+  "provinsi": "Bali",
+  "nama": "Tabanan",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "51.02",
+  "berkas": "bali/tabanan.json"
+ },
+ {
+  "provinsi": "Banten",
+  "nama": "Cilegon",
+  "jenis": "Kota",
+  "kode_wilayah": "36.72",
+  "berkas": "banten/cilegon.json"
+ },
+ {
+  "provinsi": "Banten",
+  "nama": "Lebak",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "36.02",
+  "berkas": "banten/lebak.json"
+ },
+ {
+  "provinsi": "Banten",
+  "nama": "Pandeglang",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "36.01",
+  "berkas": "banten/pandeglang.json"
+ },
+ {
+  "provinsi": "Banten",
+  "nama": "Serang",
+  "jenis": "Kota dan Kabupaten",
+  "kode_wilayah": "Kota: 36.73; Kabupaten: 36.04",
+  "berkas": "banten/serang.json"
+ },
+ {
+  "provinsi": "Banten",
+  "nama": "Tangerang",
+  "jenis": "Kota dan Kabupaten",
+  "kode_wilayah": "Kota: 36.71; Kabupaten: 36.03",
+  "berkas": "banten/tangerang.json"
+ },
+ {
+  "provinsi": "Banten",
+  "nama": "Tangerang Selatan",
+  "jenis": "Kota",
+  "kode_wilayah": "36.74",
+  "berkas": "banten/tangerang-selatan.json"
+ },
+ {
+  "provinsi": "Bengkulu",
+  "nama": "Bengkulu",
+  "jenis": "Kota",
+  "kode_wilayah": "17.71",
+  "berkas": "bengkulu/bengkulu.json"
+ },
+ {
+  "provinsi": "Bengkulu",
+  "nama": "Bengkulu Selatan",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "17.01",
+  "berkas": "bengkulu/bengkulu-selatan.json"
+ },
+ {
+  "provinsi": "Bengkulu",
+  "nama": "Bengkulu Tengah",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "17.09",
+  "berkas": "bengkulu/bengkulu-tengah.json"
+ },
+ {
+  "provinsi": "Bengkulu",
+  "nama": "Bengkulu Utara",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "17.03",
+  "berkas": "bengkulu/bengkulu-utara.json"
+ },
+ {
+  "provinsi": "Bengkulu",
+  "nama": "Kaur",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "17.04",
+  "berkas": "bengkulu/kaur.json"
+ },
+ {
+  "provinsi": "Bengkulu",
+  "nama": "Kepahiang",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "17.08",
+  "berkas": "bengkulu/kepahiang.json"
+ },
+ {
+  "provinsi": "Bengkulu",
+  "nama": "Lebong",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "17.07",
+  "berkas": "bengkulu/lebong.json"
+ },
+ {
+  "provinsi": "Bengkulu",
+  "nama": "Mukomuko",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "17.06",
+  "berkas": "bengkulu/mukomuko.json"
+ },
+ {
+  "provinsi": "Bengkulu",
+  "nama": "Rejang Lebong",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "17.02",
+  "berkas": "bengkulu/rejang-lebong.json"
+ },
+ {
+  "provinsi": "Bengkulu",
+  "nama": "Seluma",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "17.05",
+  "berkas": "bengkulu/seluma.json"
+ },
+ {
+  "provinsi": "DKI Jakarta",
+  "nama": "Jakarta Barat",
+  "jenis": "Kota",
+  "kode_wilayah": "31.73",
+  "berkas": "dki-jakarta/jakarta-barat.json"
+ },
+ {
+  "provinsi": "DKI Jakarta",
+  "nama": "Jakarta Pusat",
+  "jenis": "Kota",
+  "kode_wilayah": "31.71",
+  "berkas": "dki-jakarta/jakarta-pusat.json"
+ },
+ {
+  "provinsi": "DKI Jakarta",
+  "nama": "Jakarta Selatan",
+  "jenis": "Kota",
+  "kode_wilayah": "31.74",
+  "berkas": "dki-jakarta/jakarta-selatan.json"
+ },
+ {
+  "provinsi": "DKI Jakarta",
+  "nama": "Jakarta Timur",
+  "jenis": "Kota",
+  "kode_wilayah": "31.75",
+  "berkas": "dki-jakarta/jakarta-timur.json"
+ },
+ {
+  "provinsi": "DKI Jakarta",
+  "nama": "Jakarta Utara",
+  "jenis": "Kota",
+  "kode_wilayah": "31.72",
+  "berkas": "dki-jakarta/jakarta-utara.json"
+ },
+ {
+  "provinsi": "DKI Jakarta",
+  "nama": "Kepulauan Seribu",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "31.01",
+  "berkas": "dki-jakarta/kepulauan-seribu.json"
+ },
+ {
+  "provinsi": "Daerah Istimewa Yogyakarta",
+  "nama": "Bantul",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "34.02",
+  "berkas": "daerah-istimewa-yogyakarta/bantul.json"
+ },
+ {
+  "provinsi": "Daerah Istimewa Yogyakarta",
+  "nama": "Gunungkidul",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "34.03",
+  "berkas": "daerah-istimewa-yogyakarta/gunungkidul.json"
+ },
+ {
+  "provinsi": "Daerah Istimewa Yogyakarta",
+  "nama": "Kulon Progo",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "34.01",
+  "berkas": "daerah-istimewa-yogyakarta/kulon-progo.json"
+ },
+ {
+  "provinsi": "Daerah Istimewa Yogyakarta",
+  "nama": "Sleman",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "34.04",
+  "berkas": "daerah-istimewa-yogyakarta/sleman.json"
+ },
+ {
+  "provinsi": "Daerah Istimewa Yogyakarta",
+  "nama": "Yogyakarta",
+  "jenis": "Kota",
+  "kode_wilayah": "34.71",
+  "berkas": "daerah-istimewa-yogyakarta/yogyakarta.json"
+ },
+ {
+  "provinsi": "Gorontalo",
+  "nama": "Boalemo",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "75.02",
+  "berkas": "gorontalo/boalemo.json"
+ },
+ {
+  "provinsi": "Gorontalo",
+  "nama": "Bone Bolango",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "75.03",
+  "berkas": "gorontalo/bone-bolango.json"
+ },
+ {
+  "provinsi": "Gorontalo",
+  "nama": "Gorontalo",
+  "jenis": "Kota dan Kabupaten",
+  "kode_wilayah": "Kota: 75.71; Kabupaten: 75.01",
+  "berkas": "gorontalo/gorontalo.json"
+ },
+ {
+  "provinsi": "Gorontalo",
+  "nama": "Gorontalo Utara",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "75.05",
+  "berkas": "gorontalo/gorontalo-utara.json"
+ },
+ {
+  "provinsi": "Gorontalo",
+  "nama": "Pohuwato",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "75.04",
+  "berkas": "gorontalo/pohuwato.json"
+ },
+ {
+  "provinsi": "Jambi",
+  "nama": "Batang Hari",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "15.04",
+  "berkas": "jambi/batang-hari.json"
+ },
+ {
+  "provinsi": "Jambi",
+  "nama": "Bungo",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "15.08",
+  "berkas": "jambi/bungo.json"
+ },
+ {
+  "provinsi": "Jambi",
+  "nama": "Jambi",
+  "jenis": "Kota",
+  "kode_wilayah": "15.71",
+  "berkas": "jambi/jambi.json"
+ },
+ {
+  "provinsi": "Jambi",
+  "nama": "Kerinci",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "15.01",
+  "berkas": "jambi/kerinci.json"
+ },
+ {
+  "provinsi": "Jambi",
+  "nama": "Merangin",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "15.02",
+  "berkas": "jambi/merangin.json"
+ },
+ {
+  "provinsi": "Jambi",
+  "nama": "Muaro Jambi",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "15.05",
+  "berkas": "jambi/muaro-jambi.json"
+ },
+ {
+  "provinsi": "Jambi",
+  "nama": "Sarolangun",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "15.03",
+  "berkas": "jambi/sarolangun.json"
+ },
+ {
+  "provinsi": "Jambi",
+  "nama": "Sungai Penuh",
+  "jenis": "Kota",
+  "kode_wilayah": "15.72",
+  "berkas": "jambi/sungai-penuh.json"
+ },
+ {
+  "provinsi": "Jambi",
+  "nama": "Tanjung Jabung Barat",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "15.06",
+  "berkas": "jambi/tanjung-jabung-barat.json"
+ },
+ {
+  "provinsi": "Jambi",
+  "nama": "Tanjung Jabung Timur",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "15.07",
+  "berkas": "jambi/tanjung-jabung-timur.json"
+ },
+ {
+  "provinsi": "Jambi",
+  "nama": "Tebo",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "15.09",
+  "berkas": "jambi/tebo.json"
+ },
+ {
+  "provinsi": "Jawa Barat",
+  "nama": "Bandung",
+  "jenis": "Kota dan Kabupaten",
+  "kode_wilayah": "Kota: 32.73; Kabupaten: 32.04",
+  "berkas": "jawa-barat/bandung.json"
+ },
+ {
+  "provinsi": "Jawa Barat",
+  "nama": "Bandung Barat",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "32.17",
+  "berkas": "jawa-barat/bandung-barat.json"
+ },
+ {
+  "provinsi": "Jawa Barat",
+  "nama": "Banjar",
+  "jenis": "Kota",
+  "kode_wilayah": "32.79",
+  "berkas": "jawa-barat/banjar.json"
+ },
+ {
+  "provinsi": "Jawa Barat",
+  "nama": "Bekasi",
+  "jenis": "Kota dan Kabupaten",
+  "kode_wilayah": "Kota: 32.75; Kabupaten: 32.16",
+  "berkas": "jawa-barat/bekasi.json"
+ },
+ {
+  "provinsi": "Jawa Barat",
+  "nama": "Bogor",
+  "jenis": "Kota dan Kabupaten",
+  "kode_wilayah": "Kota: 32.71; Kabupaten: 32.01",
+  "berkas": "jawa-barat/bogor.json"
+ },
+ {
+  "provinsi": "Jawa Barat",
+  "nama": "Ciamis",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "32.07",
+  "berkas": "jawa-barat/ciamis.json"
+ },
+ {
+  "provinsi": "Jawa Barat",
+  "nama": "Cianjur",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "32.03",
+  "berkas": "jawa-barat/cianjur.json"
+ },
+ {
+  "provinsi": "Jawa Barat",
+  "nama": "Cimahi",
+  "jenis": "Kota",
+  "kode_wilayah": "32.77",
+  "berkas": "jawa-barat/cimahi.json"
+ },
+ {
+  "provinsi": "Jawa Barat",
+  "nama": "Cirebon",
+  "jenis": "Kota dan Kabupaten",
+  "kode_wilayah": "Kota: 32.74; Kabupaten: 32.09",
+  "berkas": "jawa-barat/cirebon.json"
+ },
+ {
+  "provinsi": "Jawa Barat",
+  "nama": "Depok",
+  "jenis": "Kota",
+  "kode_wilayah": "32.76",
+  "berkas": "jawa-barat/depok.json"
+ },
+ {
+  "provinsi": "Jawa Barat",
+  "nama": "Garut",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "32.05",
+  "berkas": "jawa-barat/garut.json"
+ },
+ {
+  "provinsi": "Jawa Barat",
+  "nama": "Indramayu",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "32.12",
+  "berkas": "jawa-barat/indramayu.json"
+ },
+ {
+  "provinsi": "Jawa Barat",
+  "nama": "Karawang",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "32.15",
+  "berkas": "jawa-barat/karawang.json"
+ },
+ {
+  "provinsi": "Jawa Barat",
+  "nama": "Kuningan",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "32.08",
+  "berkas": "jawa-barat/kuningan.json"
+ },
+ {
+  "provinsi": "Jawa Barat",
+  "nama": "Majalengka",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "32.10",
+  "berkas": "jawa-barat/majalengka.json"
+ },
+ {
+  "provinsi": "Jawa Barat",
+  "nama": "Pangandaran",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "32.18",
+  "berkas": "jawa-barat/pangandaran.json"
+ },
+ {
+  "provinsi": "Jawa Barat",
+  "nama": "Purwakarta",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "32.14",
+  "berkas": "jawa-barat/purwakarta.json"
+ },
+ {
+  "provinsi": "Jawa Barat",
+  "nama": "Subang",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "32.13",
+  "berkas": "jawa-barat/subang.json"
+ },
+ {
+  "provinsi": "Jawa Barat",
+  "nama": "Sukabumi",
+  "jenis": "Kota dan Kabupaten",
+  "kode_wilayah": "Kota: 32.72; Kabupaten: 32.02",
+  "berkas": "jawa-barat/sukabumi.json"
+ },
+ {
+  "provinsi": "Jawa Barat",
+  "nama": "Sumedang",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "32.11",
+  "berkas": "jawa-barat/sumedang.json"
+ },
+ {
+  "provinsi": "Jawa Barat",
+  "nama": "Tasikmalaya",
+  "jenis": "Kota dan Kabupaten",
+  "kode_wilayah": "Kota: 32.78; Kabupaten: 32.06",
+  "berkas": "jawa-barat/tasikmalaya.json"
+ },
+ {
+  "provinsi": "Jawa Tengah",
+  "nama": "Banjarnegara",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "33.04",
+  "berkas": "jawa-tengah/banjarnegara.json"
+ },
+ {
+  "provinsi": "Jawa Tengah",
+  "nama": "Banyumas",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "33.02",
+  "berkas": "jawa-tengah/banyumas.json"
+ },
+ {
+  "provinsi": "Jawa Tengah",
+  "nama": "Batang",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "33.25",
+  "berkas": "jawa-tengah/batang.json"
+ },
+ {
+  "provinsi": "Jawa Tengah",
+  "nama": "Blora",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "33.16",
+  "berkas": "jawa-tengah/blora.json"
+ },
+ {
+  "provinsi": "Jawa Tengah",
+  "nama": "Boyolali",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "33.09",
+  "berkas": "jawa-tengah/boyolali.json"
+ },
+ {
+  "provinsi": "Jawa Tengah",
+  "nama": "Brebes",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "33.29",
+  "berkas": "jawa-tengah/brebes.json"
+ },
+ {
+  "provinsi": "Jawa Tengah",
+  "nama": "Cilacap",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "33.01",
+  "berkas": "jawa-tengah/cilacap.json"
+ },
+ {
+  "provinsi": "Jawa Tengah",
+  "nama": "Demak",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "33.21",
+  "berkas": "jawa-tengah/demak.json"
+ },
+ {
+  "provinsi": "Jawa Tengah",
+  "nama": "Grobogan",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "33.15",
+  "berkas": "jawa-tengah/grobogan.json"
+ },
+ {
+  "provinsi": "Jawa Tengah",
+  "nama": "Jepara",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "33.20",
+  "berkas": "jawa-tengah/jepara.json"
+ },
+ {
+  "provinsi": "Jawa Tengah",
+  "nama": "Karanganyar",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "33.13",
+  "berkas": "jawa-tengah/karanganyar.json"
+ },
+ {
+  "provinsi": "Jawa Tengah",
+  "nama": "Kebumen",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "33.05",
+  "berkas": "jawa-tengah/kebumen.json"
+ },
+ {
+  "provinsi": "Jawa Tengah",
+  "nama": "Kendal",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "33.24",
+  "berkas": "jawa-tengah/kendal.json"
+ },
+ {
+  "provinsi": "Jawa Tengah",
+  "nama": "Klaten",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "33.10",
+  "berkas": "jawa-tengah/klaten.json"
+ },
+ {
+  "provinsi": "Jawa Tengah",
+  "nama": "Kudus",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "33.19",
+  "berkas": "jawa-tengah/kudus.json"
+ },
+ {
+  "provinsi": "Jawa Tengah",
+  "nama": "Magelang",
+  "jenis": "Kota dan Kabupaten",
+  "kode_wilayah": "Kota: 33.71; Kabupaten: 33.08",
+  "berkas": "jawa-tengah/magelang.json"
+ },
+ {
+  "provinsi": "Jawa Tengah",
+  "nama": "Pati",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "33.18",
+  "berkas": "jawa-tengah/pati.json"
+ },
+ {
+  "provinsi": "Jawa Tengah",
+  "nama": "Pekalongan",
+  "jenis": "Kota dan Kabupaten",
+  "kode_wilayah": "Kota: 33.75; Kabupaten: 33.26",
+  "berkas": "jawa-tengah/pekalongan.json"
+ },
+ {
+  "provinsi": "Jawa Tengah",
+  "nama": "Pemalang",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "33.27",
+  "berkas": "jawa-tengah/pemalang.json"
+ },
+ {
+  "provinsi": "Jawa Tengah",
+  "nama": "Purbalingga",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "33.03",
+  "berkas": "jawa-tengah/purbalingga.json"
+ },
+ {
+  "provinsi": "Jawa Tengah",
+  "nama": "Purworejo",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "33.06",
+  "berkas": "jawa-tengah/purworejo.json"
+ },
+ {
+  "provinsi": "Jawa Tengah",
+  "nama": "Rembang",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "33.17",
+  "berkas": "jawa-tengah/rembang.json"
+ },
+ {
+  "provinsi": "Jawa Tengah",
+  "nama": "Salatiga",
+  "jenis": "Kota",
+  "kode_wilayah": "33.73",
+  "berkas": "jawa-tengah/salatiga.json"
+ },
+ {
+  "provinsi": "Jawa Tengah",
+  "nama": "Semarang",
+  "jenis": "Kota dan Kabupaten",
+  "kode_wilayah": "Kota: 33.74; Kabupaten: 33.22",
+  "berkas": "jawa-tengah/semarang.json"
+ },
+ {
+  "provinsi": "Jawa Tengah",
+  "nama": "Sragen",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "33.14",
+  "berkas": "jawa-tengah/sragen.json"
+ },
+ {
+  "provinsi": "Jawa Tengah",
+  "nama": "Sukoharjo",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "33.11",
+  "berkas": "jawa-tengah/sukoharjo.json"
+ },
+ {
+  "provinsi": "Jawa Tengah",
+  "nama": "Surakarta",
+  "jenis": "Kota",
+  "kode_wilayah": "33.72",
+  "berkas": "jawa-tengah/surakarta.json"
+ },
+ {
+  "provinsi": "Jawa Tengah",
+  "nama": "Tegal",
+  "jenis": "Kota dan Kabupaten",
+  "kode_wilayah": "Kota: 33.76; Kabupaten: 33.28",
+  "berkas": "jawa-tengah/tegal.json"
+ },
+ {
+  "provinsi": "Jawa Tengah",
+  "nama": "Temanggung",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "33.23",
+  "berkas": "jawa-tengah/temanggung.json"
+ },
+ {
+  "provinsi": "Jawa Tengah",
+  "nama": "Wonogiri",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "33.12",
+  "berkas": "jawa-tengah/wonogiri.json"
+ },
+ {
+  "provinsi": "Jawa Tengah",
+  "nama": "Wonosobo",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "33.07",
+  "berkas": "jawa-tengah/wonosobo.json"
+ },
+ {
+  "provinsi": "Jawa Timur",
+  "nama": "Bangkalan",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "35.26",
+  "berkas": "jawa-timur/bangkalan.json"
+ },
+ {
+  "provinsi": "Jawa Timur",
+  "nama": "Banyuwangi",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "35.10",
+  "berkas": "jawa-timur/banyuwangi.json"
+ },
+ {
+  "provinsi": "Jawa Timur",
+  "nama": "Batu",
+  "jenis": "Kota",
+  "kode_wilayah": "35.79",
+  "berkas": "jawa-timur/batu.json"
+ },
+ {
+  "provinsi": "Jawa Timur",
+  "nama": "Blitar",
+  "jenis": "Kota dan Kabupaten",
+  "kode_wilayah": "Kota: 35.72; Kabupaten: 35.05",
+  "berkas": "jawa-timur/blitar.json"
+ },
+ {
+  "provinsi": "Jawa Timur",
+  "nama": "Bojonegoro",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "35.22",
+  "berkas": "jawa-timur/bojonegoro.json"
+ },
+ {
+  "provinsi": "Jawa Timur",
+  "nama": "Bondowoso",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "35.11",
+  "berkas": "jawa-timur/bondowoso.json"
+ },
+ {
+  "provinsi": "Jawa Timur",
+  "nama": "Gresik",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "35.25",
+  "berkas": "jawa-timur/gresik.json"
+ },
+ {
+  "provinsi": "Jawa Timur",
+  "nama": "Jember",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "35.09",
+  "berkas": "jawa-timur/jember.json"
+ },
+ {
+  "provinsi": "Jawa Timur",
+  "nama": "Jombang",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "35.17",
+  "berkas": "jawa-timur/jombang.json"
+ },
+ {
+  "provinsi": "Jawa Timur",
+  "nama": "Kediri",
+  "jenis": "Kota dan Kabupaten",
+  "kode_wilayah": "Kota: 35.71; Kabupaten: 35.06",
+  "berkas": "jawa-timur/kediri.json"
+ },
+ {
+  "provinsi": "Jawa Timur",
+  "nama": "Lamongan",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "35.24",
+  "berkas": "jawa-timur/lamongan.json"
+ },
+ {
+  "provinsi": "Jawa Timur",
+  "nama": "Lumajang",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "35.08",
+  "berkas": "jawa-timur/lumajang.json"
+ },
+ {
+  "provinsi": "Jawa Timur",
+  "nama": "Madiun",
+  "jenis": "Kota dan Kabupaten",
+  "kode_wilayah": "Kota: 35.77; Kabupaten: 35.19",
+  "berkas": "jawa-timur/madiun.json"
+ },
+ {
+  "provinsi": "Jawa Timur",
+  "nama": "Magetan",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "35.20",
+  "berkas": "jawa-timur/magetan.json"
+ },
+ {
+  "provinsi": "Jawa Timur",
+  "nama": "Malang",
+  "jenis": "Kota dan Kabupaten",
+  "kode_wilayah": "Kota: 35.73; Kabupaten: 35.07",
+  "berkas": "jawa-timur/malang.json"
+ },
+ {
+  "provinsi": "Jawa Timur",
+  "nama": "Mojokerto",
+  "jenis": "Kota dan Kabupaten",
+  "kode_wilayah": "Kota: 35.76; Kabupaten: 35.16",
+  "berkas": "jawa-timur/mojokerto.json"
+ },
+ {
+  "provinsi": "Jawa Timur",
+  "nama": "Nganjuk",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "35.18",
+  "berkas": "jawa-timur/nganjuk.json"
+ },
+ {
+  "provinsi": "Jawa Timur",
+  "nama": "Ngawi",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "35.21",
+  "berkas": "jawa-timur/ngawi.json"
+ },
+ {
+  "provinsi": "Jawa Timur",
+  "nama": "Pacitan",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "35.01",
+  "berkas": "jawa-timur/pacitan.json"
+ },
+ {
+  "provinsi": "Jawa Timur",
+  "nama": "Pamekasan",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "35.28",
+  "berkas": "jawa-timur/pamekasan.json"
+ },
+ {
+  "provinsi": "Jawa Timur",
+  "nama": "Pasuruan",
+  "jenis": "Kota dan Kabupaten",
+  "kode_wilayah": "Kota: 35.75; Kabupaten: 35.14",
+  "berkas": "jawa-timur/pasuruan.json"
+ },
+ {
+  "provinsi": "Jawa Timur",
+  "nama": "Ponorogo",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "35.02",
+  "berkas": "jawa-timur/ponorogo.json"
+ },
+ {
+  "provinsi": "Jawa Timur",
+  "nama": "Probolinggo",
+  "jenis": "Kota dan Kabupaten",
+  "kode_wilayah": "Kota: 35.74; Kabupaten: 35.13",
+  "berkas": "jawa-timur/probolinggo.json"
+ },
+ {
+  "provinsi": "Jawa Timur",
+  "nama": "Sampang",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "35.27",
+  "berkas": "jawa-timur/sampang.json"
+ },
+ {
+  "provinsi": "Jawa Timur",
+  "nama": "Sidoarjo",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "35.15",
+  "berkas": "jawa-timur/sidoarjo.json"
+ },
+ {
+  "provinsi": "Jawa Timur",
+  "nama": "Situbondo",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "35.12",
+  "berkas": "jawa-timur/situbondo.json"
+ },
+ {
+  "provinsi": "Jawa Timur",
+  "nama": "Sumenep",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "35.29",
+  "berkas": "jawa-timur/sumenep.json"
+ },
+ {
+  "provinsi": "Jawa Timur",
+  "nama": "Surabaya",
+  "jenis": "Kota",
+  "kode_wilayah": "35.78",
+  "berkas": "jawa-timur/surabaya.json"
+ },
+ {
+  "provinsi": "Jawa Timur",
+  "nama": "Trenggalek",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "35.03",
+  "berkas": "jawa-timur/trenggalek.json"
+ },
+ {
+  "provinsi": "Jawa Timur",
+  "nama": "Tuban",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "35.23",
+  "berkas": "jawa-timur/tuban.json"
+ },
+ {
+  "provinsi": "Jawa Timur",
+  "nama": "Tulungagung",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "35.04",
+  "berkas": "jawa-timur/tulungagung.json"
+ },
+ {
+  "provinsi": "Kalimantan Barat",
+  "nama": "Bengkayang",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "61.07",
+  "berkas": "kalimantan-barat/bengkayang.json"
+ },
+ {
+  "provinsi": "Kalimantan Barat",
+  "nama": "Kapuas Hulu",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "61.06",
+  "berkas": "kalimantan-barat/kapuas-hulu.json"
+ },
+ {
+  "provinsi": "Kalimantan Barat",
+  "nama": "Kayong Utara",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "61.11",
+  "berkas": "kalimantan-barat/kayong-utara.json"
+ },
+ {
+  "provinsi": "Kalimantan Barat",
+  "nama": "Ketapang",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "61.04",
+  "berkas": "kalimantan-barat/ketapang.json"
+ },
+ {
+  "provinsi": "Kalimantan Barat",
+  "nama": "Kubu Raya",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "61.12",
+  "berkas": "kalimantan-barat/kubu-raya.json"
+ },
+ {
+  "provinsi": "Kalimantan Barat",
+  "nama": "Landak",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "61.08",
+  "berkas": "kalimantan-barat/landak.json"
+ },
+ {
+  "provinsi": "Kalimantan Barat",
+  "nama": "Melawi",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "61.10",
+  "berkas": "kalimantan-barat/melawi.json"
+ },
+ {
+  "provinsi": "Kalimantan Barat",
+  "nama": "Mempawah",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "61.02",
+  "berkas": "kalimantan-barat/mempawah.json"
+ },
+ {
+  "provinsi": "Kalimantan Barat",
+  "nama": "Pontianak",
+  "jenis": "Kota",
+  "kode_wilayah": "61.71",
+  "berkas": "kalimantan-barat/pontianak.json"
+ },
+ {
+  "provinsi": "Kalimantan Barat",
+  "nama": "Sambas",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "61.01",
+  "berkas": "kalimantan-barat/sambas.json"
+ },
+ {
+  "provinsi": "Kalimantan Barat",
+  "nama": "Sanggau",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "61.03",
+  "berkas": "kalimantan-barat/sanggau.json"
+ },
+ {
+  "provinsi": "Kalimantan Barat",
+  "nama": "Sekadau",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "61.09",
+  "berkas": "kalimantan-barat/sekadau.json"
+ },
+ {
+  "provinsi": "Kalimantan Barat",
+  "nama": "Singkawang",
+  "jenis": "Kota",
+  "kode_wilayah": "61.72",
+  "berkas": "kalimantan-barat/singkawang.json"
+ },
+ {
+  "provinsi": "Kalimantan Barat",
+  "nama": "Sintang",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "61.05",
+  "berkas": "kalimantan-barat/sintang.json"
+ },
+ {
+  "provinsi": "Kalimantan Selatan",
+  "nama": "Balangan",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "63.11",
+  "berkas": "kalimantan-selatan/balangan.json"
+ },
+ {
+  "provinsi": "Kalimantan Selatan",
+  "nama": "Banjar",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "63.03",
+  "berkas": "kalimantan-selatan/banjar.json"
+ },
+ {
+  "provinsi": "Kalimantan Selatan",
+  "nama": "Banjarbaru",
+  "jenis": "Kota",
+  "kode_wilayah": "63.72",
+  "berkas": "kalimantan-selatan/banjarbaru.json"
+ },
+ {
+  "provinsi": "Kalimantan Selatan",
+  "nama": "Banjarmasin",
+  "jenis": "Kota",
+  "kode_wilayah": "63.71",
+  "berkas": "kalimantan-selatan/banjarmasin.json"
+ },
+ {
+  "provinsi": "Kalimantan Selatan",
+  "nama": "Barito Kuala",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "63.04",
+  "berkas": "kalimantan-selatan/barito-kuala.json"
+ },
+ {
+  "provinsi": "Kalimantan Selatan",
+  "nama": "Hulu Sungai Selatan",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "63.06",
+  "berkas": "kalimantan-selatan/hulu-sungai-selatan.json"
+ },
+ {
+  "provinsi": "Kalimantan Selatan",
+  "nama": "Hulu Sungai Tengah",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "63.07",
+  "berkas": "kalimantan-selatan/hulu-sungai-tengah.json"
+ },
+ {
+  "provinsi": "Kalimantan Selatan",
+  "nama": "Hulu Sungai Utara",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "63.08",
+  "berkas": "kalimantan-selatan/hulu-sungai-utara.json"
+ },
+ {
+  "provinsi": "Kalimantan Selatan",
+  "nama": "Kotabaru",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "63.02",
+  "berkas": "kalimantan-selatan/kotabaru.json"
+ },
+ {
+  "provinsi": "Kalimantan Selatan",
+  "nama": "Tabalong",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "63.09",
+  "berkas": "kalimantan-selatan/tabalong.json"
+ },
+ {
+  "provinsi": "Kalimantan Selatan",
+  "nama": "Tanah Bumbu",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "63.10",
+  "berkas": "kalimantan-selatan/tanah-bumbu.json"
+ },
+ {
+  "provinsi": "Kalimantan Selatan",
+  "nama": "Tanah Laut",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "63.01",
+  "berkas": "kalimantan-selatan/tanah-laut.json"
+ },
+ {
+  "provinsi": "Kalimantan Selatan",
+  "nama": "Tapin",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "63.05",
+  "berkas": "kalimantan-selatan/tapin.json"
+ },
+ {
+  "provinsi": "Kalimantan Tengah",
+  "nama": "Barito Selatan",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "62.04",
+  "berkas": "kalimantan-tengah/barito-selatan.json"
+ },
+ {
+  "provinsi": "Kalimantan Tengah",
+  "nama": "Barito Timur",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "62.13",
+  "berkas": "kalimantan-tengah/barito-timur.json"
+ },
+ {
+  "provinsi": "Kalimantan Tengah",
+  "nama": "Barito Utara",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "62.05",
+  "berkas": "kalimantan-tengah/barito-utara.json"
+ },
+ {
+  "provinsi": "Kalimantan Tengah",
+  "nama": "Gunung Mas",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "62.10",
+  "berkas": "kalimantan-tengah/gunung-mas.json"
+ },
+ {
+  "provinsi": "Kalimantan Tengah",
+  "nama": "Kapuas",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "62.03",
+  "berkas": "kalimantan-tengah/kapuas.json"
+ },
+ {
+  "provinsi": "Kalimantan Tengah",
+  "nama": "Katingan",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "62.06",
+  "berkas": "kalimantan-tengah/katingan.json"
+ },
+ {
+  "provinsi": "Kalimantan Tengah",
+  "nama": "Kotawaringin Barat",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "62.01",
+  "berkas": "kalimantan-tengah/kotawaringin-barat.json"
+ },
+ {
+  "provinsi": "Kalimantan Tengah",
+  "nama": "Kotawaringin Timur",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "62.02",
+  "berkas": "kalimantan-tengah/kotawaringin-timur.json"
+ },
+ {
+  "provinsi": "Kalimantan Tengah",
+  "nama": "Lamandau",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "62.09",
+  "berkas": "kalimantan-tengah/lamandau.json"
+ },
+ {
+  "provinsi": "Kalimantan Tengah",
+  "nama": "Murung Raya",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "62.12",
+  "berkas": "kalimantan-tengah/murung-raya.json"
+ },
+ {
+  "provinsi": "Kalimantan Tengah",
+  "nama": "Palangka Raya",
+  "jenis": "Kota",
+  "kode_wilayah": "62.71",
+  "berkas": "kalimantan-tengah/palangka-raya.json"
+ },
+ {
+  "provinsi": "Kalimantan Tengah",
+  "nama": "Pulang Pisau",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "62.11",
+  "berkas": "kalimantan-tengah/pulang-pisau.json"
+ },
+ {
+  "provinsi": "Kalimantan Tengah",
+  "nama": "Seruyan",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "62.07",
+  "berkas": "kalimantan-tengah/seruyan.json"
+ },
+ {
+  "provinsi": "Kalimantan Tengah",
+  "nama": "Sukamara",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "62.08",
+  "berkas": "kalimantan-tengah/sukamara.json"
+ },
+ {
+  "provinsi": "Kalimantan Timur",
+  "nama": "Balikpapan",
+  "jenis": "Kota",
+  "kode_wilayah": "64.71",
+  "berkas": "kalimantan-timur/balikpapan.json"
+ },
+ {
+  "provinsi": "Kalimantan Timur",
+  "nama": "Berau",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "64.03",
+  "berkas": "kalimantan-timur/berau.json"
+ },
+ {
+  "provinsi": "Kalimantan Timur",
+  "nama": "Bontang",
+  "jenis": "Kota",
+  "kode_wilayah": "64.74",
+  "berkas": "kalimantan-timur/bontang.json"
+ },
+ {
+  "provinsi": "Kalimantan Timur",
+  "nama": "Kutai Barat",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "64.07",
+  "berkas": "kalimantan-timur/kutai-barat.json"
+ },
+ {
+  "provinsi": "Kalimantan Timur",
+  "nama": "Kutai Kartanegara",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "64.02",
+  "berkas": "kalimantan-timur/kutai-kartanegara.json"
+ },
+ {
+  "provinsi": "Kalimantan Timur",
+  "nama": "Kutai Timur",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "64.08",
+  "berkas": "kalimantan-timur/kutai-timur.json"
+ },
+ {
+  "provinsi": "Kalimantan Timur",
+  "nama": "Mahakam Ulu",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "64.11",
+  "berkas": "kalimantan-timur/mahakam-ulu.json"
+ },
+ {
+  "provinsi": "Kalimantan Timur",
+  "nama": "Paser",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "64.01",
+  "berkas": "kalimantan-timur/paser.json"
+ },
+ {
+  "provinsi": "Kalimantan Timur",
+  "nama": "Penajam Paser Utara",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "64.09",
+  "berkas": "kalimantan-timur/penajam-paser-utara.json"
+ },
+ {
+  "provinsi": "Kalimantan Timur",
+  "nama": "Samarinda",
+  "jenis": "Kota",
+  "kode_wilayah": "64.72",
+  "berkas": "kalimantan-timur/samarinda.json"
+ },
+ {
+  "provinsi": "Kalimantan Utara",
+  "nama": "Bulungan",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "65.01",
+  "berkas": "kalimantan-utara/bulungan.json"
+ },
+ {
+  "provinsi": "Kalimantan Utara",
+  "nama": "Malinau",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "65.02",
+  "berkas": "kalimantan-utara/malinau.json"
+ },
+ {
+  "provinsi": "Kalimantan Utara",
+  "nama": "Nunukan",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "65.03",
+  "berkas": "kalimantan-utara/nunukan.json"
+ },
+ {
+  "provinsi": "Kalimantan Utara",
+  "nama": "Tana Tidung",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "65.04",
+  "berkas": "kalimantan-utara/tana-tidung.json"
+ },
+ {
+  "provinsi": "Kalimantan Utara",
+  "nama": "Tarakan",
+  "jenis": "Kota",
+  "kode_wilayah": "65.71",
+  "berkas": "kalimantan-utara/tarakan.json"
+ },
+ {
+  "provinsi": "Kepulauan Bangka Belitung",
+  "nama": "Bangka",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "19.01",
+  "berkas": "kepulauan-bangka-belitung/bangka.json"
+ },
+ {
+  "provinsi": "Kepulauan Bangka Belitung",
+  "nama": "Bangka Barat",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "19.05",
+  "berkas": "kepulauan-bangka-belitung/bangka-barat.json"
+ },
+ {
+  "provinsi": "Kepulauan Bangka Belitung",
+  "nama": "Bangka Selatan",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "19.03",
+  "berkas": "kepulauan-bangka-belitung/bangka-selatan.json"
+ },
+ {
+  "provinsi": "Kepulauan Bangka Belitung",
+  "nama": "Bangka Tengah",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "19.04",
+  "berkas": "kepulauan-bangka-belitung/bangka-tengah.json"
+ },
+ {
+  "provinsi": "Kepulauan Bangka Belitung",
+  "nama": "Belitung",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "19.02",
+  "berkas": "kepulauan-bangka-belitung/belitung.json"
+ },
+ {
+  "provinsi": "Kepulauan Bangka Belitung",
+  "nama": "Belitung Timur",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "19.06",
+  "berkas": "kepulauan-bangka-belitung/belitung-timur.json"
+ },
+ {
+  "provinsi": "Kepulauan Bangka Belitung",
+  "nama": "Pangkalpinang",
+  "jenis": "Kota",
+  "kode_wilayah": "19.71",
+  "berkas": "kepulauan-bangka-belitung/pangkalpinang.json"
+ },
+ {
+  "provinsi": "Kepulauan Riau",
+  "nama": "Batam",
+  "jenis": "Kota",
+  "kode_wilayah": "21.71",
+  "berkas": "kepulauan-riau/batam.json"
+ },
+ {
+  "provinsi": "Kepulauan Riau",
+  "nama": "Bintan",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "21.01",
+  "berkas": "kepulauan-riau/bintan.json"
+ },
+ {
+  "provinsi": "Kepulauan Riau",
+  "nama": "Karimun",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "21.02",
+  "berkas": "kepulauan-riau/karimun.json"
+ },
+ {
+  "provinsi": "Kepulauan Riau",
+  "nama": "Kepulauan Anambas",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "21.05",
+  "berkas": "kepulauan-riau/kepulauan-anambas.json"
+ },
+ {
+  "provinsi": "Kepulauan Riau",
+  "nama": "Lingga",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "21.04",
+  "berkas": "kepulauan-riau/lingga.json"
+ },
+ {
+  "provinsi": "Kepulauan Riau",
+  "nama": "Natuna",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "21.03",
+  "berkas": "kepulauan-riau/natuna.json"
+ },
+ {
+  "provinsi": "Kepulauan Riau",
+  "nama": "Tanjungpinang",
+  "jenis": "Kota",
+  "kode_wilayah": "21.72",
+  "berkas": "kepulauan-riau/tanjungpinang.json"
+ },
+ {
+  "provinsi": "Lampung",
+  "nama": "Bandar Lampung",
+  "jenis": "Kota",
+  "kode_wilayah": "18.71",
+  "berkas": "lampung/bandar-lampung.json"
+ },
+ {
+  "provinsi": "Lampung",
+  "nama": "Lampung Barat",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "18.04",
+  "berkas": "lampung/lampung-barat.json"
+ },
+ {
+  "provinsi": "Lampung",
+  "nama": "Lampung Selatan",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "18.01",
+  "berkas": "lampung/lampung-selatan.json"
+ },
+ {
+  "provinsi": "Lampung",
+  "nama": "Lampung Tengah",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "18.02",
+  "berkas": "lampung/lampung-tengah.json"
+ },
+ {
+  "provinsi": "Lampung",
+  "nama": "Lampung Timur",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "18.07",
+  "berkas": "lampung/lampung-timur.json"
+ },
+ {
+  "provinsi": "Lampung",
+  "nama": "Lampung Utara",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "18.03",
+  "berkas": "lampung/lampung-utara.json"
+ },
+ {
+  "provinsi": "Lampung",
+  "nama": "Mesuji",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "18.11",
+  "berkas": "lampung/mesuji.json"
+ },
+ {
+  "provinsi": "Lampung",
+  "nama": "Metro",
+  "jenis": "Kota",
+  "kode_wilayah": "18.72",
+  "berkas": "lampung/metro.json"
+ },
+ {
+  "provinsi": "Lampung",
+  "nama": "Pesawaran",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "18.09",
+  "berkas": "lampung/pesawaran.json"
+ },
+ {
+  "provinsi": "Lampung",
+  "nama": "Pesisir Barat",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "18.13",
+  "berkas": "lampung/pesisir-barat.json"
+ },
+ {
+  "provinsi": "Lampung",
+  "nama": "Pringsewu",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "18.10",
+  "berkas": "lampung/pringsewu.json"
+ },
+ {
+  "provinsi": "Lampung",
+  "nama": "Tanggamus",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "18.06",
+  "berkas": "lampung/tanggamus.json"
+ },
+ {
+  "provinsi": "Lampung",
+  "nama": "Tulang Bawang",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "18.05",
+  "berkas": "lampung/tulang-bawang.json"
+ },
+ {
+  "provinsi": "Lampung",
+  "nama": "Tulang Bawang Barat",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "18.12",
+  "berkas": "lampung/tulang-bawang-barat.json"
+ },
+ {
+  "provinsi": "Lampung",
+  "nama": "Way Kanan",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "18.08",
+  "berkas": "lampung/way-kanan.json"
+ },
+ {
+  "provinsi": "Maluku",
+  "nama": "Ambon",
+  "jenis": "Kota",
+  "kode_wilayah": "81.71",
+  "berkas": "maluku/ambon.json"
+ },
+ {
+  "provinsi": "Maluku",
+  "nama": "Buru",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "81.04",
+  "berkas": "maluku/buru.json"
+ },
+ {
+  "provinsi": "Maluku",
+  "nama": "Buru Selatan",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "81.09",
+  "berkas": "maluku/buru-selatan.json"
+ },
+ {
+  "provinsi": "Maluku",
+  "nama": "Kepulauan Aru",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "81.07",
+  "berkas": "maluku/kepulauan-aru.json"
+ },
+ {
+  "provinsi": "Maluku",
+  "nama": "Kepulauan Tanimbar",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "81.03",
+  "berkas": "maluku/kepulauan-tanimbar.json"
+ },
+ {
+  "provinsi": "Maluku",
+  "nama": "Maluku Barat Daya",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "81.08",
+  "berkas": "maluku/maluku-barat-daya.json"
+ },
+ {
+  "provinsi": "Maluku",
+  "nama": "Maluku Tengah",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "81.01",
+  "berkas": "maluku/maluku-tengah.json"
+ },
+ {
+  "provinsi": "Maluku",
+  "nama": "Maluku Tenggara",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "81.02",
+  "berkas": "maluku/maluku-tenggara.json"
+ },
+ {
+  "provinsi": "Maluku",
+  "nama": "Seram Bagian Barat",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "81.06",
+  "berkas": "maluku/seram-bagian-barat.json"
+ },
+ {
+  "provinsi": "Maluku",
+  "nama": "Seram Bagian Timur",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "81.05",
+  "berkas": "maluku/seram-bagian-timur.json"
+ },
+ {
+  "provinsi": "Maluku",
+  "nama": "Tual",
+  "jenis": "Kota",
+  "kode_wilayah": "81.72",
+  "berkas": "maluku/tual.json"
+ },
+ {
+  "provinsi": "Maluku Utara",
+  "nama": "Halmahera Barat",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "82.01",
+  "berkas": "maluku-utara/halmahera-barat.json"
+ },
+ {
+  "provinsi": "Maluku Utara",
+  "nama": "Halmahera Selatan",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "82.04",
+  "berkas": "maluku-utara/halmahera-selatan.json"
+ },
+ {
+  "provinsi": "Maluku Utara",
+  "nama": "Halmahera Tengah",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "82.02",
+  "berkas": "maluku-utara/halmahera-tengah.json"
+ },
+ {
+  "provinsi": "Maluku Utara",
+  "nama": "Halmahera Timur",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "82.06",
+  "berkas": "maluku-utara/halmahera-timur.json"
+ },
+ {
+  "provinsi": "Maluku Utara",
+  "nama": "Halmahera Utara",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "82.03",
+  "berkas": "maluku-utara/halmahera-utara.json"
+ },
+ {
+  "provinsi": "Maluku Utara",
+  "nama": "Kepulauan Sula",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "82.05",
+  "berkas": "maluku-utara/kepulauan-sula.json"
+ },
+ {
+  "provinsi": "Maluku Utara",
+  "nama": "Pulau Morotai",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "82.07",
+  "berkas": "maluku-utara/pulau-morotai.json"
+ },
+ {
+  "provinsi": "Maluku Utara",
+  "nama": "Pulau Taliabu",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "82.08",
+  "berkas": "maluku-utara/pulau-taliabu.json"
+ },
+ {
+  "provinsi": "Maluku Utara",
+  "nama": "Ternate",
+  "jenis": "Kota",
+  "kode_wilayah": "82.71",
+  "berkas": "maluku-utara/ternate.json"
+ },
+ {
+  "provinsi": "Maluku Utara",
+  "nama": "Tidore Kepulauan",
+  "jenis": "Kota",
+  "kode_wilayah": "82.72",
+  "berkas": "maluku-utara/tidore-kepulauan.json"
+ },
+ {
+  "provinsi": "Nusa Tenggara Barat",
+  "nama": "Bima",
+  "jenis": "Kota dan Kabupaten",
+  "kode_wilayah": "Kota: 52.72; Kabupaten: 52.06",
+  "berkas": "nusa-tenggara-barat/bima.json"
+ },
+ {
+  "provinsi": "Nusa Tenggara Barat",
+  "nama": "Dompu",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "52.05",
+  "berkas": "nusa-tenggara-barat/dompu.json"
+ },
+ {
+  "provinsi": "Nusa Tenggara Barat",
+  "nama": "Lombok Barat",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "52.01",
+  "berkas": "nusa-tenggara-barat/lombok-barat.json"
+ },
+ {
+  "provinsi": "Nusa Tenggara Barat",
+  "nama": "Lombok Tengah",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "52.02",
+  "berkas": "nusa-tenggara-barat/lombok-tengah.json"
+ },
+ {
+  "provinsi": "Nusa Tenggara Barat",
+  "nama": "Lombok Timur",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "52.03",
+  "berkas": "nusa-tenggara-barat/lombok-timur.json"
+ },
+ {
+  "provinsi": "Nusa Tenggara Barat",
+  "nama": "Lombok Utara",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "52.08",
+  "berkas": "nusa-tenggara-barat/lombok-utara.json"
+ },
+ {
+  "provinsi": "Nusa Tenggara Barat",
+  "nama": "Mataram",
+  "jenis": "Kota",
+  "kode_wilayah": "52.71",
+  "berkas": "nusa-tenggara-barat/mataram.json"
+ },
+ {
+  "provinsi": "Nusa Tenggara Barat",
+  "nama": "Sumbawa",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "52.04",
+  "berkas": "nusa-tenggara-barat/sumbawa.json"
+ },
+ {
+  "provinsi": "Nusa Tenggara Barat",
+  "nama": "Sumbawa Barat",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "52.07",
+  "berkas": "nusa-tenggara-barat/sumbawa-barat.json"
+ },
+ {
+  "provinsi": "Nusa Tenggara Timur",
+  "nama": "Alor",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "53.05",
+  "berkas": "nusa-tenggara-timur/alor.json"
+ },
+ {
+  "provinsi": "Nusa Tenggara Timur",
+  "nama": "Belu",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "53.04",
+  "berkas": "nusa-tenggara-timur/belu.json"
+ },
+ {
+  "provinsi": "Nusa Tenggara Timur",
+  "nama": "Ende",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "53.08",
+  "berkas": "nusa-tenggara-timur/ende.json"
+ },
+ {
+  "provinsi": "Nusa Tenggara Timur",
+  "nama": "Flores Timur",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "53.06",
+  "berkas": "nusa-tenggara-timur/flores-timur.json"
+ },
+ {
+  "provinsi": "Nusa Tenggara Timur",
+  "nama": "Kupang",
+  "jenis": "Kota dan Kabupaten",
+  "kode_wilayah": "Kota: 53.71; Kabupaten: 53.01",
+  "berkas": "nusa-tenggara-timur/kupang.json"
+ },
+ {
+  "provinsi": "Nusa Tenggara Timur",
+  "nama": "Lembata",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "53.13",
+  "berkas": "nusa-tenggara-timur/lembata.json"
+ },
+ {
+  "provinsi": "Nusa Tenggara Timur",
+  "nama": "Malaka",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "53.21",
+  "berkas": "nusa-tenggara-timur/malaka.json"
+ },
+ {
+  "provinsi": "Nusa Tenggara Timur",
+  "nama": "Manggarai",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "53.10",
+  "berkas": "nusa-tenggara-timur/manggarai.json"
+ },
+ {
+  "provinsi": "Nusa Tenggara Timur",
+  "nama": "Manggarai Barat",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "53.15",
+  "berkas": "nusa-tenggara-timur/manggarai-barat.json"
+ },
+ {
+  "provinsi": "Nusa Tenggara Timur",
+  "nama": "Manggarai Timur",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "53.19",
+  "berkas": "nusa-tenggara-timur/manggarai-timur.json"
+ },
+ {
+  "provinsi": "Nusa Tenggara Timur",
+  "nama": "Nagekeo",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "53.16",
+  "berkas": "nusa-tenggara-timur/nagekeo.json"
+ },
+ {
+  "provinsi": "Nusa Tenggara Timur",
+  "nama": "Ngada",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "53.09",
+  "berkas": "nusa-tenggara-timur/ngada.json"
+ },
+ {
+  "provinsi": "Nusa Tenggara Timur",
+  "nama": "Rote Ndao",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "53.14",
+  "berkas": "nusa-tenggara-timur/rote-ndao.json"
+ },
+ {
+  "provinsi": "Nusa Tenggara Timur",
+  "nama": "Sabu Raijua",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "53.20",
+  "berkas": "nusa-tenggara-timur/sabu-raijua.json"
+ },
+ {
+  "provinsi": "Nusa Tenggara Timur",
+  "nama": "Sikka",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "53.07",
+  "berkas": "nusa-tenggara-timur/sikka.json"
+ },
+ {
+  "provinsi": "Nusa Tenggara Timur",
+  "nama": "Sumba Barat",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "53.12",
+  "berkas": "nusa-tenggara-timur/sumba-barat.json"
+ },
+ {
+  "provinsi": "Nusa Tenggara Timur",
+  "nama": "Sumba Barat Daya",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "53.18",
+  "berkas": "nusa-tenggara-timur/sumba-barat-daya.json"
+ },
+ {
+  "provinsi": "Nusa Tenggara Timur",
+  "nama": "Sumba Tengah",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "53.17",
+  "berkas": "nusa-tenggara-timur/sumba-tengah.json"
+ },
+ {
+  "provinsi": "Nusa Tenggara Timur",
+  "nama": "Sumba Timur",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "53.11",
+  "berkas": "nusa-tenggara-timur/sumba-timur.json"
+ },
+ {
+  "provinsi": "Nusa Tenggara Timur",
+  "nama": "Timor Tengah Selatan",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "53.02",
+  "berkas": "nusa-tenggara-timur/timor-tengah-selatan.json"
+ },
+ {
+  "provinsi": "Nusa Tenggara Timur",
+  "nama": "Timor Tengah Utara",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "53.03",
+  "berkas": "nusa-tenggara-timur/timor-tengah-utara.json"
+ },
+ {
+  "provinsi": "Papua",
+  "nama": "Biak Numfor",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "91.06",
+  "berkas": "papua/biak-numfor.json"
+ },
+ {
+  "provinsi": "Papua",
+  "nama": "Jayapura",
+  "jenis": "Kota dan Kabupaten",
+  "kode_wilayah": "Kota: 91.71; Kabupaten: 91.03",
+  "berkas": "papua/jayapura.json"
+ },
+ {
+  "provinsi": "Papua",
+  "nama": "Keerom",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "91.11",
+  "berkas": "papua/keerom.json"
+ },
+ {
+  "provinsi": "Papua",
+  "nama": "Kepulauan Yapen",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "91.05",
+  "berkas": "papua/kepulauan-yapen.json"
+ },
+ {
+  "provinsi": "Papua",
+  "nama": "Mamberamo Raya",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "91.20",
+  "berkas": "papua/mamberamo-raya.json"
+ },
+ {
+  "provinsi": "Papua",
+  "nama": "Sarmi",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "91.10",
+  "berkas": "papua/sarmi.json"
+ },
+ {
+  "provinsi": "Papua",
+  "nama": "Supiori",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "91.19",
+  "berkas": "papua/supiori.json"
+ },
+ {
+  "provinsi": "Papua",
+  "nama": "Waropen",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "91.15",
+  "berkas": "papua/waropen.json"
+ },
+ {
+  "provinsi": "Papua Barat",
+  "nama": "Fakfak",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "92.03",
+  "berkas": "papua-barat/fakfak.json"
+ },
+ {
+  "provinsi": "Papua Barat",
+  "nama": "Kaimana",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "92.08",
+  "berkas": "papua-barat/kaimana.json"
+ },
+ {
+  "provinsi": "Papua Barat",
+  "nama": "Manokwari",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "92.02",
+  "berkas": "papua-barat/manokwari.json"
+ },
+ {
+  "provinsi": "Papua Barat",
+  "nama": "Manokwari Selatan",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "92.11",
+  "berkas": "papua-barat/manokwari-selatan.json"
+ },
+ {
+  "provinsi": "Papua Barat",
+  "nama": "Pegunungan Arfak",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "92.12",
+  "berkas": "papua-barat/pegunungan-arfak.json"
+ },
+ {
+  "provinsi": "Papua Barat",
+  "nama": "Teluk Bintuni",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "92.06",
+  "berkas": "papua-barat/teluk-bintuni.json"
+ },
+ {
+  "provinsi": "Papua Barat",
+  "nama": "Teluk Wondama",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "92.07",
+  "berkas": "papua-barat/teluk-wondama.json"
+ },
+ {
+  "provinsi": "Papua Barat Daya",
+  "nama": "Maybrat",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "96.05",
+  "berkas": "papua-barat-daya/maybrat.json"
+ },
+ {
+  "provinsi": "Papua Barat Daya",
+  "nama": "Raja Ampat",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "96.03",
+  "berkas": "papua-barat-daya/raja-ampat.json"
+ },
+ {
+  "provinsi": "Papua Barat Daya",
+  "nama": "Sorong",
+  "jenis": "Kota dan Kabupaten",
+  "kode_wilayah": "Kota: 96.71; Kabupaten: 96.01",
+  "berkas": "papua-barat-daya/sorong.json"
+ },
+ {
+  "provinsi": "Papua Barat Daya",
+  "nama": "Sorong Selatan",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "96.02",
+  "berkas": "papua-barat-daya/sorong-selatan.json"
+ },
+ {
+  "provinsi": "Papua Barat Daya",
+  "nama": "Tambrauw",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "96.04",
+  "berkas": "papua-barat-daya/tambrauw.json"
+ },
+ {
+  "provinsi": "Papua Pegunungan",
+  "nama": "Jayawijaya",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "95.01",
+  "berkas": "papua-pegunungan/jayawijaya.json"
+ },
+ {
+  "provinsi": "Papua Pegunungan",
+  "nama": "Lanny Jaya",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "95.07",
+  "berkas": "papua-pegunungan/lanny-jaya.json"
+ },
+ {
+  "provinsi": "Papua Pegunungan",
+  "nama": "Mamberamo Tengah",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "95.05",
+  "berkas": "papua-pegunungan/mamberamo-tengah.json"
+ },
+ {
+  "provinsi": "Papua Pegunungan",
+  "nama": "Nduga",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "95.08",
+  "berkas": "papua-pegunungan/nduga.json"
+ },
+ {
+  "provinsi": "Papua Pegunungan",
+  "nama": "Pegunungan Bintang",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "95.02",
+  "berkas": "papua-pegunungan/pegunungan-bintang.json"
+ },
+ {
+  "provinsi": "Papua Pegunungan",
+  "nama": "Tolikara",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "95.04",
+  "berkas": "papua-pegunungan/tolikara.json"
+ },
+ {
+  "provinsi": "Papua Pegunungan",
+  "nama": "Yahukimo",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "95.03",
+  "berkas": "papua-pegunungan/yahukimo.json"
+ },
+ {
+  "provinsi": "Papua Pegunungan",
+  "nama": "Yalimo",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "95.06",
+  "berkas": "papua-pegunungan/yalimo.json"
+ },
+ {
+  "provinsi": "Papua Selatan",
+  "nama": "Asmat",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "93.04",
+  "berkas": "papua-selatan/asmat.json"
+ },
+ {
+  "provinsi": "Papua Selatan",
+  "nama": "Boven Digoel",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "93.02",
+  "berkas": "papua-selatan/boven-digoel.json"
+ },
+ {
+  "provinsi": "Papua Selatan",
+  "nama": "Mappi",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "93.03",
+  "berkas": "papua-selatan/mappi.json"
+ },
+ {
+  "provinsi": "Papua Selatan",
+  "nama": "Merauke",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "93.01",
+  "berkas": "papua-selatan/merauke.json"
+ },
+ {
+  "provinsi": "Papua Tengah",
+  "nama": "Deiyai",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "94.08",
+  "berkas": "papua-tengah/deiyai.json"
+ },
+ {
+  "provinsi": "Papua Tengah",
+  "nama": "Dogiyai",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "94.06",
+  "berkas": "papua-tengah/dogiyai.json"
+ },
+ {
+  "provinsi": "Papua Tengah",
+  "nama": "Intan Jaya",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "94.07",
+  "berkas": "papua-tengah/intan-jaya.json"
+ },
+ {
+  "provinsi": "Papua Tengah",
+  "nama": "Mimika",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "94.04",
+  "berkas": "papua-tengah/mimika.json"
+ },
+ {
+  "provinsi": "Papua Tengah",
+  "nama": "Nabire",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "94.01",
+  "berkas": "papua-tengah/nabire.json"
+ },
+ {
+  "provinsi": "Papua Tengah",
+  "nama": "Paniai",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "94.03",
+  "berkas": "papua-tengah/paniai.json"
+ },
+ {
+  "provinsi": "Papua Tengah",
+  "nama": "Puncak",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "94.05",
+  "berkas": "papua-tengah/puncak.json"
+ },
+ {
+  "provinsi": "Papua Tengah",
+  "nama": "Puncak Jaya",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "94.02",
+  "berkas": "papua-tengah/puncak-jaya.json"
+ },
+ {
+  "provinsi": "Riau",
+  "nama": "Bengkalis",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "14.03",
+  "berkas": "riau/bengkalis.json"
+ },
+ {
+  "provinsi": "Riau",
+  "nama": "Dumai",
+  "jenis": "Kota",
+  "kode_wilayah": "14.72",
+  "berkas": "riau/dumai.json"
+ },
+ {
+  "provinsi": "Riau",
+  "nama": "Indragiri Hilir",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "14.04",
+  "berkas": "riau/indragiri-hilir.json"
+ },
+ {
+  "provinsi": "Riau",
+  "nama": "Indragiri Hulu",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "14.02",
+  "berkas": "riau/indragiri-hulu.json"
+ },
+ {
+  "provinsi": "Riau",
+  "nama": "Kampar",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "14.01",
+  "berkas": "riau/kampar.json"
+ },
+ {
+  "provinsi": "Riau",
+  "nama": "Kepulauan Meranti",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "14.10",
+  "berkas": "riau/kepulauan-meranti.json"
+ },
+ {
+  "provinsi": "Riau",
+  "nama": "Kuantan Singingi",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "14.09",
+  "berkas": "riau/kuantan-singingi.json"
+ },
+ {
+  "provinsi": "Riau",
+  "nama": "Pekanbaru",
+  "jenis": "Kota",
+  "kode_wilayah": "14.71",
+  "berkas": "riau/pekanbaru.json"
+ },
+ {
+  "provinsi": "Riau",
+  "nama": "Pelalawan",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "14.05",
+  "berkas": "riau/pelalawan.json"
+ },
+ {
+  "provinsi": "Riau",
+  "nama": "Rokan Hilir",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "14.07",
+  "berkas": "riau/rokan-hilir.json"
+ },
+ {
+  "provinsi": "Riau",
+  "nama": "Rokan Hulu",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "14.06",
+  "berkas": "riau/rokan-hulu.json"
+ },
+ {
+  "provinsi": "Riau",
+  "nama": "Siak",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "14.08",
+  "berkas": "riau/siak.json"
+ },
+ {
+  "provinsi": "Sulawesi Barat",
+  "nama": "Majene",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "76.05",
+  "berkas": "sulawesi-barat/majene.json"
+ },
+ {
+  "provinsi": "Sulawesi Barat",
+  "nama": "Mamasa",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "76.03",
+  "berkas": "sulawesi-barat/mamasa.json"
+ },
+ {
+  "provinsi": "Sulawesi Barat",
+  "nama": "Mamuju",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "76.02",
+  "berkas": "sulawesi-barat/mamuju.json"
+ },
+ {
+  "provinsi": "Sulawesi Barat",
+  "nama": "Mamuju Tengah",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "76.06",
+  "berkas": "sulawesi-barat/mamuju-tengah.json"
+ },
+ {
+  "provinsi": "Sulawesi Barat",
+  "nama": "Pasangkayu",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "76.01",
+  "berkas": "sulawesi-barat/pasangkayu.json"
+ },
+ {
+  "provinsi": "Sulawesi Barat",
+  "nama": "Polewali Mandar",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "76.04",
+  "berkas": "sulawesi-barat/polewali-mandar.json"
+ },
+ {
+  "provinsi": "Sulawesi Selatan",
+  "nama": "Bantaeng",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "73.03",
+  "berkas": "sulawesi-selatan/bantaeng.json"
+ },
+ {
+  "provinsi": "Sulawesi Selatan",
+  "nama": "Barru",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "73.11",
+  "berkas": "sulawesi-selatan/barru.json"
+ },
+ {
+  "provinsi": "Sulawesi Selatan",
+  "nama": "Bone",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "73.08",
+  "berkas": "sulawesi-selatan/bone.json"
+ },
+ {
+  "provinsi": "Sulawesi Selatan",
+  "nama": "Bulukumba",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "73.02",
+  "berkas": "sulawesi-selatan/bulukumba.json"
+ },
+ {
+  "provinsi": "Sulawesi Selatan",
+  "nama": "Enrekang",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "73.16",
+  "berkas": "sulawesi-selatan/enrekang.json"
+ },
+ {
+  "provinsi": "Sulawesi Selatan",
+  "nama": "Gowa",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "73.06",
+  "berkas": "sulawesi-selatan/gowa.json"
+ },
+ {
+  "provinsi": "Sulawesi Selatan",
+  "nama": "Jeneponto",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "73.04",
+  "berkas": "sulawesi-selatan/jeneponto.json"
+ },
+ {
+  "provinsi": "Sulawesi Selatan",
+  "nama": "Kepulauan Selayar",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "73.01",
+  "berkas": "sulawesi-selatan/kepulauan-selayar.json"
+ },
+ {
+  "provinsi": "Sulawesi Selatan",
+  "nama": "Luwu",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "73.17",
+  "berkas": "sulawesi-selatan/luwu.json"
+ },
+ {
+  "provinsi": "Sulawesi Selatan",
+  "nama": "Luwu Timur",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "73.24",
+  "berkas": "sulawesi-selatan/luwu-timur.json"
+ },
+ {
+  "provinsi": "Sulawesi Selatan",
+  "nama": "Luwu Utara",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "73.22",
+  "berkas": "sulawesi-selatan/luwu-utara.json"
+ },
+ {
+  "provinsi": "Sulawesi Selatan",
+  "nama": "Makassar",
+  "jenis": "Kota",
+  "kode_wilayah": "73.71",
+  "berkas": "sulawesi-selatan/makassar.json"
+ },
+ {
+  "provinsi": "Sulawesi Selatan",
+  "nama": "Maros",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "73.09",
+  "berkas": "sulawesi-selatan/maros.json"
+ },
+ {
+  "provinsi": "Sulawesi Selatan",
+  "nama": "Palopo",
+  "jenis": "Kota",
+  "kode_wilayah": "73.73",
+  "berkas": "sulawesi-selatan/palopo.json"
+ },
+ {
+  "provinsi": "Sulawesi Selatan",
+  "nama": "Pangkajene dan Kepulauan",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "73.10",
+  "berkas": "sulawesi-selatan/pangkajene-dan-kepulauan.json"
+ },
+ {
+  "provinsi": "Sulawesi Selatan",
+  "nama": "Parepare",
+  "jenis": "Kota",
+  "kode_wilayah": "73.72",
+  "berkas": "sulawesi-selatan/parepare.json"
+ },
+ {
+  "provinsi": "Sulawesi Selatan",
+  "nama": "Pinrang",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "73.15",
+  "berkas": "sulawesi-selatan/pinrang.json"
+ },
+ {
+  "provinsi": "Sulawesi Selatan",
+  "nama": "Sidenreng Rappang",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "73.14",
+  "berkas": "sulawesi-selatan/sidenreng-rappang.json"
+ },
+ {
+  "provinsi": "Sulawesi Selatan",
+  "nama": "Sinjai",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "73.07",
+  "berkas": "sulawesi-selatan/sinjai.json"
+ },
+ {
+  "provinsi": "Sulawesi Selatan",
+  "nama": "Soppeng",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "73.12",
+  "berkas": "sulawesi-selatan/soppeng.json"
+ },
+ {
+  "provinsi": "Sulawesi Selatan",
+  "nama": "Takalar",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "73.05",
+  "berkas": "sulawesi-selatan/takalar.json"
+ },
+ {
+  "provinsi": "Sulawesi Selatan",
+  "nama": "Tana Toraja",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "73.18",
+  "berkas": "sulawesi-selatan/tana-toraja.json"
+ },
+ {
+  "provinsi": "Sulawesi Selatan",
+  "nama": "Toraja Utara",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "73.26",
+  "berkas": "sulawesi-selatan/toraja-utara.json"
+ },
+ {
+  "provinsi": "Sulawesi Selatan",
+  "nama": "Wajo",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "73.13",
+  "berkas": "sulawesi-selatan/wajo.json"
+ },
+ {
+  "provinsi": "Sulawesi Tengah",
+  "nama": "Banggai",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "72.01",
+  "berkas": "sulawesi-tengah/banggai.json"
+ },
+ {
+  "provinsi": "Sulawesi Tengah",
+  "nama": "Banggai Kepulauan",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "72.07",
+  "berkas": "sulawesi-tengah/banggai-kepulauan.json"
+ },
+ {
+  "provinsi": "Sulawesi Tengah",
+  "nama": "Banggai Laut",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "72.11",
+  "berkas": "sulawesi-tengah/banggai-laut.json"
+ },
+ {
+  "provinsi": "Sulawesi Tengah",
+  "nama": "Buol",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "72.05",
+  "berkas": "sulawesi-tengah/buol.json"
+ },
+ {
+  "provinsi": "Sulawesi Tengah",
+  "nama": "Donggala",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "72.03",
+  "berkas": "sulawesi-tengah/donggala.json"
+ },
+ {
+  "provinsi": "Sulawesi Tengah",
+  "nama": "Morowali",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "72.06",
+  "berkas": "sulawesi-tengah/morowali.json"
+ },
+ {
+  "provinsi": "Sulawesi Tengah",
+  "nama": "Morowali Utara",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "72.12",
+  "berkas": "sulawesi-tengah/morowali-utara.json"
+ },
+ {
+  "provinsi": "Sulawesi Tengah",
+  "nama": "Palu",
+  "jenis": "Kota",
+  "kode_wilayah": "72.71",
+  "berkas": "sulawesi-tengah/palu.json"
+ },
+ {
+  "provinsi": "Sulawesi Tengah",
+  "nama": "Parigi Moutong",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "72.08",
+  "berkas": "sulawesi-tengah/parigi-moutong.json"
+ },
+ {
+  "provinsi": "Sulawesi Tengah",
+  "nama": "Poso",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "72.02",
+  "berkas": "sulawesi-tengah/poso.json"
+ },
+ {
+  "provinsi": "Sulawesi Tengah",
+  "nama": "Sigi",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "72.10",
+  "berkas": "sulawesi-tengah/sigi.json"
+ },
+ {
+  "provinsi": "Sulawesi Tengah",
+  "nama": "Tojo Una-Una",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "72.09",
+  "berkas": "sulawesi-tengah/tojo-una-una.json"
+ },
+ {
+  "provinsi": "Sulawesi Tengah",
+  "nama": "Tolitoli",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "72.04",
+  "berkas": "sulawesi-tengah/tolitoli.json"
+ },
+ {
+  "provinsi": "Sulawesi Tenggara",
+  "nama": "Baubau",
+  "jenis": "Kota",
+  "kode_wilayah": "74.72",
+  "berkas": "sulawesi-tenggara/baubau.json"
+ },
+ {
+  "provinsi": "Sulawesi Tenggara",
+  "nama": "Bombana",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "74.06",
+  "berkas": "sulawesi-tenggara/bombana.json"
+ },
+ {
+  "provinsi": "Sulawesi Tenggara",
+  "nama": "Buton",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "74.04",
+  "berkas": "sulawesi-tenggara/buton.json"
+ },
+ {
+  "provinsi": "Sulawesi Tenggara",
+  "nama": "Buton Selatan",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "74.15",
+  "berkas": "sulawesi-tenggara/buton-selatan.json"
+ },
+ {
+  "provinsi": "Sulawesi Tenggara",
+  "nama": "Buton Tengah",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "74.14",
+  "berkas": "sulawesi-tenggara/buton-tengah.json"
+ },
+ {
+  "provinsi": "Sulawesi Tenggara",
+  "nama": "Buton Utara",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "74.10",
+  "berkas": "sulawesi-tenggara/buton-utara.json"
+ },
+ {
+  "provinsi": "Sulawesi Tenggara",
+  "nama": "Kendari",
+  "jenis": "Kota",
+  "kode_wilayah": "74.71",
+  "berkas": "sulawesi-tenggara/kendari.json"
+ },
+ {
+  "provinsi": "Sulawesi Tenggara",
+  "nama": "Kolaka",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "74.01",
+  "berkas": "sulawesi-tenggara/kolaka.json"
+ },
+ {
+  "provinsi": "Sulawesi Tenggara",
+  "nama": "Kolaka Timur",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "74.11",
+  "berkas": "sulawesi-tenggara/kolaka-timur.json"
+ },
+ {
+  "provinsi": "Sulawesi Tenggara",
+  "nama": "Kolaka Utara",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "74.08",
+  "berkas": "sulawesi-tenggara/kolaka-utara.json"
+ },
+ {
+  "provinsi": "Sulawesi Tenggara",
+  "nama": "Konawe",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "74.02",
+  "berkas": "sulawesi-tenggara/konawe.json"
+ },
+ {
+  "provinsi": "Sulawesi Tenggara",
+  "nama": "Konawe Kepulauan",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "74.12",
+  "berkas": "sulawesi-tenggara/konawe-kepulauan.json"
+ },
+ {
+  "provinsi": "Sulawesi Tenggara",
+  "nama": "Konawe Selatan",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "74.05",
+  "berkas": "sulawesi-tenggara/konawe-selatan.json"
+ },
+ {
+  "provinsi": "Sulawesi Tenggara",
+  "nama": "Konawe Utara",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "74.09",
+  "berkas": "sulawesi-tenggara/konawe-utara.json"
+ },
+ {
+  "provinsi": "Sulawesi Tenggara",
+  "nama": "Muna",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "74.03",
+  "berkas": "sulawesi-tenggara/muna.json"
+ },
+ {
+  "provinsi": "Sulawesi Tenggara",
+  "nama": "Muna Barat",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "74.13",
+  "berkas": "sulawesi-tenggara/muna-barat.json"
+ },
+ {
+  "provinsi": "Sulawesi Tenggara",
+  "nama": "Wakatobi",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "74.07",
+  "berkas": "sulawesi-tenggara/wakatobi.json"
+ },
+ {
+  "provinsi": "Sulawesi Utara",
+  "nama": "Bitung",
+  "jenis": "Kota",
+  "kode_wilayah": "71.72",
+  "berkas": "sulawesi-utara/bitung.json"
+ },
+ {
+  "provinsi": "Sulawesi Utara",
+  "nama": "Bolaang Mongondow",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "71.01",
+  "berkas": "sulawesi-utara/bolaang-mongondow.json"
+ },
+ {
+  "provinsi": "Sulawesi Utara",
+  "nama": "Bolaang Mongondow Selatan",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "71.11",
+  "berkas": "sulawesi-utara/bolaang-mongondow-selatan.json"
+ },
+ {
+  "provinsi": "Sulawesi Utara",
+  "nama": "Bolaang Mongondow Timur",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "71.10",
+  "berkas": "sulawesi-utara/bolaang-mongondow-timur.json"
+ },
+ {
+  "provinsi": "Sulawesi Utara",
+  "nama": "Bolaang Mongondow Utara",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "71.08",
+  "berkas": "sulawesi-utara/bolaang-mongondow-utara.json"
+ },
+ {
+  "provinsi": "Sulawesi Utara",
+  "nama": "Kepulauan Sangihe",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "71.03",
+  "berkas": "sulawesi-utara/kepulauan-sangihe.json"
+ },
+ {
+  "provinsi": "Sulawesi Utara",
+  "nama": "Kepulauan Siau Tagulandang Biaro",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "71.09",
+  "berkas": "sulawesi-utara/kepulauan-siau-tagulandang-biaro.json"
+ },
+ {
+  "provinsi": "Sulawesi Utara",
+  "nama": "Kepulauan Talaud",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "71.04",
+  "berkas": "sulawesi-utara/kepulauan-talaud.json"
+ },
+ {
+  "provinsi": "Sulawesi Utara",
+  "nama": "Kotamobagu",
+  "jenis": "Kota",
+  "kode_wilayah": "71.74",
+  "berkas": "sulawesi-utara/kotamobagu.json"
+ },
+ {
+  "provinsi": "Sulawesi Utara",
+  "nama": "Manado",
+  "jenis": "Kota",
+  "kode_wilayah": "71.71",
+  "berkas": "sulawesi-utara/manado.json"
+ },
+ {
+  "provinsi": "Sulawesi Utara",
+  "nama": "Minahasa",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "71.02",
+  "berkas": "sulawesi-utara/minahasa.json"
+ },
+ {
+  "provinsi": "Sulawesi Utara",
+  "nama": "Minahasa Selatan",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "71.05",
+  "berkas": "sulawesi-utara/minahasa-selatan.json"
+ },
+ {
+  "provinsi": "Sulawesi Utara",
+  "nama": "Minahasa Tenggara",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "71.07",
+  "berkas": "sulawesi-utara/minahasa-tenggara.json"
+ },
+ {
+  "provinsi": "Sulawesi Utara",
+  "nama": "Minahasa Utara",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "71.06",
+  "berkas": "sulawesi-utara/minahasa-utara.json"
+ },
+ {
+  "provinsi": "Sulawesi Utara",
+  "nama": "Tomohon",
+  "jenis": "Kota",
+  "kode_wilayah": "71.73",
+  "berkas": "sulawesi-utara/tomohon.json"
+ },
+ {
+  "provinsi": "Sumatera Barat",
+  "nama": "Agam",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "13.06",
+  "berkas": "sumatera-barat/agam.json"
+ },
+ {
+  "provinsi": "Sumatera Barat",
+  "nama": "Bukittinggi",
+  "jenis": "Kota",
+  "kode_wilayah": "13.75",
+  "berkas": "sumatera-barat/bukittinggi.json"
+ },
+ {
+  "provinsi": "Sumatera Barat",
+  "nama": "Dharmasraya",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "13.10",
+  "berkas": "sumatera-barat/dharmasraya.json"
+ },
+ {
+  "provinsi": "Sumatera Barat",
+  "nama": "Kepulauan Mentawai",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "13.09",
+  "berkas": "sumatera-barat/kepulauan-mentawai.json"
+ },
+ {
+  "provinsi": "Sumatera Barat",
+  "nama": "Lima Puluh Kota",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "13.07",
+  "berkas": "sumatera-barat/lima-puluh-kota.json"
+ },
+ {
+  "provinsi": "Sumatera Barat",
+  "nama": "Padang",
+  "jenis": "Kota",
+  "kode_wilayah": "13.71",
+  "berkas": "sumatera-barat/padang.json"
+ },
+ {
+  "provinsi": "Sumatera Barat",
+  "nama": "Padang Panjang",
+  "jenis": "Kota",
+  "kode_wilayah": "13.74",
+  "berkas": "sumatera-barat/padang-panjang.json"
+ },
+ {
+  "provinsi": "Sumatera Barat",
+  "nama": "Padang Pariaman",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "13.05",
+  "berkas": "sumatera-barat/padang-pariaman.json"
+ },
+ {
+  "provinsi": "Sumatera Barat",
+  "nama": "Pariaman",
+  "jenis": "Kota",
+  "kode_wilayah": "13.77",
+  "berkas": "sumatera-barat/pariaman.json"
+ },
+ {
+  "provinsi": "Sumatera Barat",
+  "nama": "Pasaman",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "13.08",
+  "berkas": "sumatera-barat/pasaman.json"
+ },
+ {
+  "provinsi": "Sumatera Barat",
+  "nama": "Pasaman Barat",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "13.12",
+  "berkas": "sumatera-barat/pasaman-barat.json"
+ },
+ {
+  "provinsi": "Sumatera Barat",
+  "nama": "Payakumbuh",
+  "jenis": "Kota",
+  "kode_wilayah": "13.76",
+  "berkas": "sumatera-barat/payakumbuh.json"
+ },
+ {
+  "provinsi": "Sumatera Barat",
+  "nama": "Pesisir Selatan",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "13.01",
+  "berkas": "sumatera-barat/pesisir-selatan.json"
+ },
+ {
+  "provinsi": "Sumatera Barat",
+  "nama": "Sawahlunto",
+  "jenis": "Kota",
+  "kode_wilayah": "13.73",
+  "berkas": "sumatera-barat/sawahlunto.json"
+ },
+ {
+  "provinsi": "Sumatera Barat",
+  "nama": "Sijunjung",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "13.03",
+  "berkas": "sumatera-barat/sijunjung.json"
+ },
+ {
+  "provinsi": "Sumatera Barat",
+  "nama": "Solok",
+  "jenis": "Kota dan Kabupaten",
+  "kode_wilayah": "Kota: 13.72; Kabupaten: 13.02",
+  "berkas": "sumatera-barat/solok.json"
+ },
+ {
+  "provinsi": "Sumatera Barat",
+  "nama": "Solok Selatan",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "13.11",
+  "berkas": "sumatera-barat/solok-selatan.json"
+ },
+ {
+  "provinsi": "Sumatera Barat",
+  "nama": "Tanah Datar",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "13.04",
+  "berkas": "sumatera-barat/tanah-datar.json"
+ },
+ {
+  "provinsi": "Sumatera Selatan",
+  "nama": "Banyuasin",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "16.07",
+  "berkas": "sumatera-selatan/banyuasin.json"
+ },
+ {
+  "provinsi": "Sumatera Selatan",
+  "nama": "Empat Lawang",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "16.11",
+  "berkas": "sumatera-selatan/empat-lawang.json"
+ },
+ {
+  "provinsi": "Sumatera Selatan",
+  "nama": "Lahat",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "16.04",
+  "berkas": "sumatera-selatan/lahat.json"
+ },
+ {
+  "provinsi": "Sumatera Selatan",
+  "nama": "Lubuk Linggau",
+  "jenis": "Kota",
+  "kode_wilayah": "16.73",
+  "berkas": "sumatera-selatan/lubuk-linggau.json"
+ },
+ {
+  "provinsi": "Sumatera Selatan",
+  "nama": "Muara Enim",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "16.03",
+  "berkas": "sumatera-selatan/muara-enim.json"
+ },
+ {
+  "provinsi": "Sumatera Selatan",
+  "nama": "Musi Banyuasin",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "16.06",
+  "berkas": "sumatera-selatan/musi-banyuasin.json"
+ },
+ {
+  "provinsi": "Sumatera Selatan",
+  "nama": "Musi Rawas",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "16.05",
+  "berkas": "sumatera-selatan/musi-rawas.json"
+ },
+ {
+  "provinsi": "Sumatera Selatan",
+  "nama": "Musi Rawas Utara",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "16.13",
+  "berkas": "sumatera-selatan/musi-rawas-utara.json"
+ },
+ {
+  "provinsi": "Sumatera Selatan",
+  "nama": "Ogan Ilir",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "16.10",
+  "berkas": "sumatera-selatan/ogan-ilir.json"
+ },
+ {
+  "provinsi": "Sumatera Selatan",
+  "nama": "Ogan Komering Ilir",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "16.02",
+  "berkas": "sumatera-selatan/ogan-komering-ilir.json"
+ },
+ {
+  "provinsi": "Sumatera Selatan",
+  "nama": "Ogan Komering Ulu",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "16.01",
+  "berkas": "sumatera-selatan/ogan-komering-ulu.json"
+ },
+ {
+  "provinsi": "Sumatera Selatan",
+  "nama": "Ogan Komering Ulu Selatan",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "16.09",
+  "berkas": "sumatera-selatan/ogan-komering-ulu-selatan.json"
+ },
+ {
+  "provinsi": "Sumatera Selatan",
+  "nama": "Ogan Komering Ulu Timur",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "16.08",
+  "berkas": "sumatera-selatan/ogan-komering-ulu-timur.json"
+ },
+ {
+  "provinsi": "Sumatera Selatan",
+  "nama": "Pagar Alam",
+  "jenis": "Kota",
+  "kode_wilayah": "16.72",
+  "berkas": "sumatera-selatan/pagar-alam.json"
+ },
+ {
+  "provinsi": "Sumatera Selatan",
+  "nama": "Palembang",
+  "jenis": "Kota",
+  "kode_wilayah": "16.71",
+  "berkas": "sumatera-selatan/palembang.json"
+ },
+ {
+  "provinsi": "Sumatera Selatan",
+  "nama": "Penukal Abab Lematang Ilir",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "16.12",
+  "berkas": "sumatera-selatan/penukal-abab-lematang-ilir.json"
+ },
+ {
+  "provinsi": "Sumatera Selatan",
+  "nama": "Prabumulih",
+  "jenis": "Kota",
+  "kode_wilayah": "16.74",
+  "berkas": "sumatera-selatan/prabumulih.json"
+ },
+ {
+  "provinsi": "Sumatera Utara",
+  "nama": "Asahan",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "12.09",
+  "berkas": "sumatera-utara/asahan.json"
+ },
+ {
+  "provinsi": "Sumatera Utara",
+  "nama": "Batu Bara",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "12.19",
+  "berkas": "sumatera-utara/batu-bara.json"
+ },
+ {
+  "provinsi": "Sumatera Utara",
+  "nama": "Binjai",
+  "jenis": "Kota",
+  "kode_wilayah": "12.75",
+  "berkas": "sumatera-utara/binjai.json"
+ },
+ {
+  "provinsi": "Sumatera Utara",
+  "nama": "Dairi",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "12.11",
+  "berkas": "sumatera-utara/dairi.json"
+ },
+ {
+  "provinsi": "Sumatera Utara",
+  "nama": "Deli Serdang",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "12.07",
+  "berkas": "sumatera-utara/deli-serdang.json"
+ },
+ {
+  "provinsi": "Sumatera Utara",
+  "nama": "Gunungsitoli",
+  "jenis": "Kota",
+  "kode_wilayah": "12.78",
+  "berkas": "sumatera-utara/gunungsitoli.json"
+ },
+ {
+  "provinsi": "Sumatera Utara",
+  "nama": "Humbang Hasundutan",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "12.16",
+  "berkas": "sumatera-utara/humbang-hasundutan.json"
+ },
+ {
+  "provinsi": "Sumatera Utara",
+  "nama": "Karo",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "12.06",
+  "berkas": "sumatera-utara/karo.json"
+ },
+ {
+  "provinsi": "Sumatera Utara",
+  "nama": "Labuhanbatu",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "12.10",
+  "berkas": "sumatera-utara/labuhanbatu.json"
+ },
+ {
+  "provinsi": "Sumatera Utara",
+  "nama": "Labuhanbatu Selatan",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "12.22",
+  "berkas": "sumatera-utara/labuhanbatu-selatan.json"
+ },
+ {
+  "provinsi": "Sumatera Utara",
+  "nama": "Labuhanbatu Utara",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "12.23",
+  "berkas": "sumatera-utara/labuhanbatu-utara.json"
+ },
+ {
+  "provinsi": "Sumatera Utara",
+  "nama": "Langkat",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "12.05",
+  "berkas": "sumatera-utara/langkat.json"
+ },
+ {
+  "provinsi": "Sumatera Utara",
+  "nama": "Mandailing Natal",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "12.13",
+  "berkas": "sumatera-utara/mandailing-natal.json"
+ },
+ {
+  "provinsi": "Sumatera Utara",
+  "nama": "Medan",
+  "jenis": "Kota",
+  "kode_wilayah": "12.71",
+  "berkas": "sumatera-utara/medan.json"
+ },
+ {
+  "provinsi": "Sumatera Utara",
+  "nama": "Nias",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "12.04",
+  "berkas": "sumatera-utara/nias.json"
+ },
+ {
+  "provinsi": "Sumatera Utara",
+  "nama": "Nias Barat",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "12.25",
+  "berkas": "sumatera-utara/nias-barat.json"
+ },
+ {
+  "provinsi": "Sumatera Utara",
+  "nama": "Nias Selatan",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "12.14",
+  "berkas": "sumatera-utara/nias-selatan.json"
+ },
+ {
+  "provinsi": "Sumatera Utara",
+  "nama": "Nias Utara",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "12.24",
+  "berkas": "sumatera-utara/nias-utara.json"
+ },
+ {
+  "provinsi": "Sumatera Utara",
+  "nama": "Padang Lawas",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "12.21",
+  "berkas": "sumatera-utara/padang-lawas.json"
+ },
+ {
+  "provinsi": "Sumatera Utara",
+  "nama": "Padang Lawas Utara",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "12.20",
+  "berkas": "sumatera-utara/padang-lawas-utara.json"
+ },
+ {
+  "provinsi": "Sumatera Utara",
+  "nama": "Padangsidimpuan",
+  "jenis": "Kota",
+  "kode_wilayah": "12.77",
+  "berkas": "sumatera-utara/padangsidimpuan.json"
+ },
+ {
+  "provinsi": "Sumatera Utara",
+  "nama": "Pakpak Bharat",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "12.15",
+  "berkas": "sumatera-utara/pakpak-bharat.json"
+ },
+ {
+  "provinsi": "Sumatera Utara",
+  "nama": "Pematangsiantar",
+  "jenis": "Kota",
+  "kode_wilayah": "12.72",
+  "berkas": "sumatera-utara/pematangsiantar.json"
+ },
+ {
+  "provinsi": "Sumatera Utara",
+  "nama": "Samosir",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "12.17",
+  "berkas": "sumatera-utara/samosir.json"
+ },
+ {
+  "provinsi": "Sumatera Utara",
+  "nama": "Serdang Bedagai",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "12.18",
+  "berkas": "sumatera-utara/serdang-bedagai.json"
+ },
+ {
+  "provinsi": "Sumatera Utara",
+  "nama": "Sibolga",
+  "jenis": "Kota",
+  "kode_wilayah": "12.73",
+  "berkas": "sumatera-utara/sibolga.json"
+ },
+ {
+  "provinsi": "Sumatera Utara",
+  "nama": "Simalungun",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "12.08",
+  "berkas": "sumatera-utara/simalungun.json"
+ },
+ {
+  "provinsi": "Sumatera Utara",
+  "nama": "Tanjungbalai",
+  "jenis": "Kota",
+  "kode_wilayah": "12.74",
+  "berkas": "sumatera-utara/tanjungbalai.json"
+ },
+ {
+  "provinsi": "Sumatera Utara",
+  "nama": "Tapanuli Selatan",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "12.03",
+  "berkas": "sumatera-utara/tapanuli-selatan.json"
+ },
+ {
+  "provinsi": "Sumatera Utara",
+  "nama": "Tapanuli Tengah",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "12.01",
+  "berkas": "sumatera-utara/tapanuli-tengah.json"
+ },
+ {
+  "provinsi": "Sumatera Utara",
+  "nama": "Tapanuli Utara",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "12.02",
+  "berkas": "sumatera-utara/tapanuli-utara.json"
+ },
+ {
+  "provinsi": "Sumatera Utara",
+  "nama": "Tebing Tinggi",
+  "jenis": "Kota",
+  "kode_wilayah": "12.76",
+  "berkas": "sumatera-utara/tebing-tinggi.json"
+ },
+ {
+  "provinsi": "Sumatera Utara",
+  "nama": "Toba",
+  "jenis": "Kabupaten",
+  "kode_wilayah": "12.12",
+  "berkas": "sumatera-utara/toba.json"
+ }
+]

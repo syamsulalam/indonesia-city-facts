@@ -1,0 +1,208 @@
+{
+ "kode_wilayah": "95.02",
+ "provinsi": "Papua Pegunungan",
+ "nama": "Pegunungan Bintang",
+ "jenis": "Kabupaten",
+ "ibu_kota": "Oksibil",
+ "luas_km2": 15682,
+ "penduduk": 114151,
+ "kepadatan_per_km2": 7,
+ "pertumbuhan_penduduk_persen": null,
+ "usia_produktif_persen": 67.82,
+ "pdrb_miliar_rupiah": 2740,
+ "pdrb_per_kapita_juta_rupiah": 32.35,
+ "pertumbuhan_ekonomi_persen": 3.65,
+ "tiga_sektor_utama": "Konstruksi (31.9%); Administrasi Pemerintahan, Pertahanan dan Jaminan Sosial Wajib (30.8%); Pertanian, Kehutanan dan Perikanan (19.4%)",
+ "industri_dan_komoditas": "Pengolahan umbi-umbian serta produksi kopi bio dan kakao",
+ "pengangguran_persen": 2.92,
+ "umk_rupiah": 4508714,
+ "kemiskinan_persen": 25.87,
+ "pengeluaran_per_kapita_bulanan_rupiah": 2082245,
+ "ipm": 50.56,
+ "tipe_iklim": "Cfb (sedang basah, dataran tinggi)",
+ "suhu_rata2_c": 15.2,
+ "curah_hujan_mm_per_tahun": 2910,
+ "makanan_khas": null,
+ "produk_oleh_oleh": null,
+ "tempat_wisata": null,
+ "akses_transportasi": null,
+ "kawasan_industri": null,
+ "jumlah_umkm": null,
+ "pasar_dan_mall": null,
+ "akses_internet_persen": null,
+ "apbd_miliar_rupiah": 1344.26,
+ "pad_miliar_rupiah": 15.24,
+ "kunjungan_wisatawan": null,
+ "julukan": null,
+ "bahasa": null,
+ "sumber": {
+  "kode_wilayah": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "",
+    "url": "https://wilayah.id/api/regencies/95.json",
+    "catatan": "Kode wilayah Kemendagri (BPS); sumber wilayah.id"
+   }
+  ],
+  "ibu_kota": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Pegunungan_Bintang",
+    "catatan": ""
+   }
+  ],
+  "luas_km2": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Pegunungan_Bintang",
+    "catatan": "Kotak info Wikipedia; sumber tidak mencantumkan tahun"
+   }
+  ],
+  "penduduk": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2024",
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Pegunungan_Bintang",
+    "catatan": "Artikel Wikipedia"
+   }
+  ],
+  "kepadatan_per_km2": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2024",
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Pegunungan_Bintang",
+    "catatan": "Dihitung: penduduk dibagi luas wilayah"
+   }
+  ],
+  "usia_produktif_persen": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2026",
+    "url": "https://www.bps.go.id/id/statistics-table/2/Mjc5MCMy/jumlah-penduduk-menurut-kabupaten-kota-dan-kelompok-umur.html",
+    "catatan": "Persentase penduduk usia 15-64 tahun = jumlah penduduk kelompok umur 15-64 dibagi total penduduk x 100 (BPS, SUPAS 2025, angka 2026); kode BPS 9708"
+   }
+  ],
+  "pdrb_miliar_rupiah": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/publication/2026/06/10/234d5061d35a199c70e77766/produk-domestik-regional-bruto-kabupaten-kota-di-indonesia-2021-2025.html",
+    "catatan": "PDRB atas dasar harga berlaku (miliar rupiah) 2025; angka sangat sementara; BPS, PDRB Kabupaten/Kota 2021-2025, Tabel 38"
+   }
+  ],
+  "pdrb_per_kapita_juta_rupiah": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/publication/2026/06/10/234d5061d35a199c70e77766/produk-domestik-regional-bruto-kabupaten-kota-di-indonesia-2021-2025.html",
+    "catatan": "PDRB per kapita atas dasar harga berlaku (juta rupiah) 2025; angka sangat sementara; BPS, PDRB Kabupaten/Kota 2021-2025, Tabel 190"
+   }
+  ],
+  "pertumbuhan_ekonomi_persen": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/publication/2026/06/10/234d5061d35a199c70e77766/produk-domestik-regional-bruto-kabupaten-kota-di-indonesia-2021-2025.html",
+    "catatan": "Laju pertumbuhan PDRB ADHK 2010 (%) 2025; angka sangat sementara; BPS, PDRB Kabupaten/Kota 2021-2025, Tabel 114"
+   }
+  ],
+  "tiga_sektor_utama": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2026",
+    "url": "https://www.bps.go.id/id/statistics-table/2/Mjc3NiMy/pdrb-triwulanan-atas-dasar-harga-berlaku-menurut-17-kategori-lapangan-usaha-di-kabupaten-kota.html",
+    "catatan": "PDRB ADHB triwulan III 2026 menurut 17 kategori lapangan usaha (BPS): 3 kategori terbesar dan pangsa terhadap total PDRB; kode BPS 9708"
+   }
+  ],
+  "industri_dan_komoditas": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Pegunungan_Bintang",
+    "catatan": "Dibaca model AI dari artikel Wikipedia; nama dicocokkan dengan isi artikel"
+   }
+  ],
+  "pengangguran_persen": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/statistics-table/2/MjgyNCMy/tingkat-pengangguran-terbuka-menurut-jenis-kelamin-dan-kabupaten-kota-.html",
+    "catatan": "Tingkat Pengangguran Terbuka menurut Jenis Kelamin dan Kabupaten/Kota (BPS, Sakernas Agustus 2025), kolom Jumlah; kode BPS 9417"
+   }
+  ],
+  "umk_rupiah": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2026",
+    "url": "https://satudata.kemnaker.go.id/satudata-public/2025/04/files/data/1767762012386_UMP%25202026.xlsx",
+    "catatan": "Tidak menetapkan UMK; UMP Papua Pegunungan 2027 belum ditetapkan per 31 Des 2026; nilai 2026 yang berlaku"
+   }
+  ],
+  "kemiskinan_persen": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/publication/2025/11/28/f7534097ff9c717e794cd6e1/data-dan-informasi-kemiskinan-kabupaten--kota-tahun-2025.html",
+    "catatan": "Persentase Penduduk Miskin (P0) Maret 2025, Tabel 2.1 Data dan Informasi Kemiskinan Kabupaten/Kota 2025 (BPS); jumlah penduduk miskin 20.61 ribu jiwa, P1 2.178, P2 0.289, garis kemiskinan Rp1132178.0/kap/bulan"
+   }
+  ],
+  "pengeluaran_per_kapita_bulanan_rupiah": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2025",
+    "url": "https://papua.bps.go.id/id/statistics-table/3/V1ZKMWVrSTNOek5ZZUZOcVZEZGFValJvV0hWalFUMDkjMyM5NzAw/tabel.html?year=2025",
+    "catatan": "BPS Provinsi Papua Pegunungan - Rata-rata Pengeluaran per Kapita Sebulan Makanan dan Bukan Makanan di Daerah Perkotaan dan Perdesaan Menurut Kabupaten/Kota di Provinsi Papua Pegunung; perkotaan+perdesaan, jumlah (rupiah) (kode wilayah 9708000)"
+   }
+  ],
+  "ipm": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2025",
+    "url": "https://papua.bps.go.id/id/statistics-table/3/V25GaFNHaExaMnhITm1sWmRrUlJZelJzYUc1SGR6MDkjMyM5NzAw/tabel.html?year=2025",
+    "catatan": "BPS Provinsi Papua Pegunungan - Indeks Pembangunan Manusia Menurut Kabupaten/Kota di Provinsi Papua Pegunungan, 2025 (kode wilayah 9708000)"
+   }
+  ],
+  "tipe_iklim": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "klimatologi",
+    "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&latitude=-4.522&longitude=140.295&format=JSON",
+    "catatan": "Rata-rata jangka panjang NASA POWER (kisi model sekitar 50 km); tipe Köppen dihitung dari data itu"
+   }
+  ],
+  "suhu_rata2_c": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "klimatologi",
+    "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&latitude=-4.522&longitude=140.295&format=JSON",
+    "catatan": "Rata-rata jangka panjang NASA POWER (kisi model sekitar 50 km)"
+   }
+  ],
+  "curah_hujan_mm_per_tahun": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "klimatologi",
+    "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&latitude=-4.522&longitude=140.295&format=JSON",
+    "catatan": "Rata-rata jangka panjang NASA POWER (kisi model sekitar 50 km)"
+   }
+  ],
+  "apbd_miliar_rupiah": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2026",
+    "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=37&pemda=03",
+    "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
+   }
+  ],
+  "pad_miliar_rupiah": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2026",
+    "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=37&pemda=03",
+    "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
+   }
+  ]
+ }
+}

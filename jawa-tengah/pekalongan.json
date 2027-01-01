@@ -1,0 +1,446 @@
+{
+ "kode_wilayah": "Kota: 33.75; Kabupaten: 33.26",
+ "provinsi": "Jawa Tengah",
+ "nama": "Pekalongan",
+ "jenis": "Kota dan Kabupaten",
+ "ibu_kota": "Kota: Pekalongan; Kabupaten: Kajen",
+ "luas_km2": 881.38,
+ "penduduk": 1342822,
+ "kepadatan_per_km2": 1524,
+ "pertumbuhan_penduduk_persen": "Kota: 1.14; Kabupaten: 1.17",
+ "usia_produktif_persen": "Kota: 69.45; Kabupaten: 68.37",
+ "pdrb_miliar_rupiah": 48586,
+ "pdrb_per_kapita_juta_rupiah": "Kota: 48.99; Kabupaten: 31.72",
+ "pertumbuhan_ekonomi_persen": 5.88,
+ "tiga_sektor_utama": "Kota: Perdagangan Besar dan Eceran, Reparasi Mobil dan Sepeda Motor (20.7%); Industri Pengolahan (20.0%); Konstruksi (16.4%); Kabupaten: Industri Pengolahan (30.5%); Pertanian, Kehutanan dan Perikanan (15.2%); Perdagangan Besar dan Eceran, Reparasi Mobil dan Sepeda Motor (13.7%)",
+ "industri_dan_komoditas": "Industri batik, perikanan (pengolahan hasil laut seperti ikan asin, terasi, sarden, kerupuk ikan), dan properti; Batik dan sarung (kain palekat)",
+ "pengangguran_persen": "Kota: 4.83; Kabupaten: 3.24",
+ "umk_rupiah": "Kota: 2895926; Kabupaten: 2833598",
+ "kemiskinan_persen": "Kota: 6.14; Kabupaten: 8.05",
+ "pengeluaran_per_kapita_bulanan_rupiah": "Kota: 1335526; Kabupaten: 1321560",
+ "ipm": "Kota: 77.76; Kabupaten: 72.71",
+ "tipe_iklim": "Am (muson tropis)",
+ "suhu_rata2_c": 25.6,
+ "curah_hujan_mm_per_tahun": 2170,
+ "makanan_khas": "Tauto; Kopi tahlil; Gule kambing kacang hijau; Megono; Tauto Pekalongan; Pindang Tetel",
+ "produk_oleh_oleh": "Batik Pekalongan; Ikan asin; Terasi; Batik; Wajik Kletik",
+ "tempat_wisata": "Kampoeng Batik Kauman; Kampung Wisata Batik Pesindon; Pantai Pasir Kencana; Museum Batik Pekalongan; Kawasan Kota Tua Jetayu; Linggo Asri; Pantai Sunter Depok; Watu Bahan",
+ "akses_transportasi": "Kota: Pelabuhan: Pelabuhan Perikanan Nusantara Pekalongan (PPNP) | Stasiun: Stasiun Pekalongan | Tol: Jalan Tol Pemalang-Batang; Kabupaten: Stasiun: Stasiun Sragi",
+ "kawasan_industri": null,
+ "jumlah_umkm": null,
+ "pasar_dan_mall": null,
+ "akses_internet_persen": "Kota: 83.59; Kabupaten: 75.65",
+ "apbd_miliar_rupiah": 3280.24,
+ "pad_miliar_rupiah": 1004.89,
+ "kunjungan_wisatawan": null,
+ "julukan": "Kota Batik • Kota Kreatif; kota batik",
+ "bahasa": "Indonesia; Jawa; Jawa dialek Pekalongan; Jawa Tegal; Jawa Semarang; Jawa Pekalongan",
+ "sumber": {
+  "kode_wilayah": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "",
+    "url": "https://wilayah.id/api/regencies/33.json",
+    "catatan": "Kode wilayah Kemendagri (BPS); sumber wilayah.id"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "",
+    "url": "https://wilayah.id/api/regencies/33.json",
+    "catatan": "Kode wilayah Kemendagri (BPS); sumber wilayah.id"
+   }
+  ],
+  "ibu_kota": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Pekalongan",
+    "catatan": ""
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kota_Pekalongan",
+    "catatan": ""
+   }
+  ],
+  "luas_km2": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Pekalongan",
+    "catatan": "Kotak info Wikipedia; sumber tidak mencantumkan tahun"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kota_Pekalongan",
+    "catatan": "Kotak info Wikipedia; sumber tidak mencantumkan tahun"
+   }
+  ],
+  "penduduk": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2024",
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Pekalongan",
+    "catatan": "Artikel Wikipedia"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "2025",
+    "url": "https://id.wikipedia.org/wiki/Kota_Pekalongan",
+    "catatan": "Artikel Wikipedia"
+   }
+  ],
+  "kepadatan_per_km2": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2024",
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Pekalongan",
+    "catatan": "Dihitung: penduduk dibagi luas wilayah"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "2025",
+    "url": "https://id.wikipedia.org/wiki/Kota_Pekalongan",
+    "catatan": "Dihitung: penduduk dibagi luas wilayah"
+   }
+  ],
+  "pertumbuhan_penduduk_persen": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2026",
+    "url": "https://jateng.bps.go.id/id/statistics-table/3/V1ZSbFRUY3lTbFpEYTNsVWNGcDZjek53YkhsNFFUMDkjMw%3D%3D/tabel.html",
+    "catatan": "BPS Provinsi Penduduk, Laju Pertumbuhan Penduduk, Distribusi Persentase Penduduk Kepadatan Penduduk, Rasio Jenis Kelamin Penduduk Menurut Kabupaten/Kota di Provinsi Jawa Tengah, 2026 - Laju Pertumbuhan Penduduk per Tahun (%); kode wilayah 3326000"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "2026",
+    "url": "https://jateng.bps.go.id/id/statistics-table/3/V1ZSbFRUY3lTbFpEYTNsVWNGcDZjek53YkhsNFFUMDkjMw%3D%3D/tabel.html",
+    "catatan": "BPS Provinsi Penduduk, Laju Pertumbuhan Penduduk, Distribusi Persentase Penduduk Kepadatan Penduduk, Rasio Jenis Kelamin Penduduk Menurut Kabupaten/Kota di Provinsi Jawa Tengah, 2026 - Laju Pertumbuhan Penduduk per Tahun (%); kode wilayah 3375000"
+   }
+  ],
+  "usia_produktif_persen": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2026",
+    "url": "https://www.bps.go.id/id/statistics-table/2/Mjc5MCMy/jumlah-penduduk-menurut-kabupaten-kota-dan-kelompok-umur.html",
+    "catatan": "Persentase penduduk usia 15-64 tahun = jumlah penduduk kelompok umur 15-64 dibagi total penduduk x 100 (BPS, SUPAS 2025, angka 2026); kode BPS 3326"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "2026",
+    "url": "https://www.bps.go.id/id/statistics-table/2/Mjc5MCMy/jumlah-penduduk-menurut-kabupaten-kota-dan-kelompok-umur.html",
+    "catatan": "Persentase penduduk usia 15-64 tahun = jumlah penduduk kelompok umur 15-64 dibagi total penduduk x 100 (BPS, SUPAS 2025, angka 2026); kode BPS 3375"
+   }
+  ],
+  "pdrb_miliar_rupiah": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/publication/2026/06/10/234d5061d35a199c70e77766/produk-domestik-regional-bruto-kabupaten-kota-di-indonesia-2021-2025.html",
+    "catatan": "PDRB atas dasar harga berlaku (miliar rupiah) 2025; angka sangat sementara; BPS, PDRB Kabupaten/Kota 2021-2025, Tabel 13"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/publication/2026/06/10/234d5061d35a199c70e77766/produk-domestik-regional-bruto-kabupaten-kota-di-indonesia-2021-2025.html",
+    "catatan": "PDRB atas dasar harga berlaku (miliar rupiah) 2025; angka sangat sementara; BPS, PDRB Kabupaten/Kota 2021-2025, Tabel 13"
+   }
+  ],
+  "pdrb_per_kapita_juta_rupiah": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/publication/2026/06/10/234d5061d35a199c70e77766/produk-domestik-regional-bruto-kabupaten-kota-di-indonesia-2021-2025.html",
+    "catatan": "PDRB per kapita atas dasar harga berlaku (juta rupiah) 2025; angka sangat sementara; BPS, PDRB Kabupaten/Kota 2021-2025, Tabel 165"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/publication/2026/06/10/234d5061d35a199c70e77766/produk-domestik-regional-bruto-kabupaten-kota-di-indonesia-2021-2025.html",
+    "catatan": "PDRB per kapita atas dasar harga berlaku (juta rupiah) 2025; angka sangat sementara; BPS, PDRB Kabupaten/Kota 2021-2025, Tabel 165"
+   }
+  ],
+  "pertumbuhan_ekonomi_persen": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/publication/2026/06/10/234d5061d35a199c70e77766/produk-domestik-regional-bruto-kabupaten-kota-di-indonesia-2021-2025.html",
+    "catatan": "Laju pertumbuhan PDRB ADHK 2010 (%) 2025; angka sangat sementara; BPS, PDRB Kabupaten/Kota 2021-2025, Tabel 89"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/publication/2026/06/10/234d5061d35a199c70e77766/produk-domestik-regional-bruto-kabupaten-kota-di-indonesia-2021-2025.html",
+    "catatan": "Laju pertumbuhan PDRB ADHK 2010 (%) 2025; angka sangat sementara; BPS, PDRB Kabupaten/Kota 2021-2025, Tabel 89"
+   }
+  ],
+  "tiga_sektor_utama": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2026",
+    "url": "https://www.bps.go.id/id/statistics-table/2/Mjc3NiMy/pdrb-triwulanan-atas-dasar-harga-berlaku-menurut-17-kategori-lapangan-usaha-di-kabupaten-kota.html",
+    "catatan": "PDRB ADHB triwulan III 2026 menurut 17 kategori lapangan usaha (BPS): 3 kategori terbesar dan pangsa terhadap total PDRB; kode BPS 3326"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "2026",
+    "url": "https://www.bps.go.id/id/statistics-table/2/Mjc3NiMy/pdrb-triwulanan-atas-dasar-harga-berlaku-menurut-17-kategori-lapangan-usaha-di-kabupaten-kota.html",
+    "catatan": "PDRB ADHB triwulan III 2026 menurut 17 kategori lapangan usaha (BPS): 3 kategori terbesar dan pangsa terhadap total PDRB; kode BPS 3375"
+   }
+  ],
+  "industri_dan_komoditas": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Pekalongan",
+    "catatan": "Dibaca model AI dari artikel Wikipedia; nama dicocokkan dengan isi artikel"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kota_Pekalongan",
+    "catatan": "Dibaca model AI dari artikel Wikipedia; nama dicocokkan dengan isi artikel"
+   }
+  ],
+  "pengangguran_persen": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/statistics-table/2/MjgyNCMy/tingkat-pengangguran-terbuka-menurut-jenis-kelamin-dan-kabupaten-kota-.html",
+    "catatan": "Tingkat Pengangguran Terbuka menurut Jenis Kelamin dan Kabupaten/Kota (BPS, Sakernas Agustus 2025), kolom Jumlah; kode BPS 3326"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/statistics-table/2/MjgyNCMy/tingkat-pengangguran-terbuka-menurut-jenis-kelamin-dan-kabupaten-kota-.html",
+    "catatan": "Tingkat Pengangguran Terbuka menurut Jenis Kelamin dan Kabupaten/Kota (BPS, Sakernas Agustus 2025), kolom Jumlah; kode BPS 3375"
+   }
+  ],
+  "umk_rupiah": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2027",
+    "url": "https://ppid.jatengprov.go.id/ahmad-luthfi-tetapkan-umk-dan-umsp-2027-tertinggi-kota-semarang/",
+    "catatan": "UMK Jawa Tengah 2027 (rekap Omniflow)"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "2027",
+    "url": "https://ppid.jatengprov.go.id/ahmad-luthfi-tetapkan-umk-dan-umsp-2027-tertinggi-kota-semarang/",
+    "catatan": "UMK Jawa Tengah 2027 (rekap Omniflow)"
+   }
+  ],
+  "kemiskinan_persen": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/publication/2025/11/28/f7534097ff9c717e794cd6e1/data-dan-informasi-kemiskinan-kabupaten--kota-tahun-2025.html",
+    "catatan": "Persentase Penduduk Miskin (P0) Maret 2025, Tabel 2.1 Data dan Informasi Kemiskinan Kabupaten/Kota 2025 (BPS); jumlah penduduk miskin 73.8 ribu jiwa, P1 0.961, P2 0.173, garis kemiskinan Rp538371.0/kap/bulan"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/publication/2025/11/28/f7534097ff9c717e794cd6e1/data-dan-informasi-kemiskinan-kabupaten--kota-tahun-2025.html",
+    "catatan": "Persentase Penduduk Miskin (P0) Maret 2025, Tabel 2.1 Data dan Informasi Kemiskinan Kabupaten/Kota 2025 (BPS); jumlah penduduk miskin 19.49 ribu jiwa, P1 0.968, P2 0.265, garis kemiskinan Rp639402.0/kap/bulan"
+   }
+  ],
+  "pengeluaran_per_kapita_bulanan_rupiah": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2025",
+    "url": "https://jateng.bps.go.id/id/statistics-table/3/V1ZKMWVrSTNOek5ZZUZOcVZEZGFValJvV0hWalFUMDkjMw%3D%3D/tabel.html?year=2025",
+    "catatan": "BPS Provinsi Rata-rata Pengeluaran per Kapita Sebulan Makanan dan Bukan Makanan di Daerah Perkotaan dan Perdesaan Menurut Kabupaten/Kota di Provinsi Jawa Tengah (rupiah), 2025 - Rata-rata Pengeluaran per Kapita Sebulan, perkotaan+perdesaan, jumlah (rupiah); kode wilayah 3326000"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "2025",
+    "url": "https://jateng.bps.go.id/id/statistics-table/3/V1ZKMWVrSTNOek5ZZUZOcVZEZGFValJvV0hWalFUMDkjMw%3D%3D/tabel.html?year=2025",
+    "catatan": "BPS Provinsi Rata-rata Pengeluaran per Kapita Sebulan Makanan dan Bukan Makanan di Daerah Perkotaan dan Perdesaan Menurut Kabupaten/Kota di Provinsi Jawa Tengah (rupiah), 2025 - Rata-rata Pengeluaran per Kapita Sebulan, perkotaan+perdesaan, jumlah (rupiah); kode wilayah 3375000"
+   }
+  ],
+  "ipm": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2025",
+    "url": "https://jateng.bps.go.id/id/statistics-table/3/V25GaFNHaExaMnhITm1sWmRrUlJZelJzYUc1SGR6MDkjMyMzMzAw/tabel.html?year=2025",
+    "catatan": "BPS Provinsi Jawa Tengah - Indeks Pembangunan Manusia Menurut Kabupaten/Kota di Provinsi Jawa Tengah, 2025 (kode wilayah 3326000)"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "2025",
+    "url": "https://jateng.bps.go.id/id/statistics-table/3/V25GaFNHaExaMnhITm1sWmRrUlJZelJzYUc1SGR6MDkjMyMzMzAw/tabel.html?year=2025",
+    "catatan": "BPS Provinsi Jawa Tengah - Indeks Pembangunan Manusia Menurut Kabupaten/Kota di Provinsi Jawa Tengah, 2025 (kode wilayah 3375000)"
+   }
+  ],
+  "tipe_iklim": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "klimatologi",
+    "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&latitude=-6.883&longitude=109.670&format=JSON",
+    "catatan": "Rata-rata jangka panjang NASA POWER (kisi model sekitar 50 km); tipe Köppen dihitung dari data itu"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "klimatologi",
+    "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&latitude=-6.888&longitude=109.675&format=JSON",
+    "catatan": "Rata-rata jangka panjang NASA POWER (kisi model sekitar 50 km); tipe Köppen dihitung dari data itu"
+   }
+  ],
+  "suhu_rata2_c": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "klimatologi",
+    "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&latitude=-6.883&longitude=109.670&format=JSON",
+    "catatan": "Rata-rata jangka panjang NASA POWER (kisi model sekitar 50 km)"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "klimatologi",
+    "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&latitude=-6.888&longitude=109.675&format=JSON",
+    "catatan": "Rata-rata jangka panjang NASA POWER (kisi model sekitar 50 km)"
+   }
+  ],
+  "curah_hujan_mm_per_tahun": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "klimatologi",
+    "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&latitude=-6.883&longitude=109.670&format=JSON",
+    "catatan": "Rata-rata jangka panjang NASA POWER (kisi model sekitar 50 km)"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "klimatologi",
+    "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&latitude=-6.888&longitude=109.675&format=JSON",
+    "catatan": "Rata-rata jangka panjang NASA POWER (kisi model sekitar 50 km)"
+   }
+  ],
+  "makanan_khas": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Pekalongan",
+    "catatan": "Dibaca model AI dari artikel Wikipedia; nama dicocokkan dengan isi artikel"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kota_Pekalongan",
+    "catatan": "Dibaca model AI dari artikel Wikipedia; nama dicocokkan dengan isi artikel"
+   }
+  ],
+  "produk_oleh_oleh": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Pekalongan",
+    "catatan": "Dibaca model AI dari artikel Wikipedia; nama dicocokkan dengan isi artikel"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kota_Pekalongan",
+    "catatan": "Dibaca model AI dari artikel Wikipedia; nama dicocokkan dengan isi artikel"
+   }
+  ],
+  "tempat_wisata": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Pekalongan",
+    "catatan": "Dibaca model AI dari artikel Wikipedia; nama dicocokkan dengan isi artikel"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kota_Pekalongan",
+    "catatan": "Dibaca model AI dari artikel Wikipedia; nama dicocokkan dengan isi artikel"
+   }
+  ],
+  "akses_transportasi": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Pekalongan",
+    "catatan": "Dibaca model AI dari artikel Wikipedia; nama dicocokkan dengan isi artikel"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kota_Pekalongan",
+    "catatan": "Dibaca model AI dari artikel Wikipedia; nama dicocokkan dengan isi artikel"
+   }
+  ],
+  "akses_internet_persen": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2025",
+    "url": "https://jateng.bps.go.id/id/statistics-table/2/MzYzMCMy/x.html",
+    "catatan": "BPS table: Persentase Penduduk Usia 5 Tahun ke Atas yang Menggunakan Internet selama Tiga Bulan Terakhir Menurut Kabupaten/Kota dan Jenis Kelamin di Jawa Tengah"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "2025",
+    "url": "https://jateng.bps.go.id/id/statistics-table/2/MzYzMCMy/x.html",
+    "catatan": "BPS table: Persentase Penduduk Usia 5 Tahun ke Atas yang Menggunakan Internet selama Tiga Bulan Terakhir Menurut Kabupaten/Kota dan Jenis Kelamin di Jawa Tengah"
+   }
+  ],
+  "apbd_miliar_rupiah": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2026",
+    "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=11&pemda=18",
+    "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "2026",
+    "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=11&pemda=31",
+    "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
+   }
+  ],
+  "pad_miliar_rupiah": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2026",
+    "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=11&pemda=18",
+    "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "2026",
+    "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=11&pemda=31",
+    "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
+   }
+  ],
+  "julukan": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Pekalongan",
+    "catatan": ""
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kota_Pekalongan",
+    "catatan": ""
+   }
+  ],
+  "bahasa": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Pekalongan",
+    "catatan": ""
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kota_Pekalongan",
+    "catatan": ""
+   }
+  ]
+ }
+}

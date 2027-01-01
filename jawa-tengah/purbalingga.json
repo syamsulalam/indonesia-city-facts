@@ -1,0 +1,272 @@
+{
+ "kode_wilayah": "33.03",
+ "provinsi": "Jawa Tengah",
+ "nama": "Purbalingga",
+ "jenis": "Kabupaten",
+ "ibu_kota": "Purbalingga",
+ "luas_km2": 777.64,
+ "penduduk": 1064475,
+ "kepadatan_per_km2": 1369,
+ "pertumbuhan_penduduk_persen": 1.02,
+ "usia_produktif_persen": 68.03,
+ "pdrb_miliar_rupiah": 36071,
+ "pdrb_per_kapita_juta_rupiah": 34.43,
+ "pertumbuhan_ekonomi_persen": 5.92,
+ "tiga_sektor_utama": "Industri Pengolahan (29.3%); Pertanian, Kehutanan dan Perikanan (23.7%); Perdagangan Besar dan Eceran, Reparasi Mobil dan Sepeda Motor (12.8%)",
+ "industri_dan_komoditas": "Industri rambut dan bulu mata palsu (eye-lash), wig, rambut palsu, sanggul, hair piece; industri knalpot Braling; padi; kelapa; duku",
+ "pengangguran_persen": 4.83,
+ "umk_rupiah": 2655971,
+ "kemiskinan_persen": 12.55,
+ "pengeluaran_per_kapita_bulanan_rupiah": 1196622,
+ "ipm": 71.71,
+ "tipe_iklim": "Am (muson tropis)",
+ "suhu_rata2_c": 25,
+ "curah_hujan_mm_per_tahun": 2610,
+ "makanan_khas": "Sroto Kriyik; Sroto Bancar; Nopia Purbalingga",
+ "produk_oleh_oleh": "bulu mata palsu; rambut palsu; sanggul",
+ "tempat_wisata": "Owabong; Gua Lawa; Purbasari Pancuran Mas; Sanggaluri Park; Monumen Jenderal Soedirman",
+ "akses_transportasi": null,
+ "kawasan_industri": null,
+ "jumlah_umkm": null,
+ "pasar_dan_mall": "Pasar Kota Purbalingga; Pasar Segamas",
+ "akses_internet_persen": 79.46,
+ "apbd_miliar_rupiah": 1957.5,
+ "pad_miliar_rupiah": 462.74,
+ "kunjungan_wisatawan": null,
+ "julukan": "Bumi Perwira; Bumi Knalpot; Bumi Rambut Palsu",
+ "bahasa": "Indonesia; Jawa Banyumasan",
+ "sumber": {
+  "kode_wilayah": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "",
+    "url": "https://wilayah.id/api/regencies/33.json",
+    "catatan": "Kode wilayah Kemendagri (BPS); sumber wilayah.id"
+   }
+  ],
+  "ibu_kota": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Purbalingga",
+    "catatan": ""
+   }
+  ],
+  "luas_km2": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Purbalingga",
+    "catatan": "Kotak info Wikipedia; sumber tidak mencantumkan tahun"
+   }
+  ],
+  "penduduk": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2025",
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Purbalingga",
+    "catatan": "Artikel Wikipedia"
+   }
+  ],
+  "kepadatan_per_km2": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2025",
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Purbalingga",
+    "catatan": "Dihitung: penduduk dibagi luas wilayah"
+   }
+  ],
+  "pertumbuhan_penduduk_persen": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2026",
+    "url": "https://jateng.bps.go.id/id/statistics-table/3/V1ZSbFRUY3lTbFpEYTNsVWNGcDZjek53YkhsNFFUMDkjMw%3D%3D/tabel.html",
+    "catatan": "BPS Provinsi Penduduk, Laju Pertumbuhan Penduduk, Distribusi Persentase Penduduk Kepadatan Penduduk, Rasio Jenis Kelamin Penduduk Menurut Kabupaten/Kota di Provinsi Jawa Tengah, 2026 - Laju Pertumbuhan Penduduk per Tahun (%); kode wilayah 3303000"
+   }
+  ],
+  "usia_produktif_persen": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2026",
+    "url": "https://www.bps.go.id/id/statistics-table/2/Mjc5MCMy/jumlah-penduduk-menurut-kabupaten-kota-dan-kelompok-umur.html",
+    "catatan": "Persentase penduduk usia 15-64 tahun = jumlah penduduk kelompok umur 15-64 dibagi total penduduk x 100 (BPS, SUPAS 2025, angka 2026); kode BPS 3303"
+   }
+  ],
+  "pdrb_miliar_rupiah": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/publication/2026/06/10/234d5061d35a199c70e77766/produk-domestik-regional-bruto-kabupaten-kota-di-indonesia-2021-2025.html",
+    "catatan": "PDRB atas dasar harga berlaku (miliar rupiah) 2025; angka sangat sementara; BPS, PDRB Kabupaten/Kota 2021-2025, Tabel 13"
+   }
+  ],
+  "pdrb_per_kapita_juta_rupiah": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/publication/2026/06/10/234d5061d35a199c70e77766/produk-domestik-regional-bruto-kabupaten-kota-di-indonesia-2021-2025.html",
+    "catatan": "PDRB per kapita atas dasar harga berlaku (juta rupiah) 2025; angka sangat sementara; BPS, PDRB Kabupaten/Kota 2021-2025, Tabel 165"
+   }
+  ],
+  "pertumbuhan_ekonomi_persen": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/publication/2026/06/10/234d5061d35a199c70e77766/produk-domestik-regional-bruto-kabupaten-kota-di-indonesia-2021-2025.html",
+    "catatan": "Laju pertumbuhan PDRB ADHK 2010 (%) 2025; angka sangat sementara; BPS, PDRB Kabupaten/Kota 2021-2025, Tabel 89"
+   }
+  ],
+  "tiga_sektor_utama": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2026",
+    "url": "https://www.bps.go.id/id/statistics-table/2/Mjc3NiMy/pdrb-triwulanan-atas-dasar-harga-berlaku-menurut-17-kategori-lapangan-usaha-di-kabupaten-kota.html",
+    "catatan": "PDRB ADHB triwulan III 2026 menurut 17 kategori lapangan usaha (BPS): 3 kategori terbesar dan pangsa terhadap total PDRB; kode BPS 3303"
+   }
+  ],
+  "industri_dan_komoditas": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Purbalingga",
+    "catatan": "Dibaca model AI dari artikel Wikipedia; nama dicocokkan dengan isi artikel"
+   }
+  ],
+  "pengangguran_persen": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/statistics-table/2/MjgyNCMy/tingkat-pengangguran-terbuka-menurut-jenis-kelamin-dan-kabupaten-kota-.html",
+    "catatan": "Tingkat Pengangguran Terbuka menurut Jenis Kelamin dan Kabupaten/Kota (BPS, Sakernas Agustus 2025), kolom Jumlah; kode BPS 3303"
+   }
+  ],
+  "umk_rupiah": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2027",
+    "url": "https://ppid.jatengprov.go.id/ahmad-luthfi-tetapkan-umk-dan-umsp-2027-tertinggi-kota-semarang/",
+    "catatan": "UMK Jawa Tengah 2027 (rekap Omniflow)"
+   }
+  ],
+  "kemiskinan_persen": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/publication/2025/11/28/f7534097ff9c717e794cd6e1/data-dan-informasi-kemiskinan-kabupaten--kota-tahun-2025.html",
+    "catatan": "Persentase Penduduk Miskin (P0) Maret 2025, Tabel 2.1 Data dan Informasi Kemiskinan Kabupaten/Kota 2025 (BPS); jumlah penduduk miskin 121.8 ribu jiwa, P1 1.565, P2 0.299, garis kemiskinan Rp491091.0/kap/bulan"
+   }
+  ],
+  "pengeluaran_per_kapita_bulanan_rupiah": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2025",
+    "url": "https://jateng.bps.go.id/id/statistics-table/3/V1ZKMWVrSTNOek5ZZUZOcVZEZGFValJvV0hWalFUMDkjMw%3D%3D/tabel.html?year=2025",
+    "catatan": "BPS Provinsi Rata-rata Pengeluaran per Kapita Sebulan Makanan dan Bukan Makanan di Daerah Perkotaan dan Perdesaan Menurut Kabupaten/Kota di Provinsi Jawa Tengah (rupiah), 2025 - Rata-rata Pengeluaran per Kapita Sebulan, perkotaan+perdesaan, jumlah (rupiah); kode wilayah 3303000"
+   }
+  ],
+  "ipm": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2025",
+    "url": "https://jateng.bps.go.id/id/statistics-table/3/V25GaFNHaExaMnhITm1sWmRrUlJZelJzYUc1SGR6MDkjMyMzMzAw/tabel.html?year=2025",
+    "catatan": "BPS Provinsi Jawa Tengah - Indeks Pembangunan Manusia Menurut Kabupaten/Kota di Provinsi Jawa Tengah, 2025 (kode wilayah 3303000)"
+   }
+  ],
+  "tipe_iklim": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "klimatologi",
+    "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&latitude=-7.280&longitude=109.350&format=JSON",
+    "catatan": "Rata-rata jangka panjang NASA POWER (kisi model sekitar 50 km); tipe Köppen dihitung dari data itu"
+   }
+  ],
+  "suhu_rata2_c": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "klimatologi",
+    "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&latitude=-7.280&longitude=109.350&format=JSON",
+    "catatan": "Rata-rata jangka panjang NASA POWER (kisi model sekitar 50 km)"
+   }
+  ],
+  "curah_hujan_mm_per_tahun": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "klimatologi",
+    "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&latitude=-7.280&longitude=109.350&format=JSON",
+    "catatan": "Rata-rata jangka panjang NASA POWER (kisi model sekitar 50 km)"
+   }
+  ],
+  "makanan_khas": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Sroto_kriyik https://id.wikipedia.org/wiki/Sroto_Bancar https://id.wikipedia.org/wiki/Nopia_Purbalingga",
+    "catatan": "Dibaca model AI dari artikel Wikipedia; nama dicocokkan dengan isi artikel"
+   }
+  ],
+  "produk_oleh_oleh": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Purbalingga",
+    "catatan": "Dibaca model AI dari artikel Wikipedia; nama dicocokkan dengan isi artikel"
+   }
+  ],
+  "tempat_wisata": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Purbalingga",
+    "catatan": "Dibaca model AI dari artikel Wikipedia; nama dicocokkan dengan isi artikel"
+   }
+  ],
+  "pasar_dan_mall": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Purbalingga",
+    "catatan": "Dibaca model AI dari artikel Wikipedia; nama dicocokkan dengan isi artikel"
+   }
+  ],
+  "akses_internet_persen": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2025",
+    "url": "https://jateng.bps.go.id/id/statistics-table/2/MzYzMCMy/x.html",
+    "catatan": "BPS table: Persentase Penduduk Usia 5 Tahun ke Atas yang Menggunakan Internet selama Tiga Bulan Terakhir Menurut Kabupaten/Kota dan Jenis Kelamin di Jawa Tengah"
+   }
+  ],
+  "apbd_miliar_rupiah": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2026",
+    "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=11&pemda=20",
+    "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
+   }
+  ],
+  "pad_miliar_rupiah": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2026",
+    "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=11&pemda=20",
+    "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
+   }
+  ],
+  "julukan": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Purbalingga",
+    "catatan": ""
+   }
+  ],
+  "bahasa": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Purbalingga",
+    "catatan": ""
+   }
+  ]
+ }
+}

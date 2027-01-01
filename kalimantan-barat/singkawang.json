@@ -1,0 +1,264 @@
+{
+ "kode_wilayah": "61.72",
+ "provinsi": "Kalimantan Barat",
+ "nama": "Singkawang",
+ "jenis": "Kota",
+ "ibu_kota": "Singkawang",
+ "luas_km2": 504,
+ "penduduk": 252069,
+ "kepadatan_per_km2": 500,
+ "pertumbuhan_penduduk_persen": 1.6,
+ "usia_produktif_persen": 66.78,
+ "pdrb_miliar_rupiah": 15178,
+ "pdrb_per_kapita_juta_rupiah": 59.8,
+ "pertumbuhan_ekonomi_persen": 5.39,
+ "tiga_sektor_utama": "Perdagangan Besar dan Eceran, Reparasi Mobil dan Sepeda Motor (21.3%); Konstruksi (17.6%); Industri Pengolahan (14.3%)",
+ "industri_dan_komoditas": "industri pengolahan bahan makanan dan minuman ringan, serta industri furnitur dari kayu; jagung; jeruk siam; nanas; pisang; telur ayam",
+ "pengangguran_persen": 7.42,
+ "umk_rupiah": 3563682,
+ "kemiskinan_persen": 4.28,
+ "pengeluaran_per_kapita_bulanan_rupiah": 1786726,
+ "ipm": 75.67,
+ "tipe_iklim": "Af (hutan hujan tropis)",
+ "suhu_rata2_c": 27.4,
+ "curah_hujan_mm_per_tahun": 2940,
+ "makanan_khas": "lontong Cap Go Meh",
+ "produk_oleh_oleh": "keripik pisang; nanas dalam kaleng; furnitur kayu",
+ "tempat_wisata": "Pantai Pasir Panjang; Pantai Batu Burung; Pantai Batu Payung; Pantai Kura-kura; Danau Biru",
+ "akses_transportasi": null,
+ "kawasan_industri": null,
+ "jumlah_umkm": null,
+ "pasar_dan_mall": null,
+ "akses_internet_persen": 75.88,
+ "apbd_miliar_rupiah": 942.46,
+ "pad_miliar_rupiah": 335.81,
+ "kunjungan_wisatawan": null,
+ "julukan": "Bumi Bertuah Gayung bersambut",
+ "bahasa": "Indonesia; Melayu Singkawang Sambas; Hakka; Dayak; Jawa; Madura",
+ "sumber": {
+  "kode_wilayah": [
+   {
+    "wilayah": "Kota",
+    "tahun": "",
+    "url": "https://wilayah.id/api/regencies/61.json",
+    "catatan": "Kode wilayah Kemendagri (BPS); sumber wilayah.id"
+   }
+  ],
+  "ibu_kota": [
+   {
+    "wilayah": "Kota",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kota_Singkawang",
+    "catatan": ""
+   }
+  ],
+  "luas_km2": [
+   {
+    "wilayah": "Kota",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kota_Singkawang",
+    "catatan": "Kotak info Wikipedia; sumber tidak mencantumkan tahun"
+   }
+  ],
+  "penduduk": [
+   {
+    "wilayah": "Kota",
+    "tahun": "2025",
+    "url": "https://id.wikipedia.org/wiki/Kota_Singkawang",
+    "catatan": "Artikel Wikipedia"
+   }
+  ],
+  "kepadatan_per_km2": [
+   {
+    "wilayah": "Kota",
+    "tahun": "2025",
+    "url": "https://id.wikipedia.org/wiki/Kota_Singkawang",
+    "catatan": "Dihitung: penduduk dibagi luas wilayah"
+   }
+  ],
+  "pertumbuhan_penduduk_persen": [
+   {
+    "wilayah": "Kota",
+    "tahun": "2026",
+    "url": "https://kalbar.bps.go.id/id/statistics-table/3/V1ZSbFRUY3lTbFpEYTNsVWNGcDZjek53YkhsNFFUMDkjMw%3D%3D/tabel.html",
+    "catatan": "BPS Provinsi Penduduk, Laju Pertumbuhan Penduduk, Distribusi Persentase Penduduk Kepadatan Penduduk, Rasio Jenis Kelamin Penduduk Menurut Kabupaten/Kota di Provinsi Kalimantan Barat, 2026 - Laju Pertumbuhan Penduduk per Tahun (%); kode wilayah 6172000"
+   }
+  ],
+  "usia_produktif_persen": [
+   {
+    "wilayah": "Kota",
+    "tahun": "2026",
+    "url": "https://www.bps.go.id/id/statistics-table/2/Mjc5MCMy/jumlah-penduduk-menurut-kabupaten-kota-dan-kelompok-umur.html",
+    "catatan": "Persentase penduduk usia 15-64 tahun = jumlah penduduk kelompok umur 15-64 dibagi total penduduk x 100 (BPS, SUPAS 2025, angka 2026); kode BPS 6172"
+   }
+  ],
+  "pdrb_miliar_rupiah": [
+   {
+    "wilayah": "Kota",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/publication/2026/06/10/234d5061d35a199c70e77766/produk-domestik-regional-bruto-kabupaten-kota-di-indonesia-2021-2025.html",
+    "catatan": "PDRB atas dasar harga berlaku (miliar rupiah) 2025; angka sangat sementara; BPS, PDRB Kabupaten/Kota 2021-2025, Tabel 20"
+   }
+  ],
+  "pdrb_per_kapita_juta_rupiah": [
+   {
+    "wilayah": "Kota",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/publication/2026/06/10/234d5061d35a199c70e77766/produk-domestik-regional-bruto-kabupaten-kota-di-indonesia-2021-2025.html",
+    "catatan": "PDRB per kapita atas dasar harga berlaku (juta rupiah) 2025; angka sangat sementara; BPS, PDRB Kabupaten/Kota 2021-2025, Tabel 172"
+   }
+  ],
+  "pertumbuhan_ekonomi_persen": [
+   {
+    "wilayah": "Kota",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/publication/2026/06/10/234d5061d35a199c70e77766/produk-domestik-regional-bruto-kabupaten-kota-di-indonesia-2021-2025.html",
+    "catatan": "Laju pertumbuhan PDRB ADHK 2010 (%) 2025; angka sangat sementara; BPS, PDRB Kabupaten/Kota 2021-2025, Tabel 96"
+   }
+  ],
+  "tiga_sektor_utama": [
+   {
+    "wilayah": "Kota",
+    "tahun": "2026",
+    "url": "https://www.bps.go.id/id/statistics-table/2/Mjc3NiMy/pdrb-triwulanan-atas-dasar-harga-berlaku-menurut-17-kategori-lapangan-usaha-di-kabupaten-kota.html",
+    "catatan": "PDRB ADHB triwulan III 2026 menurut 17 kategori lapangan usaha (BPS): 3 kategori terbesar dan pangsa terhadap total PDRB; kode BPS 6172"
+   }
+  ],
+  "industri_dan_komoditas": [
+   {
+    "wilayah": "Kota",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kota_Singkawang",
+    "catatan": "Dibaca model AI dari artikel Wikipedia; nama dicocokkan dengan isi artikel"
+   }
+  ],
+  "pengangguran_persen": [
+   {
+    "wilayah": "Kota",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/statistics-table/2/MjgyNCMy/tingkat-pengangguran-terbuka-menurut-jenis-kelamin-dan-kabupaten-kota-.html",
+    "catatan": "Tingkat Pengangguran Terbuka menurut Jenis Kelamin dan Kabupaten/Kota (BPS, Sakernas Agustus 2025), kolom Jumlah; kode BPS 6172"
+   }
+  ],
+  "umk_rupiah": [
+   {
+    "wilayah": "Kota",
+    "tahun": "2027",
+    "url": "https://mediaindonesia.com/nusantara/961193/ump-kalbar-2027-naik-859-persen-jadi-rp3316862-cek-daftar-umk-14-kabupatenkota",
+    "catatan": "UMK Kalimantan Barat 2027 (rekap Omniflow)"
+   }
+  ],
+  "kemiskinan_persen": [
+   {
+    "wilayah": "Kota",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/publication/2025/11/28/f7534097ff9c717e794cd6e1/data-dan-informasi-kemiskinan-kabupaten--kota-tahun-2025.html",
+    "catatan": "Persentase Penduduk Miskin (P0) Maret 2025, Tabel 2.1 Data dan Informasi Kemiskinan Kabupaten/Kota 2025 (BPS); jumlah penduduk miskin 10.36 ribu jiwa, P1 0.474, P2 0.063, garis kemiskinan Rp638961.0/kap/bulan"
+   }
+  ],
+  "pengeluaran_per_kapita_bulanan_rupiah": [
+   {
+    "wilayah": "Kota",
+    "tahun": "2025",
+    "url": "https://kalbar.bps.go.id/id/statistics-table/3/V1ZKMWVrSTNOek5ZZUZOcVZEZGFValJvV0hWalFUMDkjMw%3D%3D/tabel.html?year=2025",
+    "catatan": "BPS Provinsi Rata-rata Pengeluaran per Kapita Sebulan Makanan dan Bukan Makanan di Daerah Perkotaan dan Perdesaan Menurut Kabupaten/Kota di Provinsi Kalimantan Barat (rupiah), 2025 - Rata-rata Pengeluaran per Kapita Sebulan, perkotaan+perdesaan, jumlah (rupiah); kode wilayah 6172000"
+   }
+  ],
+  "ipm": [
+   {
+    "wilayah": "Kota",
+    "tahun": "2025",
+    "url": "https://kalbar.bps.go.id/id/statistics-table/3/V25GaFNHaExaMnhITm1sWmRrUlJZelJzYUc1SGR6MDkjMyM2MTAw/tabel.html?year=2025",
+    "catatan": "BPS Provinsi Kalimantan Barat - Indeks Pembangunan Manusia Menurut Kabupaten/Kota di Provinsi Kalimantan Barat, 2025 (kode wilayah 6172000)"
+   }
+  ],
+  "tipe_iklim": [
+   {
+    "wilayah": "Kota",
+    "tahun": "klimatologi",
+    "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&latitude=0.900&longitude=108.983&format=JSON",
+    "catatan": "Rata-rata jangka panjang NASA POWER (kisi model sekitar 50 km); tipe Köppen dihitung dari data itu"
+   }
+  ],
+  "suhu_rata2_c": [
+   {
+    "wilayah": "Kota",
+    "tahun": "klimatologi",
+    "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&latitude=0.900&longitude=108.983&format=JSON",
+    "catatan": "Rata-rata jangka panjang NASA POWER (kisi model sekitar 50 km)"
+   }
+  ],
+  "curah_hujan_mm_per_tahun": [
+   {
+    "wilayah": "Kota",
+    "tahun": "klimatologi",
+    "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&latitude=0.900&longitude=108.983&format=JSON",
+    "catatan": "Rata-rata jangka panjang NASA POWER (kisi model sekitar 50 km)"
+   }
+  ],
+  "makanan_khas": [
+   {
+    "wilayah": "Kota",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kota_Singkawang",
+    "catatan": "Dibaca model AI dari artikel Wikipedia; nama dicocokkan dengan isi artikel"
+   }
+  ],
+  "produk_oleh_oleh": [
+   {
+    "wilayah": "Kota",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kota_Singkawang",
+    "catatan": "Dibaca model AI dari artikel Wikipedia; nama dicocokkan dengan isi artikel"
+   }
+  ],
+  "tempat_wisata": [
+   {
+    "wilayah": "Kota",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kota_Singkawang",
+    "catatan": "Dibaca model AI dari artikel Wikipedia; nama dicocokkan dengan isi artikel"
+   }
+  ],
+  "akses_internet_persen": [
+   {
+    "wilayah": "Kota",
+    "tahun": "2023",
+    "url": "https://kalbar.bps.go.id/id/statistics-table/2/MzYyIzI=/x.html",
+    "catatan": "BPS table: Persentase Penduduk Berumur 5 Tahun ke Atas yang Mengakses Internet (Termasuk Facebook, Twitter, Whatsapp) dalam 3 Bulan Terakhir"
+   }
+  ],
+  "apbd_miliar_rupiah": [
+   {
+    "wilayah": "Kota",
+    "tahun": "2026",
+    "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=14&pemda=10",
+    "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
+   }
+  ],
+  "pad_miliar_rupiah": [
+   {
+    "wilayah": "Kota",
+    "tahun": "2026",
+    "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=14&pemda=10",
+    "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
+   }
+  ],
+  "julukan": [
+   {
+    "wilayah": "Kota",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kota_Singkawang",
+    "catatan": ""
+   }
+  ],
+  "bahasa": [
+   {
+    "wilayah": "Kota",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kota_Singkawang",
+    "catatan": ""
+   }
+  ]
+ }
+}

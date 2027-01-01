@@ -1,0 +1,264 @@
+{
+ "kode_wilayah": "18.71",
+ "provinsi": "Lampung",
+ "nama": "Bandar Lampung",
+ "jenis": "Kota",
+ "ibu_kota": "Bandar Lampung",
+ "luas_km2": 197.22,
+ "penduduk": 1077664,
+ "kepadatan_per_km2": 5464,
+ "pertumbuhan_penduduk_persen": 1,
+ "usia_produktif_persen": 69.06,
+ "pdrb_miliar_rupiah": 85980,
+ "pdrb_per_kapita_juta_rupiah": 70.12,
+ "pertumbuhan_ekonomi_persen": 5.31,
+ "tiga_sektor_utama": "Industri Pengolahan (20.6%); Transportasi dan Pergudangan (18.3%); Perdagangan Besar dan Eceran, Reparasi Mobil dan Sepeda Motor (14.5%)",
+ "industri_dan_komoditas": "Industri pengolahan hasil perkebunan seperti kopi, pisang, dan lada; karet; kayu; cengkih; kakao",
+ "pengangguran_persen": 7.53,
+ "umk_rupiah": 3762790,
+ "kemiskinan_persen": 6.95,
+ "pengeluaran_per_kapita_bulanan_rupiah": 1859722,
+ "ipm": 81.26,
+ "tipe_iklim": "Am (muson tropis)",
+ "suhu_rata2_c": 26.3,
+ "curah_hujan_mm_per_tahun": 1920,
+ "makanan_khas": "Seruit",
+ "produk_oleh_oleh": null,
+ "tempat_wisata": "Museum Lampung; Taman Makam Pahlawan Tanjung Karang; THK Way Halim; Taman Wisata Lembah Hijau; Taman Wisata Bumi Kedaton",
+ "akses_transportasi": "Bandara: Bandara Internasional Radin Inten II | Pelabuhan: Pelabuhan Panjang, Pelabuhan Srengsem | Stasiun: Tanjungkarang, Labuhanratu, Sukamenanti, Tarahan | Tol: Jalan Tol Bakauheni-Bandar Lampung-Terbanggi Besar",
+ "kawasan_industri": null,
+ "jumlah_umkm": 118533,
+ "pasar_dan_mall": null,
+ "akses_internet_persen": null,
+ "apbd_miliar_rupiah": 2658.46,
+ "pad_miliar_rupiah": 1129.08,
+ "kunjungan_wisatawan": null,
+ "julukan": "Kota Tapis Berseri",
+ "bahasa": "Indonesia; Lampung Peminggir; Lampung Pepadun; Jawa; Ogan; Komering",
+ "sumber": {
+  "kode_wilayah": [
+   {
+    "wilayah": "Kota",
+    "tahun": "",
+    "url": "https://wilayah.id/api/regencies/18.json",
+    "catatan": "Kode wilayah Kemendagri (BPS); sumber wilayah.id"
+   }
+  ],
+  "ibu_kota": [
+   {
+    "wilayah": "Kota",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kota_Bandar_Lampung",
+    "catatan": ""
+   }
+  ],
+  "luas_km2": [
+   {
+    "wilayah": "Kota",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kota_Bandar_Lampung",
+    "catatan": "Kotak info Wikipedia; sumber tidak mencantumkan tahun"
+   }
+  ],
+  "penduduk": [
+   {
+    "wilayah": "Kota",
+    "tahun": "2024",
+    "url": "https://id.wikipedia.org/wiki/Kota_Bandar_Lampung",
+    "catatan": "Artikel Wikipedia"
+   }
+  ],
+  "kepadatan_per_km2": [
+   {
+    "wilayah": "Kota",
+    "tahun": "2024",
+    "url": "https://id.wikipedia.org/wiki/Kota_Bandar_Lampung",
+    "catatan": "Dihitung: penduduk dibagi luas wilayah"
+   }
+  ],
+  "pertumbuhan_penduduk_persen": [
+   {
+    "wilayah": "Kota",
+    "tahun": "2026",
+    "url": "https://lampung.bps.go.id/id/statistics-table/3/V1ZSbFRUY3lTbFpEYTNsVWNGcDZjek53YkhsNFFUMDkjMw%3D%3D/tabel.html",
+    "catatan": "BPS Provinsi Penduduk, Laju Pertumbuhan Penduduk, Distribusi Persentase Penduduk Kepadatan Penduduk, Rasio Jenis Kelamin Penduduk Menurut Kabupaten/Kota di Provinsi Lampung, 2026 - Laju Pertumbuhan Penduduk per Tahun (%); kode wilayah 1871000"
+   }
+  ],
+  "usia_produktif_persen": [
+   {
+    "wilayah": "Kota",
+    "tahun": "2026",
+    "url": "https://www.bps.go.id/id/statistics-table/2/Mjc5MCMy/jumlah-penduduk-menurut-kabupaten-kota-dan-kelompok-umur.html",
+    "catatan": "Persentase penduduk usia 15-64 tahun = jumlah penduduk kelompok umur 15-64 dibagi total penduduk x 100 (BPS, SUPAS 2025, angka 2026); kode BPS 1871"
+   }
+  ],
+  "pdrb_miliar_rupiah": [
+   {
+    "wilayah": "Kota",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/publication/2026/06/10/234d5061d35a199c70e77766/produk-domestik-regional-bruto-kabupaten-kota-di-indonesia-2021-2025.html",
+    "catatan": "PDRB atas dasar harga berlaku (miliar rupiah) 2025; angka sangat sementara; BPS, PDRB Kabupaten/Kota 2021-2025, Tabel 8"
+   }
+  ],
+  "pdrb_per_kapita_juta_rupiah": [
+   {
+    "wilayah": "Kota",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/publication/2026/06/10/234d5061d35a199c70e77766/produk-domestik-regional-bruto-kabupaten-kota-di-indonesia-2021-2025.html",
+    "catatan": "PDRB per kapita atas dasar harga berlaku (juta rupiah) 2025; angka sangat sementara; BPS, PDRB Kabupaten/Kota 2021-2025, Tabel 160"
+   }
+  ],
+  "pertumbuhan_ekonomi_persen": [
+   {
+    "wilayah": "Kota",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/publication/2026/06/10/234d5061d35a199c70e77766/produk-domestik-regional-bruto-kabupaten-kota-di-indonesia-2021-2025.html",
+    "catatan": "Laju pertumbuhan PDRB ADHK 2010 (%) 2025; angka sangat sementara; BPS, PDRB Kabupaten/Kota 2021-2025, Tabel 84"
+   }
+  ],
+  "tiga_sektor_utama": [
+   {
+    "wilayah": "Kota",
+    "tahun": "2026",
+    "url": "https://www.bps.go.id/id/statistics-table/2/Mjc3NiMy/pdrb-triwulanan-atas-dasar-harga-berlaku-menurut-17-kategori-lapangan-usaha-di-kabupaten-kota.html",
+    "catatan": "PDRB ADHB triwulan III 2026 menurut 17 kategori lapangan usaha (BPS): 3 kategori terbesar dan pangsa terhadap total PDRB; kode BPS 1871"
+   }
+  ],
+  "industri_dan_komoditas": [
+   {
+    "wilayah": "Kota",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kota_Bandar_Lampung",
+    "catatan": "Dibaca model AI dari artikel Wikipedia; nama dicocokkan dengan isi artikel"
+   }
+  ],
+  "pengangguran_persen": [
+   {
+    "wilayah": "Kota",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/statistics-table/2/MjgyNCMy/tingkat-pengangguran-terbuka-menurut-jenis-kelamin-dan-kabupaten-kota-.html",
+    "catatan": "Tingkat Pengangguran Terbuka menurut Jenis Kelamin dan Kabupaten/Kota (BPS, Sakernas Agustus 2025), kolom Jumlah; kode BPS 1871"
+   }
+  ],
+  "umk_rupiah": [
+   {
+    "wilayah": "Kota",
+    "tahun": "2027",
+    "url": "https://data.goodstats.id/statistic/daftar-umk-lampung-2027-10-dari-15-daerah-ikut-ump-hJZCw",
+    "catatan": "Nomor SK belum tersedia"
+   }
+  ],
+  "kemiskinan_persen": [
+   {
+    "wilayah": "Kota",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/publication/2025/11/28/f7534097ff9c717e794cd6e1/data-dan-informasi-kemiskinan-kabupaten--kota-tahun-2025.html",
+    "catatan": "Persentase Penduduk Miskin (P0) Maret 2025, Tabel 2.1 Data dan Informasi Kemiskinan Kabupaten/Kota 2025 (BPS); jumlah penduduk miskin 80.19 ribu jiwa, P1 1.142, P2 0.27, garis kemiskinan Rp810345.0/kap/bulan"
+   }
+  ],
+  "pengeluaran_per_kapita_bulanan_rupiah": [
+   {
+    "wilayah": "Kota",
+    "tahun": "2025",
+    "url": "https://lampung.bps.go.id/id/statistics-table/3/V1ZKMWVrSTNOek5ZZUZOcVZEZGFValJvV0hWalFUMDkjMw%3D%3D/tabel.html?year=2025",
+    "catatan": "BPS Provinsi Rata-rata Pengeluaran per Kapita Sebulan Makanan dan Bukan Makanan di Daerah Perkotaan dan Perdesaan Menurut Kabupaten/Kota di Provinsi Lampung (rupiah), 2025 - Rata-rata Pengeluaran per Kapita Sebulan, perkotaan+perdesaan, jumlah (rupiah); kode wilayah 1871000"
+   }
+  ],
+  "ipm": [
+   {
+    "wilayah": "Kota",
+    "tahun": "2025",
+    "url": "https://lampung.bps.go.id/id/statistics-table/3/V25GaFNHaExaMnhITm1sWmRrUlJZelJzYUc1SGR6MDkjMyMxODAw/tabel.html?year=2025",
+    "catatan": "BPS Provinsi Lampung - Indeks Pembangunan Manusia Menurut Kabupaten/Kota di Provinsi Lampung, 2025 (kode wilayah 1871000)"
+   }
+  ],
+  "tipe_iklim": [
+   {
+    "wilayah": "Kota",
+    "tahun": "klimatologi",
+    "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&latitude=-5.429&longitude=105.261&format=JSON",
+    "catatan": "Rata-rata jangka panjang NASA POWER (kisi model sekitar 50 km); tipe Köppen dihitung dari data itu"
+   }
+  ],
+  "suhu_rata2_c": [
+   {
+    "wilayah": "Kota",
+    "tahun": "klimatologi",
+    "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&latitude=-5.429&longitude=105.261&format=JSON",
+    "catatan": "Rata-rata jangka panjang NASA POWER (kisi model sekitar 50 km)"
+   }
+  ],
+  "curah_hujan_mm_per_tahun": [
+   {
+    "wilayah": "Kota",
+    "tahun": "klimatologi",
+    "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&latitude=-5.429&longitude=105.261&format=JSON",
+    "catatan": "Rata-rata jangka panjang NASA POWER (kisi model sekitar 50 km)"
+   }
+  ],
+  "makanan_khas": [
+   {
+    "wilayah": "Kota",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kota_Bandar_Lampung",
+    "catatan": "Dibaca model AI dari artikel Wikipedia; nama dicocokkan dengan isi artikel"
+   }
+  ],
+  "tempat_wisata": [
+   {
+    "wilayah": "Kota",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kota_Bandar_Lampung",
+    "catatan": "Dibaca model AI dari artikel Wikipedia; nama dicocokkan dengan isi artikel"
+   }
+  ],
+  "akses_transportasi": [
+   {
+    "wilayah": "Kota",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kota_Bandar_Lampung",
+    "catatan": "Dibaca model AI dari artikel Wikipedia; nama dicocokkan dengan isi artikel"
+   }
+  ],
+  "jumlah_umkm": [
+   {
+    "wilayah": "Kota",
+    "tahun": "2021",
+    "url": "https://lampung.bps.go.id/id/statistics-table/1/NTU1IzE=/x.html",
+    "catatan": "BPS Provinsi Lampung - Jumlah Usaha Mikro Kecil dan Menengah (UMKM) menurut Kabupaten/Kota, kolom Jumlah Usaha 2021"
+   }
+  ],
+  "apbd_miliar_rupiah": [
+   {
+    "wilayah": "Kota",
+    "tahun": "2026",
+    "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=08&pemda=09",
+    "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
+   }
+  ],
+  "pad_miliar_rupiah": [
+   {
+    "wilayah": "Kota",
+    "tahun": "2026",
+    "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=08&pemda=09",
+    "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
+   }
+  ],
+  "julukan": [
+   {
+    "wilayah": "Kota",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kota_Bandar_Lampung",
+    "catatan": ""
+   }
+  ],
+  "bahasa": [
+   {
+    "wilayah": "Kota",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kota_Bandar_Lampung",
+    "catatan": ""
+   }
+  ]
+ }
+}

@@ -1,0 +1,456 @@
+{
+ "kode_wilayah": "Kota: 35.75; Kabupaten: 35.14",
+ "provinsi": "Jawa Timur",
+ "nama": "Pasuruan",
+ "jenis": "Kota dan Kabupaten",
+ "ibu_kota": "Kota: Pasuruan; Kabupaten: Bangil",
+ "luas_km2": 1510.58,
+ "penduduk": 1848023,
+ "kepadatan_per_km2": 1223,
+ "pertumbuhan_penduduk_persen": "Kota: 1.4; Kabupaten: 0.8",
+ "usia_produktif_persen": "Kota: 68.62; Kabupaten: 69.93",
+ "pdrb_miliar_rupiah": 230790,
+ "pdrb_per_kapita_juta_rupiah": "Kota: 54.01; Kabupaten: 131.06",
+ "pertumbuhan_ekonomi_persen": "Kota: 5.52; Kabupaten: 5.66",
+ "tiga_sektor_utama": "Kota: Perdagangan Besar dan Eceran, Reparasi Mobil dan Sepeda Motor (30.7%); Industri Pengolahan (19.7%); Transportasi dan Pergudangan (8.6%); Kabupaten: Industri Pengolahan (61.7%); Konstruksi (10.3%); Perdagangan Besar dan Eceran, Reparasi Mobil dan Sepeda Motor (9.2%)",
+ "industri_dan_komoditas": "produksi gula; Industri pengolahan makanan dan minuman serta manufaktur elektronik, dengan perusahaan seperti Sampoerna, Panasonic, Cheil Jedang, dan Nestlé; Durian; Mangga Avokad; Susu Sapi; Perikanan Asap; Kopi",
+ "pengangguran_persen": "Kota: 4.59; Kabupaten: 4.22",
+ "umk_rupiah": "Kota: 3791144; Kabupaten: 5507242",
+ "kemiskinan_persen": "Kota: 6.18; Kabupaten: 8.21",
+ "pengeluaran_per_kapita_bulanan_rupiah": "Kota: 1716490; Kabupaten: 1156443",
+ "ipm": "Kota: 79.52; Kabupaten: 73.02",
+ "tipe_iklim": "Aw (sabana tropis)",
+ "suhu_rata2_c": 27.7,
+ "curah_hujan_mm_per_tahun": 1760,
+ "makanan_khas": "bipang Jangkar; roti Matahari; keripik singkong; Nasi Punel Bangil; Dimsum Pandaan; Sate Komoh",
+ "produk_oleh_oleh": "Durian Supeno; Kopi khas Arjuna; Kerupuk dan Klepon khas Gempol",
+ "tempat_wisata": "Pelabuhan, Tanjung Tembikar; Taman Kota; Astoria; Bioskop Star Cineplex; Payung Madinah; Taman Safari Indonesia (Prigen); Kebun Raya Purwodadi; Gunung Bromo",
+ "akses_transportasi": "Kota: Pelabuhan: Pelabuhan, Tanjung Tembikar | Tol: Jalan Tol Gempol-Pasuruan; Kabupaten: Stasiun: Bangil | Tol: Surabaya‑Gempol",
+ "kawasan_industri": "Pasuruan Industrial Estate Rembang (PIER)",
+ "jumlah_umkm": null,
+ "pasar_dan_mall": "DELTA Superstore; PASIFIC Place; SANDANG AYU dept. store; PIALA Trade Center; Bipang Jangkar Store",
+ "akses_internet_persen": "Kota: 77.33; Kabupaten: 61.53",
+ "apbd_miliar_rupiah": 4304.47,
+ "pad_miliar_rupiah": 1414.61,
+ "kunjungan_wisatawan": null,
+ "julukan": "Kota Pelabuhan Kuno; Kota Daun Maja; Kota Tahu Pletok; Kota Tangsi",
+ "bahasa": "Indonesia; Jawa; Jawa Arekan; Madura; Madura Pasuruan; Tionghoa",
+ "sumber": {
+  "kode_wilayah": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "",
+    "url": "https://wilayah.id/api/regencies/35.json",
+    "catatan": "Kode wilayah Kemendagri (BPS); sumber wilayah.id"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "",
+    "url": "https://wilayah.id/api/regencies/35.json",
+    "catatan": "Kode wilayah Kemendagri (BPS); sumber wilayah.id"
+   }
+  ],
+  "ibu_kota": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Pasuruan",
+    "catatan": ""
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kota_Pasuruan",
+    "catatan": ""
+   }
+  ],
+  "luas_km2": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Pasuruan",
+    "catatan": "Kotak info Wikipedia; sumber tidak mencantumkan tahun"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kota_Pasuruan",
+    "catatan": "Kotak info Wikipedia; sumber tidak mencantumkan tahun"
+   }
+  ],
+  "penduduk": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2023",
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Pasuruan",
+    "catatan": "Artikel Wikipedia"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "2021",
+    "url": "https://id.wikipedia.org/wiki/Kota_Pasuruan",
+    "catatan": "Artikel Wikipedia"
+   }
+  ],
+  "kepadatan_per_km2": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2023",
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Pasuruan",
+    "catatan": "Dihitung: penduduk dibagi luas wilayah"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "2021",
+    "url": "https://id.wikipedia.org/wiki/Kota_Pasuruan",
+    "catatan": "Dihitung: penduduk dibagi luas wilayah"
+   }
+  ],
+  "pertumbuhan_penduduk_persen": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2026",
+    "url": "https://jatim.bps.go.id/id/statistics-table/3/V1ZSbFRUY3lTbFpEYTNsVWNGcDZjek53YkhsNFFUMDkjMw%3D%3D/tabel.html",
+    "catatan": "BPS Provinsi Jumlah Penduduk, Laju Pertumbuhan Penduduk, Distribusi Persentase Penduduk, Kepadatan Penduduk, Rasio Jenis Kelamin Penduduk Menurut Kabupaten/Kota di Provinsi Jawa Timur, 2026 - Laju Pertumbuhan Penduduk per Tahun (%); kode wilayah 3514000"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "2026",
+    "url": "https://jatim.bps.go.id/id/statistics-table/3/V1ZSbFRUY3lTbFpEYTNsVWNGcDZjek53YkhsNFFUMDkjMw%3D%3D/tabel.html",
+    "catatan": "BPS Provinsi Jumlah Penduduk, Laju Pertumbuhan Penduduk, Distribusi Persentase Penduduk, Kepadatan Penduduk, Rasio Jenis Kelamin Penduduk Menurut Kabupaten/Kota di Provinsi Jawa Timur, 2026 - Laju Pertumbuhan Penduduk per Tahun (%); kode wilayah 3575000"
+   }
+  ],
+  "usia_produktif_persen": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2026",
+    "url": "https://www.bps.go.id/id/statistics-table/2/Mjc5MCMy/jumlah-penduduk-menurut-kabupaten-kota-dan-kelompok-umur.html",
+    "catatan": "Persentase penduduk usia 15-64 tahun = jumlah penduduk kelompok umur 15-64 dibagi total penduduk x 100 (BPS, SUPAS 2025, angka 2026); kode BPS 3514"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "2026",
+    "url": "https://www.bps.go.id/id/statistics-table/2/Mjc5MCMy/jumlah-penduduk-menurut-kabupaten-kota-dan-kelompok-umur.html",
+    "catatan": "Persentase penduduk usia 15-64 tahun = jumlah penduduk kelompok umur 15-64 dibagi total penduduk x 100 (BPS, SUPAS 2025, angka 2026); kode BPS 3575"
+   }
+  ],
+  "pdrb_miliar_rupiah": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/publication/2026/06/10/234d5061d35a199c70e77766/produk-domestik-regional-bruto-kabupaten-kota-di-indonesia-2021-2025.html",
+    "catatan": "PDRB atas dasar harga berlaku (miliar rupiah) 2025; angka sangat sementara; BPS, PDRB Kabupaten/Kota 2021-2025, Tabel 15"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/publication/2026/06/10/234d5061d35a199c70e77766/produk-domestik-regional-bruto-kabupaten-kota-di-indonesia-2021-2025.html",
+    "catatan": "PDRB atas dasar harga berlaku (miliar rupiah) 2025; angka sangat sementara; BPS, PDRB Kabupaten/Kota 2021-2025, Tabel 15"
+   }
+  ],
+  "pdrb_per_kapita_juta_rupiah": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/publication/2026/06/10/234d5061d35a199c70e77766/produk-domestik-regional-bruto-kabupaten-kota-di-indonesia-2021-2025.html",
+    "catatan": "PDRB per kapita atas dasar harga berlaku (juta rupiah) 2025; angka sangat sementara; BPS, PDRB Kabupaten/Kota 2021-2025, Tabel 167"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/publication/2026/06/10/234d5061d35a199c70e77766/produk-domestik-regional-bruto-kabupaten-kota-di-indonesia-2021-2025.html",
+    "catatan": "PDRB per kapita atas dasar harga berlaku (juta rupiah) 2025; angka sangat sementara; BPS, PDRB Kabupaten/Kota 2021-2025, Tabel 167"
+   }
+  ],
+  "pertumbuhan_ekonomi_persen": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/publication/2026/06/10/234d5061d35a199c70e77766/produk-domestik-regional-bruto-kabupaten-kota-di-indonesia-2021-2025.html",
+    "catatan": "Laju pertumbuhan PDRB ADHK 2010 (%) 2025; angka sangat sementara; BPS, PDRB Kabupaten/Kota 2021-2025, Tabel 91"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/publication/2026/06/10/234d5061d35a199c70e77766/produk-domestik-regional-bruto-kabupaten-kota-di-indonesia-2021-2025.html",
+    "catatan": "Laju pertumbuhan PDRB ADHK 2010 (%) 2025; angka sangat sementara; BPS, PDRB Kabupaten/Kota 2021-2025, Tabel 91"
+   }
+  ],
+  "tiga_sektor_utama": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2026",
+    "url": "https://www.bps.go.id/id/statistics-table/2/Mjc3NiMy/pdrb-triwulanan-atas-dasar-harga-berlaku-menurut-17-kategori-lapangan-usaha-di-kabupaten-kota.html",
+    "catatan": "PDRB ADHB triwulan III 2026 menurut 17 kategori lapangan usaha (BPS): 3 kategori terbesar dan pangsa terhadap total PDRB; kode BPS 3514"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "2026",
+    "url": "https://www.bps.go.id/id/statistics-table/2/Mjc3NiMy/pdrb-triwulanan-atas-dasar-harga-berlaku-menurut-17-kategori-lapangan-usaha-di-kabupaten-kota.html",
+    "catatan": "PDRB ADHB triwulan III 2026 menurut 17 kategori lapangan usaha (BPS): 3 kategori terbesar dan pangsa terhadap total PDRB; kode BPS 3575"
+   }
+  ],
+  "industri_dan_komoditas": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Pasuruan",
+    "catatan": "Dibaca model AI dari artikel Wikipedia; nama dicocokkan dengan isi artikel"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Lokomotif_B16",
+    "catatan": "Dibaca model AI dari artikel Wikipedia; nama dicocokkan dengan isi artikel"
+   }
+  ],
+  "pengangguran_persen": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/statistics-table/2/MjgyNCMy/tingkat-pengangguran-terbuka-menurut-jenis-kelamin-dan-kabupaten-kota-.html",
+    "catatan": "Tingkat Pengangguran Terbuka menurut Jenis Kelamin dan Kabupaten/Kota (BPS, Sakernas Agustus 2025), kolom Jumlah; kode BPS 3514"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/statistics-table/2/MjgyNCMy/tingkat-pengangguran-terbuka-menurut-jenis-kelamin-dan-kabupaten-kota-.html",
+    "catatan": "Tingkat Pengangguran Terbuka menurut Jenis Kelamin dan Kabupaten/Kota (BPS, Sakernas Agustus 2025), kolom Jumlah; kode BPS 3575"
+   }
+  ],
+  "umk_rupiah": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2027",
+    "url": "https://www.cnnindonesia.com/ekonomi/20261126035504-92-1431577/umk-jatim-2027-resmi-diteken-buruh-kecewa",
+    "catatan": "UMK Jawa Timur 2027 (rekap Omniflow)"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "2027",
+    "url": "https://www.cnnindonesia.com/ekonomi/20261126035504-92-1431577/umk-jatim-2027-resmi-diteken-buruh-kecewa",
+    "catatan": "UMK Jawa Timur 2027 (rekap Omniflow)"
+   }
+  ],
+  "kemiskinan_persen": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/publication/2025/11/28/f7534097ff9c717e794cd6e1/data-dan-informasi-kemiskinan-kabupaten--kota-tahun-2025.html",
+    "catatan": "Persentase Penduduk Miskin (P0) Maret 2025, Tabel 2.1 Data dan Informasi Kemiskinan Kabupaten/Kota 2025 (BPS); jumlah penduduk miskin 138.43 ribu jiwa, P1 0.801, P2 0.148, garis kemiskinan Rp464861.0/kap/bulan"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/publication/2025/11/28/f7534097ff9c717e794cd6e1/data-dan-informasi-kemiskinan-kabupaten--kota-tahun-2025.html",
+    "catatan": "Persentase Penduduk Miskin (P0) Maret 2025, Tabel 2.1 Data dan Informasi Kemiskinan Kabupaten/Kota 2025 (BPS); jumlah penduduk miskin 12.83 ribu jiwa, P1 1.028, P2 0.22, garis kemiskinan Rp588312.0/kap/bulan"
+   }
+  ],
+  "pengeluaran_per_kapita_bulanan_rupiah": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2025",
+    "url": "https://jatim.bps.go.id/id/statistics-table/3/V1ZKMWVrSTNOek5ZZUZOcVZEZGFValJvV0hWalFUMDkjMw%3D%3D/tabel.html?year=2025",
+    "catatan": "BPS Provinsi Rata-rata Pengeluaran per Kapita Sebulan Makanan dan Bukan Makanan di Daerah Perkotaan dan Perdesaan Menurut Kabupaten/Kota di Provinsi Jawa Timur (rupiah), 2025 - Rata-rata Pengeluaran per Kapita Sebulan, perkotaan+perdesaan, jumlah (rupiah); kode wilayah 3514000"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "2025",
+    "url": "https://jatim.bps.go.id/id/statistics-table/3/V1ZKMWVrSTNOek5ZZUZOcVZEZGFValJvV0hWalFUMDkjMw%3D%3D/tabel.html?year=2025",
+    "catatan": "BPS Provinsi Rata-rata Pengeluaran per Kapita Sebulan Makanan dan Bukan Makanan di Daerah Perkotaan dan Perdesaan Menurut Kabupaten/Kota di Provinsi Jawa Timur (rupiah), 2025 - Rata-rata Pengeluaran per Kapita Sebulan, perkotaan+perdesaan, jumlah (rupiah); kode wilayah 3575000"
+   }
+  ],
+  "ipm": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2025",
+    "url": "https://jatim.bps.go.id/id/statistics-table/3/V25GaFNHaExaMnhITm1sWmRrUlJZelJzYUc1SGR6MDkjMyMzNTAw/tabel.html?year=2025",
+    "catatan": "BPS Provinsi Jawa Timur - Indeks Pembangunan Manusia Menurut Kabupaten/Kota di Provinsi Jawa Timur, 2025 (kode wilayah 3514000)"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "2025",
+    "url": "https://jatim.bps.go.id/id/statistics-table/3/V25GaFNHaExaMnhITm1sWmRrUlJZelJzYUc1SGR6MDkjMyMzNTAw/tabel.html?year=2025",
+    "catatan": "BPS Provinsi Jawa Timur - Indeks Pembangunan Manusia Menurut Kabupaten/Kota di Provinsi Jawa Timur, 2025 (kode wilayah 3575000)"
+   }
+  ],
+  "tipe_iklim": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "klimatologi",
+    "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&latitude=-7.733&longitude=112.833&format=JSON",
+    "catatan": "Rata-rata jangka panjang NASA POWER (kisi model sekitar 50 km); tipe Köppen dihitung dari data itu"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "klimatologi",
+    "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&latitude=-7.641&longitude=112.906&format=JSON",
+    "catatan": "Rata-rata jangka panjang NASA POWER (kisi model sekitar 50 km); tipe Köppen dihitung dari data itu"
+   }
+  ],
+  "suhu_rata2_c": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "klimatologi",
+    "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&latitude=-7.733&longitude=112.833&format=JSON",
+    "catatan": "Rata-rata jangka panjang NASA POWER (kisi model sekitar 50 km)"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "klimatologi",
+    "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&latitude=-7.641&longitude=112.906&format=JSON",
+    "catatan": "Rata-rata jangka panjang NASA POWER (kisi model sekitar 50 km)"
+   }
+  ],
+  "curah_hujan_mm_per_tahun": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "klimatologi",
+    "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&latitude=-7.733&longitude=112.833&format=JSON",
+    "catatan": "Rata-rata jangka panjang NASA POWER (kisi model sekitar 50 km)"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "klimatologi",
+    "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&latitude=-7.641&longitude=112.906&format=JSON",
+    "catatan": "Rata-rata jangka panjang NASA POWER (kisi model sekitar 50 km)"
+   }
+  ],
+  "makanan_khas": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Pasuruan",
+    "catatan": "Dibaca model AI dari artikel Wikipedia; nama dicocokkan dengan isi artikel"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kota_Pasuruan",
+    "catatan": "Dibaca model AI dari artikel Wikipedia; nama dicocokkan dengan isi artikel"
+   }
+  ],
+  "produk_oleh_oleh": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Pasuruan",
+    "catatan": "Dibaca model AI dari artikel Wikipedia; nama dicocokkan dengan isi artikel"
+   }
+  ],
+  "tempat_wisata": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Pasuruan",
+    "catatan": "Dibaca model AI dari artikel Wikipedia; nama dicocokkan dengan isi artikel"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kota_Pasuruan",
+    "catatan": "Dibaca model AI dari artikel Wikipedia; nama dicocokkan dengan isi artikel"
+   }
+  ],
+  "akses_transportasi": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Pasuruan",
+    "catatan": "Dibaca model AI dari artikel Wikipedia; nama dicocokkan dengan isi artikel"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kota_Pasuruan",
+    "catatan": "Dibaca model AI dari artikel Wikipedia; nama dicocokkan dengan isi artikel"
+   }
+  ],
+  "kawasan_industri": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Pasuruan",
+    "catatan": "Dibaca model AI dari artikel Wikipedia; nama dicocokkan dengan isi artikel"
+   }
+  ],
+  "pasar_dan_mall": [
+   {
+    "wilayah": "Kota",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kota_Pasuruan",
+    "catatan": "Dibaca model AI dari artikel Wikipedia; nama dicocokkan dengan isi artikel"
+   }
+  ],
+  "akses_internet_persen": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2023",
+    "url": "https://jatim.bps.go.id/id/statistics-table/1/MzEzOSMx/x.html",
+    "catatan": "BPS Jawa Timur table: Persentase Penduduk Berumur 5 Tahun Ke Atas ... Mengakses Internet ... dan Jenis Kelamin, 2023 (Susenas Maret 2023)"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "2023",
+    "url": "https://jatim.bps.go.id/id/statistics-table/1/MzEzOSMx/x.html",
+    "catatan": "BPS Jawa Timur table: Persentase Penduduk Berumur 5 Tahun Ke Atas ... Mengakses Internet ... dan Jenis Kelamin, 2023 (Susenas Maret 2023)"
+   }
+  ],
+  "apbd_miliar_rupiah": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2026",
+    "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=13&pemda=20",
+    "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "2026",
+    "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=13&pemda=35",
+    "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
+   }
+  ],
+  "pad_miliar_rupiah": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "2026",
+    "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=13&pemda=20",
+    "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "2026",
+    "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=13&pemda=35",
+    "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
+   }
+  ],
+  "julukan": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Pasuruan",
+    "catatan": ""
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kota_Pasuruan",
+    "catatan": ""
+   }
+  ],
+  "bahasa": [
+   {
+    "wilayah": "Kabupaten",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Pasuruan",
+    "catatan": ""
+   },
+   {
+    "wilayah": "Kota",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kota_Pasuruan",
+    "catatan": ""
+   }
+  ]
+ }
+}

@@ -1,0 +1,272 @@
+{
+ "kode_wilayah": "21.72",
+ "provinsi": "Kepulauan Riau",
+ "nama": "Tanjungpinang",
+ "jenis": "Kota",
+ "ibu_kota": "Tanjungpinang",
+ "luas_km2": 144.56,
+ "penduduk": 241266,
+ "kepadatan_per_km2": 1669,
+ "pertumbuhan_penduduk_persen": 1.12,
+ "usia_produktif_persen": 68.94,
+ "pdrb_miliar_rupiah": 26639,
+ "pdrb_per_kapita_juta_rupiah": 111.01,
+ "pertumbuhan_ekonomi_persen": 3.31,
+ "tiga_sektor_utama": "Perdagangan Besar dan Eceran, Reparasi Mobil dan Sepeda Motor (35.2%); Konstruksi (23.1%); Administrasi Pemerintahan, Pertahanan dan Jaminan Sosial Wajib (10.2%)",
+ "industri_dan_komoditas": null,
+ "pengangguran_persen": 4.72,
+ "umk_rupiah": 4229356,
+ "kemiskinan_persen": 5.96,
+ "pengeluaran_per_kapita_bulanan_rupiah": 2073055,
+ "ipm": 82.02,
+ "tipe_iklim": "Af (hutan hujan tropis)",
+ "suhu_rata2_c": 27.8,
+ "curah_hujan_mm_per_tahun": 2470,
+ "makanan_khas": "Siput gonggong; Mie lendir",
+ "produk_oleh_oleh": "Batik Gonggong",
+ "tempat_wisata": "Pulau Penyengat; Pantai Trikora; Tepi Laut; Pantai Impian; Tugu Pensil",
+ "akses_transportasi": "Bandara: Bandar Udara Internasional Raja Haji Fisabilillah | Pelabuhan: Pelabuhan Sri Bintan Pura",
+ "kawasan_industri": null,
+ "jumlah_umkm": null,
+ "pasar_dan_mall": "Mall Ramayana Tanjungpinang; Bestari Mall; Bintan Indah Mall; Tanjungpinang City Center",
+ "akses_internet_persen": 86.12,
+ "apbd_miliar_rupiah": 900.56,
+ "pad_miliar_rupiah": 293.97,
+ "kunjungan_wisatawan": null,
+ "julukan": "Kota Gurindam",
+ "bahasa": "Indonesia; Melayu; Jawa; Minangkabau; Hokkien; Tiochiu",
+ "sumber": {
+  "kode_wilayah": [
+   {
+    "wilayah": "Kota",
+    "tahun": "",
+    "url": "https://wilayah.id/api/regencies/21.json",
+    "catatan": "Kode wilayah Kemendagri (BPS); sumber wilayah.id"
+   }
+  ],
+  "ibu_kota": [
+   {
+    "wilayah": "Kota",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kota_Tanjungpinang",
+    "catatan": ""
+   }
+  ],
+  "luas_km2": [
+   {
+    "wilayah": "Kota",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kota_Tanjungpinang",
+    "catatan": "Kotak info Wikipedia; sumber tidak mencantumkan tahun"
+   }
+  ],
+  "penduduk": [
+   {
+    "wilayah": "Kota",
+    "tahun": "2025",
+    "url": "https://id.wikipedia.org/wiki/Kota_Tanjungpinang",
+    "catatan": "Artikel Wikipedia"
+   }
+  ],
+  "kepadatan_per_km2": [
+   {
+    "wilayah": "Kota",
+    "tahun": "2025",
+    "url": "https://id.wikipedia.org/wiki/Kota_Tanjungpinang",
+    "catatan": "Dihitung: penduduk dibagi luas wilayah"
+   }
+  ],
+  "pertumbuhan_penduduk_persen": [
+   {
+    "wilayah": "Kota",
+    "tahun": "2026",
+    "url": "https://kepri.bps.go.id/id/statistics-table/3/V1ZSbFRUY3lTbFpEYTNsVWNGcDZjek53YkhsNFFUMDkjMw%3D%3D/tabel.html",
+    "catatan": "BPS Provinsi Penduduk, Laju Pertumbuhan Penduduk, Distribusi Persentase Penduduk, Kepadatan Penduduk, Rasio Jenis Kelamin Penduduk Menurut Kabupaten/Kota di Provinsi Kepulauan Riau, 2026 - Laju Pertumbuhan Penduduk per Tahun (%); kode wilayah 2172000"
+   }
+  ],
+  "usia_produktif_persen": [
+   {
+    "wilayah": "Kota",
+    "tahun": "2026",
+    "url": "https://www.bps.go.id/id/statistics-table/2/Mjc5MCMy/jumlah-penduduk-menurut-kabupaten-kota-dan-kelompok-umur.html",
+    "catatan": "Persentase penduduk usia 15-64 tahun = jumlah penduduk kelompok umur 15-64 dibagi total penduduk x 100 (BPS, SUPAS 2025, angka 2026); kode BPS 2172"
+   }
+  ],
+  "pdrb_miliar_rupiah": [
+   {
+    "wilayah": "Kota",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/publication/2026/06/10/234d5061d35a199c70e77766/produk-domestik-regional-bruto-kabupaten-kota-di-indonesia-2021-2025.html",
+    "catatan": "PDRB atas dasar harga berlaku (miliar rupiah) 2025; angka sangat sementara; BPS, PDRB Kabupaten/Kota 2021-2025, Tabel 10"
+   }
+  ],
+  "pdrb_per_kapita_juta_rupiah": [
+   {
+    "wilayah": "Kota",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/publication/2026/06/10/234d5061d35a199c70e77766/produk-domestik-regional-bruto-kabupaten-kota-di-indonesia-2021-2025.html",
+    "catatan": "PDRB per kapita atas dasar harga berlaku (juta rupiah) 2025; angka sangat sementara; BPS, PDRB Kabupaten/Kota 2021-2025, Tabel 162"
+   }
+  ],
+  "pertumbuhan_ekonomi_persen": [
+   {
+    "wilayah": "Kota",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/publication/2026/06/10/234d5061d35a199c70e77766/produk-domestik-regional-bruto-kabupaten-kota-di-indonesia-2021-2025.html",
+    "catatan": "Laju pertumbuhan PDRB ADHK 2010 (%) 2025; angka sangat sementara; BPS, PDRB Kabupaten/Kota 2021-2025, Tabel 86"
+   }
+  ],
+  "tiga_sektor_utama": [
+   {
+    "wilayah": "Kota",
+    "tahun": "2026",
+    "url": "https://www.bps.go.id/id/statistics-table/2/Mjc3NiMy/pdrb-triwulanan-atas-dasar-harga-berlaku-menurut-17-kategori-lapangan-usaha-di-kabupaten-kota.html",
+    "catatan": "PDRB ADHB triwulan III 2026 menurut 17 kategori lapangan usaha (BPS): 3 kategori terbesar dan pangsa terhadap total PDRB; kode BPS 2172"
+   }
+  ],
+  "pengangguran_persen": [
+   {
+    "wilayah": "Kota",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/statistics-table/2/MjgyNCMy/tingkat-pengangguran-terbuka-menurut-jenis-kelamin-dan-kabupaten-kota-.html",
+    "catatan": "Tingkat Pengangguran Terbuka menurut Jenis Kelamin dan Kabupaten/Kota (BPS, Sakernas Agustus 2025), kolom Jumlah; kode BPS 2172"
+   }
+  ],
+  "umk_rupiah": [
+   {
+    "wilayah": "Kota",
+    "tahun": "2027",
+    "url": "https://kepriprov.go.id/siaran-pers/694-rilis-diskominfo-xi-2026",
+    "catatan": "UMK Kepulauan Riau 2027 (rekap Omniflow)"
+   }
+  ],
+  "kemiskinan_persen": [
+   {
+    "wilayah": "Kota",
+    "tahun": "2025",
+    "url": "https://www.bps.go.id/id/publication/2025/11/28/f7534097ff9c717e794cd6e1/data-dan-informasi-kemiskinan-kabupaten--kota-tahun-2025.html",
+    "catatan": "Persentase Penduduk Miskin (P0) Maret 2025, Tabel 2.1 Data dan Informasi Kemiskinan Kabupaten/Kota 2025 (BPS); jumlah penduduk miskin 13.47 ribu jiwa, P1 0.472, P2 0.057, garis kemiskinan Rp842147.0/kap/bulan"
+   }
+  ],
+  "pengeluaran_per_kapita_bulanan_rupiah": [
+   {
+    "wilayah": "Kota",
+    "tahun": "2025",
+    "url": "https://kepri.bps.go.id/id/statistics-table/3/V1ZKMWVrSTNOek5ZZUZOcVZEZGFValJvV0hWalFUMDkjMw%3D%3D/tabel.html?year=2025",
+    "catatan": "BPS Provinsi Rata-rata Pengeluaran per Kapita Sebulan Makanan dan Bukan Makanan di Daerah Perkotaan dan Perdesaan Menurut Kabupaten/Kota di Provinsi Kepulauan Riau (rupiah), 2025 - Rata-rata Pengeluaran per Kapita Sebulan, perkotaan+perdesaan, jumlah (rupiah); kode wilayah 2172000"
+   }
+  ],
+  "ipm": [
+   {
+    "wilayah": "Kota",
+    "tahun": "2025",
+    "url": "https://kepri.bps.go.id/id/statistics-table/3/V25GaFNHaExaMnhITm1sWmRrUlJZelJzYUc1SGR6MDkjMyMyMTAw/tabel.html?year=2025",
+    "catatan": "BPS Provinsi Kepulauan Riau - Indeks Pembangunan Manusia Menurut Kabupaten/Kota di Provinsi Kepulauan Riau, 2025 (kode wilayah 2172000)"
+   }
+  ],
+  "tipe_iklim": [
+   {
+    "wilayah": "Kota",
+    "tahun": "klimatologi",
+    "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&latitude=0.919&longitude=104.455&format=JSON",
+    "catatan": "Rata-rata jangka panjang NASA POWER (kisi model sekitar 50 km); tipe Köppen dihitung dari data itu"
+   }
+  ],
+  "suhu_rata2_c": [
+   {
+    "wilayah": "Kota",
+    "tahun": "klimatologi",
+    "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&latitude=0.919&longitude=104.455&format=JSON",
+    "catatan": "Rata-rata jangka panjang NASA POWER (kisi model sekitar 50 km)"
+   }
+  ],
+  "curah_hujan_mm_per_tahun": [
+   {
+    "wilayah": "Kota",
+    "tahun": "klimatologi",
+    "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&latitude=0.919&longitude=104.455&format=JSON",
+    "catatan": "Rata-rata jangka panjang NASA POWER (kisi model sekitar 50 km)"
+   }
+  ],
+  "makanan_khas": [
+   {
+    "wilayah": "Kota",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Siput_gonggong https://id.wikipedia.org/wiki/Mi_lendir",
+    "catatan": "Dibaca model AI dari artikel Wikipedia; nama dicocokkan dengan isi artikel"
+   }
+  ],
+  "produk_oleh_oleh": [
+   {
+    "wilayah": "Kota",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Siput_gonggong",
+    "catatan": "Dibaca model AI dari artikel Wikipedia; nama dicocokkan dengan isi artikel"
+   }
+  ],
+  "tempat_wisata": [
+   {
+    "wilayah": "Kota",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kota_Tanjungpinang",
+    "catatan": "Dibaca model AI dari artikel Wikipedia; nama dicocokkan dengan isi artikel"
+   }
+  ],
+  "akses_transportasi": [
+   {
+    "wilayah": "Kota",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kota_Tanjungpinang",
+    "catatan": "Dibaca model AI dari artikel Wikipedia; nama dicocokkan dengan isi artikel"
+   }
+  ],
+  "pasar_dan_mall": [
+   {
+    "wilayah": "Kota",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kota_Tanjungpinang",
+    "catatan": "Dibaca model AI dari artikel Wikipedia; nama dicocokkan dengan isi artikel"
+   }
+  ],
+  "akses_internet_persen": [
+   {
+    "wilayah": "Kota",
+    "tahun": "2024",
+    "url": "https://kepri.bps.go.id/id/statistics-table/2/NzE0IzI=/x.html",
+    "catatan": "BPS table: Persentase Penduduk Berumur 5 Tahun ke Atas yang Mengakses Internet dalam 3 Bulan Terakhir"
+   }
+  ],
+  "apbd_miliar_rupiah": [
+   {
+    "wilayah": "Kota",
+    "tahun": "2026",
+    "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=31&pemda=05",
+    "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
+   }
+  ],
+  "pad_miliar_rupiah": [
+   {
+    "wilayah": "Kota",
+    "tahun": "2026",
+    "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=31&pemda=05",
+    "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
+   }
+  ],
+  "julukan": [
+   {
+    "wilayah": "Kota",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kota_Tanjungpinang",
+    "catatan": ""
+   }
+  ],
+  "bahasa": [
+   {
+    "wilayah": "Kota",
+    "tahun": "",
+    "url": "https://id.wikipedia.org/wiki/Kota_Tanjungpinang",
+    "catatan": ""
+   }
+  ]
+ }
+}
