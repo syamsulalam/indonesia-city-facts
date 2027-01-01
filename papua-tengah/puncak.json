@@ -203,6 +203,92 @@
     "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=36&pemda=06",
     "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
    }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Puncak",
+    "catatan": ""
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "BPKAD Kab.Puncak",
+  "Gedung DPRD Kab. Puncak",
+  "Kantor Badan Kepegawaian Daerah (BKD) Kab. Puncak",
+  "Kantor Bupati Kab. Puncak",
+  "Kantor Pemberdayaan Masyarakat Kampung(PMK) Kab.Puncak",
+  "Kantor Sekretariat Daerah Kab. Puncak"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Ilaga"
+ ],
+ "klinik": [
+  "Puskesmas Illaga"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SMA Negeri 1 Beoga",
+  "SMA Negeri 1 Ilaga",
+  "SMA Negeri 1 Sinak"
+ ],
+ "bank": [
+  "BPD PAPUA"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandara Sinak",
+  "Bandar Udara Beoga",
+  "Bandara Aminggaru Ilaga",
+  "Bandar Udara Doufu",
+  "Bandar Udara Wangbe",
+  "Tuput Pilimi",
+  "Agadugume",
+  "Beoga",
+  "Puluk",
+  "Iratoi",
+  "Tomosiga"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

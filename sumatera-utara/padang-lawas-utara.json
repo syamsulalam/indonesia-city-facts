@@ -243,6 +243,67 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Padang_Lawas_Utara",
     "catatan": ""
    }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Padang_Lawas_Utara",
+    "catatan": ""
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "Kantor Desa Silantoyung"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Gunung Tua"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Bakso Pak Kumis"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Aek Godang"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Raya Gunung Tua"
+ ]
 }

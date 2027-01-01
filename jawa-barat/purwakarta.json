@@ -267,6 +267,245 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Purwakarta",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_pusat_perbelanjaan_di_Jakarta",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Purwakarta",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Purwakarta",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Cluster Purnama Ciseureuh"
+ ],
+ "mall": [
+  "Sadang Terminal Square",
+  "Toko",
+  "YOGYA Toserba"
+ ],
+ "gedung_perkantoran": [
+  "Kantor Pertanahan Kabupaten Purwakarta",
+  "Perusahaan",
+  "Tempat Umum",
+  "Kantor"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Prime Plaza Hotel Purwakarta",
+  "Hotel",
+  "Penginapan"
+ ],
+ "gedung_pemerintah": [
+  "Gedung Negara",
+  "Pendopo Kabupaten Purwakarta",
+  "Kantor Desa Neglasari",
+  "Kantor Kecamatan Darangdan",
+  "Kantor Kecamatan Jatiluhur",
+  "Kantor Pertanahan Kabupaten Purwakarta",
+  "Kantor",
+  "Kantor Kecamatan Plered",
+  "Tempat Umum",
+  "Darangdan",
+  "Kantor Desa Panyindangan"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Bayu Asih",
+  "RS Umum Karina Medika",
+  "RS Umum dr. Abdul Radjak Purwakarta",
+  "RS Ibu dan Anak Dian",
+  "RS Umum Bhakti Husada 2 Purwakarta",
+  "RS Umum Rama Hadi",
+  "RS Umum Siloam Purwakarta",
+  "RS Ibu dan Anak Bunda Fathia",
+  "RS Umum Holistic Purwakarta",
+  "RS Umum Amira",
+  "RS Umum Asri Purwakarta",
+  "RS Abdul Radjak Purwakarta",
+  "Klinik Annisa",
+  "RS Karina Medika Purwakarta",
+  "Siloam Hospitals Purwakarta",
+  "Klinik Utama Shanaya Purwakarta",
+  "RSIA ASRI",
+  "RSUD Bayu Asih Purwakarta",
+  "UPTD Puskesmas Maracang"
+ ],
+ "klinik": [
+  "Klinik",
+  "Klinik Mediska",
+  "KLINIK WANASARI MEDIKA"
+ ],
+ "kampus": [
+  "STIE Wikara Purwakarta",
+  "UPI Kampus Daerah Purwakarta"
+ ],
+ "sekolah": [
+  "SDN 2 Nangewer",
+  "Uswatun Hasanah Purwakarta",
+  "SDN 1 Jatiluhur",
+  "SDN 2 Jatiluhur",
+  "MTsN 2 Purwakarta",
+  "MTs Negeri 1 Purwakarta",
+  "Ponpes al-Islam",
+  "SD Plus Qurrota A'yun",
+  "SMA Negeri 3 Purwakarta",
+  "SMK 2 Purwakarta",
+  "SMK Purnawarman Purwakarta",
+  "SMP Negeri 3 Purwakarta",
+  "SMP Negeri 4 Purwakarta",
+  "SMP Negeri 7 Purwakarta"
+ ],
+ "bank": [
+  "Bank Mandiri",
+  "Bank BCA Purwakarta",
+  "Bank BNI Purwakarta",
+  "Bank BTN Purwakarta"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Restaurant 123",
+  "Sate Maranggi Haji Yetty",
+  "Starbucks",
+  "Point Coffee",
+  "Sweet. Munjuljaya",
+  "Sentra Sate Maranggi Plered",
+  "Sate Maranggi Bah Use",
+  "Warjo",
+  "Warung kopi",
+  "Warung Makan",
+  "RM Cibening Sari",
+  "sekretariat DPD MAPANCAS Purwakarta",
+  "Solaria"
+ ],
+ "supermarket": [
+  "Pasar Anyar Sukatani",
+  "Supermarket",
+  "Bright food and drink",
+  "GIANT Purwakarta",
+  "Lawson",
+  "Toko Encar"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Ciganea",
+  "Sukatani",
+  "Cibungur",
+  "Plered",
+  "Purwakarta",
+  "Terminal Pasar Rebo Simpang",
+  "terminal"
+ ],
+ "pabrik": [
+  "Nippon Indosari Corpindo",
+  "Pabrik"
+ ],
+ "sarana_olahraga": [
+  "Stadion Purnawarman"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Purwakarta"
+ ]
 }

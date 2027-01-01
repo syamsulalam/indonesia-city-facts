@@ -227,6 +227,52 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Padang_Lawas",
     "catatan": ""
    }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Padang_Lawas",
+    "catatan": ""
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [],
+ "rumah_sakit": [
+  "RS Umum Daerah Sibuhuan",
+  "RS Umum Permata Madina Sibuhuan"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "MDTA ARROYHAN"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Rumah Makan & Cafe Loro Sae"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

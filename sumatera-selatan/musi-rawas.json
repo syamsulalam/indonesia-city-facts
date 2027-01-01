@@ -219,6 +219,214 @@
     "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=06&pemda=03",
     "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Musi_Rawas",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Musi_Rawas",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Bupati Musi Rawas",
+  "Kantor Camat Tugumulyo",
+  "Kantor Kepala Desa Batu Bandung",
+  "Kantor Kepala Desa Muara Beliti Baru",
+  "Balai Desa Nawangsasi",
+  "Kantor Camat Megang Sakti",
+  "Kantor Camat Muara Beliti",
+  "Kantor Camat Muara Lakitan",
+  "Kantor Camat Purwodadi",
+  "Kantor Camat Sumberharta",
+  "Kantor Camat Tiang Pumpung Kepungut",
+  "Kantor Camat Tuah Negeri",
+  "Kantor Desa Bamasco",
+  "Kantor Desa Jaya Bhakti",
+  "Kantor Desa Rejosari",
+  "Kantor Desa Semeteh",
+  "Kantor Kecamatan Selangit",
+  "Kantor Kepala Desa Bangunsari",
+  "Kantor Kepala Desa Bingin Jungut",
+  "Kantor Kepala Desa Kebur Jaya",
+  "Kantor Kepala Desa Kosgoro",
+  "Kantor Kepala Desa Mambang",
+  "Kantor Kepala Desa Manah Resmi",
+  "Kantor Kepala Desa Megang Sakti II",
+  "Kantor Kepala Desa Megang Sakti IV",
+  "Kantor Kepala Desa Muara Kati Baru II",
+  "Kantor Kepala Desa Rantau Bingin",
+  "Kantor Kepala Desa Sadar Karya",
+  "Kantor Kepala Desa Suka Jaya",
+  "Kantor Kepala Desa Suka Maju",
+  "Kantor Kepala Desa Sumber Karya",
+  "Kantor Kepala Desa Sumber Rejo",
+  "Kantor Kepala Desa Sumbersari",
+  "Kantor Kepala Desa Wonokerto",
+  "Kantor Kepala Desa Wonorejo",
+  "Kantor Kepala Desa Wukirsari",
+  "Kantor Lurah Mangunharjo",
+  "Kantor Lurah Muara Kelingi",
+  "Kantor Lurah Pasar Muara Beliti",
+  "Kantor Lurah Purwodadi",
+  "Kantor Lurah Selangit",
+  "Kantor Lurah Sumber Harta"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "Gedung DPRD Kabupaten Musi Rawas",
+  "Kantor Bupati Musi Rawas",
+  "Kantor Camat Tugumulyo",
+  "Kantor Kepala Desa Batu Bandung",
+  "Kantor Kepala Desa Muara Beliti Baru",
+  "Balai Desa Nawangsasi",
+  "Kantor Camat Megang Sakti",
+  "Kantor Camat Muara Beliti",
+  "Kantor Camat Muara Lakitan",
+  "Kantor Camat Purwodadi",
+  "Kantor Camat Sumberharta",
+  "Kantor Camat Tiang Pumpung Kepungut",
+  "Kantor Camat Tuah Negeri",
+  "Kantor Desa Bamasco",
+  "Kantor Desa Jaya Bhakti",
+  "Kantor Desa Rejosari",
+  "Kantor Desa Semeteh",
+  "Kantor Kecamatan Selangit",
+  "Kantor Kepala Desa Bangunsari",
+  "Kantor Kepala Desa Bingin Jungut",
+  "Kantor Kepala Desa Kebur Jaya",
+  "Kantor Kepala Desa Kosgoro",
+  "Kantor Kepala Desa Mambang",
+  "Kantor Kepala Desa Manah Resmi",
+  "Kantor Kepala Desa Megang Sakti II",
+  "Kantor Kepala Desa Megang Sakti IV",
+  "Kantor Kepala Desa Muara Kati Baru II",
+  "Kantor Kepala Desa Rantau Bingin",
+  "Kantor Kepala Desa Sadar Karya",
+  "Kantor Kepala Desa Suka Jaya",
+  "Kantor Kepala Desa Suka Maju",
+  "Kantor Kepala Desa Sumber Karya",
+  "Kantor Kepala Desa Sumber Rejo",
+  "Kantor Kepala Desa Sumbersari",
+  "Kantor Kepala Desa Wonokerto",
+  "Kantor Kepala Desa Wonorejo",
+  "Kantor Kepala Desa Wukirsari",
+  "Kantor Lurah Mangunharjo",
+  "Kantor Lurah Muara Kelingi",
+  "Kantor Lurah Muara Lakitan",
+  "Kantor Lurah Pasar Muara Beliti",
+  "Kantor Lurah Purwodadi",
+  "Kantor Lurah Selangit",
+  "Kantor Lurah Sumber Harta",
+  "Balai Desa Kertosari",
+  "Balai Desa Pagarsari",
+  "Balai Desa Purwakarya",
+  "DPRD Kabupaten Musi Rawas"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Dr. Sobirin Kabupaten Musi Rawas",
+  "RS Umum Daerah Muara Beliti",
+  "RS Sudirjo partodimejo",
+  "RS Umum Pratama muara Kelingi",
+  "RSUD Muara Beliti",
+  "Puskesmas Tugumulyo"
+ ],
+ "klinik": [
+  "Klinik Charitas Santa Maria",
+  "Puskesmas Muara Beliti"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SD Negeri Jaya Mulya",
+  "SD Negeri Suka Maju",
+  "SMA Negeri Muara Lakitan",
+  "SMA Negeri Tugumulyo",
+  "SD Negeri 1 Muara Beliti",
+  "SD Negeri 1 Sumber Harta",
+  "SD Negeri 3 Muara Beliti",
+  "SD Negeri 4 Muara Beliti",
+  "SD Negeri Sukorejo",
+  "SD Negeri Trans Muara Megang",
+  "SMA YPBI 3 Tugumulyo",
+  "SMK Kharisma",
+  "SMK Negeri Muara Kelingi",
+  "SMP Negeri Muara Beliti",
+  "SMP Negeri Purwodadi",
+  "SMP Negeri Suka Mulya",
+  "SMP Negeri Sumber Harta",
+  "SMP Xaverius Tugumulyo",
+  "RA MIT Al Akbar",
+  "SDN 1 Nawangsasi",
+  "SMP Muhammadiyah Tugumulyo",
+  "SMPN 1 Tugumulyo"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Restoran Pondok Hijau"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [],
+ "pabrik": [
+  "Pabrik Sawit PHML"
+ ],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Darussalam"
+ ]
 }

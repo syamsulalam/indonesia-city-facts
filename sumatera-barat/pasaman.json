@@ -227,6 +227,149 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Pasaman",
     "catatan": ""
    }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Pasaman",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Pasaman",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [
+  "Adimas"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Emir Hotel",
+  "Hamco Hotel",
+  "Hotel",
+  "Hotel Mawar",
+  "Penginapan Juita Indah"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Bupati Pasaman",
+  "Badan Pusat Statistik Kabupaten Pasaman",
+  "Dinas Perdagangan Perindustrian dan Tenaga Kerja",
+  "Kantor Kerapatan Adat Nagari"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Tuanku Imam Bonjol",
+  "RS Islam Ibnu Sina Panti Yarsi",
+  "RS Kelas D Pasaman",
+  "Puskesmas Ladang Panjang"
+ ],
+ "klinik": [
+  "Puskesmas"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SD Negeri 01 Tarung-Tarung",
+  "SMA Negeri 1 Rao",
+  "SMP Negeri 1 Rao",
+  "SMA Negeri 2 Lubuk Sikaping",
+  "SD Negeri 2",
+  "SD Negeri 06",
+  "SDN 27 Salibawan",
+  "SMP Negeri 02 Lubuk Sikaping",
+  "SMP Negeri 1 Panti",
+  "UPT SDN 14 Tanjung Beringin",
+  "SDN 14 Tarung-tarung",
+  "SMA Negeri 1 Bonjol",
+  "SMA Negeri 1 Mapat Tunggul Selatan",
+  "SMA Negeri 1 Padang Gelugur",
+  "SMA Negeri 1 Rao Utara",
+  "SMA Negeri 3 Sumatera Barat",
+  "SMK Negeri 1 Bonjol"
+ ],
+ "bank": [
+  "BRI",
+  "Bank Nagari Lubuk Sikaping",
+  "BRI Bank"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Rumah Makan Datuak",
+  "Rumah Makan Juam",
+  "Rumah Makan Roda Baru"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [],
+ "pabrik": [
+  "Pabrik Tahu, Tempe dan Kerupuk TB"
+ ],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Raya Fathun Nur Petok",
+  "Masjid Raya Nagari Tanjuang Baringin",
+  "Masjid Raya Nurul Huda Tanjung Medan",
+  "Masjid Raya Nurussalam",
+  "Masjid Raya Pauah Durian Tinggi"
+ ]
 }

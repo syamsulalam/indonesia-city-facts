@@ -219,6 +219,96 @@
     "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=26&pemda=19",
     "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
    }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Waropen",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Merpati"
+ ],
+ "gedung_pemerintah": [
+  "Koramil",
+  "SD Baino jaya",
+  "Tiang TM ujung"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Rumah Rodo Fabo",
+  "Puskesmas Urei Faisei"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "SMA Urei Faisei",
+  "SD Botawa",
+  "SD NEGERI INPRES MAMBAI",
+  "SMPN INPRES MAMBAI"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "2 restaurants",
+  "Bakso solo"
+ ],
+ "supermarket": [
+  "Pasar Urfas"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Derapos",
+  "Beoga",
+  "Dirouw"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

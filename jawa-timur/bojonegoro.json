@@ -275,6 +275,505 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Bojonegoro",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Bojonegoro",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Bojonegoro",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pertemuan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Bumi Damai Regency",
+  "Polim Regency"
+ ],
+ "mall": [
+  "Tip Top Departement Store",
+  "MAJU JAYA"
+ ],
+ "gedung_perkantoran": [
+  "KPP Pratama Bojonegoro"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Griya Dharma Kusuma",
+  "The House Kita",
+  "Panatau Sukses",
+  "Rendhyerror Hotel",
+  "Dewarna Hotel & Convention",
+  "Hotel MCM",
+  "The Eastern Lavande Hotel"
+ ],
+ "gedung_pemerintah": [
+  "Balai Desa Mediyunan",
+  "Balai Desa Ngrancang",
+  "KANTOR BALAI DESA PRAYUNGAN",
+  "Kantor Desa Pajeng",
+  "BUMDES SUMBERHARJO",
+  "Kantor Kepala Desa Mojoranu",
+  "KPP Pratama Bojonegoro",
+  "Balai Desa Kedaton",
+  "Balai Desa Kemamang",
+  "Balai Desa Woro",
+  "Kantor Desa Woro",
+  "Balai Desa Duyungan",
+  "Balai Desa Jumput",
+  "Balai Desa Kenep",
+  "Balai desa ngerowo",
+  "Balai Desa Pacing",
+  "Balai DESA SIDOBANDUNG",
+  "Balai desa Tegalkodo",
+  "Balai Penyuluhan KB Kec. Sukosewu",
+  "Dinas Pertanian Kabupaten Bojonegoro",
+  "KANTOR (BALAI DESA) BULAKLO",
+  "Kantor Balai Desa Penganten",
+  "Kantor Balai Desa Sidorejo",
+  "Kantor Desa Sidobandung",
+  "Kantor Desa Sumbangtimun",
+  "Kantor Kepala Desa Pohbogo (Balai Desa)",
+  "Balai Desa Banjaranyar",
+  "Balai Desa Drajat",
+  "Balai Desa Kalianyar",
+  "Balai Desa Mulyorejo",
+  "Balai Desa Prigi",
+  "Dinas Pemberdayaan Perempu",
+  "Dinas Perpustakaan dan Kearsi",
+  "Gedung Serbaguna Bojonegoro",
+  "Gedung SSC",
+  "Kantor Balai Desa Gayam",
+  "Kantor Camat Kanor Bojonegoro",
+  "Kantor Desa Kanor",
+  "Kantor Desa Mruwut",
+  "Kantor DESA SEMAMBUNG",
+  "KANTOR DESA SUMBERWANGI",
+  "Kantor DESA TAMBAHREJO",
+  "Kantor Kecamatan Gayam",
+  "Kantor Kepala Desa Tambahrejo",
+  "KORAMIL 0813-10 KANOR",
+  "Rumah Ketua RT 02 Rw 01",
+  "Balai desa Sambiroto",
+  "Balai desa sumbangtimaun",
+  "Balai Desa Sumberarum, Kecamatan Dander, Kabupaten Bojonegoro",
+  "Kantor Kecamatan Dander, Bojonegoro, Jawa Timur",
+  "Kantor Kecamatan Sumberrejo",
+  "Kantor Kepala Desa Semorejo",
+  "Kecamatan Bojonegoro",
+  "kelurahan kadipaten",
+  "ketua rt",
+  "Ketua rt03",
+  "Rumah bayan",
+  "Rumah gang buntu",
+  "Rumah jogoboyo",
+  "Rumah kasun",
+  "Rumah kepala desa",
+  "Rumah Kepdes",
+  "Rumah sekdes",
+  "Sumberarum"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Dr. R. Sosodoro Djatikoesoemo Kabupaten Bojonegoro",
+  "RS Umum Daerah Padangan",
+  "RS Umum Muhammadiyah Kalitidu",
+  "RS Ibu dan Anak Fatma",
+  "RS Muslimat NU Muna Anggita Bojonegoro",
+  "RS Umum Aisyiyah Bojonegoro",
+  "RS Umum Daerah Sumberrejo",
+  "RS Umum Muhamadiyah Sumberejo",
+  "RS Umum Daerah Kepohbaru",
+  "RS Bhayangkara Wahyu Tutuko Bojonegoro",
+  "RS Umum Ibnu Sina Bojonegoro",
+  "RS. Ibnu Sina Bojonegoro",
+  "RSUD Dr. R. Sosodoro Djatikoesoemo",
+  "PuskesDes Ngraseh",
+  "Puskesmas Gayam",
+  "Puskesmas Kanor",
+  "Puskesmas Mruwut",
+  "Puskesmas Pembantu Sumberarum",
+  "PUSTU Desa Kacangan",
+  "RSI Muhammadiyah Sumberrejo",
+  "Rumah Sakit Umum Daerah Padangan",
+  "RS Bhayangkara",
+  "Rumah sakit Islam pemuda",
+  "Rumah Sakit Pemuda"
+ ],
+ "klinik": [
+  "Puskesmas Kapas",
+  "Puskesmas Temayang",
+  "Dokter gigi Robbi darmadana",
+  "Polindes",
+  "Polindes Dinas Kesehatan",
+  "POS PAUD KASIH IBU DESA PAPRINGAN",
+  "Klinik Kesehatan Barokah",
+  "POSKESDES Ngujung",
+  "Posyandu Woro",
+  "Praktek dokter umum",
+  "Puskemas Desa Semanding",
+  "Puskesmas Balen",
+  "Puskesmas Desa Kadungrejo",
+  "Puskesmas Pembantu Panemon",
+  "Puskesmas Simbatan",
+  "polindes kadipaten",
+  "Polindes Mulyorejo"
+ ],
+ "kampus": [
+  "IKIP PGRI Bojonegoro",
+  "Perguruan ILMU SEJATI Gedung Daerah Bojonegoro",
+  "AKPER RAJEKWESI",
+  "KSR PMI Unit IKIP PGRI Bojonegoro",
+  "KSR PMI Unit Stikes Rajekwesi",
+  "KSR PMI Unit Unugiri"
+ ],
+ "sekolah": [
+  "Madrasah Aliyah Negeri (MAN) 1 Bojonegoro",
+  "SMP Negeri 1 Dander, Bojonegoro, Jawa Timur",
+  "SD Negeri Prayungan II",
+  "SD Negeri Cancung 1 Bubulan",
+  "SD Negeri Prayungan I",
+  "SMAN 1 Sumberrejo",
+  "MA islamiyah Attanwir Talun",
+  "SD Negeri Prayungan 1",
+  "TK DHARMA WANITA DEWI SARTIKA SEMAMBUNg",
+  "TK SAMRATULANGI KANOR",
+  "Madrasah Diniyah Nurul falah",
+  "Pondok pesantren Nurul ikhsan",
+  "TK Darma Wanita Kedaton",
+  "TOKO SANJAYA",
+  "MADIN Darul huda Jatitengah",
+  "Madrasah Ibtidaiyah Islamiyah Tambahrejo",
+  "Madrasah Muhammadiyah",
+  "MI Muhammadiyah Drajat",
+  "MI ROUDLOH SEMAMBUNG",
+  "MTS & MA Miftahul Huda",
+  "MTs Al Hikmah Sumberwangi Kanor",
+  "MTs Swasta Roudloh",
+  "MTSm Banjaranyar",
+  "PERPUS SMP N 2 Bojonegoro",
+  "Pondok modern aisiyah islamic boarding school",
+  "Pondok Pesantren Al-Mutamakkin Kapas",
+  "SD Muhammadiyah 2 Bojonegoro",
+  "SD N 1 CARUBAN",
+  "SDN BANJARJO 1",
+  "SDN BANJARJO 2",
+  "SDN BANJARJO 3",
+  "SDN Kadungrejo I",
+  "SDN KANOR 1",
+  "SDN Kanor II",
+  "SDN Ngampal 1",
+  "SDN Ngraseh",
+  "SDN Pilang",
+  "SDN PRIGI 2",
+  "SDN Semambung 2",
+  "SLTPN 1 Kapas",
+  "SMAN 1 GONDANG",
+  "SMK Negeri 1 Bojonegoro",
+  "SMK Negeri 1 Kanor",
+  "SMKN TEMAYANG BOJONEGORO",
+  "SMP 1 Sumberrejo",
+  "SMP Negeri 6 Bojonegoro",
+  "TK Dharma Wanita Angling Dharma Desa Kanor",
+  "TK Dharma Wanita Persatuan Tunas Bangsa Pilang",
+  "diniyah",
+  "Diniyai",
+  "El Azmi International Islamic Boarding Scool",
+  "kantor",
+  "kelas 1",
+  "Kelas 2",
+  "Kelas 5",
+  "Kelas 6",
+  "kls 1",
+  "kls 2",
+  "Kls 3",
+  "kls 4",
+  "kls 5",
+  "kls 6",
+  "MA Darul Istiqomah",
+  "MA Islamiyah Attanwir Talun Sumberrejo Bojonegoro",
+  "MI Tanwirul Afkar",
+  "MI Tarbiyatul Athfal",
+  "Mi Tarbiyatul banin walbanat",
+  "MII ISLAMIYAH",
+  "MTs Darul Istiqomah",
+  "Mts Mamba'ul Huda",
+  "pesantren nurul ihsan",
+  "PMR Unit MAN 1 Bojonegoro",
+  "PMR Unit MAN 2 Bojonegoro",
+  "PMR Unit MtsN 1 Bojonegoro",
+  "PMR Unit SMA Taruna Pamong Praja",
+  "PMR Unit SMAN 1 Bojonegoro",
+  "PMR Unit SMAN 4 Bojonegoro",
+  "PMR Unit SMAN3 Bojonegoro",
+  "PMR Unit SMKN 1 Bojonegoro",
+  "PMR Unit SMKN 2 Bojonegoro",
+  "PMR Unit SMPN 1 Bojonegoro",
+  "PMR Unit SMPN 3 Bojonegoro",
+  "PMR Unit SMPN 4 Bojonegoro",
+  "PMR Unit SMPN 5 Bojonegoro",
+  "pondok al ikhsan 4 ruangan",
+  "Rumah guru",
+  "SD KATOLIK SANTO PAULUS",
+  "SD Negeri 1 Dander, Bojonegoro",
+  "SD Negeri 1 Sumberarum, Dander, Bojonegoro, Jawa Timur",
+  "SD Negeri 3 Dander",
+  "SD NEGERI 5",
+  "SD Negeri Mulyorejo 1",
+  "SD Negeri Sumbangtimun",
+  "SDN 1 Woro",
+  "SDN Banjaranyar 1",
+  "SDN Banjaranyar II",
+  "SDN Drajat",
+  "SDN Kacangan I",
+  "SDN KAUMAN I",
+  "SDN KAUMAN II",
+  "SDN Mulyorejo 1",
+  "SDN Mulyorejo 2",
+  "SDN Ngemplak 2",
+  "SDN ngrowoiino.26",
+  "SDN Purworejo 02",
+  "SDN Purworejo 1",
+  "SDN Simorejo",
+  "SDN Sroyo",
+  "SDN Sumberwangi 1",
+  "sekolah",
+  "SMA Negeri 1 Dander, Bojonegoro",
+  "SMA PGRI Sumberarum",
+  "SMK Muhammadiyah 5 Kalitidu",
+  "SMP N 2 BOJONEGORO",
+  "SMP N 3 BOJONEGORO",
+  "SMP Negeri 1 Gayam",
+  "Taman anak",
+  "TK AL MUSLIMUN",
+  "TK Al-Muhajirin",
+  "TK KB KARTIKA IV",
+  "TK PERTIWI",
+  "TK PERWANIDA",
+  "TK SANTO PAULUS",
+  "TK Tunas Harapan",
+  "TPA",
+  "tpq",
+  "TPQ Nurul Falah"
+ ],
+ "bank": [
+  "BRI",
+  "Bank Mandiri",
+  "Agen 46",
+  "Koprasi",
+  "bank jatim kantor kas ngraho",
+  "Bank Jatim KK Temayang",
+  "BMT NUT TEMAYANG",
+  "BRI Bungkal",
+  "BRI Syariah",
+  "BRI Unit Kanor",
+  "JL TEUKU UMAR",
+  "Kantor Koperasi Maju Bersama MPU Bojonegoro Babat",
+  "Mandiri Utama Finance Bojonegoro",
+  "Tunas Arta Mandiri",
+  "Bank BPR Jatim",
+  "Bank Danamon",
+  "Bank Mega",
+  "Bank Panin"
+ ],
+ "showroom_kendaraan": [
+  "PT Kharisma Sejahtera Daihatsu",
+  "UMC Suzuki Bojonegoro",
+  "Mayang Motor Dealer Mobil Bekas"
+ ],
+ "restoran_kafe": [
+  "WARKOP Mak Tun",
+  "Pujasera Ndayohan",
+  "Pujasera ndayohan Prayungan",
+  "Damai Cafee Corner",
+  "Senja Cafe (Free Wifi)",
+  "Doyan Ayam Dander, Bojonegoro",
+  "EE Cafe",
+  "Warkop Mbale",
+  "Warkop Rebox",
+  "Bravo",
+  "Cangkrux",
+  "OUTLET AICE KANTIN KITA",
+  "Warung Vanesha",
+  "CAFE JJM.CO",
+  "Jm Co Cafe",
+  "Niskala",
+  "war kop",
+  "Warkop Pak Fatah",
+  "Ayam Geprek HFC",
+  "Bebek Pari Sambel Ini",
+  "Bureger bangor",
+  "Cak Jono",
+  "Eliseo",
+  "Es Harmoni",
+  "Istana Bakso",
+  "Kedai Megan",
+  "Kedai Supeno",
+  "Kedai Tiga Djava",
+  "Love Garden",
+  "Omah Tepi Sawah",
+  "Penyetan Koko",
+  "Tomoro Coffee",
+  "warkop Bu Kot",
+  "Warkop Mba Kaliya",
+  "Warkop Netizen Mbak Puji",
+  "Warung Gang Cokro",
+  "Warung Kare Deso",
+  "Warung Kopi Pak Moned",
+  "Warung Nayla",
+  "Warung Pecel Juara"
+ ],
+ "supermarket": [
+  "KDS Bojonegoro",
+  "Indomaret Pohwates",
+  "Koperasi Suteramas",
+  "Pasar Kapas",
+  "Bravo",
+  "Indomaret Kapas",
+  "Kopdes",
+  "Koperasi Desa Merah Putih Desa Prayungan",
+  "Superindo Supermarket"
+ ],
+ "gedung_pertemuan": [
+  "Gedung Pancasila"
+ ],
+ "hub_transportasi": [
+  "Bojonegoro",
+  "Bowerno",
+  "Kalitidu",
+  "Kapas",
+  "Sumberrejo",
+  "Tobo",
+  "Terminal Temayang, Bojonegoro",
+  "Afka Multimedia",
+  "Pangkas Rambut Reza",
+  "Tambangan Kadungrejo",
+  "Terminal Rajekwesi"
+ ],
+ "pabrik": [
+  "Gedung Penggilingan Padi",
+  "SPBE Medalem",
+  "PT Shou Fong Lastindo",
+  "Pabrik Tempe Kedelai Bu Sumirah",
+  "pabrik sepatu",
+  "penggilingan padi (selep)",
+  "PT ATHIS",
+  "Selep"
+ ],
+ "sarana_olahraga": [
+  "Stadion Letjen Haji Sudirman",
+  "Royal Sports Center"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Islamic Center Bojonegoro",
+  "Masjid Roudlotus Sholihin Mulyoagung"
+ ]
 }

@@ -211,6 +211,318 @@
     "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=20&pemda=20",
     "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Takalar",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Area Perumahan",
+  "Area Perumahan Palaha dg Ngesa",
+  "Perumahan",
+  "Perumahan Istana Permai"
+ ],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Desa Towata",
+  "Kantor Desa Moncobalang",
+  "kantor Kepala Desa Bontolanra",
+  "ruko bengkel panaikang",
+  "gedung islamic center",
+  "Ruko"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Penginapan Agung",
+  "ruko"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Desa Towata",
+  "Kantor Desa Moncobalang",
+  "kantor Kepala Desa Bontolanra",
+  "Kantor Bupati Kabupaten Takalar",
+  "Badan Kependudukan Keluarga Berencana kab. Takalar",
+  "Badan Pemberdaya Masyarakat",
+  "Badan Pemberdayaan dan Kesejahteraan Keluarga kab. Takalar",
+  "Badan Pengawas Pemilu Kab. Takalar",
+  "Badan Pusat Statistik kab. Takalar",
+  "Dinas Administrasi kependudukan dan pencatatan sipil kab. Takalar",
+  "Dinas Perindustrian Perdagangan Pertambangan dan energi kab. Takalar",
+  "Dinas Pertanian dan Kehutanan kab. Takalar",
+  "Dinas Sosial Tanaga Kerja Transmigrasi dan Kepariwisataan kab. Takalar",
+  "DISPORA UPTD Sanggar Kagiatan Belajar kab. Takalar",
+  "Kantor Badan Kepegawaian dan Diklat kab. Takalar",
+  "Kantor Dinas Perikanan dan Kelautan kab. Takalar",
+  "Kantor Kesatuan Bangsa dan Politik kab. Takalar",
+  "Kantor Pertanahan kab. Takalar",
+  "Kantor PGRI dan KONI kab. Takalar",
+  "Kejaksaan Negeri Takalar",
+  "KNPI kab. Takalar",
+  "Koperasi Melati Dharma Wanita Persatuan Kab. Takalar",
+  "Pengadilan Agama kab. Takalar (gedung lama)",
+  "Pimpinan Dewan Harian (45) cabang Kab. Takalar",
+  "Rumah Jabatan Bupati Takalar",
+  "Sekretariat Majelis Ulama Indonesia kab. Takalar",
+  "UPT Dinas DISPORA kec. Pattalassang",
+  "Kantor Desa Soreang",
+  "Kantor Bupati Takalar",
+  "Dinas pendidikan",
+  "Kantor Camat Galesong",
+  "Kantor Desa Banggae",
+  "Kantor Desa Bontokaddopepe",
+  "KANTOR DESA LAIKANG",
+  "Kantor Desa Panyangkalang",
+  "Kantor Desa Parappunganta",
+  "Kantor Desa Sanrobone",
+  "Kantor Urusan Agama Kec. Sanrobone",
+  "Aula Kantor Desa manggulabbe",
+  "Balai Penyuluhan KB Kec. Sanrobone",
+  "Gedung Pramuka Kwarcab Takalar",
+  "Kantor Desa Banyuanyara",
+  "Kantor Desa Kalukubodo",
+  "Kantor Desa Manggulabbe",
+  "kantor desa parambambe",
+  "Kantor Desa Ujung Baji",
+  "Kantor Kecamatan Mappakasunggu",
+  "Kantor kelurahan",
+  "Kantor Kelurahan Takalar",
+  "kantor KPU",
+  "PANWAS Takalar",
+  "Rumah wakil jabatan Bupati Takalar",
+  "Badan Pusat Statistik",
+  "Bappeda Takalar",
+  "Baruga Karaeng Bainea",
+  "BKD Takalar",
+  "Dinas Perindustrian dan Perdagangan",
+  "Dinas Pertanian",
+  "Dinas Sosial",
+  "Dispora pattalassang",
+  "Gedung DPR Takalar",
+  "Kantor Administrasi",
+  "Kantor Capil",
+  "Kantor Desa Bontokassi",
+  "Kantor Dinas Pertanian",
+  "Kantor kesatuan bangsa dan politik kebupaten takalar",
+  "KUA Pattalassang",
+  "Pertamina Pappa",
+  "Rumah Jabatan Bupati",
+  "Rumah Jabatan Wakil Bupati Takalar",
+  "UPTD Dinas pendidikan MAppakasunggu"
+ ],
+ "rumah_sakit": [
+  "Rumah Sakit Umum Daerah H. Padjonga Dg. Ngalle Takalar",
+  "RS Maryam Citra Medika",
+  "Rumah Sakit Umum Daerah Pratama Takalar",
+  "RS Khusus Ibu dan Anak Zainab",
+  "RS Umum Daerah Galesong Kabupaten Takalar",
+  "Puskesmas Aeng Towa",
+  "PUSKESMAS MAPPAKASUNGGU",
+  "Rumah Sakit Galesong",
+  "Rumah Sakit Umum Takalar"
+ ],
+ "klinik": [
+  "Puskesmas Towata",
+  "Puskesmas Pattalassang",
+  "Puskesmas Sanrobone",
+  "Kliknik",
+  "Poskesdes Bontokaddopepe",
+  "Posyandu Mawar Dusun Pakalli",
+  "pustu",
+  "Pustu Pabrik Gula",
+  "Puskesmas pembantu"
+ ],
+ "kampus": [
+  "STIKES TANAWALI TAKALAR"
+ ],
+ "sekolah": [
+  "SD Inpres 209 Salekona",
+  "SD Inpres Home Base",
+  "SD Negeri 56 Lassang",
+  "SD Kaballokan",
+  "SDN. Pakkato",
+  "SMA. Nursya Takalar",
+  "SMA Ranggong Daeng Romo",
+  "SDN 234 Takalar Kota",
+  "SMA Negeri 1 Takalar",
+  "SDN No. 133 Inpres Paririsi",
+  "SMA Negeri 3 Takalar",
+  "SD Negeri no. 206 Salekoa",
+  "SMA Negeri 1 Galesong Utara",
+  "SMA Negeri 1 Mangarabombang",
+  "SMA Negeri 1 Mappakasunggu",
+  "SMA Negeri 1 Polongbangkeng Selatan",
+  "SMA Negeri 13 Takalar",
+  "SMA Negeri 2 Takalar",
+  "SMA Negeri 3 Polombangkeng Utara",
+  "SMA Negeri 6 Takalar",
+  "SMA Negeri 9 Takalar",
+  "SMP Negeri 2 Manggarabombang",
+  "kalongkong",
+  "Kawasan SD Inpres Bura'ne",
+  "MIN Pattiro Banggae",
+  "SD Inpres Banggae",
+  "SD Inpres Maccini Baji",
+  "sd inpres puntondo",
+  "SD Negeri no. 139 Benteng Sanrobone",
+  "SD. INPRES ONGKOWA",
+  "SDI NO. E113 INPRES LAIKANG",
+  "SDN Inpres Kunjung",
+  "SMK Negeri 1 Takalar",
+  "SMPN 1 Mappakasunggu",
+  "GEDUNG 1",
+  "GEDUNG 2",
+  "GEDUNG 3",
+  "GEDUNG SD INPRES BURA\"NE",
+  "PGRI",
+  "SD 234 Inpres Takalar Kota",
+  "sd inpres aeng towa",
+  "SD INPRES BODDIA",
+  "SD INPRES MAPPAKASUNGGU",
+  "SD Negeri 01 Centre Pattalassang",
+  "SD. Inp. Bayowa",
+  "SDI LAU",
+  "SDI Pa'rappunganta",
+  "SDN ....TAKALAR LAMA",
+  "SDN Inpres Manggulabbe",
+  "SDN1. lerekang",
+  "sekolah dasar",
+  "SLB",
+  "SMK 2 Takalar",
+  "SMP NEGERI 4 MARBO",
+  "SMP Ranggong Daeng Romo",
+  "SMPN 1 Takalar",
+  "SMPN 2 Mappakasunggu",
+  "SMPN 2 Takalar",
+  "SMPN 3 Bontokassi"
+ ],
+ "bank": [
+  "BRI",
+  "BRI Cabang Takalar",
+  "Bank Sulselbar",
+  "BNI Takalar",
+  "BRI Unit Galesong",
+  "BANK SULSELBAR Takalar"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Kopi Depan Rumah",
+  "Cafe",
+  "HS pool&cafe",
+  "Otentik Cafe",
+  "Raja Pallubasa",
+  "CS Cafe&Resto"
+ ],
+ "supermarket": [
+  "Alfa Midi"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Terminal Takalar"
+ ],
+ "pabrik": [
+  "pabrik"
+ ],
+ "sarana_olahraga": [
+  "lapangan futsal pertamina",
+  "LAPANAGN SEPAK BOLA BT.MARANNU",
+  "Lapangan Sepak Bola Bt.Sunggu"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Takalar",
+  "Mesjid Agung Mappakasunggu",
+  "Mesjid Raya Palleko"
+ ]
 }

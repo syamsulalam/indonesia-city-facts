@@ -235,6 +235,242 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Berau",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kalimantan_Timur",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Pasar Sayur Teluk Bayur"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Bumi Segah",
+  "Grand Parama Hotel",
+  "Green Nirvana Resort",
+  "Hotel Mitra",
+  "Makmur Berau Hotel & Convention Center",
+  "Maratua Seaview Resort",
+  "Melati Hotel",
+  "Mitra Hotel",
+  "Virgin Cocoa",
+  "Arasatu",
+  "Berau Plaza Hotel",
+  "Hotel Derawan Indah",
+  "Hotel Kartika",
+  "Hotel Palmy",
+  "Hotel Sederhana",
+  "Losmen Danakan",
+  "Maratua Blue Resort",
+  "NEOTEL",
+  "Puri Panorama",
+  "Talisayan"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Kepala Kampung Gunung Sari",
+  "Kantor Kecamatan Kelay",
+  "Kantor Kelurahan Gunung Panjang",
+  "Kantor Kelurahan Sungai Bedungun",
+  "Kantor Kepala Kampung Long Beliu",
+  "Kantor Kepala Kampung Tasuk",
+  "Kantor Kepala Kampung Tepian Buah",
+  "Kantor Kecamatan Gunung Tabur",
+  "Kantor Kecamatan Sambaliung",
+  "Kantor Kecamatan Tanjung Redeb",
+  "Kantor Kecamatan Teluk Bayur",
+  "Kantor Kelurahan Bugis",
+  "Kantor Kelurahan Gayam",
+  "Kantor Kelurahan Gunung Tabur",
+  "Kantor Kelurahan Karang Ambun",
+  "Kantor Kelurahan Rinding",
+  "Kantor Kelurahan Sambaliung",
+  "Kantor Kelurahan Tanjung Redeb",
+  "Kantor Kelurahan Teluk Bayur",
+  "Kantor Kepala Kampung Birang",
+  "Kantor Kepala Kampung Maluang",
+  "Kantor Kepala Kampung Samburakat",
+  "Kantor Kepala Kampung Sido Bangen",
+  "DINAS PENDIDIKAN KABUPATEN BERAU",
+  "Kantor BPK",
+  "Kantor Kepala Kampung",
+  "Kantor LPM",
+  "Kantor PKK & Posyandu",
+  "Desa SP3 Talisayan",
+  "Dinas PU Berau",
+  "DPRD KAB BERAU",
+  "Kantor Bupati",
+  "Kantor Kepala kampung Merabu",
+  "Pendopo Kampung"
+ ],
+ "rumah_sakit": [
+  "RSUD Abdul Rivai",
+  "RSUD Talisayan",
+  "RSUD dr. Abdul Rivai",
+  "Poskesdes",
+  "Puskesmas",
+  "Puskesmas Teluk Bayur",
+  "Rumah Sakit Umum Daerah dr. Abdul Rivai"
+ ],
+ "klinik": [
+  "Puskesmas Pembantu Makassang",
+  "Puskesmas Maratua",
+  "Puskesmas Merapun"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SD NEGERI 002 TANJUNG REDB",
+  "SD NEGERI 015 TANJUNG REDEB",
+  "SDN 001 Pulau Derawan",
+  "SD NEGERI 011 TANJUNG REDEB",
+  "SMP NEGERI 1 TANJUNG REDEB",
+  "SMP Negeri 28 Berau",
+  "BMP Negeri 1 Maratua",
+  "SD Negeri 001 Long Ayap",
+  "SD Negeri 001 Teluk Harapan",
+  "SD Negeri 003 Tanjung Redeb",
+  "SD Negeri 005 Tanjung Redeb",
+  "SDN 003 Teluk Bayur",
+  "SDN 005 Teluk Bayur",
+  "SDN 006 Tanjung Redeb",
+  "SDN 008 Teluk Bayur",
+  "SMA Negeri 2 Berau",
+  "SMAN 09 Maratua",
+  "SMAN 5 Berau",
+  "SMP Negeri 1 Teluk Bayur",
+  "SMPN 4 TANJUNG REDEB"
+ ],
+ "bank": [
+  "ATM BNI",
+  "BNI Cabang Tanjung Redeb",
+  "Bank AGI",
+  "Bank BNI",
+  "bankaltimtara",
+  "BRI"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Warung nyaman",
+  "ONDORI",
+  "AYAM KREMES",
+  "ANGKRINGAN JOGJA",
+  "Coto Makassar",
+  "Lope Coffee",
+  "warung padang kuring",
+  "Kampus Singkuang",
+  "Point Cafe",
+  "RM Celebes",
+  "Aiciro",
+  "Alladeen Coffee",
+  "Hey Coffee",
+  "Karlina",
+  "Ramen",
+  "Rami Coffee",
+  "Victorious",
+  "Warung Yolanda",
+  "Warunk Ohana",
+  "Zasiyo"
+ ],
+ "supermarket": [
+  "Ardiansyah Mini Market",
+  "Randy Mini Market",
+  "Onel Mini Market",
+  "NANO MART",
+  "Alfa midi"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Kalimarau",
+  "Bandar Udara Maratua",
+  "Bandar Udara Mangkajang",
+  "Dermaga Wisata Sanggam",
+  "Terminal Type B"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "CB Sport",
+  "PGA Sport",
+  "GOR PEMUDA",
+  "PGA Sports",
+  "Gedung Olah Raga (GOR)"
+ ],
+ "tempat_ibadah_besar": [
+  "Mesjid Agung"
+ ]
 }

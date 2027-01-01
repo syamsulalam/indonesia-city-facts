@@ -227,6 +227,394 @@
     "url": "https://id.wikipedia.org/wiki/Kota_Banjar",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Banjar",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Pintusinga Regency",
+  "Jaswita Lake City",
+  "Purwanegara Estate",
+  "Doboku Regency",
+  "Grand Sakinah",
+  "Sapphire Regency"
+ ],
+ "mall": [
+  "Pasar Langensari"
+ ],
+ "gedung_perkantoran": [
+  "Tenda Biru",
+  "Bank Rakyat Indonesia",
+  "Pusaka",
+  "Mas Yoyo",
+  "Dinas Pekerjaan Umum",
+  "Badan Penanggulangan Bencana Daerah",
+  "Badan Pendapatan Daerah",
+  "Badan Penelitian Daerah",
+  "Badan Pertanahan Nasional",
+  "Dinas Perhubungan",
+  "Kantor Desa Balokang",
+  "Kantor Urusan Agama",
+  "Bank Jabar Banten",
+  "Kantor Kelurahan Purwaharja",
+  "Polsek Pataruman",
+  "Tahu Bungseng",
+  "Kantor Kelurahan Karangpanimbal",
+  "Antena komunikasi Pertamina",
+  "Antena komunikasi POLRI",
+  "Kantor Desa Karyamukti",
+  "Kantor Kelurahan Pataruman",
+  "Aula Kecamatan Purwaharja",
+  "Dinas Kesehatan",
+  "Kantor Kecamatan Pataruman",
+  "Kantor Kecamatan Purwaharja",
+  "Polsek Banjar",
+  "Aula Kelurahan Situbatu",
+  "Bidang Dokumen dan Kesehatan",
+  "Kantor Kelurahan Situbatu",
+  "Sabhara"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Banjar Indah"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Desa Raharja",
+  "Dinas Pekerjaan Umum",
+  "Badan Penanggulangan Bencana Daerah",
+  "Badan Pendapatan Daerah",
+  "Badan Penelitian Daerah",
+  "Badan Pertanahan Nasional",
+  "Dinas Ketahanan Pangan, Pertanian, dan Perikanan",
+  "Dinas Perhubungan",
+  "Kantor Desa Balokang",
+  "Kantor Urusan Agama",
+  "Badan Pengelolaan Keuangan dan Pendapatan Daerah",
+  "Badan Urusan Logistik",
+  "Dinas Penanaman Modal Kota Banjar",
+  "Diskominfo",
+  "Dispora",
+  "Inspektorat Daerah Kota Banjar",
+  "Kantor Kelurahan Mekarsari",
+  "Kantor Kelurahan Purwaharja",
+  "Kantor Satuan Polisi Pamong Praja",
+  "Bapas Kota Banjar",
+  "Dinas KesbangPol Kota Banjar",
+  "Kantor Desa Batulawang",
+  "Kantor Desa Rejasari",
+  "Kantor Kecamat Banjar",
+  "Kantor Kelurahan Banjar",
+  "Kantor Kelurahan Pataruman",
+  "Aula Kecamatan Purwaharja",
+  "BPKSDM/ Kepegawaian Kota Banjar",
+  "Dinas KB Kota Banjar",
+  "Dinas Lingkungan Hidup Kota Banjar",
+  "Dinas Pemerintahan Desa Kota Banjar",
+  "Dinas Pendidkan Kota Banjar",
+  "Dinas Sosial dan P2A Kota Banjar",
+  "Dinas Tenaga Kerja Kota Banjar",
+  "Kantor Agama Banjar",
+  "Kantor BPS Kota Banjar",
+  "Kantor Desa Sinartanjung",
+  "Kantor Desa Sukamukti",
+  "Kantor DPRD Kota Banjar",
+  "Kantor Kejaksaan Negeri Banjar",
+  "Kantor Kepala Desa Binangun",
+  "Komisi Pemilihan Umum Kota Banjar",
+  "Kompleks Perkantoran Purwaharja",
+  "Pendopo",
+  "Aula Pangagung Mulya"
+ ],
+ "rumah_sakit": [
+  "RSUD Kota Banjar",
+  "RS Banjar Patroman",
+  "RS Mitra Idaman",
+  "RS Bersalin Bunda",
+  "Rumah Sakit Umum Asih Husada",
+  "Rumah Sakit Umum Daerah Kota Banjar",
+  "Puskesmas Langensari 2",
+  "Rumah Sakit Patroman Medical Care",
+  "Mitra Idaman"
+ ],
+ "klinik": [
+  "Klinik Saqa Medika",
+  "Puskesmas Banjar 1",
+  "Puskesmas Pataruman 1",
+  "Puskesmas Pembantu Desa Binangun",
+  "Cimenyan",
+  "Dokter Hewan",
+  "Klikin Bidan",
+  "Klinik Vita Medika",
+  "Puskesmas Banjar 2",
+  "Puskesmas Banjar 3",
+  "Puskesmas Pataruman 2",
+  "Puskesmas Pataruman 3",
+  "Puskesmas Purwaharja 1",
+  "Puskesmas Purwaharja 2",
+  "Posyandu Anggrek 2"
+ ],
+ "kampus": [
+  "Sekolah Tinggi Ilmu Kesehatan Bina Putera"
+ ],
+ "sekolah": [
+  "SMP IT Uswatun Hasanah",
+  "SMP Negeri 7 Banjar",
+  "SD Negeri 2 Raharja",
+  "SD Negeri 10 Hegarsari",
+  "SD Negeri 3 Banjar",
+  "SD Negeri 5 Pataruman",
+  "SD Negeri 1 Situbatu",
+  "SD Negeri 3 Pataruman",
+  "SD Negeri 1 Banjar",
+  "SD Negeri 1 Pataruman",
+  "SD Negeri 1 Raharja",
+  "SD Negeri 2 Banjar",
+  "SD Negeri 2 Binangun",
+  "SD Negeri 2 Pataruman",
+  "SD Negeri 4 Pataruman",
+  "SD Negeri 1 Balokang",
+  "SD Negeri 1 Hegarsari",
+  "SD Negeri 1 Karangpanimbal",
+  "SD Negeri 1 Langensari",
+  "SD Negeri 2 Balokang",
+  "SD Negeri 2 Hegarsari",
+  "SD Negeri 2 Langensari",
+  "SD Negeri 2 Neglasari",
+  "SD Negeri 3 Balokang",
+  "SMA Negeri 2 Banjar",
+  "SMK Negeri 3 Banjar",
+  "SD Islam As Istiqomah",
+  "SD Negeri 1 Binangun",
+  "SD Negeri 1 Cibeureum",
+  "SD Negeri 1 Jajawar",
+  "SD Negeri 1 Mekarharja",
+  "SD Negeri 1 Mekarsari",
+  "SD Negeri 1 Purwaharja",
+  "SD Negeri 2 Karangpanimbal",
+  "SD Negeri 2 Purwaharja",
+  "SD Negeri 4 Banjar",
+  "SD Negeri 4 Langensari",
+  "SD Negeri 5 Hegarsari",
+  "SD Negeri 6 Hegarsari",
+  "SD Negeri 7 Hegarsari",
+  "SD Negeri 8 Banjar",
+  "SD Negeri 8 Hegarsari",
+  "SD Negeri 9 Hegarsari",
+  "SMP Negeri 1 Banjar",
+  "SD Inspiratif Al Ilham",
+  "SD Islam Terpadu Insantama",
+  "SD Negeri 1 Neglasari",
+  "SD Negeri 2 Mekarharja",
+  "SD Negeri 2 Situbatu",
+  "SD Negeri 3 Langensari",
+  "SD Negeri 3 Mekarharja",
+  "SD Negeri 3 Mekarsari",
+  "SD Negeri 3 Neglasari",
+  "SD Negeri 4 Mekarsari",
+  "SD Negeri 5 Banjar",
+  "SD Negeri 5 Mekarsari",
+  "MI Bantardawa",
+  "SMK Ma'arif NU",
+  "SMP Negeri 4 Langensari",
+  "Mandrasah Aliyah Negeri 1",
+  "MI Banjar",
+  "MTs SA Al Abror",
+  "RA Fastabiqul Khairat",
+  "SMA Negeri 1 Banjar",
+  "SMA Negeri 3 Banjar",
+  "SMK Negeri 1 Banjar",
+  "SMP Negeri 3 Banjar",
+  "SMP Negeri 5 Banjar",
+  "TK/SDI Uswatun hasanah",
+  "Pondok Pesantren Darul Ulum",
+  "Pondok Pesantren Minhajul Karomah",
+  "SMK Negeri 2 Banjar",
+  "Tunas Islam",
+  "Madrasah Tsanawiyah",
+  "SMK Hikmah"
+ ],
+ "bank": [
+  "Bank Rakyat Indonesia",
+  "Bank Tabungan Negara",
+  "Bank Negara Indonesia",
+  "Bank Central Asia",
+  "Bank Syariah Indonesia",
+  "Bank Jabar Banten",
+  "Bank Mega",
+  "Bank Mandiri",
+  "Bank Jabar Banten Syariah",
+  "Bank Sinarmas"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Tenda Biru",
+  "Point Coffee",
+  "Pusaka",
+  "Dapur Cemal Cemil Ji'emas",
+  "Mixue",
+  "Laksana",
+  "Mas Yoyo",
+  "Tungku",
+  "Kopi Kenangan",
+  "Baso Barokah",
+  "Mie Ayam Raharja",
+  "Tahu Bungseng",
+  "Baso Mas Yadi Wong Solo",
+  "Dapur Amos",
+  "MInangkabau",
+  "Nasi Goreng Laksana Bagja",
+  "Soteng Ohim",
+  "Stadium",
+  "Ayo Sunaryo",
+  "Baso Echo",
+  "Baso Nineung",
+  "Cahaya Minang",
+  "Cikadu",
+  "Dapur Haji Dian",
+  "Janji Jiwa",
+  "Lesehan Gubuk Aang",
+  "Majalengka",
+  "Mi Gacoan Banjar",
+  "Mie Ayam Bangka",
+  "Muaro",
+  "Omnivoro",
+  "Roda Baru",
+  "Salma Culinary",
+  "Saluyu",
+  "Sate Nikmat",
+  "Sate Parungsari",
+  "Saung Awi Kang Ayi",
+  "Saung Oemah",
+  "Soto Betawi Hj. Nia",
+  "Teh Evi",
+  "Baso Setiakawan",
+  "Biji Kopi",
+  "Bunda",
+  "Kayya Kopi",
+  "Satir/Sitre Banjar",
+  "Teras Langit Cafe",
+  "Ayam Cabe Ijo Djarum",
+  "Boba",
+  "Kedai Maxi",
+  "Saung Apung"
+ ],
+ "supermarket": [
+  "Samudra",
+  "Yogya",
+  "Pajajaran",
+  "Toko Dahlia"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Langen",
+  "Banjar",
+  "Karangpucung",
+  "Terminal Bus Kota Banjar",
+  "Pangkalan Udara Langen"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "GOR Desa Raharja",
+  "Citanduy Golf Club",
+  "Sports Center Langensari"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Baiturrahman",
+  "Masjid Agung Assalam",
+  "Masjid Raya Randegan"
+ ]
 }

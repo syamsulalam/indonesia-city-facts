@@ -251,6 +251,453 @@
     "url": "https://id.wikipedia.org/wiki/Kota_Banjarbaru",
     "catatan": ""
    }
+  ],
+  "perumahan_elit": [
+   {
+    "url": "https://www.citramitracity.com/",
+    "catatan": ""
+   }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "menara_gedung_tinggi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_hotel_di_Kalimantan_Selatan",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Banjarbaru",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pertemuan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [
+  "CitraMitra City Banjarbaru"
+ ],
+ "perumahan": [
+  "Madani Land Cluster",
+  "Kompleks Widya Citra Grha I",
+  "Kota Citra Grha",
+  "Citra Persada Asri",
+  "Kompleks Tia Permata Bunda Resort",
+  "Kompleks Widya Citra Grha II Banjarbaru",
+  "Lotus Regency",
+  "Nusantara Residence",
+  "Perumahan"
+ ],
+ "mall": [
+  "Q-Mall"
+ ],
+ "gedung_perkantoran": [
+  "Mess L",
+  "Q-Mall",
+  "PT. IOL INDONESIA - BANJARBARU",
+  "PT. PLN (Persero) ULP Gambut"
+ ],
+ "apartemen": [
+  "Asrama Wasaka I ULM",
+  "Rusunawa Graha Puspa Cendekia Adaro Energy"
+ ],
+ "menara_gedung_tinggi": [
+  "Tower ATC Syamsudin Noor"
+ ],
+ "hotel": [
+  "Bunga's villa hotel",
+  "Novotel Banjarmasin Airport",
+  "Hotel Grand Permata In",
+  "Hotel Permata Inn",
+  "Hotel Roditha Banjarbaru",
+  "Q Hotel by Dafam @ Q Mall",
+  "Hotel Montana Syari'ah",
+  "Hotel Banjar Permai",
+  "Hotel Batung Batulis",
+  "Hotel Ratu Elok",
+  "Hotel Griya Duta",
+  "Kumala Hotel & Bistro",
+  "Hotel Rahayu",
+  "Hotel Anggrek",
+  "Hotel Banjarbaru",
+  "Hotel Qarina",
+  "Hotel Samud",
+  "Hotel Noor Indah",
+  "Banjar Permai Hotel",
+  "Q-Hotel Grand Dafam",
+  "Novotel",
+  "Home Stay Al Anwari Hotel Syariah Banjarbaru",
+  "Hotel Syariah Montana",
+  "Hotel Aeris",
+  "Hotel Batung Batulis Banjarbaru",
+  "Hotel Novotel",
+  "Villa Bunga's"
+ ],
+ "gedung_pemerintah": [
+  "Dinas Komunikasi dan Informatika Kota Banjarbaru",
+  "Balai Kota Banjarbaru",
+  "Governor Office of South Kalimantan Province",
+  "Kantor Imigrasi Kelas 1 TPI Banjarmasin",
+  "PLN UPDL Banjarbaru",
+  "Balai Standardisasi dan Pelayanan Jasa Industri Kota Banjarbaru",
+  "Badan Pemeriksa Keuangan Republik Indonesia Kantor Perwakilan Kalimantan Selatan",
+  "Badan Pusat Statistik Provinsi Kalimantan Selatan",
+  "BKN Banjarmasin Kantor Regional VIII",
+  "Dinas PUPR Provinsi Kalsel",
+  "Kantor Kecamatan Cempaka",
+  "Kantor Kelurahan Bangkal",
+  "Kantor Kelurahan Cempaka",
+  "Kantor Kelurahan Komet",
+  "Kantor Kelurahan Sungai Besar",
+  "Kantor Kelurahan Sungai Tiung",
+  "Dinas Kesehatan",
+  "Dinas Perdagangan Kota Banjarbaru",
+  "Disdukcapil Banjarbaru",
+  "Kantor Kecamatan Banjarbaru Selatan",
+  "Kantor Kecamatan Banjarbaru Utara",
+  "Kantor Kelurahan Guntung Paikat",
+  "Kantor Kelurahan Kemuning",
+  "Asrama Haji Embarkasi Banjarmasin",
+  "Badan Kesatuan Bangsa dan Politik Provinsi Kalimantan Selatan",
+  "Badan Perencanaan dan Pembangunan Daerah Provinsi Kalimantan Selatan",
+  "Balai Inseminasi Buatan",
+  "Dewan Perwakilan Rakyat Daerah Kota Banjarbasu",
+  "Dinas ESDM Kalsel",
+  "Dinas Kelautan dan Perikanan Kalsel",
+  "Dinas Pekerjaan Umum Banjarbaru",
+  "Dinas Pemberdayaan Perempuan & PA Provinsi Kalsel",
+  "Dinas Peternakan Kalsel",
+  "Kantor Camat Landasan Ulin",
+  "Kantor Kelurahan Guntung Manggis",
+  "Kantor Kelurahan Guntung Payung",
+  "Kantor Kelurahan Landasan Ulin Barat",
+  "Kantor Kelurahan Landasan Ulin Selatan",
+  "Kantor Kelurahan Landasan Ulin Timur",
+  "Kantor Kelurahan Landasan Ulin Utara",
+  "Kantor Kelurahan Loktabat Selatan",
+  "Kantor Kelurahan Loktabat Utara",
+  "Kantor Kelurahan Mentaos",
+  "Kantor Kelurahan Syamsudin Noor",
+  "Kantor Pelayanan Pajak Pratama Banjarbaru",
+  "Kantor UPT Tahura Sultan Adam",
+  "Kanwil Kemenkumham Kalimantan Selatan",
+  "Kebun Raya Banua",
+  "Kementrian Agama Balai Diklat Banjarmasin",
+  "Komisi Pemilihan Umum Kota Banjarbaru",
+  "Mal Pelayanan Publik Kota Banjarbaru",
+  "Persemaian BPTH Pemprov Kalimantan Selatan",
+  "SAMSAT Banjarbaru",
+  "UPT BBTPH Kota Banjarbaru",
+  "Badan Pengelolaan Keuangan dan Aset Daerah (BPKAD) Provinsi Kalsel",
+  "Badan Riset dan Inovasi Daerah Provinsi Kalsel",
+  "Balai Pengawasan dan Sertifikasi Perbenihan Perkebunan Provinsi Kalsel",
+  "BAPENDA Provinsi Kalsel",
+  "BPKP",
+  "BPOM Provinsi Kalsel",
+  "BPSDMD Kalsel",
+  "Budi Luhur",
+  "Depo Arsip Provinsi Kalsel",
+  "Dinas Kehutanan Kalsel",
+  "Dinas Kesehatan Provinsi Kalimantan Selatan",
+  "Dinas Komunikasi dan Informatika Provinsi Kalsel",
+  "Dinas Lingkungan Hidup Provinsi Kalsel",
+  "Dinas Pendidikan dan Kebudayaan Provinsi Kalsel",
+  "Dinas Perindustriaan Provinsi Kalimantan Selatan",
+  "Dinas PMD Provinsi Kalsel",
+  "Dinas PTSP Kalsel",
+  "Inspektorat Daerah Provinsi Kalsel",
+  "Kantor BPBD Provinsi Kalsel",
+  "Kantor Dinas Sosial Provinsi Kalimantan Selatan",
+  "Kantor Kelurahan Sungai Ulin",
+  "Kantor PIP2B Provinsi Kalimantan Selatan",
+  "Kanwil ATR / BPN Provinsi Kalsel"
+ ],
+ "rumah_sakit": [
+  "RSUD Idaman Banjarbaru",
+  "RS Al-Mansyur Medika",
+  "RS Auri Syamsudin Noor",
+  "RS Guntung Payung",
+  "RS Islam Sultan Agung",
+  "RS Mawar Banjarbaru",
+  "RS Nirwana",
+  "RS Permata Husada Banjarbaru",
+  "RS Syifa Medika Banjarbaru",
+  "Rumah Sakit Islam Sultan Agung Banjarbaru",
+  "Rumah Sakit Umum Daerah Idaman Banjarbaru",
+  "RS TNI AU Syamsudin Noor",
+  "Rumah Sakit Jiwa Sambang Lihum",
+  "Rumah Sakit Umum Nirwana",
+  "Rumah Sakit Umum Syifa Medika",
+  "Puskesmas Rawat Inap Cempaka",
+  "Puskesmas Sungai Ulin",
+  "RS Mawar",
+  "RSU Al-Mansyur Medika",
+  "RSU Syifa Medika"
+ ],
+ "klinik": [
+  "Puskesmas Banjarbaru Selatan",
+  "Puskesmas Loktabat Utara",
+  "Klinik Praktama Asri",
+  "Klinik Pratama Banjarbaru",
+  "LMMC",
+  "Puskesmas Sungai Tiung"
+ ],
+ "kampus": [
+  "Universitas Islam Negeri Antasari Banjarmasin Kampus 2",
+  "STIE Pancasetia",
+  "Universitas Ahmad Yani Banjarmasin",
+  "Universitas Borneo Lestari",
+  "Politeknik Kesehatan Banjarmasin",
+  "FMIPA ULM",
+  "Mining Eng - ULM",
+  "STMIK BANJARBARU",
+  "UNISKA Banjarbaru"
+ ],
+ "sekolah": [
+  "SD Negeri 2 Komet",
+  "SDN 2 Guntung Paikat",
+  "SMA Negeri 1 Banjarbaru",
+  "SMP Negeri 1 Banjarbaru",
+  "Muhammadiyah Boarding School Banjarbaru",
+  "SD Negeri 1 Komet",
+  "SD Negeri 4 Komet",
+  "SD Negeri 5 Komet",
+  "SD Negeri 5 Sungai Ulin",
+  "Muhammadiyah Boarding School (MBS) Banjarbaru",
+  "SD Negeri 1 Guntung Manggis",
+  "SMA Bethel",
+  "Komplek Taman Pendidikan Islam Al-Madani",
+  "Madani Daycare",
+  "MTs Ulumul Qur'an Al-Madani",
+  "RA Ulumul Qur'an Al-Madani",
+  "SMK Negeri 1 Banjarbaru",
+  "SD Negeri 1 Sungai Ulin",
+  "SMK Garuda Mahadhika",
+  "SMP Negeri 2 Banjarbaru",
+  "qardhan hasanah",
+  "SDN 1 Guntung Paikat",
+  "SDN 2 Sungai Ulin",
+  "Sekolah calon Bintara",
+  "SMA Negeri 2 Banjarbaru",
+  "SMA Negeri 3 Banjarbaru",
+  "SMA Negeri 4 Banjarbaru",
+  "SMP Muhammadiyah Banjarbaru",
+  "SMP Negeri 9 Banjarbaru",
+  "Al Manshur",
+  "Al-Azhar",
+  "Muhammadiyah Boarding School (MBS) Banjarbaru (in progress)",
+  "Pondok Pesantren Al-Falah",
+  "Pondok Pesantren Da'watul Musthofa",
+  "Pondok Pesantren YASIN",
+  "Rindam Secata",
+  "SD & SMP Citra Madinatul Ilmi",
+  "SD Islam Integral Hidayatullah Banjarbaru",
+  "SD Negeri 4 Sungai Besar",
+  "SLB-C NEGERI PEMBINA",
+  "SMK Negeri 3 Banjarbaru",
+  "SMK PGRI Banjarbaru",
+  "SMK TELKOM",
+  "SMP Negeri 8",
+  "TK Madinatul 'Ilmi",
+  "TK SD Ialam Al-Azhar 37 & SMP Islam Al-Azhar 47"
+ ],
+ "bank": [
+  "BRI",
+  "BTN",
+  "BNI",
+  "Bank Mandiri",
+  "BNI Banjarbaru",
+  "Bank Kalsel",
+  "Bank Kalsel KCP Banjarbaru"
+ ],
+ "showroom_kendaraan": [
+  "Wira Toyota Banjarbaru",
+  "SUZUKI Mitra",
+  "Mitsubishi"
+ ],
+ "restoran_kafe": [
+  "Kedai Madani",
+  "BANJAR PERMAI",
+  "W Kopi",
+  "Aeon",
+  "Nasi Pecel Cap Somo Gambul",
+  "Sukacita Kopi & Sukaria",
+  "Rumah Makan Swarga",
+  "Bubur Ayam Plus 99",
+  "Doyan Ayam Liang Anggang, Banjar Baru",
+  "Spesial Belut Surabaya",
+  "Warung Ketupat Mama Mitha",
+  "Warung Pak Jo",
+  "Duta Rasa",
+  "Kampoeng Senja",
+  "Pempek Eko Putra",
+  "Warung Saida",
+  "3Belas Kopi",
+  "Bakso Pa'Min",
+  "Kantin Al Kausar",
+  "Kedai Teras Inklusi",
+  "Pondok Garuda",
+  "Tahu Sumedang",
+  "Takoyaki Wae",
+  "BAKSO UNYIL",
+  "Dapur Galuh",
+  "Depot Stasiun Soto",
+  "Janji Jiwa",
+  "Lombiok Merah",
+  "Pasta Gio",
+  "Rumah Makan Subur Group",
+  "Soto Banjar H Anang",
+  "Subur Group",
+  "Waroeng Bamboe",
+  "Warung Pak Lan",
+  "Wong Solo"
+ ],
+ "supermarket": [
+  "MM Pinus"
+ ],
+ "gedung_pertemuan": [
+  "Gedung Serba Guna",
+  "Auditorium Unlam",
+  "Aula Panglima Batur",
+  "Gedung Auditorium Kyai Haji Idham Khalid",
+  "Gedung Bina Satria"
+ ],
+ "hub_transportasi": [
+  "Bandar Udara Syamsudin Noor",
+  "Terminal Simpang Empat Banjarbaru",
+  "Terminal Angkutan Kota",
+  "Terminal Taksi Liang Anggang"
+ ],
+ "pabrik": [
+  "PABRIK"
+ ],
+ "sarana_olahraga": [
+  "VINZ PADEL",
+  "Kolam Renang Antasari",
+  "Banjarbaru Futsal Center",
+  "Citra Grha Driving Range",
+  "GOR Babussalam",
+  "Laros Mini Soccer",
+  "Futsal",
+  "Gedung Bulutangkis Kelapa Gading",
+  "Lapangan Golf Swargaloka",
+  "Mini Soccer"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Raya Syekh Muhammad Arsyad Al-Banjari",
+  "Masjid Agung Al Munawwarah"
+ ]
 }

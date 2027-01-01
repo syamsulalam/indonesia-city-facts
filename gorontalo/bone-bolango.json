@@ -227,6 +227,172 @@
     "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=30&pemda=05",
     "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Bone_Bolango",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Perusahaan"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Bilal Kost"
+ ],
+ "gedung_pemerintah": [
+  "Lembaga Penjamin Mutu Pendidikan",
+  "Kantor Kecamatan Kabila",
+  "DPRD Bone Bolaango",
+  "Kantor Desa Bongopini",
+  "Kejaksaan Tinggi Gorontalo",
+  "Badan Pusat Statistik",
+  "Disdikpora",
+  "Kantor",
+  "Kantor Bupati Bone Bolango",
+  "Kantor Desa",
+  "Kantor Pertanahan Bone Bolango",
+  "Kantor PPNI",
+  "Komisi Pemilihan Umum",
+  "Kompleks Kantor Kejaksaan Tinggi Gorontalo",
+  "SEKRETARIAT PPK KABILA",
+  "Entrance Bogani Nani Wartabone National Park",
+  "Kantor Desa Tunggulo Selatan",
+  "Kantor Kecamatan Tilongkabila",
+  "Kantor Wilayah Kementerian Hukum Gorontalo",
+  "Kompleks Kantor Balai Pemasyarakatan Kelas II Gorontalo",
+  "KUA",
+  "Tempat Umum",
+  "Balai Pemasyarakatan Kelas II Gorontalo",
+  "Balai Penyuluhan Pertanian Perikanan & Kehutanan",
+  "Kantor Dinas Kesehatan",
+  "Kantor Urusan Agama (KUA)"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Toto Kabila",
+  "RS Umum Daerah Tombulilato",
+  "Puskesmas",
+  "PUSKES TOTO UTARA"
+ ],
+ "klinik": [
+  "Puskesmas",
+  "Puskesmas Kabila",
+  "Klinik Pratama Tilongkabila",
+  "Polindes Elang",
+  "POLINDES"
+ ],
+ "kampus": [
+  "Politeknik Gorontalo",
+  "SMP",
+  "Universitas"
+ ],
+ "sekolah": [
+  "MAN Insan Cendekia Gorontalo",
+  "SMA Negeri Kabila"
+ ],
+ "bank": [
+  "BRI",
+  "PEGADAIAN Oluhuta, Kabila",
+  "Pt.Kresna Finance"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "studioferypoto",
+  "NAFFIL CAFE & RESTO",
+  "rumah cindra biki",
+  "STARLIGHT CAFE",
+  "RM. Tiyano",
+  "Warung Makan",
+  "Hello Kitty",
+  "Ikan Bakar",
+  "Nusa Indah",
+  "RM. Tajano Catering"
+ ],
+ "supermarket": [
+  "Jusmin Jaya",
+  "Supermarket",
+  "Toko",
+  "Warung Makan"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [],
+ "pabrik": [
+  "Penggilingan Padi",
+  "Gilingan Padi",
+  "Percetakan RENDER",
+  "Tumpukan Kayu",
+  "Tumpukan Kayu Ta' Rara"
+ ],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

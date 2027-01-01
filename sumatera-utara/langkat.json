@@ -243,6 +243,305 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Langkat",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Langkat",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Langkat",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Pertamina Pangkalan Brandan",
+  "Perumahan Pertamina Pangkalan Susu",
+  "Komplek Stabat City"
+ ],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Desa Lubuk Kertang",
+  "Kantor Desa Sei Tualang",
+  "Kantor Kelurahan Pangkalan Batu",
+  "Kantor Kelurahan Tangkahan Durian",
+  "Kantor Kepala Desa Sei Bamban",
+  "Kantor Camat Berandan Barat"
+ ],
+ "apartemen": [
+  "Guest House"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Junia Guest House",
+  "Pinem Coffee Shop",
+  "Yusman",
+  "Kupu-kupu Garden Guest House & Cafe",
+  "Rain Forest",
+  "Rindu Alam Hotel",
+  "Sam's Bungalows",
+  "Jungle Inn",
+  "Jungle Tribe Guest House",
+  "On The Rock's Bungalows",
+  "Sumatra Cheeky Monkeys",
+  "Wisma Leuser",
+  "Anugrah Sibaba",
+  "Back to Nature",
+  "Bird's Nest",
+  "Bukit Lawang Indah",
+  "Eden Inn",
+  "Farina 53",
+  "Garden Inn",
+  "Green Travelodge",
+  "Harmony Losmen",
+  "Hotel Besitang",
+  "Hotel Orangutan Restaurant and bar",
+  "Ida Guest House & Restaurant",
+  "Jungle Boundry",
+  "Lawang Inn",
+  "Mutiara",
+  "Sinar Accomodation",
+  "The Heritage Resort & Restaurant Bukit Lawang",
+  "Villa Mangga Bukit Lawang"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Bupati Langkat",
+  "BNN KABUPATEN LANGKAT",
+  "DINAS KEBERSIHAN DAN PERTAMANAN KAB. LANGKAT",
+  "Dinas Perhubungan Stabat",
+  "DINAS SOSIAL KAB. LANGKAT",
+  "DPRD KABUPATEN LANGKAT",
+  "INSPEKTORAT KAB. LANGKAT",
+  "Kantor Desa Lubuk Kasih",
+  "Kantor Desa Lubuk Kertang",
+  "Kantor Desa Sei Tualang",
+  "Kantor Kelurahan Pangkalan Batu",
+  "Kantor Kelurahan Tangkahan Durian",
+  "Kantor Kepala Desa Sei Bamban",
+  "Bangunan Dishub",
+  "Bawaslu Kabupaten Langnat",
+  "Elephant center",
+  "Kantor Camat Sawit Seberang",
+  "Kantor Desa Tangkahan Lagan",
+  "KANTOR KELURAHAN KWALA BINGAI",
+  "Badan Narkotika Nasional Kabupaten Langkat",
+  "Kantor Camat Stabat"
+ ],
+ "rumah_sakit": [
+  "RS Umum Wampu Norita",
+  "RS Umum Mahkota Bidadari",
+  "RS Umum Daerah Tanjung Pura",
+  "RS Umum Putri Bidadari",
+  "RS Umum Pertamina Pangkalan Brandan",
+  "RS Umum PTP II Tanjung Selamat",
+  "RS Umum Delia",
+  "Kompleks RSU Putri Bidadari",
+  "RSU Surya",
+  "RSUD Tanjungpura",
+  "Health Center"
+ ],
+ "klinik": [
+  "Puskesmas Besitang",
+  "Polyklinik",
+  "Puskesmas Cilangkap"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SMA Negeri 1 Binjai",
+  "SD Negeri 054940 Tangkahan Durian",
+  "SMA Negeri 1 Brandan Barat",
+  "SMA Negeri 1 Stabat",
+  "Madrasah Aliyah Negeri 2 Langkat",
+  "MTs Negeri 3 Langkat",
+  "MTS YPI Tanjung PUra",
+  "MTsN 2 Langkat",
+  "PAUD & SD Santo Yosef",
+  "PESANTREN ULUMUL QUR'AN",
+  "MTs NURUL IMAN UMMI SAODAH",
+  "SD Negeri 050727",
+  "SDN. 050757 Alur Dua",
+  "SMA Negeri 1 Tanjung Pura",
+  "SMKN 1 STABAT",
+  "SMP Negeri 1 Stabat",
+  "Madrasah Ibtidaiyah Pangkalan Biduk",
+  "SD NEGERI 053992 KWALA SERAPUH",
+  "SMA Negeri 1 Hinai",
+  "SMAN 1 Padang Tualang",
+  "SD 050738",
+  "SD Negeri",
+  "SMK Kesehatan Napsiah Stabat",
+  "SMP Negeri 3 Hinai",
+  "SMPN 1 Binjai",
+  "Yayasan Perguruan Harapan"
+ ],
+ "bank": [
+  "BNI",
+  "BRI",
+  "Bank Danamon",
+  "Bank Mandiri",
+  "Bank Muamalat",
+  "Bank Sumut",
+  "Bank Syariah Indonesia KCP Langkat Stabat",
+  "Bank Syraiah Indonesia",
+  "Pegadaian"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Nature Soul Cafe & Bakery",
+  "Pinem Coffee Shop",
+  "Yusman",
+  "Kantor Kupie",
+  "Kios Kopi",
+  "Uncle Six",
+  "Andaliman",
+  "Ayam Penyet Cindelaras",
+  "Ayam Presto Cabe Hijo",
+  "Garden Resto Zarren",
+  "Internet Access",
+  "Lesehan Prabu",
+  "Masno Cafe & Cake",
+  "Mie Aceh Putra Kota Juang",
+  "My Resto",
+  "RM Mbak Iyem",
+  "Rossa Caffe",
+  "Rumah Makan Pasifik Khas Minang",
+  "Rumah Makan Saban Minang",
+  "View Resto",
+  "Warkop Indah",
+  "Warung Nasi Mamake",
+  "Cave Rock Cafe",
+  "Erionos Art Shop, Guesthouse & Restaurant",
+  "Fido Dido Restaurant",
+  "Ida",
+  "Ida Restaurant",
+  "Inong",
+  "Jhony's Caffe",
+  "Resto Zahra",
+  "Restu Coffee",
+  "RM Minang",
+  "RM Putri & Nazwa",
+  "RM Sate Tongseng",
+  "RM Sayang Bundo",
+  "Sam's Bungalows Restaurant",
+  "waroeng Kak Ifa",
+  "Warung Melja",
+  "Wild River Restaurant",
+  "Yusri"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Kuala Bingai",
+  "Tanjung Pura",
+  "Besitang",
+  "Gebang",
+  "Pangkalan Brandan",
+  "Stabat",
+  "Tanjung Selamat",
+  "Bukit Selamat"
+ ],
+ "pabrik": [
+  "Kilang Padi",
+  "Pabrik",
+  "Pabrik2",
+  "Pabrik3",
+  "Pabrik4",
+  "Pabrik5",
+  "Pabrik6"
+ ],
+ "sarana_olahraga": [
+  "Lagan Hill Golf Club"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Raya Azizi",
+  "Masjid Raya Besitang",
+  "Masjid Raya Bitrul Tajriyan",
+  "Masjid Raya Pangkalan Berandan",
+  "Masjid Raya Stabat",
+  "Majid Raya Pekan Selesai"
+ ]
 }

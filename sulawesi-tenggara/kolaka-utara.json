@@ -243,6 +243,77 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Kolaka_Utara",
     "catatan": ""
    }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Kolaka_Utara",
+    "catatan": ""
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "BALAI PERTANIAN",
+  "Kantor Polres Kolaka Utara"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah H. M. Djafar Harun"
+ ],
+ "klinik": [
+  "PUSKESMAS RANTE ANGIN"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SD. MATALIUNO",
+  "SD. NEGERI SEUWWA"
+ ],
+ "bank": [
+  "BANK BRI Cabang Rante Angin"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Costa"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

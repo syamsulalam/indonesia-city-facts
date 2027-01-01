@@ -235,6 +235,143 @@
     "url": "https://id.wikipedia.org/wiki/Kota_Gunungsitoli",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Gunungsitoli",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Bank BNI",
+  "Caritas Market & Resto",
+  "Kantor PLN Gunung Sitoli"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Bersaudera",
+  "D'Caesar",
+  "Kaliki Hotel",
+  "Libi",
+  "Malaga Beach Resort",
+  "Mega Nasional",
+  "Tinca",
+  "Wisma Soliga"
+ ],
+ "gedung_pemerintah": [
+  "Gedung Serba Guna St. Fransiskus"
+ ],
+ "rumah_sakit": [
+  "RSUD Dr. M. Thomsen",
+  "RS Bethesda Gunungsitoli",
+  "RS Yakkum Nias",
+  "UPTD Puskesmas Gunungsitoli Utara"
+ ],
+ "klinik": [
+  "Klinik Pratama Sehat",
+  "Puskesmas",
+  "Klinik TABITA",
+  "Dr. M. Thomsen Hospital"
+ ],
+ "kampus": [
+  "Fakultas Ekonomi Unias"
+ ],
+ "sekolah": [
+  "SDN 071020 Awa'ai",
+  "SMA Negeri 1 Gunungsitoli",
+  "SD Negeri 074042 Lalambaewa",
+  "SMP Negeri 1 Gunungsitoli",
+  "SMP Swasta Bunga Mawar"
+ ],
+ "bank": [
+  "Bank Sumut"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Rumah Makan Masjan",
+  "Mama Lily",
+  "Mulia 1808",
+  "Base Camp Sitorus",
+  "Qwi Tin Wan Seafood and fried chicken"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Gunungsitoli",
+  "minibuses to North Nias (Lahewa)"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Mesjid Raya Gunung Sitoli"
+ ]
 }

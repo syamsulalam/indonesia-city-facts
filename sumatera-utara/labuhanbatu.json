@@ -235,6 +235,192 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Labuhanbatu",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Suzuya_Mall_Rantau_Prapat",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Labuhanbatu",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Bukit Hijau Permai"
+ ],
+ "mall": [
+  "Suzuya Mall Rantau Prapat",
+  "Suzuya City Mall"
+ ],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Platinum",
+  "Suzuya Hotel",
+  "Hotel Bilah",
+  "Penginapan Murni",
+  "Permata Land Hotel and Resort",
+  "Hotel Nuansa"
+ ],
+ "gedung_pemerintah": [
+  "Bappeda Labuhanbatu",
+  "Badan Kepegawaian Pendidikan dan Pelatihan Labuhanbatu",
+  "Badan Penanggulan Bencana Daerah Labuhanbatu",
+  "Badan Pendapatan Daerah Labuhanbatu",
+  "Dinas Lingkungan Hidup Labuhanbatu",
+  "Dinas Pemberdayaan Masyarakat dan Desa Labuhanbatu",
+  "Dinas Pemberdayaan Perempuan dan Perlindungan Anak (P3A) Labuhanbatu",
+  "Kantor Bupati Labuhanbatu",
+  "KPP Pratama Rantauprapat",
+  "Badan Zakat Nasional",
+  "BKPP Labuhanbatu",
+  "Dinas Komunikasi dan Informatika Labuhanbatu",
+  "Dinas Pangan Rantauprapat",
+  "Dinas Penanaman Modal dan Pelayanan Terpadu Satu Pintu Labuhanbatu",
+  "Dinas Perhubungan Labuhanbatu",
+  "Gedung Arsip Ditjen Pajak",
+  "Inspektorat Daerah",
+  "Kantor DPRD Labuhanbatu",
+  "Kantor Imigrasi Rantauprapat",
+  "Kejaksaan Negeri Rantauprapat",
+  "Kemenetrian Agama Kabupaten Labuhanbatu",
+  "KPPN Rantauprapat",
+  "Pergudangan Bulog Aek Tapa",
+  "Persatuan Wartawan Indonesia Kabupaten Labuhanbatu",
+  "SAMSAT Rantauprapat"
+ ],
+ "rumah_sakit": [
+  "RS Umum Hartati Medical Centre",
+  "RS Umum Elpi Al Azis",
+  "RS Umum Karya Bakti Ujung Bandar",
+  "RS Dokter Takdir",
+  "RS Umum Daerah Rantau Prapat",
+  "RS Umum Citra Medika",
+  "Apotek DIAN",
+  "Puskesmas Sigambal",
+  "Puskesmas Janji",
+  "Puskesmas Kota Rantauprapat",
+  "Puskesmas Lingga Tiga",
+  "Puskesmas Perbaungan",
+  "Puskesmas Perlayuan",
+  "Puskesmas Suka Makmur",
+  "Rumah Sakit Umum Karya Bakti"
+ ],
+ "klinik": [],
+ "kampus": [
+  "Universitas Labuhanbatu",
+  "Universitas Al-Washliyah Labuhanbatu",
+  "Universitas Islam Labuhanbatu"
+ ],
+ "sekolah": [
+  "Perguruan Kristen Methodis Rantauprapat",
+  "SMAN 2 Rantau Utara",
+  "Perguruan Panglima Polem Rantauprapat, SMP-SMA",
+  "SDN 10 BILAH HILIR DESA NEGERI LAMA SEBERANG",
+  "SMKN 1 Rantau Utara",
+  "Perguruan Buddhis Jayanti, TK-SD-SMP-SMA",
+  "Perguruan Katolik Santo Laurensius, TK-SD-SMP-SMA",
+  "Perguruan Panglima Polem Rantauprapat, PG-TK-SD",
+  "Perguruan Tunas Harapan Mandiri, PG-TK-SD-SMP-SMA",
+  "Padang Matinggi",
+  "Perguruan Methodist Aek Nabara",
+  "Perguruan Muhammadiyah"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Pondok Cendana",
+  "Lembur Kuring",
+  "RM Cindelaras"
+ ],
+ "supermarket": [
+  "Brastagi Supermarket",
+  "showroom"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Rantau Prapat"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Gedung Olahraga PPR",
+  "Stadium Binaraga"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Raya Al-ikhlas"
+ ]
 }

@@ -243,6 +243,622 @@
     "url": "https://id.wikipedia.org/wiki/Kota_Bontang",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://www.nwpproperty.com/citimall-bontang/?lang=id",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Bontang",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pertemuan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Green Park Salebba Residence",
+  "Perumahan Agroland",
+  "Perumahan Badak LNG",
+  "Perumahan Harmony Green Village",
+  "Perumahan Pondok Pisangan Satimpo"
+ ],
+ "mall": [
+  "Citimall Bontang",
+  "Plaza Taman"
+ ],
+ "gedung_perkantoran": [
+  "Pondok Batik Etam",
+  "Kantor Kecamatan Bontang Selatan",
+  "Kantor Samsat Bontang"
+ ],
+ "apartemen": [
+  "Sawo Kecik Apartment"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Bintang Sintuk",
+  "Hotel Rahayu",
+  "Hotel Sanrego",
+  "Grand Raodah Hotel",
+  "Hotel Garuda",
+  "Akbar Hotel",
+  "Andika Hotel & Resto",
+  "Cozy Hotel",
+  "EQUATOR Hotel",
+  "Grand Mutiara Hotel",
+  "Hotel Borneo",
+  "Hotel Gembira",
+  "Hotel Marina",
+  "Hotel Raodah 2 Bontang",
+  "Hotel Sudirman",
+  "Hotel Surya Raya",
+  "Hotel Tiara Surya Bontang",
+  "Hotel Indah Bontang",
+  "Oak Tree Hotel"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Kelurahan Loktuan",
+  "Kantor Kecamatan Bontang Utara",
+  "Kantor Kelurahan Kanaan",
+  "Kantor Kecamatan Bontang Selatan",
+  "Kantor Kelurahan Bontang Kuala",
+  "Kantor Kelurahan Guntung",
+  "Disdukcapil Kota Bontang",
+  "Kantor Kecamatan Bontang Barat",
+  "Kantor Kelurahan Bontang Baru",
+  "Kantor Wali Kota Bontang",
+  "KPKNL Bontang",
+  "KPPP Bontang",
+  "Gedung DPRD Kota Bontang",
+  "Graha Taman Praja",
+  "Kantor Kelurahan Api-Api",
+  "Kantor Kelurahan Belimbing",
+  "Kantor Kelurahan Berbas Pantai",
+  "Kantor Kelurahan Berbas Tengah",
+  "Kantor Kelurahan Bontang Lestari",
+  "Kantor Kelurahan Gunung Elai",
+  "Kantor Kelurahan Satimpo",
+  "Kantor Kelurahan Tanjung Laut",
+  "Kantor Kelurahan Tanjung Laut Indah",
+  "Kantor Kelurahan Telihan",
+  "Kantor Pelayanan Terpadu Satu Pintu BPPTPM Bontang",
+  "Kantor Unit Penyelenggara Pelabuhan Kelas I Loktuan",
+  "Kejaksaan Negeri Bontang",
+  "Badan Pendapatan UPTB Bontang",
+  "Dinas Kesehatan Kota Bontang",
+  "Dinas Perpustakaan Dan Kearsipan Bontang",
+  "Dirjen Bea dan Cukai Tipe Madya Pabean C Bontang",
+  "Gapensi Kota Bontang",
+  "Kantor Kepolisian Resort Bontang",
+  "Kantor Walikota Lama Bontang",
+  "RUDAL TNI Bontang",
+  "Samsat Kota Bontang",
+  "PPI Tanjung Limau"
+ ],
+ "rumah_sakit": [
+  "RSUD Taman Husada",
+  "RS Amalia Bontang",
+  "RS Islam Bontang",
+  "RS LNG Badak",
+  "RS Pupuk Kaltim",
+  "Rsud Bontang",
+  "lapangan",
+  "RS PKT (Kaltim Medika Utama)"
+ ],
+ "klinik": [
+  "Puskesmas Bontang Selatan 1",
+  "Puskesmas Bontang Selatan 2",
+  "Klinik Rahman Suvi Training",
+  "Puskesmas Bontang Barat",
+  "Puskesmas Bontang Utara 1",
+  "Puskesmas Bontang Utara 2",
+  "Posyandu Bougenvil",
+  "RS Bersalin An'am",
+  "Puskesmas Pembantu Guntung",
+  "Klinik Endra Bersama Lok Tuan",
+  "Klinik Pegawai Kota Bontang",
+  "Klinik Pisangan",
+  "Klinik Satelit 3 RSPKT",
+  "Klinik Satelit Bontang",
+  "Klinik Sehat Dhuafa",
+  "Poliklinik Kesehatan 06.09.01 Bontang",
+  "Puskesmas Bontang Lestari"
+ ],
+ "kampus": [
+  "Sekolah Tinggi Teknologi Industri Bontang",
+  "Sekolah Tinggi Teknologi Bontang",
+  "Universitas Trunajaya",
+  "Akademi Komunitas Negeri Bontang",
+  "STITEK Bontang"
+ ],
+ "sekolah": [
+  "SMA Negeri 3 Bontang",
+  "SMA YPK Bontang",
+  "MI As'adiyah Sungai Nyamuk",
+  "SD Bintang Bontang",
+  "SD Muhammadiyah 2 Bontang",
+  "SD Negeri 002 Bontang Utara",
+  "SD Negeri 003 & 010 Bontang Selatan",
+  "SD Negeri 005 Bontang Utara",
+  "SD Negeri 006 Bontang Utara",
+  "SD Negeri 013 Bontang Selatan",
+  "SDIT Cahaya Fikri",
+  "SMA IT Yabis Bontang",
+  "SMK Muhammadiyah Bontang",
+  "SMP Muhammadiyah 1 Bontang",
+  "SMP Tunas Inti Bontang",
+  "SD Negeri 001 Bontang Selatan",
+  "SD Negeri 002 Bontang Barat",
+  "SD Negeri 002 Bontang Selatan",
+  "SD Negeri 003 Bontang Utara",
+  "SD Negeri 004 Bontang Barat",
+  "SD Negeri 007 Bontang Selatan",
+  "SD Negeri 007 Bontang Utara",
+  "SD Negeri 008 Bontang Utara",
+  "SD Negeri 010 Bontang Utara",
+  "SD Negeri 012 Bontang Selatan",
+  "SMA Negeri 2 Bontang",
+  "SMK Negeri 1 Bontang",
+  "SMK Negeri 2 Bontang",
+  "SMK Negeri 3 Bontang",
+  "SMP Negeri 2 Bontang",
+  "SMP Negeri 3 Bontang",
+  "SMP Negeri 5 Bontang",
+  "SMP Negeri 6 Bontang",
+  "SMP Negeri 7 Bontang",
+  "SMP Negeri 8 Bontang",
+  "SD Negeri 001 Bontang Utara",
+  "SLB Permata Bunda Bontang",
+  "SMA Negeri 1 Bontang",
+  "SMA Tunas Bangsa Bontang",
+  "SMK All Truck Bontang",
+  "SMK Nusantara Mandiri Bontang",
+  "SMK Putra Bangsa Bontang",
+  "SMP IT Yabis Bontang",
+  "SMP Negeri 1 Bontang",
+  "SMP Negeri 9 Bontang",
+  "SMK Halal Bank Bontang",
+  "SMP YPK Bontang",
+  "TK ABA 2 Bontang",
+  "TK ABA 4 Bontang",
+  "TK IT Yabis Bontang",
+  "SLB Borneo Center Bontang",
+  "TK Cenderawasih Bontang",
+  "TK Plus Wahidiyah",
+  "Madrasah Aliyah Negeri Bontang",
+  "SDN 009 Bontang Selatan",
+  "Sekolah Tinggi Ilmu Tarbiyah Samsul Ma'arif",
+  "SLB Kota Bontang",
+  "SMK YKPP",
+  "SMP Negeri 4 Bontang",
+  "SMP YPL",
+  "Yayasan Nehemia Bontang Utara",
+  "Yayasan Pendidikan Islam Bahrul Ulum Bontang",
+  "Yayasan Pondok Pesantren Hidayatullah Bontang",
+  "Gedung A",
+  "Gedung B",
+  "KANTOR DIKLAT PT. PKT",
+  "Kelompok Bermain Kuncup Melati",
+  "Kompleks Pendidikan Monamas (SMP & SMA)",
+  "MI & MTs As'adiyah",
+  "SD IT YABIS",
+  "SD-1 YPK",
+  "SD-2 YPK",
+  "SLB YPK",
+  "SMA Bahrul Ulum",
+  "TK Alam Baiturrahman",
+  "TK YPK"
+ ],
+ "bank": [
+  "Bank Muamalat",
+  "BTN",
+  "BRI",
+  "Bank Central Asia",
+  "BNI",
+  "Bank Mandiri",
+  "Bank Mega",
+  "CIMB Niaga",
+  "Maybank",
+  "Bank BSI Syariah Indonesia",
+  "Bank BPD Kaltim",
+  "Bank Dhanarta Bontang",
+  "Bank Kaltimtara Bontang",
+  "Bank Kaltimtara KCP Telihan",
+  "Bank Parotua Bontang",
+  "Bank Syariah Indonesia (BSI)",
+  "Bankaltim Kantor Kas Loktuan",
+  "Bankaltimtara KK Berbas",
+  "BPR Kutai Sejahtera Bontang"
+ ],
+ "showroom_kendaraan": [
+  "Toyota Auto 2000 Bontang",
+  "Samekarindo Indah Bontang"
+ ],
+ "restoran_kafe": [
+  "kopi BASK",
+  "People & Coffee Bontang",
+  "Oemah Wedhang",
+  "Rumah Makan Pedas",
+  "Kantin",
+  "Mie Ayam & Bakso Pakde 02",
+  "Depot Gunung Kawi",
+  "Eomma Hansik",
+  "Warung Bakso dan Mie Ayam Nganjuk 1",
+  "Juice DEVI 2 BTN PKT",
+  "Pizza Hut",
+  "SOURCE Coffee",
+  "Acha",
+  "Doyan Ayam Bontang Utara, Bontang",
+  "ANALOG",
+  "Dimsum Juara",
+  "RM Ikan Bakar Ayu",
+  "Dunia Fried Chicken",
+  "Mae Fried Chicken",
+  "mawmaw pusat",
+  "Rumah Makan Palai Bada",
+  "Rumah Makan Ponorogo Pisangan",
+  "Warung Makan Podomoro Api Api",
+  "Warung Nayla",
+  "Warung Segeri",
+  "Angkringan Intermezzo",
+  "Bakso & Mie Ayam Putra Solo",
+  "Bakso & Soto Ayam Cak Agus",
+  "Bakso Cinta Rasa",
+  "Bakso Mbledoz",
+  "Bakso Perbatasan",
+  "Bakso Solo",
+  "Batavia Cafe",
+  "Bubur Bandung Doa Sepuh",
+  "Cafe Arab Pakistan",
+  "Cafe Kita",
+  "Cafe Mama",
+  "Cafe Mastarasa",
+  "Cafe Pelangi",
+  "Coto Makassar Awang Long",
+  "Cwie Mie Simy",
+  "Dapoer Bontang",
+  "Dapur Cilelaki",
+  "Dapur Ghery",
+  "Dapur Gimbar",
+  "Dapur Mbak Kikis",
+  "Dapur Rame Rami",
+  "De' Corner Cafe",
+  "Deliz Cafe",
+  "Depot Juanda",
+  "Depot Kiki",
+  "Depot Kita",
+  "Depot Selera Kita",
+  "Depot Soponyono",
+  "Deppy Cwi Mie Malang Seleraku",
+  "Dessert Client",
+  "Efek Rumah Kopi Cafe",
+  "Enak-enak Cafe",
+  "Es Degan Suyatno",
+  "Fam's House",
+  "FoodTruck LAPERPOOL",
+  "Gerai Buto Ijo",
+  "Gerai Putra Putri",
+  "Hexfezza Coffee Tour",
+  "Ichi Gatsu",
+  "Istana Coffee",
+  "Kantin RSUD Taman Husada Bontang",
+  "Kedai Ala Cafe Sarabba 007",
+  "Kedai Barokah",
+  "Kedai Bintang",
+  "Kedai Borneo",
+  "Kedai Cah Telu",
+  "Kedai Datuk",
+  "Kedai Family",
+  "Kedai Hitam Putih",
+  "Kedai Inyong",
+  "Kedai Kapurung Oghi",
+  "Kedai Lalapan",
+  "Kedai Ra&ra",
+  "Kedai Ratih",
+  "Kedai Sartika",
+  "King Cafe",
+  "Klikcafe",
+  "Koicha Api Api",
+  "Mag Seven Cafe & Resto",
+  "Mel's Kitchen",
+  "Mie Ayam Bedjo",
+  "NgeMil",
+  "Ok Bento",
+  "Pondok Barokah Nikmat 2",
+  "Pondok Makan Nikmat Masakan Padang Gunung Elai",
+  "Pondok Makan Selamat",
+  "Pondok Salero Minang Asli",
+  "Rafani Kitchen",
+  "REGA",
+  "Restoran Dapua Amak",
+  "Rinnie AW Cafe",
+  "RM Agnes Ikan Bakar",
+  "RM Al Fath",
+  "RM AMPERA",
+  "RM Anak Minang",
+  "RM Andhika Home",
+  "RM Aroma Palopo",
+  "RM Bakwan Malang",
+  "RM Binuang Sakti",
+  "RM Cak Kancil",
+  "RM Carano Minang",
+  "RM Cemara",
+  "RM Coto Makassar Lestari",
+  "RM Dapur Beringin",
+  "RM Gammi Cobek",
+  "RM Gudeg Bu Harman",
+  "RM Indah Sakato Satimpo",
+  "RM Kanaan (Non Halal)",
+  "RM Kawanua",
+  "RM Mah Gede",
+  "RM Masyhur",
+  "RM Melati",
+  "RM Minto Lamongan",
+  "RM Nayla",
+  "RM Olin",
+  "RM Podomoro",
+  "RM Prasaja",
+  "RM Purnama",
+  "RM Putra Andalas Kapal Pinisi",
+  "RM Sahabat Kita",
+  "RM Salero Bundo",
+  "RM Sari Laut Mbak Zuly",
+  "RM Tan Panamo",
+  "RM Uni",
+  "RM Yunhia",
+  "RM. Padang Purnama Rahayu",
+  "Rumah Makan Raja Rasa Belimbing",
+  "Salby Chicken Smash Bontang",
+  "Sate Maranggi Abah Anom Tisna",
+  "Saung Raja Sambal Aa",
+  "Seblak Kobe",
+  "Soto Daging Sragen Mbak Tatik",
+  "Soto Joko Tingkir",
+  "Soto langon cak soleh",
+  "Warkop Cahya Rizki",
+  "Warkop Cencen",
+  "Warkop Farid",
+  "Warkop Tamamai Sultang",
+  "warmindo",
+  "warmindo 2",
+  "Waroeng Sambal",
+  "Warung 38",
+  "Warung Aceh Putra Jeumpa",
+  "Warung Arema",
+  "Warung Arista",
+  "Warung Aviva",
+  "Warung Ayam Bakar Taliwang",
+  "Warung Bakso 12",
+  "Warung Banjar",
+  "Warung Banjar Ica",
+  "Warung Banjar Simpang Tiga",
+  "Warung Barokah",
+  "Warung Barokah Nikmat",
+  "Warung Beringin Bu Mamik",
+  "Warung Bojonegoro",
+  "Warung Bu Yanti",
+  "Warung Dua Belas",
+  "Warung Evie Lamongan",
+  "Warung Fajar",
+  "Warung Famili Kediri",
+  "Warung Gembira",
+  "Warung Gresik",
+  "Warung Haji Muhidin",
+  "Warung Hamdala",
+  "Warung Hoki",
+  "Warung Jombang",
+  "Warung Joss",
+  "Warung Kasmaran",
+  "Warung Lamong Jaya 3",
+  "Warung Lamongan Mas Guntur 1",
+  "Warung Madiun",
+  "Warung Makan Acil Banjar",
+  "Warung Makan Anda",
+  "Warung Makan Harmoni",
+  "Warung Makan Srikandi",
+  "Warung Makan Yuliana",
+  "Warung Mamiq",
+  "Warung Mas Guntur",
+  "Warung Mas Guntur 14",
+  "Warung Mas Guntur 9",
+  "Warung Melati",
+  "Warung Melati 2",
+  "Warung Melati 3",
+  "Warung Nasgor Bengawan",
+  "Warung Nasgor Bu Endang",
+  "Warung Nasgor Iwan Mandiri",
+  "Warung Nasgor Pak Sabar",
+  "Warung Nasgor Putra Blitar",
+  "Warung Nasgor Salman",
+  "Warung Nasgor Sidangngang",
+  "Warung Nasi Goreng Levi",
+  "Warung Padang Nikmat",
+  "Warung Pakde",
+  "Warung Pojok Nasi Goreng",
+  "Warung Ratu",
+  "Warung Rejeki",
+  "Warung Rizal",
+  "Warung Sederhana 1",
+  "Warung Si Boy",
+  "Warung Sidoarjo",
+  "Warung Simpang 4 Saleba",
+  "Warung Sumber Agung",
+  "Warung Supardi Magetan",
+  "Warung Tirto Arum",
+  "Warung Tiwul",
+  "Warung Yanni",
+  "White Place",
+  "Winda Wina Cafe",
+  "Bears Bontang Baru",
+  "Bears House - Bontang Barat",
+  "Bontang Kuring",
+  "Coto Daeng Pisangan",
+  "DAPUR FITRI",
+  "Distrik S - Satimpo",
+  "Djoelak Cafe Belimbing",
+  "Kafe Singapore",
+  "Kedai Jati",
+  "Kopi Kengan Ahmad Yani",
+  "malaya kopitiam",
+  "Moms Coffee & Kitchen",
+  "Outlet ubi bakar cilembu",
+  "Rumah Boga",
+  "Rumah Makan Padang Citra Minang Bontang Baru",
+  "Terra - Bontang Baru",
+  "Thebahagia Kaffeehaus - Api Api",
+  "Tumben Masak Belimbing",
+  "Warung Siomay & Batagor Bandung Kang Angga Belimbing",
+  "Warung Trisno Api Api"
+ ],
+ "supermarket": [
+  "Bonar Mart",
+  "Toko Albanjari",
+  "Supermarket Koperasi Karyawan PKT",
+  "Pasar Citra Mas Baru Loktuan",
+  "Pasar Telihan Bontang",
+  "Plaza Andhika",
+  "Yanda Mart (Toko Harsono)"
+ ],
+ "gedung_pertemuan": [
+  "Balai Pertemuan Warga RT 07 BTN PKT",
+  "Ballroom Hotel Bintang Sintuk"
+ ],
+ "hub_transportasi": [
+  "Bandar Udara LNG Badak",
+  "Terminal Bus Bontang"
+ ],
+ "pabrik": [
+  "PT Buana Jaya Rentama",
+  "Pabrik 1A Amoniak PT Pupuk Kalimantan Timur",
+  "Pabrik 4 Amoniak PT Pupuk Kalimantan Timur",
+  "Pabrik 5 Amoniak - Urea PT Pupuk Kalimantan Timur",
+  "Pabrik 7 NPK Fusion PT Pupuk Kalimantan Timur",
+  "PABRIK 1 A PUPUK KALTIM",
+  "PT. Badak LNG"
+ ],
+ "sarana_olahraga": [
+  "Stadion Mulawarman",
+  "Badak LNG Golf Course",
+  "Lapangan Aeromodeling Bontang",
+  "Stadion Taman Prestasi",
+  "Golf Mini",
+  "Padang Golf Bintang Sintuk"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Raya Baiturrahman",
+  "Masjid Agung Al-Hijrah"
+ ]
 }

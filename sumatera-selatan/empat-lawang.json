@@ -227,6 +227,116 @@
     "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=06&pemda=15",
     "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
    }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Empat_Lawang",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Empat_Lawang",
+    "catatan": ""
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "Indomaret Pendopo Lintang"
+ ],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "Gedung DPRD Kabupaten Empat Lawang",
+  "Kantor Camat Saling"
+ ],
+ "rumah_sakit": [
+  "RS Pratama Pendopo",
+  "RS Umum Daerah Kabupaten Empat Lawang"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "SD Negeri 2 Saling",
+  "SD Negeri 3 Saling",
+  "SD Negeri 7 Saling",
+  "SD Negeri 9 Saling",
+  "SMA Negeri 1 Saling",
+  "SD Negeri 1 Saling",
+  "SMA Negeri 1 Muara Pinang",
+  "SMA Negeri 1 Pendopo",
+  "SMA Negeri 1 Pendopo Barat",
+  "SMP Negeri 1 Pendopo Barat",
+  "SMP Negeri 3 Pendopo"
+ ],
+ "bank": [
+  "BRI",
+  "Bank BRI Muara Pinang",
+  "Bank Sumsel Babel Pendopo"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Bakso",
+  "Model Ikan Pak De",
+  "Pecel lele Kamila",
+  "Pempek Icha",
+  "RM Mau Lagi",
+  "Tebing Tinggi",
+  "Warung Nasi Emi"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Muara Saling",
+  "Tebing Tinggi"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Pendopo Lintang"
+ ]
 }

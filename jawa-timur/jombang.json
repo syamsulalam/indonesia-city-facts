@@ -259,6 +259,422 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Jombang",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_pusat_perbelanjaan_di_Indonesia",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Jombang",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Permata Jingga",
+  "Perumahan Pulo Asri Sejahtera"
+ ],
+ "mall": [
+  "Linggajati Plaza",
+  "Borobudur Mall Jombang",
+  "Mall Borobudur",
+  "Keraton Jombang",
+  "BRAVO Swalayan",
+  "Mitra Swalayan Jombang",
+  "Pasar Tunggorono"
+ ],
+ "gedung_perkantoran": [
+  "Kejaksaan Negeri Jombang",
+  "Kementerian Agama Kabupaten Jombang",
+  "Balai Desa Pakel",
+  "Koperasi Unit Desa (KUD) Mulyosari"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel",
+  "Hotel Fatma",
+  "Hotel Green Red Syariah Jombang",
+  "Hotel Yusro"
+ ],
+ "gedung_pemerintah": [
+  "Gedung DPRD Jombang",
+  "Badan Pendapatan Daerah Kabupaten Jombang",
+  "Balai Desa Kayen",
+  "Balai Desa Jabon",
+  "Kantor Kepala Desa Gondangmanis",
+  "UPTD Pendidikan Bandarkedungmulyo",
+  "Kantor Kecamatan Bandarkedungmulyo",
+  "Kantor Kepala Desa Banjarsari",
+  "KUA Bandarkedungmulyo",
+  "Kantor Kecamatan Perak",
+  "District Office Peterongan",
+  "Kantor Camat Jombang",
+  "Kantor Camat Mojowarno",
+  "Kantor Camat Ngoro",
+  "Kantor Desa Kesamben",
+  "Kantor Kepala Desa Bendet",
+  "Kantor Kepala Desa Karobelah",
+  "Kantor Kepala Desa Katemas",
+  "Kantor Kepala Desa Latsari",
+  "Kantor Kepala Desa Mojotrisno",
+  "Kantor Kepala Desa Seketi",
+  "Pendopo Kabupaten Jombang",
+  "Balai Desa Plabuhan",
+  "Balai Desa Sumbergondang",
+  "BALAI DUSUN SUMBERPELAS",
+  "Dinas Kependudukan dan Pencatatan Sipil Kabupaten Jombang",
+  "Dinas Sosial Tenaga Kerja dan Transmingrasi Jombang",
+  "Kantor Dinas Kesehatan Jombang",
+  "Kantor Kepala Desa Bulurejo",
+  "Kantor Kepala Desa Kertorejo",
+  "Kantor Kepala Desa Sugihwaras",
+  "Pemerintah Kabupaten Jombang",
+  "Balai Desa Balongbesuk",
+  "Kantor Desa Balongsari",
+  "Kantor Desa Blimbing",
+  "Kantor Kepala Desa Randuwatang",
+  "Balai Desa Curahmalang",
+  "Balai Desa Denanyar",
+  "Balai Desa Jombok",
+  "Balai Desa Kesamben",
+  "Balai Desa Pulolor",
+  "Balai Desa Sengon",
+  "Balai Desa Tunggorono"
+ ],
+ "rumah_sakit": [
+  "RS Umum dr. Moedjito Dwidjosiswojo",
+  "RS Umum PKU Muhammadiyah Mojoagung",
+  "RS Umum Nadhlatul Ulama Jombang",
+  "RS Umum Daerah Kabupaten Jombang",
+  "RS Ibu dan Anak Muslimat Jombang",
+  "RS Al-Aziz",
+  "RS Hasyim Asy'ari",
+  "RS Airlangga Jombang",
+  "RS Muhammadiyah Jombang",
+  "RS Umum Pelengkap Medical Center",
+  "RS Umum Daerah Ploso",
+  "RS Kristen Mojowarno",
+  "RS Bedah Surya Dharma Husada",
+  "RS Umum Islam Jombang",
+  "RS Unipdu Medika Jombang",
+  "BP Sayyid Abdurrahnman",
+  "Puskesmas Perak",
+  "RSUD Jombang",
+  "RS NAHDLATUL ULAMA",
+  "Rumah Sakit Anak Bersalin Muslimat",
+  "Puskesmas Jabon",
+  "Puskesmas Blimbing Gudo",
+  "Puskesmas Cukir",
+  "Puskesmas Jarak Kulon",
+  "Puskesmas Keboan",
+  "Puskesmas Plumbon Gambang",
+  "Puskesmas Selorejo Mojowarno",
+  "Rumah Sakit Hasyim Asy'ari",
+  "Rumah Sakit Kristen Mojowarno",
+  "Puskemas Kesamben",
+  "Puskemas Megaluh",
+  "Puskesmas Bandar KedungMulyo",
+  "Puskesmas Bangsri Plandaan",
+  "Puskesmas Blimbing Kesamben",
+  "Puskesmas Brambang",
+  "Puskesmas Dukuh Klopo",
+  "Puskesmas Gambiran",
+  "Puskesmas Japanan",
+  "Puskesmas Jati Wates",
+  "Puskesmas Jelakombo",
+  "Puskesmas Jogoloyo",
+  "Puskesmas Karangpakis",
+  "Puskesmas Kesamben",
+  "Puskesmas Mayangan",
+  "Puskesmas Mojoagung",
+  "Puskesmas Peterongan",
+  "Puskesmas Pulo Lor",
+  "Puskesmas Pulorejo",
+  "Puskesmas Tambak Rejo",
+  "Puskesmas Tapen",
+  "Puskesmas Tembelang",
+  "Puskesmas Wonosalam"
+ ],
+ "klinik": [
+  "puskesmas pucangsimo",
+  "Puskesmas Sumobito",
+  "Polindes",
+  "Puskesmas Blimbing",
+  "Puskesmas Kesamben"
+ ],
+ "kampus": [
+  "Universitas Darul Ulum",
+  "Universitas Pesantren Tinggi Darul 'Ulum",
+  "STKIP PGRI Jombang",
+  "Universitas Terbuka Jombang"
+ ],
+ "sekolah": [
+  "SMK Plus Umar Zahid Semelo Gedung B",
+  "SMP Negeri Bandarkedungmulyo",
+  "MI Sulaimaniyah",
+  "SMAN Bandarkedungmulyo",
+  "SMK Plus Umar Zahid Semelo Gedung A",
+  "MAN 10 Jombang",
+  "MTS Umar Zahid Semelo",
+  "MI Umar Zahid Semelo",
+  "MIN 3 Jombang",
+  "MTS Al-Asy'ariah Banjarsari",
+  "SD Negeri Jabon 1 Jombang",
+  "SDN Perak 2",
+  "sdn pucangsimo 1",
+  "SMAN 2 Jombang",
+  "SMPN 1 Jombang",
+  "MI Al-Asy'ariah Banjarsari",
+  "MI Muawanah",
+  "Pondok Pesantren Al-Madienah Putra",
+  "SDN Banjarsari",
+  "SDN Kayen",
+  "SMA A WAHID HASYIM TEBUIRENG",
+  "MA Muawanah",
+  "RA Muslimat Semelo",
+  "SMKN 2 Jombang",
+  "SMP Negeri 1 Ploso",
+  "MAN 1 Jombang",
+  "SMA PGRI 2 Jombang",
+  "SMAN 1 Jombang",
+  "SMPN 1 Perak",
+  "SMPN 2 Jombang",
+  "SDN Jombatan 1",
+  "SMP Negeri 3 Jombang",
+  "SDN Jombang 2 Jombang",
+  "SMA PGRI 1 Jombang",
+  "SMAN 3 Jombang",
+  "SMK Dwija Bhakti 1",
+  "SMK Negeri 3 Jombang",
+  "SMK PGRI 1 Jombang",
+  "SMP Negeri 5 Jombang",
+  "3954 Ahe Kaliwungu",
+  "MI SUKOIBER",
+  "SD Negeri Bareng 2",
+  "SD Negeri Kesamben 2",
+  "SD SUKOIBER 1",
+  "SDN 2 SUKOIBER",
+  "SDN Kaliwungu 1 Jombang",
+  "SDN Kepanjen 2 Jombang",
+  "SMA Negeri Jogoroto Kab. Jombang",
+  "SMAN Mojoagung",
+  "SMAN Muhammadiyah",
+  "SMAP 2 Mojoagung",
+  "SMK Dwija Bhakti 2",
+  "SMK PGRI 2 Jombang",
+  "SMKN 1 Jombang",
+  "SMP Katolik Wijana Jombang",
+  "SMPK YBPK",
+  "MAN 5 Jombang",
+  "MAN Denanyar",
+  "MI KEBOKICAK DAPURKEJAMBON",
+  "MI Miftahul Ulum",
+  "MI Miftahul Ulum Balongsari",
+  "Pesantren Babussalam",
+  "SD Negeri 03 Pakel",
+  "SD Negeri Bareng 3",
+  "SD Negeri Blimbing 1",
+  "SD Negeri Blimbing 2",
+  "SD Negeri Jombok 1",
+  "SD Negeri Jombok 2",
+  "SD Plus Darululum Jombang",
+  "SDN 1 Balongsari",
+  "SDN 2 Balongsari",
+  "SDN Blimbing",
+  "SDN Jelakombo 01",
+  "SDN Jombang 1 Jombang",
+  "SDN Jombang 3 Jombang",
+  "SDN Jombatan 4",
+  "SDN Jombatan 5",
+  "SDN Kepatihan 1 - 2 Jombang",
+  "SDN Kesamben 02 Ngoro",
+  "SDN Pulolor 1 Jombang",
+  "SDN Pulolor 2 Jombang",
+  "SDN Tunggorono 1 Jombang",
+  "SDN Tunggorono 2 Jombang",
+  "SDN WONOSALAM 1",
+  "SMA DARUL ULUM 3 BILLINGUAL",
+  "SMK Budi Utomo Perak",
+  "smp 6 jombang",
+  "SMP Budi Utomo Perak",
+  "SMP Muhammadiyah 1 Jombang",
+  "SMP Negeri 1 Bareng",
+  "SMP Plus Al-Muslimun",
+  "SMPN 4 Jombang",
+  "SMPN 6 Jombang"
+ ],
+ "bank": [
+  "BRI",
+  "KSP DANAPRIMA",
+  "BNI",
+  "Bank Central Asia",
+  "Bank Danamon",
+  "BRI KCU Veteran",
+  "KSP DANAPRIMA GUDO",
+  "Bank Jatim",
+  "Bank Jombang",
+  "Kantor Pusat Bank Jombang"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Griya Dewi Kumbi",
+  "MIMI KIDZ CLUB SUPPLY MICROGREEN",
+  "ZAM-ZAM",
+  "Warung Waduk Mbak ras",
+  "Dapur Dewi Kahyangan",
+  "Mie Djoedes",
+  "WiFi Corner Juanda",
+  "Asmuni Cafe",
+  "De Nala Food Court",
+  "Depot Gai Sin",
+  "Lesehan 88",
+  "Semerbak",
+  "Rumah Makan Mulyo Redjo",
+  "Soto Ayam & Daging Cak Timblung",
+  "Warung Makan Prapatan",
+  "Lesehan Bambu Asri",
+  "Lesehan Pattimura 2",
+  "Telogo Madu",
+  "Warkop Bar-Bar",
+  "Warung Pink",
+  "Bakso Nuklir Mojowarno",
+  "Cafe Blumm",
+  "Depot Pecel Lele Salsabila",
+  "Markaz Dejavoe",
+  "Rumah Makan Mayar",
+  "Semeru",
+  "Soto Madura Wawan",
+  "Warung",
+  "Warung Bu Nita",
+  "Warung Doni",
+  "Warung Moromapan",
+  "Warung pak suhadi"
+ ],
+ "supermarket": [
+  "Najah Mart (Pagotan)",
+  "Hotel Netral",
+  "pasar gudo"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Jombang",
+  "Peterongan",
+  "Curahmalang",
+  "Sembung",
+  "Sumobito",
+  "Terminal Tipe B Kepuhsari",
+  "Sub Terminal Mojoagung"
+ ],
+ "pabrik": [
+  "CV CHAROEN POKPHAND",
+  "PETERNAKAN AYAM",
+  "Cv. Wahana Karya",
+  "Pabrik Gula Jombang Baru",
+  "Pabrik Gula Tjoekir",
+  "Pabrik Kayu Shengfong"
+ ],
+ "sarana_olahraga": [
+  "Stadion Merdeka Jombang",
+  "Tennis Indoor"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Baitul Mu'minin Jombang"
+ ]
 }

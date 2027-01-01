@@ -227,6 +227,284 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Bulukumba",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Bulukumba",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pertemuan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Julia Residence"
+ ],
+ "mall": [
+  "Moll Mega Zanur"
+ ],
+ "gedung_perkantoran": [
+  "Pasar Kalamassang"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Mangga Lodge",
+  "Same Resort Bira Beach",
+  "Bira Dive Camp",
+  "Langiria Guest House",
+  "Al-Fitra",
+  "Wisma Anugerah Jaya (right position)",
+  "Hotel Arini 1",
+  "Phinisi hostel",
+  "Amatoa Resort",
+  "Anda Bungalows",
+  "Bara Beach Bungalows",
+  "Bara Coco",
+  "Cosmos Bungalows",
+  "Hakuna Matata Resort",
+  "Hotel Patma Bira"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Bupati Kab. Bulukumba",
+  "Kantor Bupati Bulukumba",
+  "Kantor Lurah Jawi-Jawi",
+  "Kantor Urusan Agama Kec. Kindang",
+  "Kantor Camat Bontobahari",
+  "Kantor Camat Bontotiro",
+  "Kantor Camat Bulukumpa",
+  "Kantor Camat Gantarang",
+  "Kantor Camat Herlang",
+  "Kantor Camat Hero Lange-lange",
+  "Kantor Camat Kajang",
+  "Kantor Camat Kindang",
+  "Kantor Camat Rilau Ale",
+  "Kantor Camat Ujung Bulu",
+  "Kantor Camat Ujung Loe",
+  "Kantor Desa Bira",
+  "Kantor Desa Bontobangun",
+  "Kantor Desa Tambangan",
+  "Kantor DPRD Kab. Bulukumba",
+  "Kantor Kelurahan Sapolohe",
+  "Kantor Lurah Jalanjang",
+  "Kantor Lurah Mariorennu",
+  "Kantor Lurah Tanete",
+  "Kantor Urusan Agama Kec. Gantarang",
+  "Balai Penyuluh KB Kec. Kindang",
+  "Balai Penyuluh Pertanian Kec. Kindang",
+  "Dinas Pertanian dan Ketahanan Pangan Kab. Bulukumba",
+  "Dinas Perumahan, Permukiman, dan Pertanahan Kab. Bulukumba",
+  "Kantor UPP Kelas II Bulukumba Wilker Bira",
+  "KANTOR UPTD SUNGAI ANYORANG",
+  "Pos PSDKP Bulukumba",
+  "UPP Bulukumba Wilker Tana Beru",
+  "UPT Pelabuhan Bira Dinas Perhubungan Prov. Sulawesi Selatan"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah H.A. Sulthan Daeng Radja",
+  "RS Ibu dan Anak Yasira",
+  "RSUD H. Andi Makkarodda",
+  "RSUD H. Andi Sulthan Daeng Radja"
+ ],
+ "klinik": [
+  "PUSKESMAS Caile",
+  "Puskesmas Borong Rappoa",
+  "Puskesmas Tanete",
+  "Poskeslu Jalanjang",
+  "Puskesmas Bontobahari",
+  "Puskesmas Bontobangun",
+  "Puskesmas Ponre",
+  "Pustu Bonto Macinna",
+  "Pustu Luppung",
+  "Puskesmas Ujung Loe"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "Kompleks Perguruan Muhammadiyah Bulukumba",
+  "SMK Muhammadiyah Bulukumba",
+  "Universitas Muhammadiyah Bulukumba",
+  "MAN 1 Bulukumba",
+  "MTs Negeri 1 Bulukumba",
+  "MTs Negeri 2 Bulukumba",
+  "MTs Swasta Badan Amal Ujung Loe",
+  "Pondok Pesantren Babul Khaer",
+  "SD 292 BULUKUMBA",
+  "SD Negeri 12 Babana",
+  "SD Negeri 14 Babana",
+  "SD Negeri 157 Pasaraya",
+  "SD Negeri 165 Bira",
+  "SD Negeri 173 Matekko",
+  "SD Negeri 187 Kasuso",
+  "SD Negeri 198 Bira",
+  "SD Negeri 235 Borong Rappoa",
+  "SD Negeri 249 Daloba",
+  "SD Negeri 292 Bira",
+  "SD Negeri 348 Doajang",
+  "SD Negeri 49 Borong Rappoa",
+  "SD Negeri 6 Kasuara",
+  "SD Negeri 87 Buttakeke",
+  "SDN 209 TANETE",
+  "SDN 58 TANETE",
+  "SDN 60 TANETE",
+  "SMA Negeri 1 Gangking",
+  "SMA Negeri 1 Herlang",
+  "SMA Negeri 1 Kajang",
+  "SMA Negeri 1 Kindang",
+  "SMA Negeri 1 Ujungloe",
+  "SMA Negeri 10 Bulukumba",
+  "SMA Negeri 13 Bulukumba",
+  "SMA Negeri 14 Bulukumba",
+  "SMA Negeri 15 Bulukumba",
+  "SMA Negeri 16 Bulukumba",
+  "SMA Negeri 17 Bulukumba",
+  "SMA Negeri 2 Bontotiro",
+  "SMA Negeri 2 Bulukumba",
+  "SMA Negeri 2 Kajang",
+  "SMA Negeri 3 Bulukumba",
+  "SMA Negeri 4 Bulukumba",
+  "SMA Negeri 5 Bulukumba",
+  "SMA Negeri 9 Bulukumba",
+  "SMK Negeri 2 Bulukumba",
+  "SMP Negeri 10 Bulukumba",
+  "SMP Negeri 37 Bulukumba",
+  "SMP Negeri 39 Bulukumba",
+  "SD Negeri 168 Dangke",
+  "SD Negeri 197 Sapolohe",
+  "SMK Negeri 6 Bulukumba",
+  "SMP Negeri 14 Bulukumba",
+  "SD 247 Pattoengan",
+  "SMKN 8 Bulukumba",
+  "SMP Negeri 29 Bulukumba"
+ ],
+ "bank": [
+  "BRI",
+  "Bank Mandiri",
+  "Bank Sulselbar"
+ ],
+ "showroom_kendaraan": [
+  "Jujur Jaya Sakti",
+  "Megahputera Sejahtera"
+ ],
+ "restoran_kafe": [
+  "Cafe Corner Tanete",
+  "Warkop Pan'nyingkulu",
+  "Warkop Q&R",
+  "Doyan Ayam Kajang, Bulukumba",
+  "Salassa homestay",
+  "Warung Lakuna",
+  "Cheap and good Restaurant",
+  "Kopi Asrib",
+  "Pinisi Garden",
+  "Warung Bamboo",
+  "Warung La Lezatta",
+  "BaksoNA Qiran Tanete (Warung Mbak Yuli)",
+  "Rumah makan Agri",
+  "Warung Java Timur",
+  "Warung Sate Mas Awi Bulukumba",
+  "RM Kenyang Jiwa",
+  "Rumah Nenek",
+  "Warung"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [
+  "Gedung Bersama RMB"
+ ],
+ "hub_transportasi": [
+  "Terminal Bulukumba"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Stadion Bulukumba"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Raya",
+  "Masjid Agung Bulukumba"
+ ]
 }

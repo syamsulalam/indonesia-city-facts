@@ -235,6 +235,408 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Manggarai_Barat",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Angel_Island_Resort",
+    "catatan": ""
+   },
+   {
+    "url": "https://id.wikipedia.org/wiki/Bintang_Flores_Hotel",
+    "catatan": ""
+   },
+   {
+    "url": "https://id.wikipedia.org/wiki/Golo_Hilltop_Hotel",
+    "catatan": ""
+   },
+   {
+    "url": "https://id.wikipedia.org/wiki/Jayakarta_Suites_Komodo_Flores",
+    "catatan": ""
+   },
+   {
+    "url": "https://id.wikipedia.org/wiki/Ta%27aktana",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Manggarai_Barat",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Desa",
+  "Kantor Bupati Manggarai Barat"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Angel Island Resort",
+  "Bintang Flores Hotel",
+  "Golo Hilltop Hotel",
+  "Jayakarta Suites Komodo Flores",
+  "Ta'aktana",
+  "Hotel Bonne Nuit",
+  "Zasgo Hotel",
+  "Dragon Dive Komodo Resort",
+  "Ra Signature Komodo Labuan Bajo",
+  "Eco Tree O'tel",
+  "Katamaran Hotel & Resort Komodo",
+  "Green Hill",
+  "Pagi",
+  "Blue Parrot",
+  "La Cecile",
+  "Sudamala Resort",
+  "Bintang Flores",
+  "Hotel Meruorah",
+  "Sunrise",
+  "AMA Wela Living",
+  "Blue Ocean",
+  "Golo Hilltop",
+  "Hotel Bajo",
+  "Kalton",
+  "Mawar",
+  "Sudamala Resort, Seraya, Flores-Komodo",
+  "Wae Molas Hotel",
+  "Flamingo",
+  "L BAJO HOTEL KOMODO",
+  "La belle étoile",
+  "Laprima",
+  "Luwansa",
+  "Penginapan Damai",
+  "The Jayakarta Suites Komodo-Flores",
+  "Triple 8 Suites",
+  "Gardena",
+  "Komodo Boutique Hotel",
+  "Komodo Indah",
+  "Orange (OYO 841)",
+  "Puri Sari",
+  "Villa Seirama Alam",
+  "Wisata",
+  "Bayview Gardens",
+  "Centro Bajo",
+  "CF komodo",
+  "CF komodo hotel",
+  "Coconut Beach Resort",
+  "El Nipa Hotel",
+  "Green Prundi",
+  "Homestay Sahu",
+  "Marshel Oldge",
+  "Monte Prundi",
+  "Mutiara",
+  "New Bajo",
+  "Plago",
+  "Plataran Komodo Beach Resort",
+  "Pondok Kul Kul",
+  "Selini on the Hill Villas & Spa",
+  "Siola",
+  "Surya",
+  "Surya Hotel",
+  "Theodor Lebuan Bajo",
+  "Waecicu Eden Beach"
+ ],
+ "gedung_pemerintah": [
+  "Badan Pendapatan Daerah",
+  "Immigration Office",
+  "Kantor Bupati Manggarai Barat",
+  "Komodo National Park's office",
+  "Harbourmaster",
+  "Komodo National Park Ticket Office",
+  "Komodo National Park Office"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Komodo",
+  "RS Umum Santo Yoseph Labuan Bajo",
+  "RS Siloam Labuan Bajo",
+  "Puskesmas Rekas",
+  "Puskesmas Labuan Bajo",
+  "Pustu Noa",
+  "RSUD Komodo Labuan Bajo",
+  "RSU St. Yoseph Labuan Bajo",
+  "Unicare Clinic Labuan Bajo",
+  "Puskemas Wae Nakeng",
+  "Puskesmas Lembor",
+  "Siloam"
+ ],
+ "klinik": [
+  "Pustu Kondas"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SDI Kondas",
+  "SDK Noa",
+  "SMPK Loyola",
+  "MTs Nggorang",
+  "SD Katolik Waemedu",
+  "SD Rangga Watu",
+  "SDI Merombok",
+  "SDI Nggorang",
+  "SDI Tondong Raja",
+  "SDK Roe",
+  "SMA Nggorang",
+  "SMAN 1 Mbeliling",
+  "SMP Roe",
+  "SMPK Mutiara rekas",
+  "SMPN 1 Mbeliling",
+  "SMPN Nggorang",
+  "SMU Noa",
+  "SMUK St.Klaus-Werang",
+  "SPM Labuan Bajo",
+  "SDN",
+  "SMA Negiri 1 KOMODO",
+  "SMK St. Yosefa Labuan Bajo",
+  "Teacher & Guest house",
+  "Aula Sekolah Santu Klaus",
+  "Dasar Negeri Labuan Bajo 1",
+  "MADRASAH ALIYAH NEGERI (MAN) MANGGARAI BARAT",
+  "MTs Nurul Mira'j",
+  "MTs Werang",
+  "MTsN 2 Manggarai Barat",
+  "SD Betong",
+  "SD Cangkang",
+  "SD Munting Kajang",
+  "SD Negeri 2 Labuan Bajo",
+  "SD Pusut",
+  "SD Rekas 2",
+  "SD Tado",
+  "SDI Lengkong kaca",
+  "SDI POCO DEDENG",
+  "SDI Wae Mata",
+  "SDI Werang",
+  "SDK Rekas 1",
+  "SDK ST.YOSEFA",
+  "SDK Wae Masa",
+  "Sekolah Santu Klaus",
+  "Seminari menengah Pius Labuan Bajo",
+  "SMKN 1 Komodo",
+  "SMP Nanggalili",
+  "SMP Pongkor",
+  "SMPN 1 Komodo",
+  "SMPN 1 Lembor",
+  "SMU Indrong",
+  "SMUK Loyola",
+  "SMUK St.Familia Lembor"
+ ],
+ "bank": [
+  "BNI",
+  "PT. Bank Rakyat Indonesia",
+  "Bank BRI",
+  "Bni patrol indramayu"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Dapur Tara Flores Restaurant",
+  "Brittas warung",
+  "Le Resto",
+  "MadeInItaly Ristorante Italiano",
+  "La Cucina",
+  "Artomoro Restaurant & Grill",
+  "La Taqueria",
+  "Melinjo",
+  "The Bajo Juice Bar",
+  "Pizza Haus Bajo",
+  "Ploni Cafe",
+  "Rafael's kitchen",
+  "Wae Rebo",
+  "Warung Warung",
+  "Bajo Bakery",
+  "Pesona",
+  "Bajo Taco",
+  "KAFFEE KostBAR",
+  "La Moringa",
+  "The Bottle | Cafe and Restaurant",
+  "Alma",
+  "Bajo Bay",
+  "Carpenter",
+  "Chill And Grill",
+  "Cit Ma Bon",
+  "Dua Putri",
+  "Happy Banana",
+  "Kasimpa Wali",
+  "Komodough",
+  "Night Seafood Warungs",
+  "Pantai Indah",
+  "Samalona",
+  "Smoris",
+  "3 Putra Seafood",
+  "Aneka Seafood Blabangan",
+  "Babur Ayam 88",
+  "Bajofresh_ID",
+  "Banerasa",
+  "Bebkat Sancara Bajo",
+  "Chicken Jib",
+  "Citarasa",
+  "Dapur Nona Manis Bajo",
+  "Dragon Restaurant",
+  "DRUV Coffee & Eatery",
+  "Foodcourt",
+  "Keda Ros Catering",
+  "Kedai 89",
+  "Kedai Ana Seafood",
+  "Kedai Daeng",
+  "Kedai Elora",
+  "Kedai Natali",
+  "Kedai Para Ikatte",
+  "Kedai Sasa",
+  "Kedia Mie Mama Tua",
+  "Kopwan Kusebar",
+  "Kuliner 22",
+  "Laros",
+  "Lesehan Pak Puji",
+  "Maimema",
+  "Martabak - Terang Bulan",
+  "Matahari",
+  "Molas Cafe n Spa",
+  "Nabila",
+  "Night Fish Market",
+  "Rumah Malang Hanif",
+  "Sea Cretures Ratauant and Cocktailbar",
+  "Starbucks",
+  "Starfish Cafe",
+  "Sunset View Cafe",
+  "Three Angel",
+  "Wareng Smokey",
+  "Warung Joyo Pangestu",
+  "Warung Makan Ibu Asni",
+  "Warung Sedari Dulu",
+  "Wr. Bu Elly",
+  "Aneka Rasa",
+  "Atlantis Beach Club",
+  "Atlantis on the rock",
+  "Bacarita Cafe",
+  "Bakso Rusuk Hidayah",
+  "Basamami",
+  "Depot Solo",
+  "Diver's Point Resto",
+  "Eleven Coffee",
+  "Escape Bajo",
+  "Fusion Kitchen",
+  "Grace",
+  "Grilled fish",
+  "Jarot Jaya",
+  "Keday Ana",
+  "Kopi Diidii",
+  "Kopi mane",
+  "Kopi Mane Inspiration",
+  "Kéllan",
+  "La Rennia",
+  "LightHouse Eatery",
+  "Manif Cafe",
+  "Mari Makan",
+  "Mimamori Cafe",
+  "Osenlen Cafe",
+  "Osiana Alo",
+  "Osteria Del Mare",
+  "Primarasa",
+  "Roti'O",
+  "Santeria",
+  "Sarupata",
+  "Semangka India",
+  "Setia Baru",
+  "Tado Bambu",
+  "The Gade",
+  "The Oase Komodo",
+  "TreeTop",
+  "Twin Café",
+  "Ukhe",
+  "Warung Bajo 88",
+  "Warung Garuda",
+  "Warung Kopi Samping",
+  "Warung Padang",
+  "Warung Rahayu"
+ ],
+ "supermarket": [
+  "Denny’s Mart (Big Supermarket)",
+  "Swalayan Pagi",
+  "Zasgo Mart Express",
+  "Dennu's smart",
+  "Little house shop",
+  "Toko roxy mart"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Internasional Komodo",
+  "Labuan Bajo",
+  "Terminal Nggorang"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Lapangan Bola"
+ ],
+ "tempat_ibadah_besar": [
+  "Gereja Katedral Roh Kudus, Labuan Bajo",
+  "Masjid Agung Nurul Falaq Labuan Bajo"
+ ]
 }

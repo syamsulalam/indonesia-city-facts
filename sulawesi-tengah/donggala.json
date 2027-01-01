@@ -243,6 +243,136 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Donggala",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "menara_gedung_tinggi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Donggala",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Pos Aju PMI",
+  "PMI Repeater1"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [
+  "MCK Umum (ERCB) 4 Pintu",
+  "MCK Umum (PNPM) 3 Pintu"
+ ],
+ "hotel": [
+  "Prince John Dive Resort",
+  "Penginapan IRA"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Desa Loli Pesua (Sementara)",
+  "BMKG",
+  "Kantor Camat Banawa Tengah",
+  "Kantor Desa Limboro",
+  "Kantor Desa Salumbone",
+  "Kantor Urusan Agama Desa Limboro",
+  "UPTD Pendidikan Banawa Tengah",
+  "Kantor Desa Lampo",
+  "Kantor Desa Wani Lumbumpetigo",
+  "Balai Desa (Hancur Terdampak Tsunami)",
+  "Kantor BPD (Hancur Terdampak Gempa Bumi)",
+  "Kantor Desa Loli Pesua (Hancur Terdampak Tsunami)",
+  "Rumah Dinas Camat Banawa Tengah",
+  "Kantor LPHD",
+  "Donggala region Gov Office camp"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Kabelota",
+  "RS Umum Daerah Pendau Tambu Kabupaten Donggala",
+  "RSUD Kalelota"
+ ],
+ "klinik": [
+  "Polindes Salumbone",
+  "Poskedes Loli Saluran",
+  "Posyandu Srikaya",
+  "Posyandu",
+  "Posyandu Charara",
+  "Poskesdes Lampo",
+  "Posyandu Desa Limboro",
+  "Puskesmas Pembantu Limboro",
+  "Posyandu (Hancur akibat Tsunami)",
+  "Klinik Lapangan PMI Tompe"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SD Kelas Jauh Dusun 2",
+  "TPA",
+  "Mts Muhammadiyah Limboro",
+  "SD Negeri 11 Banawa Tengah",
+  "SD Negeri 5 Banawa Tengah",
+  "SDN 17 Banawa",
+  "SDN 21 Banawa",
+  "Madrasah Ibtidaiyah Karya Tayyibah Salumbone",
+  "SDN 10 Salumbone",
+  "SDN 3 Labuan",
+  "SDN 7 Banawa Tengah",
+  "SDN 21 SIRENJA",
+  "SMP Negeri 1 Banawa Tengah"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Rumah Makan Teggu",
+  "Warung Makar Anutapura"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

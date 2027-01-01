@@ -243,6 +243,190 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Raja_Ampat",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Raja_Ampat",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Port of Waisai Marine Park Authorities Office & Homestay Information Centre"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Raja Ampat Dive Lodge",
+  "Tabari Dive Lodge",
+  "Agusta Eco Resort",
+  "Raja Ampat dive resort",
+  "Kri Eco Resort",
+  "Misool Eco Resort",
+  "Sorido Bay Resort",
+  "West Mansuar homestay",
+  "Afud dive resort",
+  "Paparisa Homestay",
+  "Papua Explorers Resort",
+  "Raja Ampat homestay"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Bandara"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Raja Ampat",
+  "RSUD Raja Ampat"
+ ],
+ "klinik": [
+  "Puskesmas Manyaifun",
+  "Puskesmas Yenbekwan"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SMA Negeri 2 Raja Ampat",
+  "SMA Negeri 10 Raja Ampat",
+  "SMA Negeri 4 Raja Ampat",
+  "SMA Negeri 5 Raja Ampat",
+  "SMA Negeri 7 Raja Ampat",
+  "SD Inpres 11 Asukweri",
+  "SD Inpres 12 Kapadiri",
+  "SD Inpres 5 Saleo",
+  "SD Inpres 6 Waifoi",
+  "SD Inpres 7 Beo",
+  "SD Inpres 8 Urbinasopen",
+  "SD Negeri 10 Warimak",
+  "SD Negeri 11 Andey",
+  "SD Negeri 22 Pulau Tikus",
+  "SD Negeri 31 Satu Korano",
+  "SD Negeri 6 Waisilip",
+  "SD Negeri 8 Arawai",
+  "SMP Negeri 2 Raja Ampat",
+  "SMP Negeri 20 Raja Ampat",
+  "SMP Negeri 23 Raja Ampat",
+  "State Junior High School Of Yenbeser Raja Ampat",
+  "SD 14 Samate",
+  "SD Inpres 02",
+  "SD Inpres 17 Kalobo",
+  "SD Inpres 21 Kaliam",
+  "SD Inpres 25 Tolobi",
+  "SD Inpres 4 Arborek",
+  "SD Negeri 1 Saonek",
+  "SD Negeri 12 Yefman",
+  "SD Negeri 2 Waisai",
+  "SD Negeri 28 Awat",
+  "SD Negeri 29 Perum 100",
+  "SD Negeri 37 Mikiran",
+  "SD Negeri 39 Yefman Timur",
+  "SD YAPIS Lopintol",
+  "SD YPK Betfage Kabare",
+  "SD YPK Bethel Deer",
+  "SD YPK Bethel Rauki",
+  "SD YPK Ebenheizer Dibalal",
+  "SD YPK Eden Warkori/Boni",
+  "SD YPK Efata Wejim",
+  "SD YPK Elim Mneir",
+  "SD YPK Maranatha Yensner",
+  "SD YPK Marthen Luther Yenbeser",
+  "SD YPK Silo Kabilol",
+  "SD YPK Sion Warsambin",
+  "SD YPK Tabernakel Yenbekwan",
+  "SDN 25 Moko",
+  "SMA Guppi Raja Ampat",
+  "SMP Negeri 12 Raja Ampat",
+  "SMP Negeri 16 Raja Ampat",
+  "SMP Negeri 22 Raja Ampat",
+  "SMP Negeri 27 Raja Ampat",
+  "SMA Negeri 1 Raja Ampat",
+  "SMA Negeri 14 Raja Ampat",
+  "SMA Negeri 9 Raja Ampat"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Raja Ampat dive resort",
+  "Rumah Makan PONDOK LESEHAN"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Marinda",
+  "Bandara Pulau Gag",
+  "Sorong (Jefman) Airport",
+  "Folley",
+  "Waisai",
+  "Bandar Udara Kabare",
+  "Pelabuhan Lenmalas",
+  "Pelabuhan Pam",
+  "Pelabuhan Arefi",
+  "Pelabuhan Fafanlap",
+  "Pelabuhan Gag",
+  "Pelabuhan Kalobo",
+  "Pelabuhan Kofiau",
+  "Pelabuhan Selpele",
+  "Pelabuhan Waigama",
+  "Pelabuhan Wejim",
+  "Pelabuhan Yellu",
+  "Saonek",
+  "Kaliam"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Waisai"
+ ]
 }

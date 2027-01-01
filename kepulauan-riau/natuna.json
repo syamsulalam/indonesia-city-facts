@@ -235,6 +235,131 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Natuna",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Natuna",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pertemuan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Desa Teluk Buton",
+  "Kantor Kecamatan Pulau Laut"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Wisma Star Inn",
+  "Mira",
+  "De Best Hotel",
+  "Hotel Elmas",
+  "Hotel Natuna",
+  "Pulau Natuna",
+  "Natuna Dive Resort"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Desa Teluk Buton",
+  "Kantor Imigrasi Class II",
+  "Kantor Kecamatan Pulau Laut",
+  "Kantor DPRD Natuna"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Natuna",
+  "RSAU dr. Yuniati Wisma Karyani",
+  "Rumah Sakit Umum Daerah Natuna"
+ ],
+ "klinik": [
+  "Puskesmas Pulau Laut"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SMA Negeri 1 Bunguran Selatan",
+  "SDN 005 Teluk Buton",
+  "SMA Negeri 1 Bunguran Timur Laut",
+  "SMA Negeri 1 Bunguran Utara",
+  "SMA Negeri 1 Pulau Laut",
+  "SMA Negeri 1 Serasan",
+  "SMA Negeri 1 Serasan Timur",
+  "SMA Negeri 2 Bunguran Timur",
+  "SMP Negeri 3 Satap Bunguran Utara"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "NINE PILLARS"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [
+  "Gedung Sri Serindit"
+ ],
+ "hub_transportasi": [
+  "Bandar Udara Ranai"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Natuna"
+ ]
 }

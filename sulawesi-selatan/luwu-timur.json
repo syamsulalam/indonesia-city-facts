@@ -235,6 +235,335 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Luwu_Timur",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Luwu_Timur",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Green Residence",
+  "Perumahan Bumi Batara Guru",
+  "Perumahan Bumi Malili Permai",
+  "PERUMAHAN BUMI SAWITA PERMAI",
+  "Perumahan PNS Malili"
+ ],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Mega Mas",
+  "kantor notaris"
+ ],
+ "apartemen": [
+  "RUSUN POLRES LUWU TIMUR",
+  "Rusun Sumasang"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "HOTEL I LAGA LIGO",
+  "Hotel Capra",
+  "Hotel Grand Mulia",
+  "Hotel Lusiana",
+  "Hotel Mulia",
+  "Hotel Sikumbang",
+  "Hotel Sinar Harapan",
+  "Hotel Transisco",
+  "Sun Rise Hotel",
+  "WISMA GOLDEN HOUSE"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Bupati Luwu Timur",
+  "BPBD Luwu Timur",
+  "Kantor Camat Nuha",
+  "Kantor Desa Sorowako",
+  "Kantor Pemerintahan Desa Lakawali",
+  "Kantor Desa Magani",
+  "Kantor Desa Nikkel",
+  "Kantor Desa Wasuponda",
+  "Matano Player",
+  "Ontaeluwu",
+  "ORARI",
+  "PLN Wasuponda"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah I Lagaligo",
+  "Primaya Hospital Inco Sorowako",
+  "PT VALE Hospital",
+  "PUSKESMAS PLUS",
+  "RSUD I LAGALIGO"
+ ],
+ "klinik": [
+  "Puskesmas Pembantu Manurung",
+  "poskesdes lakawali",
+  "Klinik Wawondula",
+  "APOTEK PUNCAK INDAH",
+  "Klinik Polres Luwu Timur",
+  "Klinik PT.Vale Indonesia"
+ ],
+ "kampus": [
+  "Politeknik Soroako"
+ ],
+ "sekolah": [
+  "SDN 279 Rante Angin",
+  "SDN 232 Wulasi",
+  "SMA Negeri 1 Angkona",
+  "SMA Negeri 1 Burau",
+  "SMA Negeri 1 Kalaena",
+  "SMA Negeri 1 Mangkutana",
+  "SMA Negeri 1 Nuha",
+  "SMA Negeri 1 Tomoni",
+  "SMA Negeri 1 Towuti",
+  "SMA Negeri 1 Wasuponda",
+  "SMA Negeri 1 Wotu",
+  "SMA Negeri 10 Luwu Timur",
+  "SMA NEGERI 12 LUWU TIMUR",
+  "SMA Negeri 2 Towuti",
+  "SMPN 3 Malili",
+  "UPT SMA NEGERI 1 LUWU TIMUR",
+  "SD Negeri 123 Tarengge",
+  "SMP Negeri 3 Angkona",
+  "MI DDI ANGKONA",
+  "MTS DDI ANGKONA",
+  "MTs Islahul Muslimin",
+  "SD NEGERI 202 TAMPINNA",
+  "SD NEGERI 210 MALIWOWO",
+  "SD NEGERI 212 BUBU",
+  "SD Negeri 270 Matompi",
+  "SD YPS Lawewu",
+  "SD YPS Singkole",
+  "SDN 223 Balantang",
+  "SDN 228 LAGAROANG",
+  "SDN 231 Lakawali",
+  "SMA NEGERI 1 MALILI",
+  "SMA NEGERI 2 MALILI",
+  "SMA YPS SOROWAKO",
+  "SMK BUDI UTOMO",
+  "SMK NEGERI 1 MALILI",
+  "SMP NEGERI 1 MALILI",
+  "SMP Negeri 1 Wasuponda",
+  "SMP NEGERI 2 MALILI",
+  "SMP Sumasang",
+  "SMP YPS SOROAKO",
+  "SMP/SMA YAPMAN",
+  "TK AL-IKHWAN Pabeta"
+ ],
+ "bank": [
+  "BTN",
+  "BNI",
+  "BRI",
+  "Bank Mandiri",
+  "Bank Sulselbar Cabang Malili",
+  "Bank BNI",
+  "Bank BRI",
+  "Bank SULSELBAR"
+ ],
+ "showroom_kendaraan": [
+  "Suzuki Megah Putra Sejahtera Malili",
+  "Honda",
+  "Toyota",
+  "DEALER TOYOTA KALLA MALILI"
+ ],
+ "restoran_kafe": [
+  "Kopi Kanaan",
+  "Warung Bakso Cinta",
+  "Warung Makan Padang Uda Joni",
+  "533 CAFE",
+  "Bakso",
+  "Bakso Granat",
+  "BAKSO MAS UNTUNG",
+  "C'Bezt_friedchicken",
+  "Cafe and Resto D' Orange",
+  "CAFE D'ORANGE",
+  "CAFE TEXTURE",
+  "Cendana, Inn",
+  "Es Kotor Salwa",
+  "Es Mataram 77",
+  "Happy Garden",
+  "Hola Mola\\",
+  "Kedai 42",
+  "Kedai Caca",
+  "Kedai Haya",
+  "key gelato",
+  "Kopi Api",
+  "Legend Malili",
+  "Mass Untung",
+  "MIXI",
+  "Pisang Kipas",
+  "Pujasera Malili",
+  "RED CHIKEN MALILI",
+  "Replika Coffee",
+  "Restaurant Lusiana",
+  "RM Bakso Mas Wahyu",
+  "RM Pondok Bambu",
+  "RUMAH MAKAN KHAS LUWU TIMUR",
+  "RUMAH MAKAN MUTIARA",
+  "RUMAH TEDUH COFFEE",
+  "Sari Laut Mas Eman",
+  "Sate Madura",
+  "Teras Inayah",
+  "Warkop Defa",
+  "Warung Bakso Mas Tono Balantang",
+  "WARUNG BUNDA INAH",
+  "Warung Makan Bunda Inah 2",
+  "Warung Makan Makassar",
+  "Warung Makan Sari Laut Sabar Menunggu",
+  "Warung Mas Bagong",
+  "Warung Merah",
+  "WARUNG PALLUBASA SAMSAT",
+  "Warung Pangkep Malili",
+  "WARUNG PUTRA SOLO",
+  "Warung Sate Mas Daeng",
+  "Warung Sumber Rejeki",
+  "Al Maidah",
+  "Coto H Bidol",
+  "Coto Makassar",
+  "Excellent Fried Chicken",
+  "Kedai \"Mie Puncak\"",
+  "Mie Titik",
+  "Nasi Kuning Begadang",
+  "PUJASERA",
+  "Rest. Krakatau",
+  "RM Bibi",
+  "RM Bu De",
+  "RM Dije",
+  "RM Girandi",
+  "RM Tamara",
+  "Sop Saudara",
+  "TAB",
+  "Warung",
+  "Warung Makan Berkah",
+  "Warung Makan Matano"
+ ],
+ "supermarket": [
+  "TOKO VERBECK",
+  "Toko Baru"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandara Sorowako",
+  "Terminal Wawondula",
+  "Malili Airport",
+  "Terminal Makassar",
+  "Terminal Palopo"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "D Gym",
+  "Lap Sepakbola Oldcamp",
+  "Lap Sepakbola PERSESOS",
+  "Lap Tenis Lawewu",
+  "Lap Tennis Pontada",
+  "Lap Volley",
+  "Lap. Sepak Bola SMA YPS",
+  "Lapangan Basket Salonsa",
+  "Lapangan Benteng",
+  "Lapangan Tenis Salonsa",
+  "Lapangan Tima",
+  "Lapangan YPS",
+  "Dojo",
+  "Driving Range",
+  "F Gym",
+  "Golf Course",
+  "lap. sawerigading",
+  "Lapangan Futsal"
+ ],
+ "tempat_ibadah_besar": [
+  "MASJID AGUNG MALILI"
+ ]
 }

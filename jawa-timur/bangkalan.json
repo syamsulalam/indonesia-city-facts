@@ -251,6 +251,311 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Bangkalan",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "menara_gedung_tinggi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Bangkalan",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Griya Anugerah Residence",
+  "Perumahan Citra Nova",
+  "Perumahan Pondok Darussalam",
+  "Royal Garden",
+  "Sokapark",
+  "Perumahan Graha Trunojoyo/Cendana",
+  "Perumahan Telang Asri - Bangkalan"
+ ],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Ganesha Operation",
+  "Balai Desa Konang",
+  "Kantor DPRD Kabupaten Bangkalan",
+  "Kantor Pemda Bangkalan",
+  "Kantor Pengelolaan Keuangan dan Aset Daerah",
+  "Kelurahan Mlajah"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [
+  "Gedung Rektorat - UTM"
+ ],
+ "hotel": [
+  "Ningrat Traditional Hotel"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Kecamatan Blega",
+  "Kantor Kecamatan Konang",
+  "Kantor Pertanahan (ATR/BPN)",
+  "Dinas Pertanian",
+  "KEPALA DESA ROSEP"
+ ],
+ "rumah_sakit": [
+  "RS Khusus Bedah Heart and Surgery",
+  "RS Umum Daerah Syarifah Ambami Rato Ebu",
+  "RS Umum Lukas",
+  "RS Ibu Dan Anak Hikmah Sawi",
+  "RS Ibu dan Anak Aisyiyah",
+  "RS Ibu dan Anak Glamour Husada Kebun",
+  "RS Khusus Bedah Al Ishaqiy",
+  "RS Umum Anna Medika Madura",
+  "Puskesmas Kamal",
+  "Puskesmas Blega",
+  "RSUD Syarifah Ambami Rato Ebu"
+ ],
+ "klinik": [
+  "Klinik Arsyifa Fiest Medika",
+  "Klinik Pratama"
+ ],
+ "kampus": [
+  "Ruang Kuliah Bersama B",
+  "Sekretariat MPA. GHUBATRAS",
+  "auditorium",
+  "Fakultas Hukum",
+  "Fakultas Ilmu Sosial dan Budaya",
+  "Fakultas Pertanian dan Ruang Dosen",
+  "Gedung fakultas Teknik",
+  "Gedung RKB - C",
+  "Gedung Sekber UKM",
+  "GSC",
+  "Laboratorium Dasar",
+  "Laboratorium Ilmu Kelautan dan TIP",
+  "Laboratorium Komputer dan KWU",
+  "Masjid Nurur Rahman",
+  "Parkir Bus Kampus",
+  "Perpustakaan Lama",
+  "Ruang Baca Fakultas ekonomi",
+  "Ruang dosen Fakultas Ekonomi",
+  "Ruang Kuliah Bersama A",
+  "sosiologi",
+  "Gedung Soft Skill",
+  "Lab. Bisnis Intelijen Sistem",
+  "LPPM",
+  "Fakultas Teknik - UTM",
+  "Lab TI Jurusan Informatika - UTM",
+  "Universitas Trunojoyo Madura",
+  "Gedung Pertemuan - UTM",
+  "Lapangan Futsal Fakultas Teknik - UTM"
+ ],
+ "sekolah": [
+  "Pondok Pesantren Irsyaduth Thalibin As-Syafi'iyyah Parseh Rosep",
+  "SMP Islam Raudlatul Ulum",
+  "SMP Plus Al-Imaad",
+  "SMP SABILAL MUHTADIN",
+  "SMP Sunan Ampel Tragah 02",
+  "SMPI AL-ANWAR AS-SHOLAH",
+  "SMPIT Mutiara Ilmu",
+  "SMP Al Amin Klampis",
+  "SMP Al Faruq",
+  "SMP Zainal Abidin",
+  "SMK AL BAISUNY",
+  "SDN PANYEPEN 4",
+  "SMP Sunan Ampel",
+  "SMPN 1 Blega",
+  "SMPN 2 Kokop",
+  "MI NURUL HIKMAH",
+  "SMP SMA Islam Blega",
+  "SMP Ijadul Himam",
+  "Pondok Pesantren",
+  "SDN Blega 4",
+  "SMP Islam Al Falah",
+  "SMP Manhajussawi",
+  "SMP SMA Al Hamidiyah",
+  "SMP Ulul Albab",
+  "SDN Bates 2",
+  "SDN Blega 1",
+  "SDN Blega 2",
+  "SDN Blega 6",
+  "SDN Blega Oloh",
+  "SDN Gigir 1",
+  "SDN Gigir 3",
+  "SDN Kajjan 1",
+  "SDN Karang Gayam 2",
+  "SDN Panjalinan",
+  "SMK Kesehatan Al Ibrohimy",
+  "SMP Al Munawwir",
+  "MA Al Akhyariyah",
+  "MIN 1 Bangkalan",
+  "PP Thoriqul Huda Alkhoziny",
+  "SDN Blega 3",
+  "SDN Gigir 2",
+  "SDN Lombang Dajah 1",
+  "SMKN 1 Blega",
+  "SMPN 1 Tragah",
+  "SMPN 2 Blega",
+  "SDIT Mutiara Ilmu Bangkalan",
+  "SDN Bandung 1 - 3",
+  "SDN Bates 3",
+  "SDN Kajjan 2",
+  "SMAN 1 Bangkalan",
+  "SMP Nurul Arifin",
+  "SMPN 1 Konang",
+  "SDN Kampao",
+  "SDN Karang Nangkah 1",
+  "SDN Nyormanis 1",
+  "SDN Nyormanis 2",
+  "SDN ROSEP 1",
+  "SMPN 1 Modung",
+  "SMPN 2 Modung",
+  "TK Sonata",
+  "Rumah Tahfidz Nurul Islam",
+  "SD pangpong",
+  "SDN Karang Nangkah 2",
+  "SDN Karang Panasan",
+  "SDN Kemayoran 1",
+  "SDN Kemayoran 3 Bangkalan",
+  "SMA NEGERI 1 AROSBAYA",
+  "SMAN 1 Blega",
+  "SMAN 1 Kamal",
+  "SMK Al Kholiliyah Bangkalan",
+  "SMK Negeri 3 Bangkalan",
+  "SMK Permahisa",
+  "SMKN 1 Bangkalan",
+  "SMKN 1 Kamal",
+  "SMPN 1 Bangkalan",
+  "SMPN 1 Burneh",
+  "SMPN 1 Galis Bangklalan",
+  "SMPN 1 Kamal",
+  "SMPN 1 Kwanyar",
+  "SMPN 1 Socah",
+  "SMPN 1 Tanah Merah",
+  "SMPN 2 Bangkalan",
+  "SMPN 2 Burneh",
+  "SMPN 2 Galis Bangkalan",
+  "SMPN 2 Kamal",
+  "SMPN 2 Konang",
+  "SMPN 2 Kwanyar",
+  "SMPN 2 Socah",
+  "SMPN 2 Tanah Merah",
+  "SMPN 2 Tragah",
+  "SMPN 3 Bangkalan",
+  "SMPN 3 Burneh",
+  "SMPN 3 Satap Galis",
+  "SMPN 3 Tanah Merah",
+  "SMPN 4 Bangkalan",
+  "SMPN 4 Satap Konang",
+  "SMPN 5 Bangkalan",
+  "SMPN 6 Bangkalan",
+  "SMPN 7 Bangkalan"
+ ],
+ "bank": [
+  "BNI",
+  "BRI",
+  "Bank Jatim",
+  "Bank BRI",
+  "ATM BNI AKA Jaya Kamal",
+  "Bank BNI 46",
+  "Bank Jatim Kamal"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Bebek Songkem Pak Salim",
+  "KV2",
+  "Mie Bossman",
+  "Mie Endess",
+  "Bebek Sinjay",
+  "Mie Ayam",
+  "Warung Bu Madun",
+  "kantin tapay"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Kamal",
+  "Telang",
+  "Subterminal Bancaran",
+  "Terminal Bus Bangkalan"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Telang asri"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung",
+  "Masjid Agung Bangkalan"
+ ]
 }

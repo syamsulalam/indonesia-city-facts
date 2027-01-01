@@ -259,6 +259,331 @@
     "url": "https://id.wikipedia.org/wiki/Kota_Tarakan",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Grand_Tarakan_Mall",
+    "catatan": ""
+   },
+   {
+    "url": "https://id.wikipedia.org/wiki/Kota_Tarakan",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Swiss-Belhotel_Tarakan",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Tarakan",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pertemuan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Darussalam",
+  "Perumahan Griya Harmoni"
+ ],
+ "mall": [
+  "Grand Tarakan Mall",
+  "THM Plaza",
+  "Tarakan Mall",
+  "Ramayana Gusher Plaza"
+ ],
+ "gedung_perkantoran": [
+  "Tarakan Mall"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Swiss-Belhotel Tarakan",
+  "Swiss-Belhotel",
+  "Hotel Dynasty",
+  "Dynasty Hotel",
+  "Hotel Galaxy",
+  "Hotel Gembira",
+  "Hotel Mutiara",
+  "Hotel Paradise",
+  "Hotel Taufiq",
+  "Royal Tarakan",
+  "Surya Golden Hotel",
+  "Tarakan Plaza"
+ ],
+ "gedung_pemerintah": [
+  "Kantor UPB Binalatung",
+  "Eks Kantor Kecamatan Tarakan Barat",
+  "Kantor Kecamatan Tarakan Tengah",
+  "Kantor Kelurahan Gunung Lingkas",
+  "Kantor Kelurahan Kampung 1 Skip",
+  "Kantor Kelurahan Kampung Empat",
+  "Kantor Kelurahan Kampung Enam",
+  "Kantor Kelurahan Karang Anyar",
+  "Kantor Kelurahan Karang Anyar Pantai",
+  "Kantor Kelurahan Karang Balik",
+  "Kantor Kelurahan Karang Harapan",
+  "Kantor Kelurahan Karang Rejo",
+  "Kantor Kelurahan Lingkas Ujung",
+  "Kantor Kelurahan Mamburungan",
+  "Kantor Kelurahan Mamburungan Timur",
+  "Kantor Kelurahan Pamusian",
+  "Kantor Kelurahan Pantai Amal",
+  "Kantor Kelurahan Sebengkok",
+  "Kantor Kelurahan Selumit",
+  "Kantor Kelurahan Selumit Pantai",
+  "Kantor Kecamatan Tarakan Timur",
+  "Kantor Kecamatan Tarakan Utara",
+  "Kantor Kelurahan Juata Kerikil",
+  "Kantor Kelurahan Juata Laut",
+  "Kantor Kelurahan Juata Permai",
+  "Kantor Pertanahan Kota Tarakan",
+  "Kantor Urusan Agama Kec. Tarakan Tengah",
+  "Badan Kepegawaian Daerah",
+  "Badan Pemeriksa Keuangan Perwakilan Kalimantan Utara",
+  "Balai Desa Karang Anyar",
+  "Bea Cukai Kota Tarakan",
+  "BPS Kota Tarakan",
+  "Gedung DPRD Kota Tarakan",
+  "Gedung Gadis Kota Tarakan",
+  "Kantor Camat Tarakan Barat",
+  "Kanwil Ditjen Perbendaharaan Prov. Kalimantan Utara",
+  "Tarakan Mayor's Office",
+  "Badan Kepegawaian Negara Tarakan",
+  "Badan Kesatuan Bangsa dan Politik Kota Tarakan",
+  "Balai Pengendalian dan Pengawasan Mutu Hasil Kelautan dan Perikanan Tarakan",
+  "Bawaslu Kota Tarakan",
+  "Dinas Kesehatan Kota Tarakan",
+  "Dinas Pendidikan Kota Tarakan",
+  "Gedung Serbaguna Pemkot Tarakan",
+  "Inspektorat Kota Tarakan",
+  "Kantor Kementerian Agama Kota Tarakan",
+  "Kantor Kesyahbandaran dan Otoritas Pelabuhan Kelas III Tarakan",
+  "Kantor Perwakilan Daerah Kab. Malinau Kota Tarakan",
+  "Kantor Perwakilan Daerah Kab. Nunukan Kota Tarakan",
+  "Majelis Ulama Indonesia Kota Tarakan",
+  "Mal Pelayanan Publik Kota Tarakan",
+  "UPTD. LPMHP Dinas Perikanan Kota Tarakan",
+  "Kantor Perwakilan Daerah Kab. Tana Tidung Kota Tarakan"
+ ],
+ "rumah_sakit": [
+  "RSUD dr. Jusuf SK",
+  "RSU Kota Tarakan",
+  "RS Al-Ilyas Tarakan",
+  "RS Pertamedika Tarakan",
+  "RS Bhayangkara Tarakan",
+  "RS Umum Carsa Tarakan",
+  "Rumkital Ilyas",
+  "Rumah Sakit Pertamina Tarakan",
+  "Rumah Sakit Umum Tarakan"
+ ],
+ "klinik": [
+  "Puskesmas Gunung Lingkas",
+  "Puskesmas Mamburungan",
+  "Puskesmas Karang Rejo",
+  "Puskesmas Pantai Amal",
+  "Puskesmas Sebengkok",
+  "Posyandu Lumba-lumba"
+ ],
+ "kampus": [
+  "Universitas Borneo Tarakan",
+  "STIE Bulungan Tarakan",
+  "STIKES Nusantara",
+  "Universitas Terbuka Tarakan"
+ ],
+ "sekolah": [
+  "SMA Negeri 1 Tarakan",
+  "SMP Negeri 2 Tarakan",
+  "SMA Muhammadiyah Tarakan",
+  "SD Muhammadiyah 1 Tarakan",
+  "MAN Tarakan",
+  "SDN Utama 1 Tarakan",
+  "Sekolah Indo Tionghoa",
+  "SMA Hang Tuah Tarakan",
+  "SMK Negeri 4 Tarakan",
+  "Kompleks Pendidikan Yayasan Don Bosco",
+  "SD Negeri 003 Tarakan",
+  "SD Negeri 004 Sebengkok",
+  "SD Negeri 006 Tarakan",
+  "SD Negeri 010 Selumit",
+  "SD Negeri 011 Karang Balik",
+  "SD Negeri 017 Tarakan",
+  "SD Negeri 020 Sebengkok",
+  "SD Negeri 029 Tarakan",
+  "SD Negeri 036 Kampung Baru",
+  "SD Negeri 037 Tarakan",
+  "SMK Negeri 1 Tarakan",
+  "SMK Negeri 2 Tarakan",
+  "SMP Hang Tuah",
+  "SMP Negeri 1 Tarakan",
+  "SMP Negeri 13 Tarakan",
+  "SMP Negeri 4 Tarakan",
+  "SMP Negeri 5 Tarakan",
+  "SMP Negeri 7 Tarakan",
+  "SMPN 10 Tarakan",
+  "SD Negeri 005 Tarakan",
+  "SD Negeri 007 Mamburungan",
+  "SD Negeri 008 Tarakan",
+  "SD Negeri 024 Tarakan",
+  "SD Negeri 035 Tarakan",
+  "SD Swasta Frater Don Bosco",
+  "SKB Kota Tarakan",
+  "SMP Swasta Frater Don Bosco",
+  "SMP Negeri 12 Tarakan"
+ ],
+ "bank": [
+  "BNI",
+  "Bank Mandiri",
+  "BRI",
+  "Bank Central Asia",
+  "ATM BERSAMA Unit PT. Intraca",
+  "Bank Indonesia Cab. Tarakan",
+  "BRI Unit Juata Kerikil",
+  "btn"
+ ],
+ "showroom_kendaraan": [
+  "Toyota Sumber Harapan"
+ ],
+ "restoran_kafe": [
+  "Firsthand Coffee Bar",
+  "Pizza Hut",
+  "Kopi Kenangan",
+  "Coffee and Saraba",
+  "Kopi Jon",
+  "Malabar Resto & Coffee",
+  "Orchid Resto and Cafe",
+  "RM Padang \"Mak Enek\"",
+  "Waring Mister Agung"
+ ],
+ "supermarket": [
+  "Bigmart"
+ ],
+ "gedung_pertemuan": [
+  "Gedung Wanita Kota Tarakan",
+  "Tarakan Art & Convention Centre (TACC)"
+ ],
+ "hub_transportasi": [
+  "Bandar Udara Juwata",
+  "Pelabuhan Malundung Tarakan"
+ ],
+ "pabrik": [
+  "SMK Negeri 4 Tarakan",
+  "MISAJA MITRA, PT",
+  "PT. DMA",
+  "PT. Intracawood Manufacturing"
+ ],
+ "sarana_olahraga": [
+  "Shaka Badminton",
+  "GOR",
+  "GOR Banua",
+  "Stadion Datu Adil",
+  "Lapangan Golf"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Al Ma'arif"
+ ]
 }

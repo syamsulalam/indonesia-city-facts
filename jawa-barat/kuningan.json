@@ -251,6 +251,248 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Kuningan",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Kuningan",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Kuningan",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pertemuan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perwata Residence",
+  "Buana Cigadung Residence",
+  "Perumahan Pesona Mutiara Kasturi Kuningan"
+ ],
+ "mall": [
+  "Yogya Cijoho"
+ ],
+ "gedung_perkantoran": [
+  "Terbit Toserba",
+  "Kantor Kepala Desa Tangkolo",
+  "INDOMART / ALFAMART Rest Area Cirendang Kuningan",
+  "Rest Area Cirendang Kuningan"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Jehans",
+  "Horison - Tirta Sanita",
+  "Hotel Bonanza",
+  "Hotel Cipanas",
+  "Hotel Flamboyan",
+  "Hotel Rahayu",
+  "Losmen Campernik",
+  "Losmen Pondok Kabayan",
+  "Penginapan Sasti",
+  "Hotel Purnama"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Bupati Kuningan",
+  "Balai Desa Darma",
+  "Dinas Tata Ruang dan Ciptakarya Kabupaten Kuningan",
+  "Kantor Kepala Desa Tangkolo",
+  "LP Kuningan",
+  "PEMDES TIRTAWANGUNAN",
+  "Kejaksaan Negeri Kuningan",
+  "Balai Desa Windujanten",
+  "DPRD Kabupaten Kuningan",
+  "Kantor Kecamatan Kadugede"
+ ],
+ "rumah_sakit": [
+  "RS Umum Aria Kamuning",
+  "RS Umum Sekar Kamulyan",
+  "RS Mitra Husada Ciawigebang",
+  "RS Jantung Hasna Medika Kuningan",
+  "RS Umum Wijaya Kusumah",
+  "RS Umum Daerah 45 Kuningan",
+  "RS Umum Juanda",
+  "RS Umum Daerah Linggajati Kuningan",
+  "RS Permata Kuningan",
+  "RS Pradipa Medika",
+  "RS Umum El-Syifa",
+  "RS Umum Kuningan Medical Center",
+  "RS Umum KMC Luragung",
+  "RSUD Linggajati",
+  "POSKESDES Mekarmukti",
+  "POLINDES",
+  "RSUD Kuningan",
+  "RS. Juanda",
+  "Rumah Sakit El-Syifa",
+  "Kuningan Medical Center"
+ ],
+ "klinik": [],
+ "kampus": [
+  "Universitas Kuningan",
+  "Sekolah Tinggi Ilmu Kesehatan Kuningan (STIKKU)"
+ ],
+ "sekolah": [
+  "SMA Negeri 1 Kuningan",
+  "Pondok Pesantren Nurul Hadid Kuningan",
+  "MIS Yashuda Darma",
+  "MTS Negeri 5 Kuningan",
+  "SD Negeri 2 Darma",
+  "Pondok Pesantren Darussalam",
+  "SD Negeri 1 Darma",
+  "Pondok Pesantren Husnul Khotimah",
+  "Pondok Pesantren Husnul Khotimah 2",
+  "SDN Sadamantra",
+  "SDN 2 CIbuntu",
+  "SDN 3 SAMPORA",
+  "SMAN 1 Lebakwangi",
+  "SMK Karya Nasional Kuningan",
+  "SMKN 3 Kuningan",
+  "SMPN 3 CILIMUS",
+  "SD Negeri 1 Kadugede",
+  "SD Negeri 1 Windujanten",
+  "SDN 1 Ciporang",
+  "SDN 1 SAMPORA",
+  "SDN 2 SAMPORA",
+  "SMA Negeri 1 Cigugur",
+  "SMA Negeri 1 Kadugede",
+  "SMA Negeri 2 Kuningan",
+  "SMA Negeri 3 Kuningan",
+  "SMK Bhakti Husada Kuningan",
+  "SMP Negeri 1 Kadugede",
+  "SMP Negeri 1 Kuningan",
+  "SMP Negeri 7 Kuningan",
+  "TK NEGERI SAMPORA"
+ ],
+ "bank": [
+  "BJB"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "QQ Cafe Resto",
+  "Jagabumi Coffee",
+  "Empal Gentong Mang Hasan",
+  "KALIGANECOFFEE",
+  "Titik Teh",
+  "Doyan Ayam Kuningan, Kuningan",
+  "RM. Flamboyant",
+  "Goyang Lidah",
+  "Alinda",
+  "Grage Lanai",
+  "Kajene Forest",
+  "Laksana",
+  "Mie Ayam Boetoen",
+  "Rumah Makan Cipondok",
+  "Rumah Makan Ibu Inah",
+  "Sate Beber Kuningan"
+ ],
+ "supermarket": [
+  "Fajar Toserba",
+  "Warung Ce Aah",
+  "Warung WHO"
+ ],
+ "gedung_pertemuan": [
+  "Raja Seafood"
+ ],
+ "hub_transportasi": [
+  "Terminal Bis Tipe A. Kertawangunan Kabupaten Kuningan",
+  "Terminal Kadugede",
+  "Terminal Tipe A Kertawangunan"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Lapangan Voli",
+  "LAPANGAN VOLLY BALL",
+  "Masud Wisnu Saputra"
+ ],
+ "tempat_ibadah_besar": [
+  "Kuningan Islamic Center"
+ ]
 }

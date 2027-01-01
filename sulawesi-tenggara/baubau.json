@@ -243,6 +243,464 @@
     "url": "https://id.wikipedia.org/wiki/Kota_Baubau",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Baubau",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Kuda Putih",
+  "Perumahan Medi Brata"
+ ],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Camat Bungi",
+  "Kantor Lurah Palabusa",
+  "Kiosk/Kios",
+  "Kantor Lurah Kadolo Katapi",
+  "Kantor Pertanahan"
+ ],
+ "apartemen": [
+  "Rusun Wameo 1",
+  "Rusun Wamo 2"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Lixxio Hotel",
+  "Hotel Galaxy Inn",
+  "Bravo Hotel",
+  "Hotel Elizabeth",
+  "Hotel Mustia",
+  "Hotel Rajawali",
+  "Calista Beach Hotel",
+  "fafd",
+  "Hotel Annisa",
+  "Hotel Hanura",
+  "Hotel Liliyana",
+  "Hotel Lina",
+  "Hotel Rosihan",
+  "Hotel Yustisari"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Imigrasi Kelas III Baubau",
+  "Kantor Lurah Kali-lia",
+  "Kantor Lurah Lowu-Lowu",
+  "Kantor Camat Bungi",
+  "Kantor lurah Kampeonaho",
+  "Kantor Lurah kantalai",
+  "Kantor Lurah Palabusa",
+  "Kantor Lurah Kadolo Katapi",
+  "Kantor Lurah Gonda Baru",
+  "Kantor Lurah Kaisabu Baru",
+  "Kantor Lurah Kolese",
+  "Kantor Lurah Liwuto",
+  "Kantor Lurah Tanganapada",
+  "Kantor Lurah Waliabuku",
+  "Rumah Jabatan Bupati Buton",
+  "Dinas Pehubungan Bau Bau",
+  "Dinas Pekerjaan Umum dan Perumahan Rakyat Bau - Bau",
+  "Dinas Pendapatan Daerah Kota Bau - Bau",
+  "Dinas Sosial Tenaga Kerja dan Transmigrasi Bau Bau",
+  "Kantor Bapedalda Kota Baubau",
+  "Kantor BAPPEDA Kota Baubau",
+  "Kantor BKBPP Kota Baubau",
+  "Kantor BKDD Bau - Bau",
+  "Kantor BPBD Kota Baubau",
+  "Kantor BULOG Bau - Bau",
+  "Kantor Camat Batupoaro",
+  "Kantor Camat Betoambari",
+  "Kantor Camat Kokalukuna",
+  "Kantor Camat Lea-Lea",
+  "Kantor Camat Murhum",
+  "Kantor Camat Sorawolio",
+  "Kantor Camat Wolio",
+  "Kantor Dinas Perhubungan Kota Baubau",
+  "Kantor Dinas Perindustrian, Perdagangan dan Koperasi Kota Bauabu",
+  "Kantor DPRD Kota Baubau",
+  "Kantor Kejaksaan Negeri Baubau",
+  "Kantor Kesbang dan Linmas Kota Baubau",
+  "Kantor Lurah Baadia",
+  "Kantor Lurah Bataraguru",
+  "Kantor Lurah Batulo",
+  "Kantor Lurah Bone-Bone",
+  "Kantor Lurah Bugi",
+  "Kantor Lurah Bukit Wolio Indah",
+  "Kantor Lurah Kadolo",
+  "Kantor Lurah Kadolomoko",
+  "Kantor Lurah Kaobula",
+  "Kantor Lurah Karya Baru",
+  "Kantor Lurah Katobengke",
+  "Kantor Lurah Kolese Lama",
+  "Kantor Lurah Labalawa",
+  "Kantor Lurah Lakologou",
+  "Kantor Lurah Lamangga",
+  "Kantor Lurah Lanto",
+  "kantor Lurah Liabuku",
+  "Kantor Lurah Lipu",
+  "Kantor Lurah Melai",
+  "Kantor Lurah Nganganaumala",
+  "Kantor Lurah Ngkari-Ngkari",
+  "Kantor Lurah Sukanayo",
+  "Kantor Lurah Sulaa",
+  "Kantor Lurah Tampuna",
+  "Kantor Lurah Tarafu",
+  "Kantor Lurah Tomba",
+  "Kantor Lurah Waborobo",
+  "Kantor Lurah Wajo",
+  "Kantor Lurah Wale",
+  "Kantor Lurah Wameo",
+  "Kantor Lurah Wangkanapi",
+  "Kantor Lurah Waruruma",
+  "Kantor Pajak Baubau",
+  "Kantor Samsat Baubau",
+  "Kantor SAR Bau Bau",
+  "Kemenag Kantor Kota Bau Bau",
+  "Kompleks Rumah Jabatan Walikota Baubau",
+  "Pengadilan Agama Klas II Bau Bau",
+  "Rujab Bupati Buton",
+  "Badan Pemberdayaan Masyarakat Kota Baubau",
+  "balai pertemuan kolagan",
+  "ex Kantor DPRD Kab. Buton",
+  "Kantor BPS Kota Baubau",
+  "Kantor Dinas Kebersihan, Pertamanan dan Pemakaman",
+  "Kantor Dinas Kesehatan Kota Baubau",
+  "Kantor imigrasi",
+  "Kantor KPU Kota Baubau",
+  "Kantor PDAM Kabupaten Buton",
+  "Kantor PDAM Kota Baubau",
+  "Kantor Pelni Cabang Baubau",
+  "Kantor Pertanian dan Kehutanan Kota Baubau",
+  "Kantor PLN Cabang Baubau",
+  "Kantor PT Telkom Baubau",
+  "Kantor Satpol PP",
+  "Kantor Urusan Agama Kecamatan Wolio",
+  "Kantor Walikota Baubau",
+  "Kompleks Gedung Badan & Dinas Kota Baubau",
+  "KPPN Bau Bau"
+ ],
+ "rumah_sakit": [
+  "RSUD Kota Baubau",
+  "RS Murhum",
+  "RS Siloam Buton",
+  "Puskesmas Lowu-Lowu",
+  "Pustu Kantalai",
+  "poskesdes",
+  "Puskesmas",
+  "Puskesmas Bungi",
+  "Pustu Kalia-Lia",
+  "Polindes Kolagana",
+  "Pustu Palabusa",
+  "Posyandu",
+  "Polindes Kolese",
+  "Puskesmas Lakologou",
+  "Puskesmas Liwuto",
+  "RS. Bhakti Husada",
+  "Lokasi",
+  "Polindes Waliabuku",
+  "Poskesdes Waliabuku",
+  "RS Bhayangkari",
+  "RSU Murhum",
+  "Rumah Sakit Bakhti Medika"
+ ],
+ "klinik": [
+  "Puskesmas Pembantu Liabuku",
+  "Pustu Kalia-Lia",
+  "Pustu Kantalai",
+  "Pustu Waruruma",
+  "Polindes Lakologou/Rumah Bidan",
+  "Puskesmas Kadolomoko",
+  "Puskemas Katobengke",
+  "Puskesmas Bataraguru",
+  "Puskesmas Wajo",
+  "Puskesmas Wameo",
+  "Puskesmas Wolio",
+  "Pustu Sukanayo"
+ ],
+ "kampus": [
+  "AMIK Millan Dharma",
+  "Universitas Muhammadiyah Buton (Kampus 1)",
+  "Universitas Muhammadiyah Buton (Kampus 2)",
+  "Politeknik Bau-bau",
+  "STAI YPIQ",
+  "Universitas Dayanu Ikhsanuddin"
+ ],
+ "sekolah": [
+  "MIS Jabal Nur",
+  "Pesantren Putri AL-AMANAH Liabuku",
+  "Ponpes Putra Darussalam, Liabuku",
+  "SDN 1 Bataraguru",
+  "SDN 1 Liabuku",
+  "SDN 1 Lowu-Lowu",
+  "SDN 2 LIABUKU",
+  "SDN 2 Lowu-Lowu",
+  "SDN Kalia-Lia",
+  "SDN Wonco",
+  "SDNK Wamembe",
+  "SLB Bungi",
+  "SMAN 5 Baubau",
+  "TK Mabe Lestari",
+  "SDN 2 Wonco",
+  "Sekolah REGINA PACIS",
+  "SMP Negeri 9 Baubau",
+  "SD Negeri 1 Bugi",
+  "SD Negeri Karya Baru",
+  "MIN Baubau",
+  "SDN 1 Katobengke",
+  "SDN 1 Labalawa",
+  "SDN 1 Nganganaumala",
+  "SDN 2 Katobengke",
+  "SDN 2 Nganganaumala",
+  "SDN 3 Baubau",
+  "SMP N 8 Baubau",
+  "MAN Baubau",
+  "MAS Al Amanah",
+  "MAS Al-Syaikh Abdul Wahid",
+  "MIN 2 Baubau",
+  "MIS At Taqwa",
+  "MIS.S Al Aziz Palatiga",
+  "MTs.S Al Amanah",
+  "MTS.S Al Aziz Palatiga",
+  "MTs.S Al Huda Sorawolio",
+  "MTs.S Al-Syaikh Abdul Wahid",
+  "MTs.S At Taqwa",
+  "SD Integral Hidayatullah",
+  "SDLBN Waborobo",
+  "SDN 1 Baadia",
+  "SDN 1 Batulo",
+  "SDN 1 Baubau",
+  "SDN 1 Bone-Bone",
+  "SDN 1 Lamangga",
+  "SDN 1 Pulau Makasar",
+  "SDN 1 Topa",
+  "SDN 1 Wajo",
+  "SDN 1 Wameo",
+  "SDN 2 Bataraguru",
+  "SDN 2 Batulo",
+  "SDN 2 Bone-Bone",
+  "SDN 2 Kaobula",
+  "SDN 2 Labalawa",
+  "SDN 2 Lamangga",
+  "SDN 2 Palatiga",
+  "SDN 2 Pulau Makasar",
+  "SDN 2 Wameo",
+  "SDN 3 Katobngke",
+  "SDN 3 Lowu-Lowu",
+  "SDN 3 Pulau Makasar",
+  "SDN 3 Wameo",
+  "SDN 4 Wameo",
+  "SDN 6 Baubau",
+  "SDN 7 Baubau",
+  "SDN Bungi 1 Baubau",
+  "SDN Bungi 2 Baubau",
+  "SDN Gonda",
+  "SDN Kabauria",
+  "SDN Kadolomoko 1",
+  "SDN Keraton",
+  "SDN Ngkari-Ngkari",
+  "SDN Palatiga",
+  "SDN Tomba",
+  "SDN Wangkanapi",
+  "SDN Waruruma",
+  "SMAN 1 Baubau",
+  "SMAN 2 Baubau",
+  "SMAN 3 Baubau",
+  "SMAN 4 Baubau",
+  "SMAN 6 Baubau",
+  "SMAS Baaraguru",
+  "SMAS Darussalam",
+  "SMAS Muhammadiyah 2",
+  "SMAS Muhammadiyah 2 Baubau",
+  "SMAS Mutiara",
+  "SMK Pelayaran Nusantara",
+  "SMKN 1 Baubau",
+  "SMKN 2 Baubau",
+  "SMKN 4 Baubau",
+  "SMKN 5 Baubau",
+  "SMKS Kesehatan",
+  "SMP Muhammadiyah Baubau",
+  "SMP Negeri 8 Baubau",
+  "SMPLB Kokalukuna",
+  "SMPN 1 Baubau",
+  "SMPN 10 Baubau",
+  "SMPN 12 Baubau",
+  "SMPN 13 Baubau",
+  "SMPN 14 Baubau",
+  "SMPN 15 baubau",
+  "SMPN 17 Baubau",
+  "SMPN 3 Baubau",
+  "SMPN 4 Baubau",
+  "SMPN 5 Baubau",
+  "SMPN 6 Baubau",
+  "SMPN 7 Baubau",
+  "SMPS Bataraguru",
+  "SMPS Darussalam",
+  "SMPS Mutiara",
+  "Madrasah Ibtidaiyah Negeri Baubau",
+  "MTSN Baubau",
+  "SDN 1 Kaobula",
+  "SDN 2 Baadia",
+  "SDN 2 Baubau",
+  "SDN 2 Topa",
+  "SDN 2 Wajo",
+  "SDN 3 Nganganaumla",
+  "SDN 4 Baubau",
+  "SDN 4 Katobengke",
+  "SDN Kecil Kolagana",
+  "SDN Wamembe",
+  "SMA Manuru",
+  "SMPN 11 Baubau",
+  "SMPN 16 Baubau",
+  "SMPN 2 Baubau"
+ ],
+ "bank": [
+  "BRI",
+  "BNI",
+  "Bank Mandiri",
+  "Bank Muamalat",
+  "BANK BPD SULTRA Cabang Baubau",
+  "Bank BNI",
+  "Bank Panin Cabang Baubau",
+  "BPR Bahteramas",
+  "Bank btpn Batara Guru",
+  "Bank Ganda Lata Cabang Bau Bau"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Longlast Cafe",
+  "Warung Makan",
+  "Rumah Makan Betoambari",
+  "Ayam Goreng Silvana",
+  "Parende Segi Tiga Muara",
+  "Coto Laguntu",
+  "Warung Lestari",
+  "D' Foods & Drinks",
+  "Rumah Makan Oriental"
+ ],
+ "supermarket": [
+  "Lippo Plaza Buton",
+  "Pasar Rakyat Baubau",
+  "MGM",
+  "Pasar Umnarijoli",
+  "Alfamidi",
+  "Liwanda"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Beto Ambari",
+  "Baubau",
+  "Lapangan Tembak"
+ ],
+ "pabrik": [
+  "Kandang Ayam Potong",
+  "gudang beras",
+  "KIMKO"
+ ],
+ "sarana_olahraga": [
+  "Graha Futsal Murhum",
+  "Stadion Betoambari",
+  "Lapangan Basket",
+  "Lapangan Voli",
+  "Stadion Kota Baubau"
+ ],
+ "tempat_ibadah_besar": [
+  "Mesjid Raya Baubau"
+ ]
 }

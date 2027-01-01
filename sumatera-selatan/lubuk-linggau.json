@@ -251,6 +251,415 @@
     "url": "https://id.wikipedia.org/wiki/Kota_Lubuk_Linggau",
     "catatan": ""
    }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_pusat_perbelanjaan_di_Indonesia",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Lubuk_Linggau",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "Lippo Plaza Lubuklinggau",
+  "Lippo Mall"
+ ],
+ "gedung_perkantoran": [
+  "Kantor Camat Lubuk Linggau Barat II",
+  "Kantor Camat Lubuk Linggau Timur I",
+  "Kantor Lurah Dempo",
+  "Kantor Lurah Pelita Jaya",
+  "Kantor Lurah Tanah Periuk",
+  "Kantor Camat Lubuk Linggau Selatan I",
+  "Kantor Camat Lubuk Linggau Utara I",
+  "Kantor Lurah Bandung Kanan",
+  "Kantor Lurah Bandung Ujung",
+  "Kantor Lurah Batu Urip",
+  "Kantor Lurah Batu Urip Taba",
+  "Kantor Lurah Cereme Taba",
+  "Kantor Lurah Jawa Kanan SS",
+  "Kantor Lurah Jawa Kiri",
+  "Kantor Lurah Jogoboyo",
+  "Kantor Lurah Jukung",
+  "Kantor Lurah Karya Bakti",
+  "Kantor Lurah Kayu Ara",
+  "Kantor Lurah Keputraan",
+  "Kantor Lurah Lubuk Aman",
+  "Kantor Lurah Lubuk Linggau Ilir",
+  "Kantor Lurah Lubuk Linggau Ulu",
+  "Kantor Lurah Lubuk Tanjung",
+  "Kantor Lurah Majapahit",
+  "Kantor Lurah Marga Rahayu",
+  "Kantor Lurah Megang",
+  "Kantor Lurah Mesat Seni",
+  "Kantor Lurah Muara Enim",
+  "Kantor Lurah Nikan Jaya",
+  "Kantor Lurah Pasar Permiri",
+  "Kantor Lurah Petanang Ilir",
+  "Kantor Lurah Petanang Ulu",
+  "Kantor Lurah Ponorogo",
+  "Kantor Lurah Rahma",
+  "Kantor Lurah Senalang",
+  "Kantor Lurah Sidorejo",
+  "Kantor Lurah Simpang Periuk",
+  "Kantor Lurah Siring Agung",
+  "Kantor Lurah Sukajadi",
+  "Kantor Lurah Sumber Agung",
+  "Kantor Lurah Taba Jemekeh",
+  "Kantor Lurah Taba Koji",
+  "Kantor Lurah Taba Lestari",
+  "Kantor Lurah Taba Pingin",
+  "Kantor Lurah Tanjung Aman",
+  "Kantor Lurah Tanjung Indah",
+  "Kantor Lurah Tapak Lebar",
+  "Kantor Lurah Ulak Lebar",
+  "Kantor Lurah Ulak Surung",
+  "Kantor Lurah Watervang",
+  "Kantor Lurah Wira Karya"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "City Hotel",
+  "Cozy Style",
+  "Smart Hotel",
+  "Burza Hotel Lubuk Linggau",
+  "Hotel Abadi",
+  "Hotel Dafam Lubuk Linggau",
+  "Hotel Royal"
+ ],
+ "gedung_pemerintah": [
+  "Dinas Pengendalian Penduduk Dan Keluarga Berencana",
+  "Kantor Camat Lubuk Linggau Barat II",
+  "Kantor Camat Lubuk Linggau Timur I",
+  "Kantor Lurah Dempo",
+  "Kantor Lurah Pelita Jaya",
+  "Kantor Lurah Tanah Periuk",
+  "Kantor Camat Lubuk Linggau Selatan I",
+  "Kantor Camat Lubuk Linggau Utara I",
+  "Kantor Lurah Bandung Kanan",
+  "Kantor Lurah Bandung Ujung",
+  "Kantor Lurah Batu Urip",
+  "Kantor Lurah Batu Urip Taba",
+  "Kantor Lurah Cereme Taba",
+  "Kantor Lurah Jawa Kanan SS",
+  "Kantor Lurah Jawa Kiri",
+  "Kantor Lurah Jogoboyo",
+  "Kantor Lurah Jukung",
+  "Kantor Lurah Karya Bakti",
+  "Kantor Lurah Kayu Ara",
+  "Kantor Lurah Keputraan",
+  "Kantor Lurah Lubuk Aman",
+  "Kantor Lurah Lubuk Linggau Ilir",
+  "Kantor Lurah Lubuk Linggau Ulu",
+  "Kantor Lurah Lubuk Tanjung",
+  "Kantor Lurah Majapahit",
+  "Kantor Lurah Marga Rahayu",
+  "Kantor Lurah Megang",
+  "Kantor Lurah Mesat Seni",
+  "Kantor Lurah Muara Enim",
+  "Kantor Lurah Nikan Jaya",
+  "Kantor Lurah Pasar Permiri",
+  "Kantor Lurah Petanang Ilir",
+  "Kantor Lurah Petanang Ulu",
+  "Kantor Lurah Ponorogo",
+  "Kantor Lurah Rahma",
+  "Kantor Lurah Senalang",
+  "Kantor Lurah Sidorejo",
+  "Kantor Lurah Simpang Periuk",
+  "Kantor Lurah Siring Agung",
+  "Kantor Lurah Sukajadi",
+  "Kantor Lurah Sumber Agung",
+  "Kantor Lurah Taba Jemekeh",
+  "Kantor Lurah Taba Koji",
+  "Kantor Lurah Taba Lestari",
+  "Kantor Lurah Taba Pingin",
+  "Kantor Lurah Tanjung Aman",
+  "Kantor Lurah Tanjung Indah",
+  "Kantor Lurah Tapak Lebar",
+  "Kantor Lurah Ulak Lebar",
+  "Kantor Lurah Ulak Surung",
+  "Kantor Lurah Watervang",
+  "Kantor Lurah Wira Karya",
+  "Kantor Walikota Lubuk Linggau"
+ ],
+ "rumah_sakit": [
+  "RSUD Siti Aisyah",
+  "RS Bunda Lubuk Linggau",
+  "RS Siloam Silampari",
+  "RSIA Dwi Sari",
+  "RSIA Ananda Lubuklinggau",
+  "RS Umum Daerah petanang",
+  "Rumah Sakit Siloam",
+  "Rumah Sakit AR Bunda",
+  "RSUD Dr Sobirin"
+ ],
+ "klinik": [
+  "Pustu Petanang Ulu",
+  "Orange Beauty Clinic",
+  "Puskesmas Perumnas",
+  "Puskesmas Petanang"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SD Negeri 4 Lubuk Linggau",
+  "SD Negeri 6 Lubuk Linggau",
+  "SD Negeri 3 Lubuklinggau",
+  "SD Negeri 75 Lubuk Linggau",
+  "SLB Negeri Lubuk Linggau",
+  "SMA Negeri 3 Lubuklinggau",
+  "SMP Islam Ulul Albab",
+  "SMP Negeri 12 Lubuk Linggau",
+  "SMP Negeri 15 Lubuklinggau",
+  "SMP Negeri 4 Lubuklinggau",
+  "SMP Negeri 5 Lubuk Linggau",
+  "SMP Negeri 8 Lubuk Linggau",
+  "MA Ulul Albab",
+  "SD Negeri 82 Lubuklinggau",
+  "SD Negeri 83 Lubuklinggau",
+  "SMA Bina Satria Lubuklinggau",
+  "SMA Negeri 2 Lubuklinggau",
+  "SMKN 3 Lubuk Linggau",
+  "SD Xaverius Lubuk Linggau",
+  "SMA Xaverius Lubuk Linggau",
+  "SMAN 1 Lubuk Linggau",
+  "SMPN 2 Lubuk Linggau"
+ ],
+ "bank": [
+  "BTN",
+  "BCA",
+  "Bank Mandiri",
+  "Bank Syariah Indonesia",
+  "BNI",
+  "BRI",
+  "BRI Cabang Lubuk Linggau",
+  "Bank Danamon",
+  "Panin Bank",
+  "Bank Sinar Mas",
+  "Bank Sumsel Babel",
+  "Bank Sumsel Babel Syariah"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Pempek Mbak via",
+  "Pizza Hut",
+  "D'Best Meat Hollic",
+  "Kampung Seafood",
+  "Kopi Giling",
+  "Mang Engking Sebroyot",
+  "Mie Ayam Phoenix",
+  "Mie Ayam Watervang",
+  "Pagi Sore",
+  "Ramen Fuku ichi",
+  "Rumah Makan Singgalang",
+  "Rumah Makan Singgalang Jaya",
+  "Seafood 21",
+  "Seafood Anggraini",
+  "Sushi Inbox",
+  "Angkringan Kribo",
+  "Apple Cafe",
+  "Ayam Geprek Curup 3",
+  "Ayam Geprek Mas Andre",
+  "Ayam Geprek Teh Icuy",
+  "Ayam Jingkrak",
+  "Ayam Tulus Boxi",
+  "Bakso A'Abil",
+  "Bakso Beranak",
+  "Bakso Charles",
+  "Bakso Gaul",
+  "Bakso Goyang Lidah",
+  "Bakso Kuah Pedas",
+  "Bakso Len",
+  "Bakso Luar Biasa",
+  "Bakso Mang Boel",
+  "Bakso Mustofa",
+  "Bakso Pakde Karman",
+  "Bakso Steak",
+  "Bandrek Pinang Muda",
+  "Bebek Bakar Jontor",
+  "Bengkel Perut",
+  "Bubur Ayam AA Pariangan",
+  "Cambel Cobek",
+  "Catering Bunda Kaka",
+  "Daily Rose Bistro & Kichen",
+  "Desti Pempek",
+  "Hade Hate",
+  "Hambalayo",
+  "Ikan Bakar Djuanda",
+  "Istana Sambal",
+  "Jaman Siap Saji",
+  "Kedai Durian",
+  "Kedai Sate Mang Cholis",
+  "Kedai Serabi Gunung",
+  "Kedai Shifa",
+  "Kedai Soto Prabu",
+  "Kopi dari Hati",
+  "Kopi Janji Jiwa",
+  "Kopikuy Official",
+  "Lapo Syalom",
+  "Laraso Coffee & Resto",
+  "Mancha Kitchen",
+  "Martabak India",
+  "Martabak Jangkar",
+  "Martabak Tambi",
+  "Mie Aceh Cut Loet",
+  "Mie Ayam 111",
+  "Mie Ayam Chicmen",
+  "Mie Ayam Dapur Kito",
+  "Minumin Linggau",
+  "Model Kaka",
+  "Model Mang Asep",
+  "Monaco Resto",
+  "Nasi Bakar 88",
+  "Nasi Goreng Neti",
+  "Pasar Mambo",
+  "Pecel Lele Kings",
+  "Pecel Lele Mas Bro",
+  "Pempek & Mie Celor A08",
+  "Pempek Cek Ida",
+  "Pempek Fenny",
+  "Pempek Wong Kito",
+  "Pisang Lumer",
+  "Point Coffee",
+  "Pondok Makan Bebek",
+  "Pondok Vafe",
+  "Queen Banana",
+  "Ratu Pelangi",
+  "Remis Kaget",
+  "Richeese Factory",
+  "RM Ampera Keluarga",
+  "RM Ayam Geprek",
+  "RM Chinese Food Agong",
+  "RM Cimpago Indah",
+  "RM Putri Minang",
+  "Roti Bakar Memey",
+  "Rumah Kedua Say Story",
+  "Rumah Makan Elok",
+  "Rumah Makan Tiga Saudara",
+  "Salero Bintara",
+  "Sarapan Pagi Riska",
+  "Sate Mas NO",
+  "Sate Padang Pak War",
+  "Saung Sempurna",
+  "Say Story",
+  "Seblak Nampol",
+  "Seven Bkrr",
+  "Sga Cafe & Resto",
+  "Shaquile Cafe",
+  "SHI Cafe",
+  "Silampur Vape Store & Cafe",
+  "Sop Kaki KAmbing",
+  "Twins Cafe",
+  "Waroenk Depan",
+  "Warung Bu Reni",
+  "Warung Geprek",
+  "Warung Keluarga Besar",
+  "Warung Kopi",
+  "Warung Model",
+  "Warung Sambal Dower",
+  "Warung Sarapan Kopek",
+  "Warung Sarapan Pagi",
+  "WArung Soto Iqbal",
+  "Warung Surabaya"
+ ],
+ "supermarket": [
+  "Semangat Baru Utama",
+  "JM Supermarket",
+  "SM Swalayan"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Silampari",
+  "Lubuk Linggau",
+  "Terminal Simpang Periuk"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Stadion Kota Lubuklinggau"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Al Baari'",
+  "Masjid Agung Assalam"
+ ]
 }

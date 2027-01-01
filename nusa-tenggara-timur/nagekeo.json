@@ -243,6 +243,97 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Nagekeo",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Nagekeo",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "SPBU"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Aula Hotel Sinar Kasih",
+  "Hotel Sinar Kasih",
+  "Sa'o Asyh",
+  "Sa'o Asyh hotel",
+  "Hotel Mandiri Flores",
+  "Panteria Beach House",
+  "Saö Asih Hotel"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Camat Wolowae",
+  "Dinas Perpustakaan dan Kearsipan Kabupaten Nagekeo"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Aeramo Kabupaten Nagekeo",
+  "RSUD Nagekeo"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "SMA Negeri 1 Wolowae",
+  "SMP Negeri Mulakoli"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Good view cafe",
+  "great local food with views"
+ ],
+ "supermarket": [
+  "Pasar Kamis Nangaroro"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

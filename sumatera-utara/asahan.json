@@ -227,6 +227,138 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Asahan",
     "catatan": ""
    }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Irian_Supermarket_%26_Dept._Store_Kisaran",
+    "catatan": ""
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Asahan",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Asahan",
+    "catatan": ""
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "Irian Supermarket & Dept. Store Kisaran"
+ ],
+ "gedung_perkantoran": [],
+ "apartemen": [
+  "Rusunawa Kisaran"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "Kantor DPRD Kabupaten Asahan",
+  "Dinas Komunikasi dan Informatika Kabupaten Asahan",
+  "Kantor Bupati Asahan",
+  "Badan Kesatuan Bangsa dan Politik Kabupaten Asahan",
+  "Badan Pemberdayaan Perempuan dan Keluarga Berencana Pemerintah Kabupaten Asahan",
+  "Badan Pengelolaan Keuangan dan Aset Daerah Kabupaten Asahan",
+  "Badan Pertanahan Nasional Kantor Kabupaten Asahan",
+  "Badan Pusat Statistik Kabupaten Asahan",
+  "Balai Nikah Kecamatan Kisaran Barat",
+  "Dinas Tenaga Kerja Kabupaten Asahan",
+  "Kantor Kementerian Agama Kabupaten Asahan"
+ ],
+ "rumah_sakit": [
+  "RS Umum Permata Hati",
+  "RS Umum Utama",
+  "RS Umum Ibu Kartini",
+  "RS Umum Setio Husodo",
+  "RS Umum Wira Husada",
+  "RS Umum Bunda Mulia",
+  "RS Seger Waras",
+  "RS Umum Lina",
+  "RS Umum Daerah H. Abdul Manan Simatupang",
+  "RS Sri Pamela Sei Dadap"
+ ],
+ "klinik": [],
+ "kampus": [
+  "Fakultas Hukum UNA",
+  "Fakultas Pertanian",
+  "Institut Agama Islam Daar Al Ulum",
+  "Universitas Asahan"
+ ],
+ "sekolah": [
+  "SNP Negeri 1 Pulu Rakyat",
+  "SMA Negeri 1 Aek Kuasan",
+  "SMA Negeri 1 Kisaran",
+  "SMK Negeri 1 Kisaran",
+  "SMP 2 Kisaran",
+  "SMP Negeri 1 Simpang empat",
+  "Yayasan Persatuan Perguruan Taman Siswa"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Kisaran",
+  "Teluk Dalam",
+  "Aek Loba",
+  "Bunut",
+  "Hengelo",
+  "Pulu Raja",
+  "Terminal Kisaran"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Lapangan Golf Kisaran",
+  "Stadion Mutiara"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Ahmad Bakrie Kisaran"
+ ]
 }

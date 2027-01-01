@@ -235,6 +235,517 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Ciamis",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "menara_gedung_tinggi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Ciamis",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Bukit Lintang Mas",
+  "Buana Kalangsari Residence",
+  "Perumahan Garden Valley",
+  "Perumahan Umum Taman Dewasari",
+  "Perumahan Umum Lembah Medina",
+  "Perumahan Surung Dayung",
+  "Saphire Residence Ciamis"
+ ],
+ "mall": [
+  "Ci Mall"
+ ],
+ "gedung_perkantoran": [
+  "Kantor Pos Kawali",
+  "Kantor Kepala Desa Cileungsir",
+  "Kantor Pos Panjalu",
+  "Kantor Pos Pamarican",
+  "Kantor Kepala Desa Rancah",
+  "Kantor Kecamatan Rancah",
+  "Sekretariat Daerah Kabupaten Ciamis",
+  "Indomaret",
+  "Kantor Kepala Desa Situmandala",
+  "Balai Dusun Cibeureum",
+  "Balai Dusun Rancah Girang",
+  "Kantor Kepala Desa Girimukti",
+  "OPAL Komputer",
+  "CV. Geka Gemilang",
+  "Kantor Kepala Desa Sidamulya",
+  "Aula Desa Dewasari",
+  "Koperasi Pegawai Pertanian Dewi Sri",
+  "Balai Dusun Cilopadang",
+  "Balai Dusun Kertaharja",
+  "Sayur Makmur Barokah",
+  "Toko Baju dan Emas Hj Nunun",
+  "Toko Berkah Meuble",
+  "Toko Fauzan",
+  "Warung"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [
+  "SMK Al-Falah Kertabumi"
+ ],
+ "hotel": [
+  "The Priangan Boutique Hotel @ Sudirman",
+  "Grand Santosa Hotel",
+  "Hotel Tyara Plaza"
+ ],
+ "gedung_pemerintah": [
+  "DPRD Kabupaten Ciamis",
+  "Kantor Kepala Desa Linggapura",
+  "Kantor Kepala Desa Mekarjadi",
+  "Kantor Kepala Desa Dewasari",
+  "Kantor Kepala Desa Kawali",
+  "Badan Kesatuan Bangsa dan Politik Kabupaten Ciamis",
+  "Badan Pusat Statistik Kabupaten Ciamis",
+  "Kantor Kepala Desa Panyingkiran",
+  "Dinas Tenaga Kerja Kabupaten Ciamis",
+  "Kantor Kepala Desa Cileungsir",
+  "Kantor Kepala Desa Imbanagara",
+  "Dinas Pendidikan Kabupaten Ciamis",
+  "Kantor Kepala Desa Cisadap",
+  "Kantor Kepala Desa Imbanagara Raya",
+  "Komisi Pemilihan Umum Kabupaten Ciamis",
+  "Badan Kepegawaian dan Pengembangan Sumber Daya Manusia Kabupaten Ciamis",
+  "Dinas Kebudayaan, Kepemudaan, dan Olahraga Kabupaten Ciamis",
+  "Kantor Kelurahan Ciamis",
+  "Kantor Kelurahan Cigembor",
+  "Kantor Kelurahan Sindangrasa",
+  "Kantor Kepala Desa Pawindan",
+  "Kantor Kepala Desa Sidamulih",
+  "Kantor Kelurahan Maleber",
+  "Dinas Kependudukan dan Pencatatan Sipil Kabupaten Ciamis",
+  "Dinas Kesehatan Kabupaten Ciamis",
+  "Kantor Kecamatan Kawali",
+  "Kantor Kelurahan Linggasari",
+  "Kantor Kepala Desa Panjalu",
+  "Kantor Kepala Desa Rancah",
+  "Dinas PRKPLH UPTD Kawali",
+  "Kantor Kecamatan Rancah",
+  "Sekretariat Daerah Kabupaten Ciamis",
+  "Dinas Pariwisata Kabupaten Ciamis",
+  "Dinas Pertanian dan Ketahanan Pangan Kabupaten Ciamis",
+  "Kantor Kecamatan Pamarican",
+  "Kantor Kelurahan Benteng",
+  "Kantor Kelurahan Kertasari",
+  "Kantor Kepala Desa Mekarsari",
+  "Pendopo Bupati Ciamis",
+  "Balai Penyuluhan Pertanian Kecamatan Ciamis",
+  "Dinas PUPRP UPTD Kawali",
+  "Kantor Kepala Desa Pamarican",
+  "Kantor Kepala Desa Situmandala",
+  "Kejaksaan Negeri Kabupaten Ciamis",
+  "PKK Kabupaten Ciamis",
+  "Dinas Pendidikan Korwil Kecamatan Ciamis",
+  "Badan Pengawas Pemilu Kabupaten Ciamis",
+  "Kantor Kepala Desa Patakaharja",
+  "SAMSAT Ciamis",
+  "Badan Pertahanan Nasional Kabupaten Ciamis",
+  "Balai Dusun Cibeureum",
+  "Balai Dusun Rancah Girang",
+  "Kantor Kepala Desa Girimukti",
+  "Perusahaan Daerah Air Minum Ciamis",
+  "Badan Narkotika Nasional Kabupaten Ciamis",
+  "Kantor Desa Cijeungjing",
+  "Kantor Kecamatan Sukadana",
+  "Kantor Kepala Desa Bangunharja",
+  "Kantor Kepala Desa Margajaya",
+  "Satuan Polisi Pamong Praja Kabupaten Ciamis",
+  "Kantor Desa Utama",
+  "Kantor Kecamatan Ciamis",
+  "Kantor Kepala Desa Sidamulya",
+  "PEMERINTAH DESA KARANGKAMULYAN",
+  "UPTB Pengelolaan Keuangan Daerah",
+  "Dewan Pimpinan Cabang Legiun Veteran Republik Indonesia Kabupaten Ciamis",
+  "Kantor Kecamatan Cijeungjing",
+  "Kantor Kepala Desa Ciparigi",
+  "Koperasi Pegawai Pemda Ciamis",
+  "Balai Dusun Cilopadang",
+  "BALAI DUSUN KARANGANGKAMULYAN",
+  "Balai Dusun Kertaharja",
+  "Dinas Perhubungan Kabupaten Ciamis",
+  "Kantor Kementrian Agama Kabupaten Ciamis",
+  "Kantor Kepala Desa Bojongmengger",
+  "Kantor Kepala Desa Cisaga",
+  "Kantor Kecamatan Cisaga"
+ ],
+ "rumah_sakit": [
+  "RS Umum Dadi Keluarga Ciamis",
+  "RS Umum Daerah Kabupaten Ciamis",
+  "RS Khusus Orthopedi RSOP Ciamis",
+  "RS Umum Permata Bunda",
+  "RS Umum Daerah Kawali",
+  "RS Umum Al-Arif",
+  "Rumah Sakit Dadi Keluarga Ciamis",
+  "RSUD Ciamis",
+  "Puskesmas Lakbok",
+  "Rumah Sakit Permata Bunda",
+  "Rumah Sakit Umum Daerah Kawali"
+ ],
+ "klinik": [
+  "Pos Kesehatan Desa Dewasari",
+  "Posyandu Melati 2",
+  "Puskesmas Imbanagara",
+  "Puskesmas Kawali",
+  "Puskesmas Rancah",
+  "Puskesmas Ciamis",
+  "Posyandu Aster",
+  "Puskesmas Baregbeg",
+  "Puskesmas Pembantu Kertasari",
+  "Pustu Desa Ciparigi"
+ ],
+ "kampus": [
+  "Institut Agama Islam Darussalam Ciamis",
+  "Universitas Galuh",
+  "STIKes Muhammadiyah Ciamis",
+  "Sekolah Tinggi Ilmu Tarbiyah Lakbok"
+ ],
+ "sekolah": [
+  "SD Negeri 2 Mekarjaya",
+  "SMP Negeri 1 Ciamis",
+  "SMP Negeri 8 Ciamis",
+  "SMP Negeri 2 Ciamis",
+  "SMP Negeri 5 Ciamis",
+  "SMP Negeri 6 Ciamis",
+  "SD Negeri 1 Ciamis",
+  "SD Negeri 1 Linggasari",
+  "SD Negeri 1 Pawindan",
+  "SD Negeri 3 Linggasari",
+  "SMP Negeri 3 Ciamis",
+  "SD Negeri 1 Benteng",
+  "SD Negeri 1 Sindangrasa",
+  "SD Negeri 3 Ciamis",
+  "SD Negeri 3 Cisadap",
+  "SD Negeri 4 Cisadap",
+  "SD Negeri 5 Sindangrasa",
+  "SMP Negeri 4 Ciamis",
+  "SD Negeri 1 Cigembor",
+  "SD Negeri 1 Imbanagara Raya",
+  "SD Negeri 1 Maleber",
+  "SD Negeri 2 Ciamis",
+  "SD Negeri 2 Dewasari",
+  "SD Negeri 2 Imbanagara Raya",
+  "SD Negeri 2 Sindangrasa",
+  "SD Negeri 3 Cigembor",
+  "SD Negeri 3 Dewasari",
+  "SD Negeri 3 Kertasari",
+  "SD Negeri 3 Pawindan",
+  "SD Negeri 3 Sindangrasa",
+  "SD Negeri 4 Kertasari",
+  "SD Negeri 4 Sindangrasa",
+  "SD Negeri 5 Maleber",
+  "SD Negeri 6 Ciamis",
+  "SD Negeri 6 Maleber",
+  "SD Negeri 7 Ciamis",
+  "SMP Negeri 1 Kawali",
+  "SD Negeri 1 Imbanagara",
+  "SD Negeri 1 Kawali",
+  "SD Negeri 1 Patakaharja",
+  "SD Negeri 2 Cigembor",
+  "SD Negeri 2 Imbanagara",
+  "SD Negeri 2 Linggasari",
+  "SD Negeri 2 Mekarjadi",
+  "SD Negeri 2 Panyingkiran",
+  "SD Negeri 2 Patakaharja",
+  "SD Negeri 3 Benteng",
+  "SD Negeri 5 Imbanagara Raya",
+  "SD Negeri 2 Cisadap",
+  "SD Negeri 4 Imbanagara Raya",
+  "SD Negeri 4 Maleber",
+  "SD Negeri 5 Linggasari",
+  "SD Negeri 1 Cisadap",
+  "SD Negeri 10 Ciamis",
+  "SD Negeri 4 Ciamis",
+  "SD Negeri 1 Sidamulih",
+  "SD Negeri 2 Sidamulih",
+  "SD Negeri 3 Sidamulih",
+  "SD Negeri 5 Sidamulih",
+  "SD Negeri 4 Mekarsari",
+  "SMK Farmasi Pasundan Kawali",
+  "SD Negeri 1 Margajaya",
+  "SD Negeri 4 Sidamulih",
+  "SD Negeri 1 Dewasari",
+  "MI Negeri 9 Ciamis",
+  "SMA Negeri 2 Ciamis",
+  "SMK Negeri 1 Ciamis",
+  "SMK Negeri 2 Ciamis",
+  "SMP Pasundan Sidamulih",
+  "MA Negeri 2 Ciamis",
+  "SMA Negeri 1 Ciamis",
+  "SMA Negeri 1 Cisaga",
+  "MTs Negeri 1 Ciamis",
+  "SMA Plus Informatika",
+  "SMK Negeri 1 Kawali",
+  "SMA Negeri 1 Kawali",
+  "MA Negeri 6 Ciamis",
+  "SD Negeri 1 Panjalu",
+  "SD Negeri 5 Panjalu",
+  "SMA Negeri 1 Lakbok",
+  "SMA Negeri 1 Rancah",
+  "MI Negeri 7 Ciamis",
+  "SD Negeri 1 Rancah",
+  "SD Negeri 2 Panjalu",
+  "SD Negeri 6 Situmandala",
+  "SMA Negeri 1 Baregbeg",
+  "SMK Negeri 1 Rancah",
+  "SMP Negeri 1 Cimaragas",
+  "SMP Negeri 1 Pamarican",
+  "SMP Negeri 1 Panawangan",
+  "SD Negeri 1 Pamarican",
+  "SD Negeri 3 Neglasari",
+  "SMA Negeri 1 Cihaurbeuti",
+  "SMA Negeri 1 Cimaragas",
+  "SMP Negeri 2 Cisaga",
+  "SMK Al-Asy'ariah",
+  "SMP Negeri 1 Rajadesa",
+  "SMP Negeri 3 Cisaga",
+  "SMP Negeri 7 Ciamis",
+  "SD Negeri 2 Rancah",
+  "SMP Negeri 2 Rancah",
+  "SD Negeri 1 Bangunharja",
+  "SD Negeri 2 Bangunharja",
+  "SD Negeri 3 Bangunharja",
+  "SMP Negeri 1 Rancah",
+  "SMP Negeri 1 Panjalu",
+  "SD Negeri 1 Panyingkiran",
+  "SD Negeri 3 Kawali",
+  "SLB Negeri Ciamis",
+  "SMA Negeri 3 Ciamis",
+  "MI Swasta Benteng",
+  "MI Swasta Andalan",
+  "MI Hegarmanah",
+  "MTs Karangpari",
+  "SMP Negeri 1 Cisaga",
+  "MI Darul Ulum",
+  "MTs Darul Ulum",
+  "DTA As-Su'ada",
+  "MTs Swasta Harapan Baru",
+  "SD Negeri 4 Situmandala",
+  "SD Negeri 1 Bojongmengger",
+  "SD Negeri 2 Bojongmengger",
+  "SD Negeri 3 Bojongmengger",
+  "SMA Islam Terpadu Irfani Quranicpreneur Bilingual School",
+  "SMP Islam Terpadu Irfani Quranicpreneur Bilingual School",
+  "SMP Terpadu Ar-Risalah Ciamis",
+  "SD Negeri 1 Mekarmukti",
+  "MI Al-Mu'minin",
+  "SD Negeri 1 Sidamulya",
+  "SD Negeri 1 Sukahurip",
+  "SD Negeri 2 Cisaga",
+  "SD Negeri 2 Girimukti",
+  "SD Negeri 3 Mekarmukti",
+  "SD Negeri 4 Wangunjaya",
+  "Pondok Pesantren Nurul Hidayah",
+  "SD Negeri 1 Cisaga",
+  "SD Negeri 1 Danasari",
+  "SD Negeri 1 Wangunjaya",
+  "SD Negeri 2 Mekarmukti",
+  "SD Negeri 2 Wangunjaya",
+  "SD Negeri 4 Cisaga",
+  "Pondok Pesantren Al-Qur'an Cijantung",
+  "SD Negeri 1 Girimukti",
+  "SD Negeri 1 Tanjungjaya",
+  "SD Negeri 2 Sukamaju",
+  "SD Negeri 3 Cisaga",
+  "SD Negeri 3 Girimukti",
+  "SD Negeri 3 Wangunjaya",
+  "SD Negeri 4 Bojongmengger",
+  "SD Negeri 4 Mekarmukti",
+  "SD Negeri 5 Wangunjaya",
+  "Pondok Pesantren Riyadlul Huda",
+  "SD Negeri 1 Sukamaju",
+  "SD Negeri 3 Sukamaju",
+  "DTA Miftahul Huda",
+  "Pondok Pesantren Daarul Huda",
+  "SD Negeri 1 Utama",
+  "MA Negeri 3 Ciamis",
+  "MTs PUI Ciparigi",
+  "SD Negeri 1 Ciparigi",
+  "SMPN 1 Lakbok",
+  "MI PERSIS AL-ITTIHAD",
+  "SDN 1 Sukanagara",
+  "SMK MA'ARIF NU CIDOLOG",
+  "MIS CIMARI",
+  "Pesantren Thoriqul Huda",
+  "SD Model Aulady",
+  "Kampus Persatuan Umat Islam Kabupaten Ciamis",
+  "PAUD Asshobariyah",
+  "Pondok Pesantren Ar-Risalah Cijantung IV",
+  "SDN 2 Karangkamulyan",
+  "SMPN 1 Cijeungjing"
+ ],
+ "bank": [
+  "BRI Unit Kawali",
+  "Bank BJB KCP Kawali",
+  "Bank Mandiri",
+  "BRI",
+  "Bank BJB KCP Rancah",
+  "Bank Galuh",
+  "Bank BJB Kantor Cabang Ciamis",
+  "Bank Muamalat",
+  "BNI",
+  "Bank BRI Cikawung"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Rumah Makan Panorama Elok",
+  "Warung Gayatri",
+  "Warung Kopi Sinar Bintang",
+  "Kandis Coffee & Eatery",
+  "IM'YOU Cafe (Coffee & Eatery)",
+  "Mie Bakso Simanalagi",
+  "Kopi Janji Jiwa",
+  "Warung Sate Ampera",
+  "Baso Giman",
+  "Mie Ayam Tiga Saudara",
+  "Ayam Geprek Zombi",
+  "Ayam Goreng Kersen",
+  "Warung Nasi Kurnia Rasa",
+  "Ar Rahma",
+  "Fachri Boba",
+  "Mie Ayam & Baso Sapi \"Jowo\"",
+  "Neng Mila",
+  "Seblak Suka Suka",
+  "Baso Kikil - Mie Ayam Ceker - Soto Bening Mas Oban 354",
+  "Kupat Tahu Ki Arman",
+  "RM Padang Rang Koto"
+ ],
+ "supermarket": [
+  "Toko Novira",
+  "Yogya Store Ciamis"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Ciamis",
+  "Bojong",
+  "Terminal Ciamis",
+  "Terminal Kawali",
+  "Terminal Cisaga",
+  "Terminal Pamokolan",
+  "Terminal Rancah",
+  "Terminal Sadananya",
+  "Terminal Sindangkasih",
+  "Terminal Pamarican",
+  "Terminal Bus Kawali",
+  "Terminal Panumbangan",
+  "Penyeberangan Jateng - Jabar"
+ ],
+ "pabrik": [
+  "pabrik beras",
+  "pengrajin bata"
+ ],
+ "sarana_olahraga": [
+  "Stadion Galuh",
+  "Kawali Sport Center",
+  "Sirkuit Motocross Icakan",
+  "Stadion Atletik Prabu Linggabuana",
+  "Lapangan"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Ciamis",
+  "Masjid Agung Bangunharja",
+  "Masjid Agung Cisaga",
+  "Masjid Agung Lakbok"
+ ]
 }

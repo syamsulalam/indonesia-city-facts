@@ -235,6 +235,72 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Banggai_Kepulauan",
     "catatan": ""
    }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Banggai_Kepulauan",
+    "catatan": ""
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Wisma Sidapore Teluk Bayur"
+ ],
+ "gedung_pemerintah": [],
+ "rumah_sakit": [
+  "RS Umum Daerah Trikora Salakan",
+  "RS Pratama Bilabanggai Buko Selatan"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "SDN BALAYON",
+  "SDN APAL",
+  "SMP NEGERI 1 LIANG",
+  "SMP NEGERI 3 LIANG"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "VillaRia Café",
+  "Kay Ji Food"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Tobing Harbour with speedboats to Banggai Laut"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

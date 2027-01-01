@@ -227,6 +227,77 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Kepulauan_Tanimbar",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Kepulauan_Tanimbar",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Bupati Kepulauan Tanimbar"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Kharisma"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Bupati Kepulauan Tanimbar"
+ ],
+ "rumah_sakit": [
+  "RS Fatima Saumlaki",
+  "RS Umum Daerah dr. D. Anatototi",
+  "RS Umum Daerah Dr. P. P. Magretti Saumlaki",
+  "RSUD Dr. P.P Magretti Saumlaki",
+  "Rumah Sakit Fatima"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Mathilda Batlayeri",
+  "Bandar Udara Larat",
+  "Terminal Saumlaki"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

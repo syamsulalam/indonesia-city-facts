@@ -203,6 +203,286 @@
     "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=16&pemda=09",
     "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kalimantan_Selatan",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor",
+  "Perusahaan"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel",
+  "Hotel Wahyu",
+  "Penginapan",
+  "Hotel Tanpa Nama"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Desa Candi Laras",
+  "Kantor Kecamatan Piani",
+  "Kantor",
+  "Kantor Desa",
+  "Kantor Desa Antasari Hilir",
+  "Kantor Desa Asam Randah",
+  "Kantor Desa Ayunan Papan",
+  "Kantor Desa Bagak",
+  "Kantor Desa Banua Padang",
+  "Kantor Desa Baringin B",
+  "Kantor Desa Batu Hapu",
+  "Kantor Desa Bitahan Baru",
+  "Kantor Desa Burakai",
+  "Kantor Desa Gunung Batu",
+  "Kantor Desa Hatungun",
+  "Kantor Desa Kalumpang",
+  "Kantor Desa Kambang Habang Baru",
+  "Kantor Desa Kambang Kuning",
+  "Kantor Desa Kepayang",
+  "Kantor Desa Ketapang",
+  "Kantor Desa Mandurian",
+  "Kantor Desa Matang Batas",
+  "Kantor Desa Miawa",
+  "Kantor Desa Pantai Cabe",
+  "Kantor Desa Paring Guling",
+  "Kantor Desa Pulau Pinang Utara",
+  "Kantor Desa Tarungin",
+  "Kantor Kecamatan Bakarangan",
+  "Kantor Kecamatan Hatungun",
+  "Kantor Kelurahan Kupang",
+  "Kantor Kelurahan Rantau Kanan",
+  "Kantor Desa A.Yani Pura",
+  "Kantor Desa Andhika",
+  "Kantor Desa Antasari",
+  "Kantor Desa Badaun",
+  "Kantor Desa Bakarangan",
+  "Kantor Desa Banua Halat Kanan",
+  "Kantor Desa Banua Halat Kiri",
+  "Kantor Desa Banua Hanyar",
+  "Kantor Desa Banua Padang Hilir",
+  "Kantor Desa Baringin A",
+  "Kantor Desa Batang Lantik",
+  "Kantor Desa Bataratat",
+  "Kantor Desa Baulin",
+  "Kantor Desa Budi Mulya",
+  "Kantor Desa Bundung",
+  "Kantor Desa Bungur",
+  "Kantor Desa Bungur Baru",
+  "Kantor Desa Gadung",
+  "Kantor Desa Jingah Babaris",
+  "Kantor Desa Kakaran",
+  "Kantor Desa Kambang Habang Lama",
+  "Kantor Desa Keramat",
+  "Kantor Desa Lawahan",
+  "Kantor Desa Lokpaikat",
+  "Kantor Desa Lumbu Raya",
+  "Kantor Desa Margasari Hilir",
+  "Kantor Desa Margasari Hulu",
+  "Kantor Desa Mekar Sari",
+  "Kantor Desa Pabaungan Hulu",
+  "Kantor Desa Padang Sari",
+  "Kantor Desa Pandulangan",
+  "Kantor Desa Papagan Makmur",
+  "Kantor Desa Parandakan",
+  "Kantor Desa Pariok",
+  "Kantor Desa Pematang Karangan",
+  "Kantor Desa Pematang Karangan Hulu",
+  "Kantor Desa Perintis Raya",
+  "Kantor Desa Pualam Sari",
+  "Kantor Desa Pulau Pinang",
+  "Kantor Desa Puncak Harapan",
+  "Kantor Desa Sawang",
+  "Kantor Desa Suato Baru",
+  "Kantor Desa Suato Lama",
+  "Kantor Desa Sungai Bahalang",
+  "Kantor Desa Sungai Puting",
+  "Kantor Desa Sungai Rutas",
+  "Kantor Desa Tandui",
+  "Kantor Desa Tangkawang",
+  "Kantor Desa Tangkawang Baru",
+  "Kantor Desa Tatakan",
+  "Kantor Desa Tirik",
+  "Kantor Desa Tungkap",
+  "Kantor Desa Waringin",
+  "Kantor Kecamatan Binuang",
+  "Kantor Kecamatan Candi Laras Selatan",
+  "Kantor Kecamatan Candi Laras Utara",
+  "Kantor Kecamatan Lokpaikat",
+  "Kantor Kecamatan Tapin Selatan",
+  "Kantor Kelurahan Binuang",
+  "Kantor Kelurahan Karangan Putih",
+  "Kantor Kelurahan Raya Belanti",
+  "Kantor Kelurahan Tambarangan",
+  "Ponpes",
+  "Dinas Kesehatan Kabupaten Tapin",
+  "Kantor Bupati Tapin",
+  "Kantor Desa Binderang",
+  "Kantor Desa Purut",
+  "Kantor Kelurahan Bitahan",
+  "Kantor Kelurahan Rantau Kiwa",
+  "Mal Pelayanan Publik Kabupaten Tapin",
+  "Kantor Kelurahan Rangda Malingkung"
+ ],
+ "rumah_sakit": [
+  "RSUD Datu Sanggul",
+  "Poskesdes"
+ ],
+ "klinik": [
+  "Klinik",
+  "Poskesdes Rantau Bujur",
+  "Puskesmas",
+  "Puskesmas Bakarangan",
+  "Puskesmas Baringin",
+  "Puskesmas Pandahan",
+  "Puskesmas Tapin Utara",
+  "Puskesmas Margasari"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SD Negeri Banua Padang",
+  "MTs Negeri Tapin Selatan",
+  "SD Negeri Baulin",
+  "Madrasah Diniyah Tahdiriyah",
+  "Ponpes",
+  "SD Negeri Baringin 2",
+  "SD Negeri Binuang 8",
+  "SD Negeri Bungur Baru",
+  "SD Negeri Gadung Keramat",
+  "SD Negeri Lawahan Cempaka",
+  "SD Negeri Mandurian Hilir",
+  "SD Negeri Parigi Simbar",
+  "SD Negeri Paul",
+  "SD Negeri Rawa Muning 1",
+  "SD Negeri Serawi",
+  "SD Negeri Tangkawang",
+  "SD Negeri Timbaan 2",
+  "SMA Negeri 1 Binuang",
+  "SMA Negeri 1 Candi Laras Selatan",
+  "SMA Negeri 1 Rantau",
+  "SMA Negeri 1 Salam Babaris",
+  "SMA Negeri 1 Tapin Selatan",
+  "SMP",
+  "SMP Negeri 1 Candi Laras Selatan",
+  "SDN Rantau Kiwa 2",
+  "SMA LB Ramajaya"
+ ],
+ "bank": [
+  "BRI",
+  "Bank",
+  "Bank BNI",
+  "Bank BRI",
+  "Bank Kalsel"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Warung Makan Murah Meriah",
+  "Warung",
+  "Warung Makan",
+  "RM Kalijo Margasari"
+ ],
+ "supermarket": [
+  "Supermarket"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Terminal Salak",
+  "Feri Penyeberangan Sungai Salai",
+  "Pelabuhan"
+ ],
+ "pabrik": [
+  "Pabrik",
+  "Perusahaan"
+ ],
+ "sarana_olahraga": [
+  "GOR",
+  "Stadion Balipat",
+  "Stadion Datu Muning",
+  "TRM Sport Center"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Raya Nurul Falah"
+ ]
 }

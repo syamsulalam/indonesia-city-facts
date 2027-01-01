@@ -259,6 +259,240 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Ketapang",
     "catatan": ""
    }
+  ],
+  "perumahan_elit": [
+   {
+    "url": "https://wasanaagung.com/",
+    "catatan": ""
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://www.nwpproperty.com/citimall-bontang/?lang=id",
+    "catatan": ""
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Ketapang",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [
+  "Royal Elites Wasana Agung",
+  "Mahoni Garden Residence"
+ ],
+ "perumahan": [],
+ "mall": [
+  "Citimall Ketapang"
+ ],
+ "gedung_perkantoran": [
+  "Citimall Ketapang"
+ ],
+ "apartemen": [
+  "Rumah Titan"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Borneo Inn",
+  "Hotel Dakota",
+  "Hotel Keriau",
+  "Hotel Mandala",
+  "Hotel The Virgo's",
+  "Starlet Hotel"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Desa Kualan Hilir",
+  "PAUD Kasih Anak",
+  "Kantor Kecamatan Nanga Tayap",
+  "Kantor Desa Bangkal Serai",
+  "Kantor Desa Sukaraja",
+  "Kantor Kecamatan Singkup",
+  "Kantor Desa Kayong Hulu",
+  "Kantor Desa Pendamaran Indah",
+  "Kantor Desa Randau",
+  "Kantor Desa Sungai Awan Kanan",
+  "Kantor Bupati Ketapang",
+  "Kantor Desa Merimbang Jaya",
+  "Kantor Desa Pangkalan Suka",
+  "Kantor Desa Riam Bunut",
+  "Kantor Kecamatan Hulu Sungai",
+  "Kantor Kecamatan Simpang Dua",
+  "Kantor Kecamatan Sungai Laur",
+  "Sukamaju Village Office",
+  "Kantor Camat Delta Pawan",
+  "Play Group-TK PL. St. Maria",
+  "SD PL St. Yosef"
+ ],
+ "rumah_sakit": [
+  "RSUD Dr. Agoesdjam Ketapang",
+  "RS Fatima Ketapang",
+  "RSIA Permata Bunda",
+  "POSKESDES GAHANG",
+  "PUSTU GAHANG"
+ ],
+ "klinik": [
+  "Klinik Dr.Darmadi M.Kes Sp.A",
+  "Ketapang Police Clinic",
+  "Puskesmas Nanga Tayap",
+  "Puskesmas Sungai Laur"
+ ],
+ "kampus": [
+  "SDN 01 Simpang 2",
+  "SMP St. Mikael Usaba 5 Simpang 2"
+ ],
+ "sekolah": [
+  "SMAN 1 Ketapang",
+  "SMPN 3 SIMPANG HULU",
+  "SDN 01 Simpang Hulu",
+  "SMP Negeri 3 Ketapang",
+  "SD Luar Biasa (SDLB)",
+  "SD Negeri 19 Delta Pawan",
+  "SD Negeri 20 Kendawangan",
+  "SD St. Monica Ketapang",
+  "SMA Negeri 1 Laur",
+  "SMA St. Petrus Ketapang",
+  "SMA St. Yohanes Ketapang",
+  "SMK St. Petrus Ketapang",
+  "SMP Negeri 1 Laur",
+  "SMP St. Augustinus",
+  "SDN 10 Marau",
+  "SDN 11 Air Upas",
+  "SDN 18 Kendawangan",
+  "SDN 2 Air Upas",
+  "SDN 35 Manis Mata",
+  "SDN 4 Air Upas",
+  "SDN 5 Air Upas",
+  "SMPN 2 Kendawangan",
+  "SMPN 3 Satu Atap Air Upas",
+  "SMPN 3 Satu Atap Singkup"
+ ],
+ "bank": [
+  "Bank BCA",
+  "Bank Kalbar Indonesia",
+  "Bank BNI"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Namora Cafe",
+  "Lokale",
+  "N Cafe",
+  "RM 89 (Wolu Songo)",
+  "Warung Bu Rakiman",
+  "Warung Makan Podomoro"
+ ],
+ "supermarket": [
+  "GM Market",
+  "Alfamart",
+  "Indomaret sandai",
+  "Megamart Manismata",
+  "Toko Anak Tani & Fresh Flowers",
+  "Toko Juanda Baru (ATK)"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Rahadi Oesman",
+  "Ketapang"
+ ],
+ "pabrik": [
+  "Camp PT Maju Bersama Prima",
+  "PT. BMS (Batu Mas Sejahtera)"
+ ],
+ "sarana_olahraga": [
+  "Stadion Tentemak"
+ ],
+ "tempat_ibadah_besar": [
+  "Gereja Katedral St. Gemma Galgani",
+  "Gereja Paroki Malaikat Agung St. Mikael Simpang 2",
+  "Pura Giri Daya Agung"
+ ]
 }

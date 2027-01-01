@@ -243,6 +243,284 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Indragiri_Hilir",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Indragiri_Hilir",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Indragiri_Hilir",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pertemuan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Desa Batu Ampar",
+  "Kantor Lurah Pekan Arba",
+  "Kantor Camat Enok",
+  "Kantor Camat Kemuning",
+  "Kantor Desa Seberang Pebenaan"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Telaga Puri"
+ ],
+ "gedung_pemerintah": [
+  "Gedung DPRD Kabupaten Indragiri Hilir",
+  "KANTOR BUPATI INDRAGIRI HILIR",
+  "Kantor Desa Batu Ampar",
+  "Kantor Lurah Pekan Arba",
+  "Dinas Pertanian Kab. Indragiri Hilir",
+  "Kantor Camat Enok",
+  "Kantor Camat Kemuning",
+  "Kantor Camat ( KATEMAN )",
+  "Aula Manggala Sungai Guntung",
+  "Dinas Pendidikan",
+  "KANTOR IMIGRASI",
+  "Kantor PAM Sungai Guntung",
+  "PLN Sungai Guntung",
+  "POS POLISI AIR",
+  "Posbankum kelurahan tagaraja",
+  "Sekretariat PPP",
+  "UPT DISHUB Sungai Guntung"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Raja Musa",
+  "RS Ibu dan Anak Bunda Puja",
+  "RS Umum Daerah Tengku Sulung",
+  "RS Umum Daerah Puri Husada Tembilahan",
+  "RS 3M Plus",
+  "RSUD Puri Husada Tembilahan",
+  "Puskesmas Pembantu (PUSTU) Seberang Pebenaan",
+  "Puskesmas",
+  "RSUD RAJA MUSA SUNGAI GUNTUNG"
+ ],
+ "klinik": [
+  "Puskesmas Tembilahan Kota",
+  "Klinik Dr. kams"
+ ],
+ "kampus": [
+  "PDPT Universitas Islam Indragiri",
+  "FORUM MAHASISWA KATEMAN",
+  "Kampus IAI Ar-Risalah Inhil Riau",
+  "MAS AL-IKHLAS Sungai Guntung",
+  "MI AL-IKHLAS",
+  "MTS AL-IKHLAS Sungai Guntung",
+  "Paut restu ibu",
+  "Pondok Pesantren Tahfidz Daarul Hidayah",
+  "RA AL Munawwarah Kateman",
+  "SDN 021 Tagaraja",
+  "SDS 024 ELSADAI",
+  "Sekolah SD 006 Tagaraja",
+  "TK Islam Al-Muhajirin",
+  "YPI AL-IKHLAS",
+  "Fakultas Ekonomi UNISI"
+ ],
+ "sekolah": [
+  "SMAN 2 Enok",
+  "SD Negeri 3 Pasenggerahan",
+  "SMA Negeri 2 Tembilahan",
+  "SMA Negeri 1 Tembilahan Hulu",
+  "SMAN 1 Enok",
+  "MDTA WASILATUL JANNAH",
+  "SDN 018 SEBERANG PEBENAAN",
+  "SMA Negeri 1 Tembilahan",
+  "MTs. An-Nuur Seberang Pebenaan",
+  "PAUD An-Nuur Seberang Pebenaan",
+  "TK An-Nuur Seberang Pebenaan",
+  "SMA Negeri 1 Gaung Anak Serka",
+  "SMA Negeri 1 Kateman",
+  "SMA Negeri 1 Tanah Merah",
+  "SMA Negeri 1 Teluk Belengkong",
+  "SMA Negeri Bina Bhakti Sapat",
+  "SMA Negeri IT Syech Walid Thaib Shaleh Indragiri",
+  "SDN 18 Bagan Jaya",
+  "MTS TI SUNGAI GUNTUNG",
+  "SDN 001 Tagaraja",
+  "SDN 05 TAGARAJA",
+  "SMK DAN SMP TARUNA BHAKTI",
+  "SDN 003 Sungai Berapit",
+  "SMAN 1 TEMBILAHAN KOTA",
+  "SMKN 1 Tembilahan"
+ ],
+ "bank": [
+  "BNI",
+  "BRI",
+  "BANK RIAU KEPRI SUNGAI GUNTUNG",
+  "BANK SAMPAH MAPARSA"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Warung Mak Putri",
+  "Zam Zam seafood Restorant",
+  "3 bersaudara",
+  "ACE Coffee",
+  "Aice Alfazza-Kateman",
+  "Amelia Bakery",
+  "Asri Restoran",
+  "Ayam Geprek Dapur-K",
+  "Bakso ibu rama",
+  "BAKSO MALANG SUNGAI GUNTUNG",
+  "Bakso Teras",
+  "BANDREK RIAU SINGGAH SELALU",
+  "Bingxue Sei Guntung",
+  "BM77 Coffee & Eatery",
+  "CAFE & WISMA AMELIA",
+  "Cafe sudding",
+  "CERITA SABTU COFEE SHOP",
+  "Coffee hotspot",
+  "Daisy's Kitchen",
+  "Daun Cafe",
+  "Donat NARA",
+  "edr foodsalad",
+  "Empek empek palembang",
+  "Guntung Foodcourt",
+  "Kampong Melayu (Pondok Miso Dian & Ulfa)",
+  "Kedai MABES GP",
+  "Kedai Makan Mak Aqil",
+  "Kedai Mi Ayam bakso Pa'De",
+  "kopi dari hati sgt",
+  "Kopi Dari Hati Sungai Guntung",
+  "makwo nugget",
+  "Misnow.guntung",
+  "Miso kak santi",
+  "MOMOYO SG. GUNTUNG",
+  "Mood drink",
+  "Omoni Kitchen",
+  "Pondok Seafood",
+  "Rio ucil tempat biasa, saefood",
+  "Rumah Makan Vegetarian \"Universitas Maitri\"",
+  "Rumah RT Man",
+  "Sate basobok raso",
+  "Sate Hendra",
+  "Sate Salero basamo",
+  "SEBLAK WARNOV",
+  "Senyumsapa.idn",
+  "Terrace Brew & Chicken",
+  "Warong mak upik",
+  "Warung Buk Linda",
+  "Warung Ibuk Palembang",
+  "Warung Mak Rina",
+  "WARUNG MIE AYAM BAKSO MONGGO MAMPIR",
+  "Warung Sarapan Mak Ucu Vera",
+  "Warung Tela",
+  "Warunk Kampung Kite",
+  "Wazi Cafe",
+  "wr warjau",
+  "YOUR ICE"
+ ],
+ "supermarket": [
+  "ASG",
+  "FUJIYAMA PHOTO & FOTOCOPY",
+  "MM. HOKI MARKET",
+  "OK BENTO SEI GUNTUNG",
+  "Pasar KM 5",
+  "TOKO WITO",
+  "TOP Guntung"
+ ],
+ "gedung_pertemuan": [
+  "Gedung Engku Kelana"
+ ],
+ "hub_transportasi": [
+  "Bandar Udara Tempuling",
+  "Tembilahan",
+  "Bandar Udara Pulai",
+  "Pelabuhan Syah Bandarlama",
+  "Sungai Guntung",
+  "Pelabuhan Tembilahan"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Stadion Sungai Beringin"
+ ],
+ "tempat_ibadah_besar": [
+  "Islamic Center Tembilahan"
+ ]
 }

@@ -267,6 +267,226 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Magetan",
     "catatan": ""
    }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Magetan",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "Pasar Baru Magetan"
+ ],
+ "gedung_perkantoran": [
+  "Gedung Tripandita"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Imelda",
+  "Homestay Syariah Al-Mustaqim",
+  "Merah",
+  "RedDoorz near Alun-Alun Magetan"
+ ],
+ "gedung_pemerintah": [
+  "Dinas Pengendalian Penduduk, Keluarga Berencana, Pemberdayaan Perempuan dan Perlindungan Anak Kabupaten Magetan",
+  "Kantor Kelurahan Keraton",
+  "KUA Takeran",
+  "Dinas Perindustrian dan Perdagangan",
+  "Kantor Kecamatan Takeran",
+  "Kantor Kelurahan Selosari",
+  "Kantor Pemda Magetan",
+  "Balai Desa Simbatan",
+  "Dinas Perternakan",
+  "Pengadilan Agama Magetan"
+ ],
+ "rumah_sakit": [
+  "RS Angkatan Udara dr. Efram Harsana",
+  "RS Umum Bhakti Persada",
+  "RS Umum Daerah dr. Sayidiman Kabupaten Magetan",
+  "RS Ibu dan Anak Sekar Wangi",
+  "RS Ibu dan Anak Melati Magetan",
+  "RS Ibu dan Anak Samudra Husada",
+  "RSUD Magetan",
+  "Rumah Sakit Ibu dan Anak"
+ ],
+ "klinik": [
+  "Puskesmas Pembantu Simbatan",
+  "Puskesmas Kawedanan",
+  "Puskesmas Sukomoro",
+  "Puskesmas Takeran",
+  "Puskesmas Pembantu Madigondo",
+  "Klinik Pratama Medika",
+  "Puskesmas",
+  "Puskesmas Karangrejo"
+ ],
+ "kampus": [
+  "Madrasah Ibtidaiyah Plumpung",
+  "Akbid Magetan"
+ ],
+ "sekolah": [
+  "MAN 1 Magetan",
+  "MIN 2 Magetan",
+  "MTsN 3 Magetan",
+  "YPA PSM Takeran",
+  "SD Negeri 4 Puntukdoro",
+  "SDN Kraton 2",
+  "SDN PRANG 1",
+  "SMP 1 Maospati",
+  "SMP 2 Maopasti",
+  "Lembaga pelatihan kerja Mitra Lawu",
+  "MIN 7 Magetan",
+  "SD Negeri 2 Tamanan",
+  "SD Negeri Kuwonharjo",
+  "SD Negeri Takeran",
+  "SMA Negeri 1 Kawedanan",
+  "SMAN 1 Sukomoro",
+  "SMK Negeri Takeran",
+  "SMK PGRI Kawedanan",
+  "SMP Negeri 1 Takeran",
+  "TK Ngelo"
+ ],
+ "bank": [
+  "BCA Magetan",
+  "BNI Maggetan",
+  "BRI Magetan",
+  "Panin Bank Magetan",
+  "Bank Jatim Cabang Magetan",
+  "Bank BRI",
+  "Bank BRI Cabang Magetan",
+  "BRI"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Nirwana Coffe",
+  "Bakso dan Corah",
+  "Mie Ayam Jakarta",
+  "Tepo Tahu",
+  "Rujak Nyampleng",
+  "Warung Makan Sederhana",
+  "Imelda Resto & Cafe",
+  "Rocket Chicken",
+  "Bakso Pak Surat",
+  "Bakso Pojok P. Yanto",
+  "Bakso Super",
+  "Bambu Muda",
+  "Catering Citarasa",
+  "Dapur Yutari",
+  "JnT Lawu",
+  "Jogjo Cocok",
+  "Kopi Kenangan KM 597 B (Sawahan - Madiun)",
+  "Mbah Joe Resort",
+  "Pinus Resto",
+  "Sarangsari Hill",
+  "Shopmie",
+  "Solo Steak",
+  "Steak & Ayam Panggang"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Magetan",
+  "Pangkalan Udara Iswahyudi",
+  "Terminal Maospati",
+  "Terminal Kawedanan",
+  "Terminal Magetan"
+ ],
+ "pabrik": [
+  "MUKTI JAYA SOCKS",
+  "Pabrik Gula Purwodadie",
+  "PT CARMA WIRA JATIM"
+ ],
+ "sarana_olahraga": [
+  "Lapangan Golf Iswahyudi",
+  "Stadion Yosonegoro Magetan"
+ ],
+ "tempat_ibadah_besar": [
+  "MASJID AGUNG BAITUSSALAM MAGETAN",
+  "Masjid Agung Nur Huda"
+ ]
 }

@@ -275,6 +275,244 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Ende",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Ende",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "PNPM- BPMD",
+  "Baranuri",
+  "ROXY Swalayan"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Memtari",
+  "Rumah Bina Kerahiman Ilahi",
+  "Arwanty",
+  "Berlian Hotel",
+  "Hotel Anggrek",
+  "Hotel Apollo Capsule",
+  "Hotel Safari",
+  "LCR Hotel",
+  "Al Hidaya",
+  "Blue Stone beach cottages",
+  "Filomena Lodge",
+  "Flores Sare",
+  "Gran Wisata",
+  "Hotel Ikhlas",
+  "Hotel Merpati",
+  "Hotel Nuhma Jade",
+  "Kelimutu Creater Lakes Eco Lodge",
+  "Losmen Nurjaya",
+  "Losmen Rinjani",
+  "Rezka rooms Syari'ah",
+  "Syphia"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Desa Kamubheka",
+  "Dinas Perpustakaan dan Kearsipan",
+  "Kantor Lurah Paupanda",
+  "KPP Pratama Ende",
+  "Dinas Kelautan dan Perikanan Ende",
+  "Kantor Desa Mausambi",
+  "Balai Penyuluh Pertanian Kec. Maulrole"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Kabupaten Ende",
+  "RS Kelas D Pratama Tanali",
+  "RS St Antonius Jopu",
+  "RSUD Misi Ende",
+  "RSIA SSPS Ende",
+  "RSUD Ende,NTT",
+  "RSUD Ende,Kabupaten Ende,NTT",
+  "drg Maria O.B. Riwu",
+  "RSUD Kabupaten Ende",
+  "Klink Muhammadiyah",
+  "RSUD Ende"
+ ],
+ "klinik": [
+  "Puskesmas",
+  "Posyandu Nanganio",
+  "Puskesmas Maurole"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SDI Mundinggasa",
+  "SDK Kamubheka",
+  "SLTP Satu Atap Mundinggasa",
+  "SMA Katholik Syuradikara",
+  "SD WONDA",
+  "SMPK Santa Ursula",
+  "SMK Katholik Syuradikara",
+  "SMK Katolik Muktyaca",
+  "SMP Swasta Katolik Maria Goreti",
+  "MTs Negeri 1 Ende",
+  "SDK Santa Ursula",
+  "SDI Paupanda 3",
+  "SD Inpres Nanganio",
+  "SD Inpres Watumesi",
+  "SMA Negeri Maurole",
+  "SMA Swasta Dharma Bakti Maurole",
+  "Asr Guru",
+  "PNPM TA 2010",
+  "PNPM TA 2011",
+  "PNPM TA 2012",
+  "Politani",
+  "SD K Pisa",
+  "SDN Paupanad",
+  "Sekolah Menengah Pertama Swata Katolik Moni",
+  "SLTP Negeri 1 Ende",
+  "SMA Negeri 1 Ende"
+ ],
+ "bank": [
+  "BRI",
+  "Bank BRI",
+  "Bank Danamon",
+  "Bank NTT"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Kebun Kopi Tani (coffee plantation tour & tasting)",
+  "cita rasa",
+  "Mopi's Place",
+  "Sambal Cobek",
+  "Good Moni",
+  "Nangalala cafe",
+  "Kopi Kami",
+  "Rainbow Cafe",
+  "Santiago",
+  "Warung Laperpool",
+  "Agnes",
+  "Bakso Banyuwangi",
+  "Barokah",
+  "Bergilio Restaurant",
+  "Marta",
+  "Nusa Bunga",
+  "Pondok Batu Hijau",
+  "Roadside restaurant",
+  "Roda Baru 2",
+  "Roda Baru Rumah Makan",
+  "Warung Jombang",
+  "Arwanty Restaurant",
+  "Bintang",
+  "Cafe Ida Depot",
+  "Chenty",
+  "D'Ende Hill",
+  "Dapur Ende",
+  "Garuda",
+  "Kelimutu",
+  "LED Coffee",
+  "Mokka",
+  "Padang",
+  "Parikoro Restaurant",
+  "Rejo Sari Seafood",
+  "Sari Rasa",
+  "Satiksupply",
+  "Servan Beach Cafe",
+  "Warung",
+  "Warung Madura",
+  "Warung Sedap Rasa"
+ ],
+ "supermarket": [
+  "HERO swalayan",
+  "Pasar Potulando (fruits and veggies)",
+  "Pasar Wolowona (lots of fish and vegetables)",
+  "Roxy",
+  "Small Mart"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara H. Hasan Aroeboesman",
+  "Terminal Ndao",
+  "Terminal Roworeke",
+  "Terminal Penumpang Pelabuhan Ippi Ende",
+  "Bus stop to Moni, Ende",
+  "DAMRI Bus Station"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Stadion Marilonga"
+ ],
+ "tempat_ibadah_besar": [
+  "Gereja katedral",
+  "Masjid Raya Ende"
+ ]
 }

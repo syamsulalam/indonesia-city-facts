@@ -243,6 +243,97 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Manggarai_Timur",
     "catatan": ""
    }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Manggarai_Timur",
+    "catatan": ""
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Kasih Sayang",
+  "Mbalata Beach Cottage",
+  "Hotel Charisma",
+  "Hotel Krishna",
+  "Hotel Primadona"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Pertanahan Kabupaten Manggarai Timur"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Borong",
+  "RS Pratama Watunggong"
+ ],
+ "klinik": [
+  "Klinik Pratam Aveno Borong"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SDK MBATA",
+  "SDK COLOL 2",
+  "SMAN 4 KOTA KOMBA"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Warung Bu Tin",
+  "Cinta Indonesia",
+  "cafe om Jhon dan tanta Jelly",
+  "Saiyo",
+  "Siquarra Restaurant",
+  "Restoran",
+  "Saba Mananti",
+  "Warung"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Terminal Bis"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

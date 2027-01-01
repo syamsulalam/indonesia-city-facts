@@ -227,6 +227,220 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Lamandau",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kalimantan_Tengah",
+    "catatan": ""
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Lamandau Permai"
+ ],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [
+  "Perumahan Lamandau Permai"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Putri Tunggal"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Desa Batu Hambawang",
+  "Kantor Desa Bina Bhakti",
+  "Kantor Desa Jangkar Prima",
+  "Kantor Desa Mekar Mulya",
+  "Kantor Desa Purwareja",
+  "Kantor Desa Rimba Jaya",
+  "Kantor Desa Tri Tunggal",
+  "Kantor Desa Wonorejo",
+  "Kantor Kecamatan Batang Kawa",
+  "Kantor Kecamatan Lamandau",
+  "Kantor Kecamatan Sematu Jaya",
+  "Kantor Desa Batu Tambun",
+  "Kantor Desa Bayat",
+  "Kantor Desa Benakitan",
+  "Kantor Desa Beruta",
+  "Kantor Desa Cuhai",
+  "Kantor Desa Ginih",
+  "Kantor Desa Hulu Jojabo",
+  "Kantor Desa Karang Taba",
+  "Kantor Desa Kawa",
+  "Kantor Desa Kinipan",
+  "Kantor Desa Kubung",
+  "Kantor Desa Landau Kantu",
+  "Kantor Desa Liku",
+  "Kantor Desa Lopus",
+  "Kantor Desa Mengkalang",
+  "Kantor Desa Nyalang",
+  "Kantor Desa Penopa",
+  "Kantor Desa Penyombaan",
+  "Kantor Desa Petarikan",
+  "Kantor Desa Riam Panahan",
+  "Kantor Desa Riam Tinggi",
+  "Kantor Desa Samu Jaya",
+  "Kantor Desa Sekombulan",
+  "Kantor Desa Sepoyu",
+  "Kantor Desa Suja",
+  "Kantor Desa Sungai Tuat",
+  "Kantor Desa Tanjung Beringin",
+  "Kantor Kecamatan Belantikan Raya",
+  "Kantor Kecamatan Bulik Timur",
+  "Kantor Kecamatan Delang",
+  "Kantor Kelurahan Kudangan",
+  "Kantor Kelurahan Tapin Bini",
+  "Dinas Pertanian dan Perikanan Kabupaten Lamandau",
+  "Kantor Pertanahan Kabupaten Lamandau",
+  "adan Kesatuan Bangsa dan Politik Kabupaten Lamandau",
+  "Dinas Tenaga Kerja dan Transmigrasi Kabupaten Lamandau",
+  "Kantor Urusan Agama Kecamatan Lamandau",
+  "Aula Bappeda Kabupaten Lamandau",
+  "Bappeda Kabupaten Lamandau",
+  "BKPSDM Kabupaten Lamandau",
+  "Dinas Gaharu Kabupaten Lamandau",
+  "Dinas Kesehatan Kabupaten Lamandau",
+  "Dinas Koperasi, UMKM dan Perindustrian Kabupaten Lamandau",
+  "Dinas Pemberdayaan Perempuan dan Perlindungan Anak Kabupaten Lamandau",
+  "Dinas Pemuda dan Olah Raga Kabupaten Lamandau",
+  "Dinas Pendidikan Kabupaten Lamandau",
+  "Dinas Pendudukan dan Pencatatan Sipil Kabupaten Lamandau",
+  "Dinas Satpol PP Dan Damkar Kabupaten Lamandau",
+  "Dinsos Kabupaten Lamandau",
+  "DKD Kabupaten Lamandau",
+  "DPMD Kabupaten Lamandau",
+  "DPRD Kabupaten Lamandau",
+  "GPU Lantang Torang",
+  "Inspektorat Kabupaten Lamandau",
+  "Kantor Bupati Lamandau",
+  "Labkesda Kab. Lamandau",
+  "LPSE Lamandau",
+  "Pengadilan Agama Kabupaten Lamandau",
+  "Pengadilan Negeri Kabupaten Lamandau",
+  "PUPR Kabupaten Lamandau",
+  "Rumah Jabatan Bupati Lamandau",
+  "Rumah Jabatan Ketua DPRD Kabupaten Lamandau",
+  "Rumah Jabatan Wakil Bupati Lamandau",
+  "Samsat Lamandau",
+  "Sekretariat Daerah Kabupaten Lamandau"
+ ],
+ "rumah_sakit": [
+  "RSUD Gusti Abdul Ghani"
+ ],
+ "klinik": [
+  "Poskesdes Penopa",
+  "Poskesdes Sekombulan",
+  "Puskesmas Delang",
+  "Puskesmas Kawa",
+  "Puskesmas Tapin Bini"
+ ],
+ "kampus": [
+  "Politeknik Lamandau"
+ ],
+ "sekolah": [
+  "SMK Negeri 1 Batang Kawa",
+  "SD Negeri Beruta 2",
+  "SD Negeri Kahingai 2",
+  "SD Negeri Kawa",
+  "SD Negeri Samu Jaya",
+  "SD Negeri Sangkarapuyan",
+  "SD Negeri Tapin Bini 1",
+  "SD Negeri Tapin Bini 2",
+  "SMA Negeri 1 Batang Kawa",
+  "SMA Negeri 1 Delang",
+  "SMA Negeri 1 Lamandau",
+  "SMA Negeri 1 Sematu Jaya",
+  "SMA Negeri 2 Lamandau",
+  "SMK Negeri 1 Delang",
+  "SMP Negeri 1 Batang Kawa",
+  "SMP Negeri 1 Delang",
+  "SMP Negeri 1 Lamandau",
+  "SMP Negeri 2 Batang Kawa",
+  "SMP Negeri 2 Delang",
+  "SMP Negeri 3 Delang",
+  "SMP Negeri 1 Satu Atap 4 Lamandau"
+ ],
+ "bank": [
+  "Bank Kalteng Lamandau",
+  "Bank Kalteng Nanga Bulik"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Kedai Dua Putra",
+  "Kedai Qita",
+  "RM Barokh Adonai",
+  "Kedai Mentari"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Lapangan Bola Batu Pantik",
+  "Lapangan Kupin Julai",
+  "Stadion Hinang Golloa"
+ ],
+ "tempat_ibadah_besar": []
 }

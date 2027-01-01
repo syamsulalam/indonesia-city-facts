@@ -227,6 +227,254 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Jayawijaya",
     "catatan": ""
    }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Jayawijaya",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pertemuan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "Mall Wamena"
+ ],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Guesthouse Hogorasuok",
+  "Rannu Jaya I",
+  "Baliem Guest House",
+  "Baliem Pilamo",
+  "Hotel Grand Sartika",
+  "Hotel Makmur",
+  "Baliem Valley Resort",
+  "Hotel Rannu Jaya II",
+  "Maharani",
+  "Mas Budi",
+  "Pintu Biru",
+  "Putri Dani",
+  "Wamena Hotel",
+  "Hotel Cartenz",
+  "Hotel Grand Baliem",
+  "Rainbow Hotel"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Distrik Asolokobal",
+  "Gedung Wenehule Hubi",
+  "DPRD",
+  "Kantor Pajak",
+  "Dinas Kesehatan",
+  "KPPN Wamena",
+  "BMKG Wamena",
+  "DPMK PTSP",
+  "Kantor DPD LDII Kab. Jayawijaya",
+  "Kantor DPR Provinsi Papua Pegunungan",
+  "DINAS Kesehatan Jayawijaya",
+  "Kantor Bupati",
+  "Badan Kepegawaian",
+  "Dinas Perpustakaan",
+  "Kantor Kampung Hom-Hom",
+  "Kementerian Agama",
+  "KPU",
+  "KUA",
+  "Badan Pusat Statistik",
+  "Dinas Kehutanan",
+  "Kantor Distrik Hubikiak",
+  "Kantor Kampung Honai Lama 1",
+  "Kementerian Kehutanan",
+  "Kantor Distrik Talairek",
+  "Kantor Kampung Habema",
+  "Kantor Kampung Honelama Dua",
+  "Kantor Kampung Hubikiak",
+  "Kantor Kampung Husoak",
+  "Kantor Kampung Kewin",
+  "Kantor Kampung Lantipo",
+  "Kantor Kampung Wesakin",
+  "Kantor Kampung Wesakma",
+  "SAR Wamena"
+ ],
+ "rumah_sakit": [
+  "RS Umum Wamena",
+  "RSUD Wamena"
+ ],
+ "klinik": [
+  "Klinik Putri",
+  "Puskesmas Wamena Kota",
+  "Klinik Advent Wamena",
+  "Klinik Kalvari",
+  "Puskesmas Walelagama",
+  "Posyandu Honelama"
+ ],
+ "kampus": [
+  "STKIP Kristen Wamena",
+  "STAK Diaspora Wamena",
+  "STKIP Abdi Wacana Wamena",
+  "STT Arastamar"
+ ],
+ "sekolah": [
+  "SD YPPK St. Michael Hepuba",
+  "SD Athahiriyah Yapis Wamena",
+  "SMA Kristen Wamena",
+  "KB PAUD Bibina Christian Schooling",
+  "SMA Negeri 1 Wamena",
+  "SMA Negeri Yalengga",
+  "SMA YPPK Santo Thomas Wamena",
+  "SD Laghairoi YPK Wamena",
+  "SD Negeri Gunung Susu",
+  "SD YPPK Santo Yusuf Wamena",
+  "Sekolah Katolik",
+  "SMP Yasores",
+  "STKIP Kristen Wamena",
+  "SD Kulagaima",
+  "SD Lagima",
+  "SD Negeri 1 Wamena",
+  "SMP Lagima",
+  "SMP Negeri 1 Wamena",
+  "SMP Negeri 2 Wamena",
+  "SMP PGRI",
+  "HIS Wamena",
+  "PKBM Kristen Biji Sesawi",
+  "SD Impres Moai",
+  "SD Kristen Koinonia",
+  "SMP Kristen Biji Sesawi",
+  "SSB Biji Sesawi"
+ ],
+ "bank": [
+  "Bank Papua Cabang Pasar Jibama",
+  "Bank BRI",
+  "BNI Wamena",
+  "Bank Papua",
+  "BRI",
+  "Bank Mandiri",
+  "Mandiri Mitra Usaha"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Ayam Bakar Fakhira",
+  "Mukoko Cafe",
+  "Terang Bulan Holland",
+  "Cafe Pilamo",
+  "HOREG Rumah Makan",
+  "Rumah Makan Diva",
+  "Bakso Wiguna",
+  "Booring Cafe",
+  "Kebab Turki Baba Rafi",
+  "Mas Budi",
+  "RM Parahiyangan",
+  "Siangmalam",
+  "Tendabiru",
+  "Baliem Pilamo",
+  "Blessing Cafe & Resto",
+  "Coto Makassar",
+  "Honai Cafe",
+  "Mie Ayam Jakarta",
+  "Rumah Makan Pak Rudi",
+  "Schop Coffee",
+  "Cafe Pelangi",
+  "Warung Makan Moro Seneng"
+ ],
+ "supermarket": [
+  "Ropan Market",
+  "Yudha Supermarket"
+ ],
+ "gedung_pertemuan": [
+  "Gedung Ukumiarek Asso"
+ ],
+ "hub_transportasi": [
+  "Bandar Udara Wamena",
+  "Yeretma",
+  "Tulem",
+  "Landasan Wolo",
+  "Pilini",
+  "Ibele",
+  "Piramid",
+  "Lapangan Terbang Printis Misionaris",
+  "Terminal Pasar Jibama"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Stadion Wamena",
+  "Festival Lembah Baliem",
+  "Triwijaya Futsal"
+ ],
+ "tempat_ibadah_besar": []
 }

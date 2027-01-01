@@ -451,6 +451,576 @@
     "url": "https://id.wikipedia.org/wiki/Kota_Pasuruan",
     "catatan": ""
    }
+  ],
+  "perumahan_elit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Taman_Dayu",
+    "catatan": ""
+   }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_pusat_perbelanjaan_di_Indonesia",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Pasuruan",
+    "catatan": ""
+   },
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Pasuruan",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [
+  "Taman Dayu"
+ ],
+ "perumahan": [
+  "Bangil Permata Indah",
+  "Cluster Panderman",
+  "Grand Mutiara",
+  "Green Eleven",
+  "Pesona Park Residence",
+  "Grand Victory Residence",
+  "Mutiara Garden Pasuruan",
+  "Perumahan Gading Permai",
+  "Perumahan Graha Indah Pasuruan",
+  "Perumahan Istana Bestari",
+  "Perumahan Karya Bakti",
+  "Perumahan Karya Bakti Kencana",
+  "Perumahan Puri Candi Permai",
+  "Perumahan Tembok Rejo"
+ ],
+ "mall": [
+  "Sandang Ayu Plaza",
+  "Delta Super Store",
+  "toko Nusa Indah",
+  "Mal Pelayanan Publik"
+ ],
+ "gedung_perkantoran": [
+  "FX Silver",
+  "LKS DMU Cab. Bayeman",
+  "LKS DMU Cab. Ranggeh",
+  "PLN Rayon Prigen",
+  "Toko Kopontren DMU Unit Bayeman",
+  "Indomaret Tretes",
+  "Billiard Centre",
+  "Hotel Surya Main Building",
+  "Nirwana Sari",
+  "Pasar Poncol",
+  "Toko Cat",
+  "Toko Roti Orion Khas Pasuruan",
+  "Counter Haikal",
+  "Degan Pojok",
+  "Hotel Surya Front Building",
+  "KANTOR MTS. ASSHOLACH",
+  "KPP Pratama Pasuruan",
+  "Pasuruan Trade Center (PTC)",
+  "Pos Pendakian Arjuno - Pos Tretes"
+ ],
+ "apartemen": [
+  "apartemen",
+  "Fuji cottage",
+  "vila tentrem ayem",
+  "Rusunawa Petahunan",
+  "Perum Batumas",
+  "Rusunawa Tambaan",
+  "Rusunawa Tambakrejo"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Daroessalam Syariah Heritage Hotel",
+  "Hotel Pasuruan",
+  "Royal Tretes View Hotel",
+  "Bromo Cottages",
+  "Taman Dayu",
+  "Kaliandra Sejati",
+  "Surya Prigen",
+  "Dalwa Syariah",
+  "Hotel Semeru Park",
+  "BJ Perdana",
+  "Gamary",
+  "Hotel Candra",
+  "Hotel Dirgahayu Indah",
+  "Hotel Limas",
+  "Hotel transit",
+  "Royal Senyiur Hotel",
+  "Tretes Raya Hotel",
+  "vila",
+  "wima basuki asri",
+  "wisma"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Bupati Pasuruan",
+  "Mal Pelayanan Publik Kabupaten Pasuruan",
+  "Pendopo Kabupaten Pasuruan",
+  "Kantor Kecamatan Bangil",
+  "Kantor Kepala Desa Sumberanyar",
+  "LPSE Kab. Pasuruan",
+  "Pemkab Pasuruan",
+  "Bagian Administrasi dan Pembangunan",
+  "Dinas Pendidikan Kabupaten Pasuruan",
+  "Kantor Bupati Pasuruan Lama",
+  "Kantor Kelurahan Kandangsapi",
+  "Bawaslu Kota Pasuruan",
+  "Dinas Perindustrian dan Perdagangan Kabupaten Pasuruan",
+  "Kantor DPRD Kota Pasuruan",
+  "Kantor Kecamatan Pandaan",
+  "Kantor Kepala Desa Watukosek",
+  "Badan Pendapatan Daerah Kota Pasuruan",
+  "Balaikota Kota Pasuruan",
+  "BNN Kabupaten Pasuruan",
+  "Dinas Kelautan dan Perikanan Kabupaten Pasuruan",
+  "Dinas Kesehatan Kota Pasuruan",
+  "Dinas Pertanian dan Ketahanan Pangan Kabupaten Pasuruan",
+  "Dinas Peternakan Kabupaten Pasuruan",
+  "Dinas Sosial Kabupaten Pasuruan",
+  "Dinas Sosial Kota Pasuruan",
+  "Dinas Tenaga Kerja Kota Pasuruan",
+  "Gedung Putih Maslahat",
+  "Inspektorat Kabupaten Pasuruan",
+  "Kantor ATR/BPN Kantah Kota Pasuruan",
+  "Kantor Camat Rembang",
+  "Kantor DPRD Kab. Pasuruan",
+  "Kantor Kelurahan Blandongan",
+  "Kantor Kelurahan Gadingrejo",
+  "Kantor Kelurahan Kalirejo",
+  "Kantor Kelurahan Krampyangan",
+  "Kantor Kelurahan Mandaranrejo",
+  "Kantor Kelurahan Mayangan",
+  "Kantor Kelurahan Pekuncen",
+  "Kantor Kelurahan Petahunan",
+  "Kantor Kelurahan Purworejo",
+  "Kantor Kelurahan Sekargadung",
+  "Kantor Kelurahan Wirogunan",
+  "Kantor Kementerian Agama Kabupaten Pasuruan",
+  "Kantor Walikota Kota Pasuruan",
+  "Pos Wilayah Pasuruan Dinas Kehutanan Provinsi Jawa Timur",
+  "Rumah Penyimpanan Benda Sitaan Negara Kelas II Pasuruan",
+  "Badan Penanaman Modal dan Pusat Perijinan Terpadu (BPMPPT)",
+  "Bakesbangpol linmas Kota Pasuruan",
+  "Batalyon Kavaleri 8",
+  "Dinas Kominfo Kabupaten Pasuruan",
+  "Dinas Pekerjaan Umum Kota Pasuruan",
+  "Dinas Pendidikan dan Kebudayaan Kota Pasuruan",
+  "Dinas Perpustakaan dan Arsip Kota",
+  "Disnaker Kabupaten Pasuruan",
+  "Jembatan Timbang",
+  "Kantor Bersama Samsat",
+  "Kantor Kecamatan Bugul Kidul",
+  "Kantor Kecamatan Gadingrejo",
+  "Kantor Kecamatan Panggungrejo",
+  "Kantor Kecamatan Purworejo",
+  "Kantor Kelurahan Tambaan",
+  "Kantor Lurah Bukir",
+  "Kantor Pertanahan ATR/BPN Kabupaten Pasuruan",
+  "KPU kabupaten Pasuruan",
+  "Showroom Furniture",
+  "Stasiun Geofisika Pandaan",
+  "UPT Perbekalan Kefarmasian Dinas Kesehatan Kota Pasuruan",
+  "UPT. Industri Kayu dan Produk Kayu Pasuruan Dinas Perindustrian dan Perdagangan Provinsi Jawa Timur",
+  "Bakesbangpol Kabupaten Pasuruan",
+  "Balaidesa Gambirkuning",
+  "Bappelitbangda Kabupaten Pasuruan",
+  "BAZNAS Kab. Pasuruan",
+  "Desa Gununggangsir",
+  "Dinas Bina Marga dan Bina Konstruksi Kabupaten Pasuruan",
+  "Dinas KBPP Kab. Pasuruan",
+  "Dinas Kesehatan Kab. Pasuruan",
+  "Dinas Koperasi dan UMK Kabupaten Pasuruan",
+  "Dinas Lingkungan Hidup Kabupaten Pasuruan",
+  "Dinas Pemberdayaan Masyarakat dan Desa Kabupaten Pasuruan",
+  "Dinas Perikanan Kabupaten Pasuruan",
+  "Dinas Perpustakaan dan Kearsipan Kabupaten Pasuruan",
+  "Dinas Perumahan dan Kawasan Permukiman Kabupaten Pasuruan",
+  "Dinas PMPTSP Kabupaten Pasuruan",
+  "Dinas Sumber Daya Air, Cipta Karya dan Tata Ruang Kabupaten Pasuruan",
+  "Dispendukcapil Kabupaten Pasuruan",
+  "Gedung BerAkhlak",
+  "Gedung Poskesdes Gambirkuning",
+  "Kantor Camat Tutur",
+  "Kantor Desa Gambirkuning",
+  "Kantor Desa Kepulungan",
+  "Kantor Kecamatan Beji",
+  "Komplek Perkantoran Pemerintah Kabupaten Pasuruan",
+  "KPAI Pasuruan",
+  "Satpol PP Kabupaten Pasuruan",
+  "Sekretariat Daerah Kabupaten Pasuruan",
+  "UPT Laboratorium Kesehatan Ikan dan Lingkungan"
+ ],
+ "rumah_sakit": [
+  "RS Sahabat",
+  "RS Mitra Sehat Medika",
+  "RS Mata Pasuruan",
+  "RS Hermina Pasuruan",
+  "RS Umum Daerah Bangil",
+  "RS Prima Husada",
+  "RS Asih Abyakta",
+  "RS Umum Bhayangkara Pusdik Brimob",
+  "RS Umum Daerah Grati",
+  "RS Islam Masyithoh Bangil",
+  "RSUD Dr. R. Soedarsono",
+  "RS Graha Sehat Medika",
+  "RSI Masyitoh",
+  "Rumah Sakit Umum Daerah Bangil",
+  "RSUD Grati"
+ ],
+ "klinik": [
+  "Posyandu Mandaranrejo",
+  "Puskesmas Gadingrejo",
+  "Puskesmas Kandangsapi",
+  "Pustu Krapyakrejo",
+  "PMI Kabupaten Pasuruan",
+  "Puskesmas Pembantu Sumberanyar",
+  "Puskesmas Purwosari",
+  "Puskesmas Trajeng",
+  "Pustu Bukir",
+  "Balai Pengobatan Gratis As Sunnah",
+  "Klinik Al Aziz",
+  "PUSTU Kalianyar"
+ ],
+ "kampus": [
+  "SMKS FARMASI CENDEKIA MEDIKA NUSANTARA PANDAAN",
+  "Pondok Pesantren Darul Ulum Sumurwaru Sumberanyar",
+  "SMK Katolik MGR. Soegijapranata",
+  "Universitas Merdeka Pasuruan",
+  "Universitas PGRI Wiranegara",
+  "SMA Negeri 2 Pasuruan"
+ ],
+ "sekolah": [
+  "Pesantren Persis Bangil Putra",
+  "Pesantren Persis Bangil Putri",
+  "Pesantren Persis Putra Bangil",
+  "Pesantren Persis Putri Bangil",
+  "Perliman Bangil",
+  "SD Negeri Purwosari 3",
+  "Madrasah Diniyah Belung",
+  "Madrasah Diniyah Wonokaton",
+  "MAN IC Pasuruan",
+  "SD Katolik Panti Parama",
+  "Sekolah Lanjutan Advent Purwodadi",
+  "SMA Katolik Chandra Widya",
+  "SMA Negeri 1 Grati",
+  "SMA Negeri 1 Purwosari",
+  "SMP Katolik Panti Parama",
+  "Pesantren SPEAM",
+  "SD Negeri 1 Sumberanyar",
+  "SD Negeri 2 Sumberanyar",
+  "SD Negeri 3 Sumberanyar",
+  "SD Negeri 4 Sumberanyar",
+  "SMA Muhammadiyah 2 Bangil",
+  "SMPN 1 Beji",
+  "Yayasan Pendidikan Darul Ulum Blandongan",
+  "SDN BANGILAN",
+  "SMA Tri Dharma",
+  "SMP Tri Dharma",
+  "MAN Kota Pasuruan",
+  "MTs Negeri 1 Pasuruan",
+  "PPAI Az Zahrah Pasuruan",
+  "SDN Blandongan",
+  "SDN Kandangsapi II",
+  "SDN Kepel",
+  "SDN Wirogunan",
+  "SMA Negeri 4 Pasuruan",
+  "SMP Negeri 1 Pasuruan",
+  "Gedung TK PKK Desa Gambirkuning",
+  "KB, TK, & MTs KH. M. Dahlan",
+  "Madin Miftahul Ulum Gambirkuning",
+  "Ponpes Dalwa",
+  "SD Negeri Kalirejo",
+  "SD Negeri Kalirejo 1",
+  "SD Negeri Nongkojajar I",
+  "SD Negeri Sekargadung",
+  "SD Negeri Trajeng",
+  "SDN Bukir",
+  "SDN Gadingrejo II",
+  "SDN Gambirkuning",
+  "SDN Gentong",
+  "SDN Gununggangsir 1",
+  "SDN Karanganyar",
+  "SDN Krapyakrejo I",
+  "SDN Mandaranrejo II",
+  "SDN Petahunan I",
+  "SDN Petamanan",
+  "SLTP. SMU+Pariwisata \"Sejahtera\" Prigen",
+  "SMK Al Azhar Asy Syarif",
+  "SMK PGRI 2 Pasuruan",
+  "SMKN 1 Pasuruan",
+  "SMP 1949",
+  "SMP Maarif 1 Kota Pasuruan",
+  "SMP Negeri 10 Pasuruan",
+  "STAI Salahuddin",
+  "Yayasan Pendidikan Al Irsyad Al Islamiyah",
+  "Kedung Bako",
+  "MIN 1 Pasuruan",
+  "MTS. ASSHOLACH",
+  "Pon Pes Putri Salafiyah Bangil",
+  "Pondok Pesantren Bayt Al-Hikmah",
+  "PP. ASSHOLACH",
+  "RA ASSHOLACH",
+  "SDN Gununggangsir III",
+  "SDN Kepulungan 1",
+  "SDN Sengon I",
+  "SDN Watukosek",
+  "SMA Negeri 1 Pandaan",
+  "SMA Negeri 1 Pasuruan",
+  "SMK Negeri Tutur",
+  "SMP Negeri 2 Pasuruan",
+  "SMPI YANUBA",
+  "Yadika Bangil"
+ ],
+ "bank": [
+  "Bank Muamalat",
+  "Bank Central Asia",
+  "BNI",
+  "BRI",
+  "Bank Mandiri",
+  "Bank Mandiri KCP Bangil",
+  "Bank Syariah Indonesia",
+  "ATM BRI",
+  "Bank BCA",
+  "Bank BRI Unit Nusantara",
+  "Bank Jatim",
+  "BMT Maslahah Capem Karangketug",
+  "BNI Syariah Pasuruan",
+  "Koperasi CU Sanqti",
+  "Permata Bank",
+  "Bank BTN",
+  "Bank BTPN"
+ ],
+ "showroom_kendaraan": [
+  "Astra Daihatsu Pasuruan",
+  "Izuzu",
+  "Wuling Motors",
+  "TPM Motor"
+ ],
+ "restoran_kafe": [
+  "Valencia Bakery, Cafe & Resto",
+  "D'Fahira Resto",
+  "Depot Sudi Mampir",
+  "Mie Gacoan",
+  "Waroeng Daoen",
+  "Café King Kong",
+  "Doyan Ayam Beji, Pasuruan",
+  "Mie Setan Pandaan",
+  "Mie Sambal Spesial",
+  "Taman Dayu",
+  "BWT Cafe Tretes",
+  "d'gunungan",
+  "Gedung Wolu",
+  "King Donuts and Fried Chicken",
+  "Warung Bu Is",
+  "Ayam Goreng Sri",
+  "Bebek and Ayam Goreng",
+  "Destiny",
+  "Dialoogi Coffee & Bistro",
+  "Food Court Taman Dayu",
+  "Ikan Bakar Cianjur",
+  "Jiujiu Kopitiam",
+  "Kafe Stasiun",
+  "Kopi malam",
+  "Lesehan bu anis",
+  "Lesehan Sari Rasa",
+  "Rumah Makan Kampung Padi",
+  "Sate Habib Salim",
+  "Suiker Huis",
+  "Warung Adji Soko",
+  "Warung Bunda Nur",
+  "Warung Dung Biru",
+  "Ampera Ranah Minang",
+  "Bakso Aris 09",
+  "Bakso cak man",
+  "Cafe Edelweiss",
+  "Depot Anda",
+  "Depot Siang Malam",
+  "Gubug Makan Mang Engking Pandaan",
+  "Gudel Coffee",
+  "Kona Kopi",
+  "Kopi Loe",
+  "Many Warungs next to the street",
+  "Morning cafe",
+  "New Normal Cafe",
+  "Pak Wajid",
+  "Pazz Garden Caffe and Resto",
+  "Pondok Bakso dan Mie",
+  "Pring Bambu",
+  "Rumah Makan Masakan Padang",
+  "Sate Gule",
+  "Sop Buntut Kelmas",
+  "Soto Daging Madura Bpk. Machfud",
+  "Streets coffee",
+  "Tombo Ngelak",
+  "Warkop Bruk Brukan",
+  "Waroeng Ngelencer",
+  "Warung",
+  "Warung Botokan Pandaan",
+  "Warung Bu Kris",
+  "Warung Bu Ratih",
+  "Warung Makan WR. Kuning",
+  "Warung pecel",
+  "Warung Santai",
+  "Warung Sumringah",
+  "Warung Yummy Mama Willys"
+ ],
+ "supermarket": [
+  "TRANSMART Pasuruan",
+  "Borobudur",
+  "Indomaret Fresh",
+  "Plaza Untung Suropati",
+  "Pasar Buah",
+  "Sardo",
+  "Sumber Baru",
+  "Indomaret Tretes",
+  "Pasar Prigen",
+  "Toko Wartel DMU"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bangil",
+  "Grati",
+  "Pasuruan",
+  "Rejoso",
+  "Sengon",
+  "Wonokerto",
+  "Sukorejo",
+  "Halte Swadesi",
+  "Lapangan Terbang Grati",
+  "Terminal Untung Suropati",
+  "Parkir Wisata Kota Pasuruan",
+  "Terminal Tipe C Kebonagung",
+  "Pangkalan TNI AU Surabaya Datasemen Raci",
+  "Warung Deso (bus station to i.e. Bali)",
+  "Terminal Pandaan"
+ ],
+ "pabrik": [
+  "PT.Larasati Multi Sentosa",
+  "CV. Cipta Jaya Sentosa",
+  "CV. Jati Makmur",
+  "PT. Boma Bisma Indra",
+  "PT. Tirta Freshindo Jaya",
+  "UD. Barokah",
+  "PT. Yakult Indonesia Pasuruan"
+ ],
+ "sarana_olahraga": [
+  "GOR Raci",
+  "Stadion Plumbon Pandaan",
+  "Stadion Untung Suropati",
+  "Lapangan Golf Taman Dayu",
+  "GOR Pasuruan",
+  "Kolam Renang Tirto Kencono",
+  "Stadion R. Soedarsono",
+  "Finna Country Golf",
+  "Stadion Kejapanan"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Bangil",
+  "Masjid Agung' Rembang"
+ ]
 }

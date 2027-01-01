@@ -211,6 +211,91 @@
     "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=26&pemda=21",
     "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Mamberamo_Raya",
+    "catatan": ""
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Bank Papua Cabang Kasonweja"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "Kantor Dispenda Mamberamo Raya",
+  "Daerah Kantor Otonom Pemda Kab Mamberamo Raya",
+  "Kantor Dinas Pendapatan Daerah"
+ ],
+ "rumah_sakit": [
+  "Rumah Sakit Umum Daerah Kawera"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "SMP Negeri 1 Mamberamo Tengah",
+  "SMA Negeri 1 Mamberamo Tengah",
+  "SMA Negeri Trimuris",
+  "SDN RAPAMEREI"
+ ],
+ "bank": [
+  "Bank Papua Cabang Kasonweja"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Dabra",
+  "Pelabuhan Teba",
+  "Bandara Barapasi",
+  "Kustera",
+  "Noiadi",
+  "Foao (Fuow)",
+  "Kapaiso",
+  "Kwerba Airstrip",
+  "Siloadi - Fona",
+  "Unk",
+  "Kasonaweja Airport",
+  "Taiyeve 1"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

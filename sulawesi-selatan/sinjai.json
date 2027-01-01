@@ -235,6 +235,298 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Sinjai",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Sinjai",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Grand Delima Residence"
+ ],
+ "mall": [
+  "Pasar Barambang"
+ ],
+ "gedung_perkantoran": [
+  "Kantur Lurah Sangiaserri",
+  "Dinas Komunikasi dan Informatika Sinjai"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Wisma Hawai"
+ ],
+ "gedung_pemerintah": [
+  "Balai Desa",
+  "Kantor Bupati Sinjai",
+  "Kantor Desa Saotanre",
+  "Kantur Lurah Sangiaserri",
+  "Kantor Desa Bonto Katute",
+  "Kantor Desa Bulukamase",
+  "Kantor Desa Kampala",
+  "kantor Desa Palae",
+  "Kantor Desa Polewali",
+  "Kantor Desa Talle",
+  "Saoraja Tondong",
+  "Badan Pengelola Keuangan dan Aset Daerah",
+  "BAPPEDA Sinjai",
+  "BAPPENDA Sinjai",
+  "Dinas Lingkungan Hidup dan Kehutanan Sinjai",
+  "Kantor Agraria/ BPN Sinjai",
+  "Kantor Camat Sinjai Selatan",
+  "Kantor Desa Baru",
+  "Kantor Desa Gareccing",
+  "Kantor Desa Massaile",
+  "Kantor Desa Puncak",
+  "KPU Sinjai",
+  "Kantor Camat Sinjai Barat",
+  "Kantor Camat Sinjai Borong",
+  "Kantor Desa Barambang",
+  "Kantor Desa Bonto Salama",
+  "Kantor Desa Bulu TelluE",
+  "Kantor Desa Gunung Perak",
+  "Kantor Desa Mattunreng TelluE",
+  "Kantor Desa Saotengnga",
+  "Kantor Desa Songing",
+  "Kantor Desa Terasa",
+  "Kantor DPRD Sinjai",
+  "Kantor Lurah Tassililu"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Kabupaten Sinjai",
+  "RS Umum Daerah Kelas D Pratama Bulu Paccing Bikeru",
+  "Puskesmas Lappa",
+  "Puskesmas Borong Kompleks",
+  "PUSKESMAS Kampala",
+  "PUSKESMAS Samaenre",
+  "RSUD SINJAI",
+  "PUSKESMAS Biji Nangka",
+  "PUSKESMAS Manimpahoi",
+  "PUSTU Songing",
+  "RSUD Pratama Bulu Paccing"
+ ],
+ "klinik": [
+  "Puskesmas Pembantu Talle",
+  "Bidan Delima",
+  "Posyandu"
+ ],
+ "kampus": [
+  "Universitas Ahmad Dahlan",
+  "Universitas Muhammadiyah Sinjai"
+ ],
+ "sekolah": [
+  "SMP Negeri 2 Sinjai",
+  "SD Negeri 41 Samaenre",
+  "SMA Negeri 2 Sinjai",
+  "SD Negeri 132 Bulujampi",
+  "SDN 173 Patohoni",
+  "SMPN 3 Sinjai Borong",
+  "MIN 3 Sinjai",
+  "SD 138 Batu Rilau",
+  "SD 186 Manyyaha",
+  "Ponpes Al Wadi Mubarak",
+  "SD Negeri 47",
+  "SMA Negeri 1 Bulupoddo",
+  "SMA Negeri 10 Sinjai",
+  "SMA Negeri 11 Sinjai",
+  "SMA Negeri 13 Sinjai",
+  "SMA Negeri 2 Sinjai Barat",
+  "SMA Negeri 3 Sinjai",
+  "SMA Negeri 3 Sinjai Selatan",
+  "SMA Negeri 6 Sinjai",
+  "SMA Negeri 7 Sinjai",
+  "SMA Negeri 8 Sinjai",
+  "SMAN 2 Sinjai",
+  "SMAN 9 SINJAI",
+  "SMP Negeri 2 Jakarta Utara",
+  "SMP negeri 6 sinjai Selatan",
+  "MA Mts Al Aqsha",
+  "Ma'had Darul Istiqamah LappaE",
+  "Ma'had Fathun Mubarak",
+  "MAN 2 Sinjai Timur",
+  "MTs Negeri 3 Sinjai",
+  "Pesantren Darul Istiqamah Puceq E",
+  "SD 174 Tanaeja",
+  "SD 245 LajangngE",
+  "SD 48 Lappa",
+  "SDN 49 Sompong",
+  "SDN 79 Bongki Bongki",
+  "SMK agribisnis Al Insani",
+  "SMP 19 Sinjai",
+  "Ma'had Darul Ihsan Salohe",
+  "Madrasah Aliyah 1",
+  "Madrasah Aliyah Songing",
+  "Madrasah Ibtidaiyyah Leppang",
+  "MI Ikhwanus Shafah Sengkang",
+  "MI Miftahul Khair Haru",
+  "MTs Songing",
+  "MTsN 2 Sinjai",
+  "Pesantren Al Huffash",
+  "Pesantren Syiar Islam",
+  "SD 110 Jekka",
+  "SD 50 Erebulu",
+  "SD166 Taruncu E",
+  "SDN 1 Balang Nipa",
+  "SDN 109 Cappa Galung",
+  "SDN 116 Lebba",
+  "SDN 121 Coddong",
+  "SDN 122 Mangottong",
+  "SDN 134 Leppang I",
+  "SDN 137 Tengnga Lembang",
+  "SDN 145 Cobbu",
+  "SDN 168 Bilalang",
+  "SDN 171 Tellang",
+  "SDN 176 Buluq",
+  "SDN 2 Balang Nipa",
+  "SDN 203 Bola",
+  "SDN 208 Lembang",
+  "SDN 224 Palae",
+  "SDN 227 Balang",
+  "SDN 241 Ili",
+  "SDN 244 Jenna",
+  "SDN 247 Pattiro",
+  "SDN 3 Balang Nipa",
+  "SDN 4 Balang Nipa",
+  "SDN 42 Bikeru",
+  "SDN 43 Bontopedda",
+  "SDN 61 Tadi",
+  "SDN 62 Manimpahoi",
+  "SDN 68 Manipi",
+  "SDN 72 Tengnga Lembang",
+  "SDN 74 Terasa",
+  "SDN 81 Katute",
+  "SDN 85 Labettang",
+  "SDN 87 Manipi",
+  "SMAN 1 Sinjai",
+  "SMK Bontoasa",
+  "SMK Negeri 1 Sinjai",
+  "SMP 3 Talle",
+  "SMP negeri 3Sinjai Tengah",
+  "SMP SATAP Terasa",
+  "SMPN 1 Sinjai Tengah",
+  "SMPN 18 Sinjai",
+  "SMPN 2 Lappa Data",
+  "SMPN 2 Sinjai Borong",
+  "SMPN 3 Sinjai Barat"
+ ],
+ "bank": [
+  "Bank BRI",
+  "Bank Mandiri",
+  "BRI Unit Bikeru",
+  "BRI Unit Manipi"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Lesehan Ardi",
+  "RM. Wong Ndeso"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Nur Fikar/ Bhobby Car"
+ ],
+ "pabrik": [
+  "Peternakan Ayam",
+  "Pabrik Padi"
+ ],
+ "sarana_olahraga": [
+  "Stadion Andi Bintang",
+  "Lapangan Bahari Lappa",
+  "Sirkuit Gareccing"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Nujumul Itjihad",
+  "Masjid Rayatul Musabaqah"
+ ]
 }

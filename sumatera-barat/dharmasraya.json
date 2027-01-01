@@ -243,6 +243,98 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Dharmasraya",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Dharmasraya",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Dharmasraya",
+    "catatan": ""
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Camat Sungai Rumbai",
+  "Kantor Wali Nagari Sialang Gaung"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "Kantor Bupati Dharmasraya",
+  "Sungai Rumbai",
+  "Wali Nagari Sungai Dareh"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Sungai Dareh",
+  "RS Umum Daerah Sungai Rumbai"
+ ],
+ "klinik": [
+  "Puskesmas Koto Besar"
+ ],
+ "kampus": [
+  "Universitas Dharmas Indonesia"
+ ],
+ "sekolah": [
+  "SD Negeri 1 Asam Jujuhan",
+  "SMA Negeri 1 Pulau Punjung",
+  "SMA Negeri 1 IX Koto",
+  "SMA Negeri 1 Koto Salak",
+  "SMA Negeri 1 Timpeh",
+  "SMA Negeri 2 Koto Baru",
+  "SMA Negeri 2 Pulau Punjung"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Dharmasraya",
+  "Masjid Raya Darussalam Padukuan"
+ ]
 }

@@ -251,6 +251,211 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Buton_Tengah",
     "catatan": ""
    }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Buton_Tengah",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "Pasar Lakudo",
+  "Pasar Baru Mawasangka",
+  "Pasar Tanailandu",
+  "Pasar Waburense"
+ ],
+ "gedung_perkantoran": [
+  "Area Perkantoran Desa Bantea"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "Kantor Desa Madongka",
+  "Kantor Desa Bonemarambe",
+  "Kantor Desa Tolandona Matanaeo",
+  "Kantor Bupati Buton Tengah",
+  "KPU Buton Tengah",
+  "Balai Pertemuan Desa Bonemarambe",
+  "Balai Pertemuan Desa Inulu",
+  "Gedung Serbaguna Desa Bonemarambe",
+  "Gudang Logistik KPU",
+  "Kantor Camat Mawasangka",
+  "Kantor Desa Inulu",
+  "Kantor Desa Kancebungi",
+  "Kantor Desa Katukobari",
+  "Kantor Kecamatan Mawasangka Timur",
+  "Kantor Lurah Mawasangka",
+  "KANTOR PU BUTENG",
+  "BPP Kec. Mawasangka",
+  "Bupati Buton Tengan",
+  "Kantor Camat Lakudo",
+  "KANTOR CAMAT SANGIA WAMBULU",
+  "Kantor Desa Kanapa-napa",
+  "Kantor Desa Terapung",
+  "Kantor Desa Wadiabero",
+  "Kantor Desa Wakambangura I",
+  "KUA. SANGIAWAMBULU"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Kabupaten Buton Tengah",
+  "RSUD Buton Tengah",
+  "Puskesmas Kec. Gu",
+  "Puskesmas Kanapa-napa",
+  "Puskesmas Mawasangka",
+  "Puskesmas Wakambangura"
+ ],
+ "klinik": [
+  "Puskesmas Wamolo",
+  "Pustu"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SDN 1 Oengkolaki",
+  "SDN 7 Mawasangka Timur",
+  "SMKN 1 Mawasangka",
+  "SMPN 3 Mawasangka",
+  "SDN 1 Langkomu",
+  "SDN 11 LAKUDO",
+  "SDN 2 Talaga I",
+  "SDN 3 Mawasangka",
+  "SDN 4 Talaga Raya",
+  "SDN BARUTA",
+  "SDN Gumanano",
+  "SDN1 Banga",
+  "Sekolah Dasar",
+  "SMAN 1 Talaga Raya",
+  "SMAN 2 Talaga Raya",
+  "SMPN 1 Lakudo",
+  "SMPN 1 Mawasangka",
+  "TK Darma Wanita",
+  "MAS Lombe",
+  "MTsN 1 Gu",
+  "MTSn Mawasangka",
+  "SATAP SMA Napa",
+  "SATAP SMP Napa",
+  "SDN 1 Batubanawa",
+  "SDN 1 Inpres Lombe",
+  "SDN 1 Mawasangka SDN 2 Mawasangka",
+  "SDN 1 Talaga Besar",
+  "SDN 2 Lombe",
+  "SDN 4 Lombe",
+  "SDN 4 Mawasangka",
+  "SDN 5 Mawasangka",
+  "SDN Balobone",
+  "SDN Kanangka-nangka",
+  "SDN Kanapa-napa",
+  "SDN N 1 Lombe",
+  "SDN Napa",
+  "SDN Polindu",
+  "SDN Tanailandu",
+  "SDN Terapung",
+  "SDN Wakambangura I",
+  "SDN Wasilomata I",
+  "SLTP N 1 Gu",
+  "SMA 1 MAWASANGKA",
+  "SMA N 1 Gu",
+  "SMAN 3 Mawasangka",
+  "SMPN 4 Mawasangka",
+  "TK Madongka",
+  "TK Pembina Watolo"
+ ],
+ "bank": [
+  "BPD Mawasangka",
+  "BRI Mawasangka",
+  "BRI Unit Lombe"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Terminal Lombe",
+  "Terminal Veri"
+ ],
+ "pabrik": [
+  "PLN Unit Mawasangka",
+  "Stasiun Pemompaan"
+ ],
+ "sarana_olahraga": [
+  "Lapangan Bombonawulu",
+  "Lapangan Desa Inulu",
+  "Lapangan Sepak Bola",
+  "Lapngan Sepak Bola",
+  "Stadion G wayong lombe",
+  "Stadium Talaga Raya",
+  "Stadium Wadiabero",
+  "Lapangan Talaga Besar",
+  "Lapangan Tolandona"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Raya Nurul Yakin"
+ ]
 }

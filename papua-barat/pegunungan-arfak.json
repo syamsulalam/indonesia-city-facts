@@ -243,6 +243,55 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Pegunungan_Arfak",
     "catatan": ""
    }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Pegunungan_Arfak",
+    "catatan": ""
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [],
+ "rumah_sakit": [
+  "Rumah Sakit Pratama Yosmar"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "SMA Negeri Anggi",
+  "SMA Negeri Anggi Gida",
+  "SMA Negeri Soug Odo Catubouw"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Anggi",
+  "Lapangan Terbang Sururey",
+  "Bandar Udara Hingk"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

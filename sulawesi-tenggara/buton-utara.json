@@ -227,6 +227,286 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Buton_Utara",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Buton_Utara",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Dokter"
+ ],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor PDAM"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Mulia"
+ ],
+ "gedung_pemerintah": [
+  "Dinas Kependudukan dan Pencatatan Sipil Kabupaten Buton Utara",
+  "Balai Desa",
+  "Kantor Dinas Kesehatan",
+  "Kantor Bupati Buton Utara",
+  "Kantor Agama Buton Utara",
+  "Kantor Badan Lingkungan Hidup",
+  "kantor BKD Buton utara",
+  "Kantor Desa",
+  "Kantor Dinas Perhubungan Buton Utara",
+  "Kantor Energi & Pertambangan Buton Utara",
+  "Kantor Kecamatan Kulisusu Barat",
+  "Kantor Perindag & Kopersai Buton Utara",
+  "kantor Pertanahan Buton Utara",
+  "Kantor PPLKB/UPTKB",
+  "Kantor PU dan TATA RUANG Buton Utara",
+  "Laboratorium Lingkungan Hidup",
+  "Aula Bappeda",
+  "aula bappeda kab. buton utara",
+  "Gedung LPM",
+  "Gedung PKK",
+  "Gudang Farmasi Buton Utara",
+  "Gudang Peralatan Dinas Kesehatan",
+  "Kantor Bappeda",
+  "Kantor Desa Morindino",
+  "Kantor Desa Ronta",
+  "Kantor Desa Wasalabose",
+  "Kantor Diknas",
+  "Kantor Kecamatan Kulisusu",
+  "Kantor Kelurahan Lakonea",
+  "Kantor Kelurahan Lipu",
+  "Kantor Kelurahan Wandaka",
+  "Kantor Lurah Saraea",
+  "Kantor Samsat",
+  "Kantor SKB Buton Utara",
+  "Rujab Wakil Bupati Butur",
+  "Aula Kantor SKB Buton Utara",
+  "BPP & KB",
+  "Gedung UPKD",
+  "Kantor BPMD",
+  "Kantor Dinas Kebersihan",
+  "Kantor Dinas Pariwisata",
+  "Kantor Dinsos",
+  "Kantor Inspektorat",
+  "Kantor Satpol PP",
+  "Rujab Wakil Ketua DPRD Buton Utara",
+  "Sanggar PKK"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Kabupaten Buton Utara",
+  "Puskesmas Bone",
+  "Puskesmas Labaraga",
+  "Puskesmas Pembantu",
+  "Rumah Sakit Umum Daerah Buton Utara"
+ ],
+ "klinik": [
+  "Puskesmas Pembantu",
+  "Polindes",
+  "Poskesdes",
+  "Posyandu"
+ ],
+ "kampus": [
+  "SDN 1 Pongkowulu",
+  "SDN 1 Waculaea",
+  "SMP Negeri 2 Kambowa",
+  "SMP Negeri 4 Kambowa",
+  "SMP Negeri 8 Kulisusu",
+  "SDN 1 Dampala Jaya",
+  "SDN 1 Kotawo",
+  "SDN 1 Tri Wacu Wacu",
+  "SMP Negeri 4 Kulisusu Barat",
+  "SMP Negeri 5 Kulisusu Barat",
+  "SMP Negeri 9 Kulisusu"
+ ],
+ "sekolah": [
+  "SD Negeri 2 Bangkudu",
+  "SDN 1 Kambowa",
+  "SDN 1 Baluara",
+  "SDN 1 Bubu",
+  "SDN 1 Bubu Barat",
+  "SDN 1 Konde",
+  "SDN 1 Lagundi",
+  "SDN 1 Lahumoko",
+  "SDN 1 Morindino",
+  "SMA Negeri 1 Kambowa",
+  "SMP Negeri 3 Kambowa",
+  "SMP Negeri 5 Kambowa",
+  "SDN Bonegunu",
+  "Lab IPA",
+  "Lab Komputer",
+  "SD La Eya",
+  "SDN 1 Kadacua",
+  "SDN 1 Laangke",
+  "SDN 1 Lakonea",
+  "SDN 1 Linsowu",
+  "SDN 1 Rombo",
+  "Sekolah",
+  "SLB Buton Utara",
+  "SMA Bonegunu",
+  "SMA Negeri 2 Kulisusu",
+  "SMP Negeri 2 Kulisusu",
+  "SMP Negeri 4 Kulisusu",
+  "Gedung SD",
+  "Kantor SD",
+  "MTS Moji Mohalo",
+  "PAUD Kulahi",
+  "PAUD Mataoleo",
+  "SD Gunung Sari",
+  "SD Karya Bakti",
+  "SD Labuan Bajo",
+  "SD Negeri 1 Bone Lipu",
+  "SD Negeri 1 Kalibu",
+  "SD Negeri 1 Lemo",
+  "SD Negeri 1 Malalanda",
+  "SD Negeri 1 Wandaka",
+  "SD Negeri Langere",
+  "SDIT Muslim Kids",
+  "SDN 1 Bangkudu",
+  "SDN 1 Bira",
+  "SDN 1 Bumi Lapero",
+  "SDN 1 Eelahaji",
+  "SDN 1 Eerinere",
+  "SDN 1 Jampaka",
+  "SDN 1 Labulanda",
+  "SDN 1 Lamoahi",
+  "SDN 1 Lanosangia",
+  "SDN 1 Lapandewa",
+  "SDN 1 Lelamo",
+  "SDN 1 Lipu",
+  "SDN 1 Mata",
+  "SDN 1 Pebaoa",
+  "SDN 1 Peteteaa",
+  "SDN 1 Sara'ea",
+  "SDN 1 Tomoahi",
+  "SDN 1 Torombia",
+  "SDN 1 Wakurempa",
+  "SDN 1 Wamboule",
+  "SDN 1 Waode Buri",
+  "SDN 2 Lipu",
+  "SDN 7 Bonegunu",
+  "SKB Buton Utara",
+  "SMA Negeri 1 Kulisusu Barat",
+  "SMA Negeri 1 Kulisusu Utara",
+  "SMA Negeri 2 Kambowa",
+  "SMA Negeri 2 Kulisusu Utara",
+  "SMA Negeri 3 Kulisusu",
+  "SMAN 1 Kulisusu",
+  "SMK",
+  "SMK Negeri 1 Buton Utara",
+  "SMK Negeri 3 Buton Utara",
+  "SMKN 4 Buton Utara",
+  "SMP 4 Bonegunu",
+  "SMP Labaraga",
+  "SMP Negeri 1 Kulisusu Utara",
+  "SMP Negeri 2 Kulisusu Utara",
+  "SMP Negeri 4 Kulisusu Utara",
+  "SMP Negeri 5 Kulisusu",
+  "SMP Negeri 5 Kulisusu Utara",
+  "SMP Negeri 6 Kulisusu",
+  "SMP Negeri 6 Kulisusu Utara",
+  "SMP Negeri 7 Kulisusu",
+  "SMPN 1 Kulisusu",
+  "SMPN 1 Kulisusu Barat",
+  "SMPN 3 Kulisusu",
+  "Taman Kanak-Kanak",
+  "TK Dharma Wanita Lemo",
+  "TK Karya Bakti",
+  "TK Kogonduno",
+  "TK Lanosangia",
+  "TK Lelamo",
+  "TK Pebaoa"
+ ],
+ "bank": [
+  "BRI",
+  "Bank BPD Sultra Cab Ereke"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Pelabuhan",
+  "Pelabuhan Ulunambo"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Lapangan Sepak Bola"
+ ],
+ "tempat_ibadah_besar": [
+  "Mesjid Raya Kambowa"
+ ]
 }

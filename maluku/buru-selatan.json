@@ -203,6 +203,260 @@
     "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=25&pemda=11",
     "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
    }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Buru_Selatan",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Guest House Erdogan",
+  "Pastori Leksula",
+  "Penginapan kofat",
+  "Penginapan kohen",
+  "Penginapan Ozan",
+  "Penginapan Sartika 2",
+  "Penginapan Sartika Dua",
+  "Penginapan Syafnur",
+  "Penginapan tamariska"
+ ],
+ "gedung_pemerintah": [
+  "Kantor UPP Kelas III Namrole",
+  "Kantor UPP Kelas III Leksula",
+  "Dinas Perikanan Kabupaten Buru Selatan",
+  "Kantor desa leksula",
+  "Kantor Desa Liang",
+  "Kantor Desa Namrinat",
+  "Kantor Desa Waefusi",
+  "Kantor uptd pertanian",
+  "Kantor urusan agama kecamatan Leksua",
+  "Bapeda Buru Selatan",
+  "Dinas Infokom kabupaten Buru Selatan",
+  "Dinas kesehatan kabupaten Buru Selatan",
+  "Dinas Koperasi Buru Selatan",
+  "Dinas Lingkungan",
+  "Dinas Pendidikan Kab Buru Selatan",
+  "Dinas pendidikan kabupaten Buru Selatan",
+  "Dinas perhubungan",
+  "Dinas Perkim Buru Selatan",
+  "Dinas pertanian kabupaten Buru Selatan",
+  "Gedung serbaguna",
+  "Kantor badan pusat statistik",
+  "Kantor Bappeda",
+  "Kantor Bawaslu buru Selatan",
+  "Kantor BKBN",
+  "Kantor BNI namrole",
+  "Kantor BNN Kabupaten Buru Selatan",
+  "Kantor BPBD Namrole",
+  "Kantor BPMD Buru Selatan",
+  "Kantor BRI namrole",
+  "Kantor Bupati Buru Selatan",
+  "Kantor camat Leksula",
+  "Kantor desa elfule",
+  "Kantor desa fatmite",
+  "Kantor desa Labuang",
+  "Kantor Desa Nalbessy",
+  "Kantor desa neath",
+  "Kantor Desa Simi",
+  "Kantor desa waenono",
+  "Kantor Desa Wainamaolong",
+  "Kantor Dinas Dukcapil Buru Selatan",
+  "Kantor Dinas penanaman modal",
+  "Kantor Dinas pendapatan Daerah kabupaten Buru Selatan",
+  "Kantor Dinas Sosial Buru Selatan",
+  "Kantor dispenda",
+  "Kantor DPRD kabupaten Buru Selatan",
+  "Kantor Kecamatan",
+  "Kantor kementerian agama",
+  "Kantor Klasis Leksula",
+  "Kantor KPU Buru Selatan",
+  "Kantor PDAM",
+  "Kantor Perpustakaan Buru Selatan",
+  "Kantor PLN namrole",
+  "Kantor ppkh",
+  "Kantor telkom",
+  "Kantor UPTD",
+  "Markas Brimob Buru Selatan",
+  "Markas TNI namrole",
+  "PDAM",
+  "Pos linmas desa namrinat",
+  "Pos sekuriti",
+  "Rencana Kantor Desa Waynamaolon",
+  "Rumah kepala dusun emori",
+  "SD negeri 05 namrole",
+  "Sekolah SDN 06 waesama",
+  "Sekolah SMA kristen",
+  "Yayasan Titian Kasih Agape"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah dr. Salim Alkatiri",
+  "RS Pratama Raja Latubau Soel Negeri Fogi",
+  "Puskesmas namrole",
+  "RSUD Namrole"
+ ],
+ "klinik": [
+  "Pustu Desa Namrinat",
+  "Puskesmas leksula",
+  "PUSTU",
+  "Pustu Desa Neath",
+  "Pustu pelayanan kesehatan",
+  "Pustu Simi"
+ ],
+ "kampus": [
+  "Kampus Ut Buru Selatan"
+ ],
+ "sekolah": [
+  "SMA Negeri Wawalasei",
+  "SD Inpres 23 Namrole",
+  "Sekolah",
+  "SMA Negeri 7",
+  "TPQ Al Qausar",
+  "TPQ Al-Ilhamiah",
+  "TPQ Jihadul Akbar",
+  "Gedung SD lama",
+  "Kantor SD Negeri 06 Leksula",
+  "Paud",
+  "Rumah Pintar",
+  "SD inpres elfule",
+  "SD negeri 01 Leksula",
+  "SD negeri 02 leksula",
+  "SD Negeri 02 Waenamaolon",
+  "SD Negeri 03 Leksula",
+  "SD Negeri 05 Leksula",
+  "SD Negeri 06 Namrole",
+  "SD Negeri 06 Waisama",
+  "SD Negeri 10 Namrole",
+  "SD Neheri 05 Leksula",
+  "SD Swasta 17 Leksula",
+  "SD YPPK Leksula",
+  "SDN Oki Baru",
+  "SDN.06 waesama",
+  "Sekolah Alhilal",
+  "Sekolah rusak bangun lama yayasan yakomi",
+  "Sekolah SMK Namrole",
+  "Sekolah SMPN.06 waesama",
+  "SLB Namrole",
+  "SMA Kristen",
+  "SMA Kristen leksula",
+  "SMA Negeri 3 Buru Selatan",
+  "SMA negeri 7 BURU SELATAN",
+  "SMA Negeri Wailua",
+  "SMK 08 buru Selatan",
+  "SMK negeri 04 buru Selatan",
+  "SMK negeri 05 Leksula",
+  "SMP Negeri 01 Leksula",
+  "SMP negeri 01 namrole",
+  "SMP negeri 02 leksulA",
+  "SMP Negeri Satap 04 Leksula",
+  "SMP satap Lektama",
+  "Smp swasta 17 leksula",
+  "TK Darmawanita",
+  "TK genesis",
+  "TK inamonika"
+ ],
+ "bank": [
+  "BRIlink",
+  "Atm bank malmalut",
+  "Bank BNI",
+  "Bank BRI",
+  "Bank malmalut",
+  "Bank Modern"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Bakso",
+  "Kios Makanan",
+  "RM. Padang Ayah",
+  "Rumah makan",
+  "Tempat makan Coto",
+  "Tempat makan Ikan",
+  "Warung Bakso",
+  "Warung makan Desty",
+  "Warung makan Jawa Timur",
+  "Warung mama lis"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Namrole"
+ ],
+ "pabrik": [
+  "Bengkel Las"
+ ],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Raya Buru Selatan"
+ ]
 }

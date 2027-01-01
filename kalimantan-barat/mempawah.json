@@ -227,6 +227,191 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Mempawah",
     "catatan": ""
    }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Mempawah",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pertemuan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "K-tamb Kost"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Kecamatan Segedong",
+  "Departemen Agama Ri Kab Pontianak",
+  "Dinas Kesehatan Mempawah",
+  "Dinas Pendidikan",
+  "Dinas Perhubungan/Badan Kepegawaian Daerah Mempawah",
+  "Kantor Bupati",
+  "Kantor Desa Dema",
+  "Kantor Desa Kepayang",
+  "Kantor Desa Pak Bulu",
+  "Kantor Kecamatan Sadaniang",
+  "Kejaksaan Negeri Mempawah",
+  "Pajak",
+  "Badan Pelaksana Penyuluhan Pertanian/Perikanan Dan Kehutanan",
+  "Badan Pertahanan Pangan Dan Penanaman Modal",
+  "Balai Latihan Kerja Usaha Kecil Dan Menengah Mempawah",
+  "Dewan Pendidikan",
+  "Dinas Pariwisata Kebudayaan Pemuda Dan Olahraga",
+  "Dinas Perdagangan Koperasi Ukm",
+  "Dinas Perhubungan Anjungan",
+  "Dinas Perikanan dan Kelautan",
+  "Dinas Pertanian dan Peternakan",
+  "Dinas Pertanian Dan Peternakan Uptd Mempawah",
+  "Kantor Bappeda Mempawah",
+  "Kantor Camat1",
+  "Kantor Lurah Anjungan Melancar",
+  "Kantor Pemberdayaan Dan Kesejahteraan Keluarga",
+  "Kantor Samsat Bersama"
+ ],
+ "rumah_sakit": [
+  "RSUD dr. Rubini Mempawah",
+  "RSUD Dr. Rubini",
+  "Rumah Sakit Umum Daerah dr. Rubini Mempawah",
+  "Aliya Kost"
+ ],
+ "klinik": [
+  "Puskesmas",
+  "Puskesmas Mempawah Hilir",
+  "Puskesmas Anjungan"
+ ],
+ "kampus": [
+  "Institut Pemerintahan Dalam Negeri, Kampus Kalimantan Barat"
+ ],
+ "sekolah": [
+  "SMK Negeri 1 Mempawah Hilir",
+  "Lembaga Islamic Center Al-Falah",
+  "Mts Mempawah",
+  "Sd Negeri 9 Memawah Ilir",
+  "Sd Negeri 9 Sungai Pinyuh",
+  "Sd/Ibtidaiyah10",
+  "Sd/Ibtidaiyah11",
+  "Sd/Ibtidaiyah12",
+  "Sd/Ibtidaiyah13",
+  "Sd/Ibtidaiyah14",
+  "Sd/Ibtidaiyah15",
+  "Sd/Ibtidaiyah16",
+  "Sd/Ibtidaiyah5",
+  "Sd/Ibtidaiyah6",
+  "Sd/Ibtidaiyah7",
+  "Sd/Ibtidaiyah8",
+  "Sd/Ibtidaiyah9",
+  "Sekolah Islam Terpadu Nurul Ummah",
+  "Sma Muhammadiyah Menpawah",
+  "Sma/Smk/Smu/Aliyah",
+  "Sma/Smk/Smu/Aliyah11",
+  "Sma/Smk/Smu/Aliyah2",
+  "Sma/Smk/Smu/Aliyah3",
+  "SMP 1 Mempawah",
+  "Smp 3 Mempawah",
+  "Smp/Tsanawiyah1",
+  "Smp Pgri Anjungan"
+ ],
+ "bank": [
+  "BNI",
+  "BRI",
+  "Bank Kalbar Mempawah",
+  "BPN Mempawah",
+  "Bri Anjungan"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Dapur Organik",
+  "RM Atiang Sungai Pinyuh",
+  "Cafe Putri Bungsu",
+  "Jungkat Beach",
+  "Kafe Laut Natuna",
+  "Kafe Lens",
+  "Kafe M2m",
+  "Pondok Seafood Kopkel Terusan",
+  "Rm Hidangan Minang",
+  "Rm Melayu",
+  "gudang",
+  "Pondok Terapung Haji Boy"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [
+  "Gedung Kartini Mempawah"
+ ],
+ "hub_transportasi": [],
+ "pabrik": [
+  "Enggang"
+ ],
+ "sarana_olahraga": [
+  "Stadion Lapangan Bola Opu Daeng Menambun"
+ ],
+ "tempat_ibadah_besar": []
 }

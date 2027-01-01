@@ -227,6 +227,150 @@
     "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=07&pemda=05",
     "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Kaur",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Lurah Bandar Bintuhan",
+  "Kantor Camat Kaur Utara",
+  "Kantor Kepala Desa Gedung Menung",
+  "Kantor Kepala Desa Ulak Bandung",
+  "Kantor Desa Air Dingin",
+  "Balai Desa Suka Bandung",
+  "Dinas Lingkungan Hidup",
+  "Kantor Camat Kaur Selatan",
+  "Kantor Camat Kaur Tengah",
+  "Kantor Camat Muara Sahung",
+  "KPHL Kaur",
+  "KPU Kab Kaur"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Zafa Hotel"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Lurah Bandar Bintuhan",
+  "Kantor Camat Kaur Utara",
+  "Kantor Kepala Desa Gedung Menung",
+  "Kantor Kepala Desa Ulak Bandung",
+  "Kejaksaan Negeri Bintuhan",
+  "Balai Desa",
+  "Balai Desa Pengubaian",
+  "Dinas Pemuda dan Olah Raga",
+  "DPRD Kabupaten Kaur",
+  "Kantor Camat Kelam Tengah",
+  "Kantor Camat Kinal",
+  "Kantor Camat Luas",
+  "Kantor Camat Lungkang Kule",
+  "Kantor Camat Maje",
+  "Kantor Camat Padang Guci Hulu",
+  "Kantor Camat Tetap",
+  "Kantor Desa Tanjung Harapan",
+  "Kantor Kementerian Agama Kabupaten Kaur",
+  "Balai Desa Pajar Bulan",
+  "Balai Desa Sukarami",
+  "Kantor Kepala Desa Way Hawang",
+  "Kepala Desa Pengubaian"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Kaur",
+  "RSUD Kaur",
+  "Rumah Sakit Kelam Tengah"
+ ],
+ "klinik": [
+  "Puskesmas Linau",
+  "Puskesmas"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SMAN 5 Kaur",
+  "SMKN 2 Kaur",
+  "SMPN 11 Kaur",
+  "SMAN 7 Kaur",
+  "SMAN 9 Kaur",
+  "SMKN 1 Kaur",
+  "SMPN 1 Kelam Tengah",
+  "SMPN 5 Kaur",
+  "Mts Negeri 1 Kelam Tengah",
+  "SD N 1 Rigangan",
+  "SD N 1 Tanjung Ganti",
+  "SD Negeri 33 Kaur",
+  "SD Negeri 86 Kaur",
+  "SD Rigangan 1"
+ ],
+ "bank": [
+  "BRI Bank Rakyat Indonesia"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "D'warteg",
+  "Matta Hirin",
+  "RM Ibrahim",
+  "RM Kaur Raya",
+  "RM Lesehan PIO",
+  "RM Sulawangi",
+  "Merpas Restaurant",
+  "Perumbayan Lesehan"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

@@ -227,6 +227,69 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Nias",
     "catatan": ""
    }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [],
+ "rumah_sakit": [],
+ "klinik": [
+  "Pustu Lawalawa Luo",
+  "Puskesmas Botombawo"
+ ],
+ "kampus": [
+  "SMK Negeri 1 Hiliserangkai"
+ ],
+ "sekolah": [
+  "SD NEGERI 071003 LALAI",
+  "SDN 076694 Hiliwetogela",
+  "SDN 078501 Sisarahiligela",
+  "SMPN 5 Ulugawo",
+  "SD Negeri 071002 Lolowua",
+  "SD Negeri 074043 Lolowua",
+  "SD Negeri 075025 Lolofaoso Hunogoa",
+  "SD Negeri 076672 Hilizia Lawa-Lawa",
+  "SMP Negeri 1 Hiliserangkai",
+  "SMP Negeri 2 Hii Serangkai"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Binaka"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

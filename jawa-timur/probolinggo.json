@@ -407,6 +407,337 @@
     "url": "https://id.wikipedia.org/wiki/Kota_Probolinggo",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Probolinggo",
+    "catatan": ""
+   },
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Probolinggo",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Gading Randu Regency",
+  "Perumahan Leces Permai",
+  "Perumahan OHC PT YTL Paiton"
+ ],
+ "mall": [
+  "Probolinggo Plaza"
+ ],
+ "gedung_perkantoran": [
+  "Probolinggo Plaza",
+  "Sate Cempe",
+  "Toserba Graha Mulia"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Paseban Sena (Ballroom, Hotel & Restaurant)",
+  "Clover Homestay",
+  "Lava Lava",
+  "Sancaka Hostel",
+  "Bromo Tour",
+  "Hotel Bromo Permai II",
+  "Hotel Cerah",
+  "Hotel Nadia",
+  "Paramita",
+  "Artotel Cabin BROMO",
+  "Hotell Ratna",
+  "Moronyoto",
+  "Pink House",
+  "Tentrem Hotel",
+  "Basic hotel cheap",
+  "Cafe Lava",
+  "Darma hostel",
+  "GH Gunung Bromo",
+  "Good Karma Guesthouse",
+  "Hari's Homestay",
+  "Homestay Suyoso",
+  "Riko",
+  "SM Bromo",
+  "Banyu Biru Ku Kost",
+  "Brak Homestay",
+  "Bromo Park Hotel",
+  "Bromo Permai",
+  "Bromo Sunrise Homestay",
+  "Cemara Indah",
+  "Cemara Indah Hotel",
+  "Hotel Sangdimur",
+  "Hotel Tampiarto",
+  "Istana Petana",
+  "Iwan house",
+  "Jiwa Jawa Bromo",
+  "Lava",
+  "Lava View Lodge",
+  "Mas Dylan Homestay",
+  "Moshi Moshi hotel",
+  "Parama Bromo",
+  "Pink House Probolingo"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Kecamatan Kraksaan",
+  "Kantor Bupati Probolinggo",
+  "Kantor Kelurahan Kraksaan Wetan",
+  "Kantor Kepala Desa Sidopekso",
+  "Kantor Kepala Desa Sumberlele",
+  "Balai Kota Probolinggo",
+  "Kantor Kecamatan Lumbang"
+ ],
+ "rumah_sakit": [
+  "RS Rizani",
+  "RS Umum Daerah Waluyo Jati Kraksaan",
+  "RS Ibu dan Anak Fatimah Kraksaan",
+  "RS Umum Daerah Tongas",
+  "RS Graha Sehat",
+  "RS Umum Wonolangan",
+  "RSUD Dr. Mohamad Saleh",
+  "RS Dharma Husada",
+  "RSIA Amanah Probolinggo",
+  "RSIA Muhammadiyah Probolinggo",
+  "Rumah Sakit Ibu dan Anak Amanah Probolinggo"
+ ],
+ "klinik": [],
+ "kampus": [
+  "PONDOK AL FALAH GENDING"
+ ],
+ "sekolah": [
+  "SMA NEGERI 1 GENDING",
+  "SD Integral Hidayatullah Probolinggo",
+  "MTs",
+  "SD & SMP TARUNA Dra. ZULAEHA",
+  "SD Negeri Lumbang 2",
+  "SMA MUHAMMADIYAH 3 GENDING",
+  "SMA TARUNA Dra. Zulaeha",
+  "SMP Negeri 1 Lumbang",
+  "SD Negeri Lumbang 1",
+  "SMPN 1 Probolinggo",
+  "Yayasan Miftahul Ihsan Arrofiiyah",
+  "Ketua RT 4 (P.Oce)",
+  "Lapangan Volly",
+  "SDK Mater Dei",
+  "SDN Kanigaran IX Probolinggo",
+  "SDN Tisnonegaran 1",
+  "SMA NEGERI 2 KRAKSAAN",
+  "SMAK Mater Dei",
+  "SMK Negeri 2 Kraksaan",
+  "TPQ Raudlatul Islamiyah"
+ ],
+ "bank": [
+  "BRI Probolinggo",
+  "Bank Danamon Probolinggo",
+  "Bank Pundi",
+  "BCA Probolinggo",
+  "mandiri"
+ ],
+ "showroom_kendaraan": [
+  "Mitsubishi Sun Motor Probolinggo"
+ ],
+ "restoran_kafe": [
+  "Mi Koncoan, Tisnonegaran",
+  "Mi Koncoan, Jati",
+  "Mi Koncoan, Jrebeng Kulon",
+  "Nasi Krawu Kedai Bunda Uci",
+  "Mas Adi",
+  "AYAM GEPREK CAK UNANG",
+  "BAKSO COCOTE TONGGO",
+  "Bakso Eddy Probolinggo",
+  "Bakso Goreng Probolinggo",
+  "BAKSO PROBOLINGGO",
+  "Bakso Solo Plaza Probolinggo",
+  "BAKSO SOLO SAUDARA",
+  "Beeboo",
+  "CANGKRUKAN CAK SUGA",
+  "cwiemie kaisar",
+  "DAPUR ABC",
+  "DEPOT N CAFE D&C 19",
+  "ES CENDOL EDUN KHAS BANDUNG",
+  "GADO - GADO MERPATI",
+  "Geprek Bromo",
+  "JUS JUMBO DAN ES CAMPUR (COKRO)",
+  "KEDAI LATAR",
+  "Kedai Mami Ita",
+  "KIKIL BAKSO PAK KAYUN (BRAK)",
+  "KOKAPE",
+  "KOPI SIIPPP JL RAYA BROMO",
+  "Kusuma Kitchen",
+  "LALAPAN PERSIPRO '' PAK WIT ''",
+  "Lesehan Solo Mbak Sari",
+  "Mie Gacoan Probolinggo",
+  "MiJus",
+  "NASI PADANG CAHAYA MINANG 2 JL COKROAMINOTO",
+  "Pecel Gudeg Solo \"Mas Supar\"",
+  "pecel mbah sri",
+  "PEMPEK NONIK DAN MIE PANGSIT AYAM",
+  "RM. Sate Kairo",
+  "RUJAK BU RUBA IYA",
+  "Sate Cak Burhan",
+  "SEBLAK CAK YASIN",
+  "Sego Babat Bang Ahong",
+  "SOP DUREN BROMO",
+  "SOTO AYAM KLENTENG PAK RAHMAN",
+  "Waroeng Bebek & Mie Ayam Purnama Mastrip",
+  "WAROENG CHEF",
+  "Warpang Warung Kupang Khas Sidoarjo",
+  "Warung Barokah Sulhan",
+  "WARUNG BEBEK CAK MANGUN",
+  "Warung Bu Lely Khas Tugu Pahlawan Surabaya",
+  "Warung Nusantara",
+  "Warung Plawangan",
+  "RM Sumber Hidap",
+  "Sopongiro Rawon Sinto",
+  "Jir Café",
+  "Putri Lingga Coffee",
+  "RM Handayani - Wisata Paiton",
+  "Bakso & Campur Barokah",
+  "Resto Lava",
+  "Station Cafe",
+  "Tongas Asri Restaurant",
+  "Warung",
+  "Warung Bts",
+  "Warung Edi",
+  "Warung Mu",
+  "Cafe Lava",
+  "Cemara Indah",
+  "Elmat Coffee Station",
+  "Fresh Time",
+  "Jaco",
+  "Makanan",
+  "Parama Coffee",
+  "Rawon Nguling",
+  "Ropisbak & healthy juice",
+  "Rumah Kopi Barista",
+  "Warrung Tiga Putri",
+  "Warung Bromo",
+  "Warung Frins & Cafdek",
+  "Warung Koening",
+  "Warung Nikmat",
+  "Warung Pondok Tengger",
+  "warung puput",
+  "Warung Semeru",
+  "Warung Sinta ndani",
+  "Bakso Eddy",
+  "Cafe D'Bell Pepper",
+  "Celsius Juice & Coffee",
+  "Gudang Ngopi",
+  "Little Java",
+  "Pesenkopi Plus Probolinggo (coffee, restaurant, juice)",
+  "Rehat Bromo Rest Area",
+  "Rumah Makan Puja Selera",
+  "Warung Chelsi",
+  "Warung Hj. Sukarsih",
+  "Warung Joglo",
+  "Warung Prasmanan Bu Nur",
+  "Warung sambelan neng Marisa",
+  "Yoshi's r"
+ ],
+ "supermarket": [
+  "Giant (Hardy's Mall)",
+  "toko",
+  "Indomerat",
+  "KOPPONTREN AZIDAN AL BAROKAH",
+  "Yanti Mart"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Probolinggo",
+  "Bayeman",
+  "Leces",
+  "Malasan",
+  "Terminal Banyuangga",
+  "Busses to Probolinggo",
+  "Terminal Bayuangga",
+  "Rest Area Sukapura"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Raudlatul Jannah",
+  "Pura Agung Dharma Bakti"
+ ]
 }

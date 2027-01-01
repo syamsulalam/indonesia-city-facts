@@ -227,6 +227,205 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Mamuju",
     "catatan": ""
    }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Mamuju",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "Matahari",
+  "Mamuju Town Square"
+ ],
+ "gedung_perkantoran": [
+  "hotel berkah",
+  "Hotel Tomborang"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "M'City Hotel",
+  "Hotel d'Maleo",
+  "Matos",
+  "Hotel Lestari",
+  "hotel berkah",
+  "Hotel Pantai Indah",
+  "Hotel Srikandi",
+  "Hotel Tomborang"
+ ],
+ "gedung_pemerintah": [
+  "Balai Prasarana Permukiman Wilayah Sulawesi Barat",
+  "Dewan Perwakilan Rakyat Daerah Prov. Sulawesi Barat",
+  "Dinas PUPR Provinsi Sulawesi Barat",
+  "Kantor Bupati Mamuju",
+  "Dinas Pendapatan Daerah Kabupaten Mamuju",
+  "Dinas Pertanian Provinsi Sulawesi Barat",
+  "Gedung Keuangan Negara",
+  "Kantor Camat Kalukku",
+  "Kantor Gubernur Sulawesi Barat",
+  "Kantor Imigrasi Kelas II Mamuju",
+  "Kantor Lurah Kalukku",
+  "Kejaksaan Tinggi Sulawesi Barat",
+  "Kemenkumham Sulawesi Barat",
+  "Kementerian Agraria dan Tata Ruang Badan Pertanahan Nasional Kantor Wilayah Prov. Sulawesi Barat",
+  "Perwakilan Badan Kependudukan dan Keluarga Berencana Nasional Prov. Sulawesi Barat",
+  "Badan Kesatuan Bangsa dan Politik Prov. Sulawesi Barat",
+  "Badan Pengawas Pemilu",
+  "Badan Pengendalian dan Pengawasan Mutu Hasil Kelautan dan Perikanan Wilayah Sulawesi Barat",
+  "Badan Perencanaan Pembangunan Penelitian dan Pengembangan Daerah Prov. Sulawesi Barat",
+  "BPPW Sulwesi Barat",
+  "Dinas Penanaman Modal Pelayanan Terpadu Satu Pintu Prov. Sulawesi Barat",
+  "Dinas Perhubungan Prov. Sulawesi Barat",
+  "Dinas Tenaga Kerja Daerah Prov. Sulawesi Barat",
+  "DPRD Kabupaten Mamuju",
+  "Inspektorat Prov. Sulawesi Barat",
+  "Kantor Pammulukang",
+  "Kantor Wilayah Kementerian Agama Sulawesi Barat",
+  "Kanwil Ditjen PerbendaharaanSulbar",
+  "Perwakilan BPKP Prov. Sulawesi Barat",
+  "PTSP Mamuju",
+  "Dinas Perumahan, Kawasan Permukiman, dan Pertanahan Prov. Sulawesi Barat",
+  "Dinas PUPR Sulawesi Barat",
+  "Kantor Desa Kopeang Sementara"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Kabupaten Mamuju",
+  "RS Umum Mitra Manakarra",
+  "RS Ibu dan Anak Mutiara Ibu",
+  "RS Umum Daerah Provinsi Sulawesi Barat",
+  "RS Bhayangkara Tk. IV Polda Sulawesi Barat",
+  "RS Tk. III Punggawa Malolo",
+  "Rumah Sakit Bhayangkara Hoegeng Imam Santoso",
+  "Rumah Sakit Umum Daerah Provinsi Sulawesi Barat",
+  "RSUD Mamuju",
+  "Rumah Sakit Mitra Manakarra Mamuju"
+ ],
+ "klinik": [
+  "Puskesmas Rangas"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SD Negeri 1 Mamuju",
+  "SD Negeri 2 Mamuju",
+  "SMP Negeri 1 Mamuju",
+  "SMA Negeri 1 Mamuju",
+  "SD Inpres Tasiu II",
+  "SD Negeri Labuang",
+  "SD Negeri Tampa Padang",
+  "SMA PGRI Mamuju",
+  "SMK Negeri 1 Rangas",
+  "SMP & SMK Swasta Budi Mulia",
+  "SD Negeri Inpres Lekbeng",
+  "SDNK PULAU SABOYANG",
+  "SMPN 2 Mamuju"
+ ],
+ "bank": [
+  "BRI",
+  "Panin Bank",
+  "Mandiri Tunas Finance"
+ ],
+ "showroom_kendaraan": [
+  "Kalla Toyota Mamuju"
+ ],
+ "restoran_kafe": [
+  "Kopi Singgah",
+  "Malaqbi",
+  "Warung Ba'Go",
+  "Gale",
+  "Rengas"
+ ],
+ "supermarket": [
+  "Hypermart"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Tampa Padang Airport",
+  "Pelabuhan Feri",
+  "Terminal Bus Pasar Baru"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Raya Mamuju"
+ ]
 }

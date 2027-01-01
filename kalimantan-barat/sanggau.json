@@ -243,6 +243,257 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Sanggau",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Sanggau",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pertemuan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Emplasment Perumahan Karyawan PT. CNIS"
+ ],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Badan Pendapatan Daerah Kabupaten Sanggau",
+  "Badan Pengelola Keuangan dan Aset Daerah Kabupaten Sanggau",
+  "Kantor Bupati Sanggau",
+  "Kantor Badan Pengawas Obat dan Makanan (BPOM)"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Merpati Sanggau",
+  "Grand Narita Hotel",
+  "Hotel 22",
+  "Hotel Gemilang",
+  "Hotel Meldy",
+  "Hotel Mutiara",
+  "Hotel Rindu Permai 2",
+  "Hotel Tran's Way",
+  "Golden Rain Hotel",
+  "Penginapan Green 2"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Kelurahan Tanjung Sekayam",
+  "Badan Amil Zakat Nasional Kabupaten Sanggau",
+  "BPJS Ketenagakerjaan Kabupaten Sanggau",
+  "Dinas Kesehatan Tanjung Sekayam",
+  "Badan Kepegawaian dan Pengembangan Sumber Daya Manusia Kabupaten Sanggau",
+  "Dedi office",
+  "Kantor Desa Trimulya",
+  "Badan Kesatuan Bangsa dan Politik Kabupaten Sanggau",
+  "Kantor Kelurahan Ilir Kota",
+  "Badan Pendapatan Daerah Kabupaten Sanggau",
+  "Badan Pengelola Keuangan dan Aset Daerah Kabupaten Sanggau",
+  "Badan Perencanaan Pembangunan dan Riset Daerah Kabupaten Sanggau",
+  "Dinas Komunikasi dan Informatika Kabupaten Sanggau",
+  "Kantor Bupati Sanggau",
+  "Kantor Desa Binjai",
+  "Kantor Desa Empirang Ujung",
+  "Kantor Desa Kebadu",
+  "Kantor Desa Kedakas",
+  "Kantor Desa Mak Kawing",
+  "Kantor Desa Mawang Muda",
+  "Kantor Desa Menyabo",
+  "Kantor Desa Suka Gerundi",
+  "Kantor Desa Sungai Mawang",
+  "Kantor Desa Tebang Benua",
+  "Kantor Desa Temiang Taba",
+  "Kantor Kecamatan Balai",
+  "Kantor Kecamatan Bonti",
+  "Kantor Kecamatan Jangkang",
+  "Kantor Kecamatan Kapuas",
+  "Kantor Kecamatan Meliau",
+  "Kantor Kecamatan Mukok",
+  "Kantor Kecamatan Noyan",
+  "Kantor Kecamatan Parindu",
+  "Kantor Kecamatan Tayan Hilir",
+  "Kantor Kecamatan Toba",
+  "Kantor Kelurahan Bunut",
+  "Pos Lintas Batas Negara Entikong",
+  "Dinas Kearsipan dan Perpustakaan Daerah Kabupaten Sanggau",
+  "Kantor Desa Kedukul",
+  "Kantor Urusan Agama Mukok",
+  "Kantor Imigrasi Kelas II TPI Entikong"
+ ],
+ "rumah_sakit": [
+  "RSUD M. Th. Djaman Sanggau",
+  "RSU Sentra Medika Sanggau",
+  "RS Parindu",
+  "RS Bergerak Balai Karangan",
+  "Rs Bersalin/Rs Ibu dan Anak1",
+  "Puskesmas Noyan",
+  "Puskesmas Mukok"
+ ],
+ "klinik": [
+  "Puskesmas Tanjung Sekayam",
+  "Klinik"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SD Negeri 19 Periji",
+  "SDN 08 Sanggau",
+  "SDN 5 Sanggau",
+  "SMA PGRI Sanggau",
+  "SMK Kristen Torsina Sanggau",
+  "Sd/Ibtidaiyah",
+  "SD Negeri 1 Sanggau",
+  "SMP Negeri 1 Sanggau",
+  "MIN Sanggau",
+  "MTsN 1 Sanggau",
+  "Raudhatul Athfal Muslimin Sanggau",
+  "SD Negeri 02 Sanggau",
+  "SDN 12 Dusun Pulau Bali",
+  "SMA Negeri 3 Sanggau",
+  "SMP Negeri 2 Sanggau",
+  "SMK Negeri 1 Mukok",
+  "SD Negeri 13",
+  "SD Negeri 15 Tokang Jaya",
+  "SMK Negeri 1 Entikong",
+  "SMP Negeri 1 Mukok",
+  "SMP Negeri 2 Mukok",
+  "Paud Panae",
+  "SD 01 Mukok",
+  "SD Negeri 19 Sungai Mawang",
+  "SD Negeri Malan",
+  "SD Negeri Tokang",
+  "SDN 14 Trimulya",
+  "SDN 15 Tokang Jaya",
+  "SDN 44 Engkalet",
+  "SMA Negeri 2 Sanggau",
+  "SMP Negeri 3 Mukok",
+  "SMP Negeri 5 Mukok",
+  "SMP Negeri 6 Sanggau"
+ ],
+ "bank": [
+  "Bank Kalbar Sanggau",
+  "Bank Perkreditan Rakyat Sanggau",
+  "Bank Mega",
+  "BNI",
+  "BRI",
+  "Bank Danamon",
+  "Bank Mandiri"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Roda Minang",
+  "RM Cahaya Minang",
+  "Warkop Pak Noly",
+  "Amboyo",
+  "Rumah Makan Nazwa",
+  "Rumah Makan Tiga Putri",
+  "Restoran Antapura",
+  "Big Brother",
+  "KINARI DIGITAL PRINTING",
+  "Rumah Makan Padang D' Lapau",
+  "SENTRAL PRINT BODOK",
+  "Sunda",
+  "Warkop Pondok Laet"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [
+  "Gedung Balai Betomu"
+ ],
+ "hub_transportasi": [
+  "Terminal Angkutan Kota Rawamangun",
+  "Terminal Bus Sanggau",
+  "Terminal Bus AKDP Entikong",
+  "Terminal Sosok"
+ ],
+ "pabrik": [
+  "Agro Palindo Sakti 2",
+  "Pabrik CPO PT Agrina Sawit Perdana"
+ ],
+ "sarana_olahraga": [
+  "Lapangan Sepak Bola Comai"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Al-Muawwanah",
+  "Gereja Katedral Hati Kudus Yesus"
+ ]
 }

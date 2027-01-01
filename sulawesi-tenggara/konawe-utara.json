@@ -235,6 +235,69 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Konawe_Utara",
     "catatan": ""
    }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Konawe_Utara",
+    "catatan": ""
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Lala Hotel",
+  "Grand Asera Hotel"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Bupati Konawe Utara",
+  "Kantor Dinas Perhubungan"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Kabupaten Konawe Utara"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Indonesian"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Terminal Lambua"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

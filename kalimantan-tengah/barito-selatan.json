@@ -219,6 +219,153 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Barito_Selatan",
     "catatan": ""
    }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kalimantan_Tengah",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "Kantor Bapperida Kab. Barito Selatan",
+  "Kantor Desa Rampa Mea",
+  "Kantor Desa Baru",
+  "Kantor Desa Gagutur",
+  "Kantor Desa Tapen Raya",
+  "Kantor Desa Tetei Lanan",
+  "Kantor Desa Ugang Sayu",
+  "Kantor Kelurahan Hilir Sper",
+  "Kantor Desa Bipak Kali",
+  "Kantor Desa Lembeng",
+  "Kantor Desa Mangaris",
+  "Kantor Desa Patas I",
+  "Kantor Desa Patas II",
+  "Kantor Kecamatan Karau Kuala",
+  "Kantor Kelurahan Bangkuang",
+  "Kantor Kelurahan Buntok Kota",
+  "Kantor Bupati Barito Selatan",
+  "Kantor Kecamatan Gunung Bintang Awai",
+  "Kantor Desa Teluk Telaga"
+ ],
+ "rumah_sakit": [
+  "RSUD Jaraga Sasameh",
+  "Pos Kesehatan Desa Teluk Telaga"
+ ],
+ "klinik": [
+  "Puskesmas Desa Baru",
+  "Puskesmas Pembantu Rampa Mea",
+  "Puskesmas Pembantu Tapen Raya",
+  "Puskesmas Bantai Bambure",
+  "Puskesmas Pembantu Gagutur",
+  "Puskesmas Patas I",
+  "Puskesmas Pembantu Patas II",
+  "Puskesmas Bangkuang"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SD Negeri Rampa Mea",
+  "MTS Mujahidin Baru",
+  "SD Negeri 1 Tapen Raya",
+  "SD Negeri Malitin",
+  "SD Negeri 1 Gagutur",
+  "SD Negeri 1 Ugang Sayu",
+  "SD Negeri 13 Buntok",
+  "SD Negeri Bipak Kali",
+  "SD Negeri Tamparak Layung",
+  "SDN 2 Baru",
+  "SMP Negeri 5 Dusun Selatan",
+  "MI Shiratul Jannah",
+  "SD Negeri 1 Bintang Kurung",
+  "SD Negeri 14 & 15 Buntok",
+  "SD Negeri Bambaler",
+  "SD Negeri Bintang Ara",
+  "SD Negeri Janggi",
+  "SD Negeri Mahajandau",
+  "SD Negeri Simpang Telo",
+  "SD Negeri Sungai Paken",
+  "SDN 1 Baru",
+  "SDN Tetei Lanan",
+  "SMA Negeri 3 Gunung Bintang Awai",
+  "SMP Negeri Satu Atap 3 Gunung Bintang Awai",
+  "SMP Negeri Satu Atap 4 Dusun Hilir",
+  "SD Negeri Trans Danau Jutuh SP-1",
+  "Tk Wat Takam",
+  "SD Negeri Batukol",
+  "SD Negeri Buyui",
+  "SMP Negeri 2 Karau Kuala",
+  "SD Negeri Sababilah",
+  "SD Negeri Teluk Telaga"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Bakso 68",
+  "RM. Balangan"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Sanggu"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Stadion Sababilah"
+ ],
+ "tempat_ibadah_besar": [
+  "GPdI Bethany Tapen Raya"
+ ]
 }

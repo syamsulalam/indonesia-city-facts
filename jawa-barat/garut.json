@@ -251,6 +251,514 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Garut",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_pusat_perbelanjaan_di_Jakarta",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Garut",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Garut",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Garut",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Sawung Garden Residence",
+  "Permata Hijau Residence",
+  "Perumahan Bumi Pasanggrahan Indah",
+  "Residential Area",
+  "Cluster Cisurupan",
+  "Karisma Residence",
+  "Small Village",
+  "Small village (densified building area)",
+  "Small village (densified housing)",
+  "Toursaina Hills"
+ ],
+ "mall": [
+  "Ciplaz Garut",
+  "Citimall Garut",
+  "Toserba Yogya",
+  "CityPlaza Garut",
+  "Asia Toserba",
+  "Anarto Mall",
+  "Diamond City Square",
+  "Garut Plaza",
+  "Toserba Asia"
+ ],
+ "gedung_perkantoran": [
+  "Madani Transformasi Informatika",
+  "GOR AB Futsal",
+  "Bank BJB"
+ ],
+ "apartemen": [
+  "Permata Hijau Residence"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Mercure Garut City Center",
+  "Antralina Hotel",
+  "cipanas indah",
+  "Hotel Bintang Redente",
+  "RedDoorz",
+  "Seaside Sayang",
+  "Hotel Tirta Gangga",
+  "Kampung Sumber Alam Resort",
+  "kota baru",
+  "tirtagangga",
+  "ANB Hotel & Resort",
+  "Hotel Ramayana",
+  "Jaya Sakti",
+  "Kampung Sampireun Resort & Spa",
+  "Sabda Alam"
+ ],
+ "gedung_pemerintah": [
+  "Pendopo Kabupaten Garut",
+  "Kantor Desa Pasanggrahan",
+  "Gedung Dakwah",
+  "Kantor Urusan Agama",
+  "Kantor Desa Cangkuang",
+  "Kantor Desa Ciburial",
+  "Kantor Desa Cipancar",
+  "Kantor Desa Haruman",
+  "Kantor Desa Kandang Mukti",
+  "Kantor Kecamatan Leles",
+  "Desa Pemerintahan Tanjung Kamuning",
+  "Dinas Pendidikan Garut",
+  "GSG Desa Cikajang",
+  "Kantor Desa Cikandang",
+  "Kantor Kecamatan Sukaresmi",
+  "Kantor Kecamatan Wanaraja",
+  "Kantor Kelurahan Muarasanding",
+  "Balai Benih Pembantu Tanaman Pangan (BBPTP) Kabupaten Garut",
+  "Dinas Kebudayaan dan Pariwisata",
+  "Kantor Desa Pangauban",
+  "Kecamatan Tarogong",
+  "Badan Kepegawaian Kabupaten Garut",
+  "Balai Benih Hortikultura (BBH) Kabupaten Garut",
+  "Kantor Desa Panawa",
+  "Kantor Pemerintahan Desa Cikajang",
+  "Kantor Urusan Agama Sukaresmi",
+  "SETDA GARUT",
+  "Kantor Desa Bayongbong",
+  "Kantor Desa Cipaganti",
+  "Kantor Desa Sukaresmi",
+  "kantor Dinas Pertanian Kabupaten garut",
+  "Kantor Kelurahan Pataruman",
+  "Kantor Kepala Desa Pananjung",
+  "kantor penanaman modal",
+  "SAMSAT Garut",
+  "UPTD Kehutanan Wilayah Bayongbong",
+  "Kantor Desa Balewangi",
+  "Kantor Desa Garumukti",
+  "Kantor Desa Jatiwangi",
+  "Kantor Desa Keramatwangi",
+  "Kantor Desa Ngamplang",
+  "Kantor Desa Pakenjeng",
+  "Kantor Desa Sirnagalih",
+  "Kantor Desa Tambakbaya",
+  "Kantor Dinas Pendidikan Kecamatan Cisurupan",
+  "Kantor Kecamatan Bayongbong",
+  "Kantor Kecamatan Cikajang",
+  "Kantor Kecamatan Cisurupan",
+  "Kantor Kecamatan Kadungora",
+  "Kantor Kecamatan Pakenjeng",
+  "Kantor Kecamatan Pamulihan",
+  "Kesbangpol Kab. garut",
+  "PVMBG Pos Pengamatan Gunung Api Papandayan",
+  "Rumah Dinas Wakil Bupati Garut",
+  "Sub Unit Rumah Perlindungan Sosial Petirahan Anak Cisurupan Garut (Depsos RI)",
+  "Catatan Sipil Kabupaten garut",
+  "Dinas Pasar",
+  "Kantor BKD",
+  "Kantor Desa Cijayana",
+  "Kantor Desa Pakuwon",
+  "Kantor Desa Simpangsari",
+  "Kantor Desa Sirnajaya",
+  "Kantor Kecamatan Mekarmukti",
+  "Kejaksaan Negeri Garut",
+  "Polsek Cikajang",
+  "Rumah Dinas Camat Cikajang",
+  "Satpol PP Kabupaten garut",
+  "BAPPEDA Kabupaten garut",
+  "Dinas Kehutanan Garut",
+  "Dinas Sosial Kabupaten garut",
+  "Inspektorat",
+  "Kantor Desa Mulyasari",
+  "Kantor UPTD Pertanian Cikajang",
+  "KOrpri Kabupaten garut"
+ ],
+ "rumah_sakit": [
+  "RS Umum Intan Husada",
+  "RS Umum Annisa Queen",
+  "RS Umum Daerah Pameungpeuk Provinsi Jawa Barat",
+  "RS Umum Tk. IV Guntur",
+  "RS Umum Nurhayati Garut",
+  "RS Umum Daerah dr. Slamet Garut",
+  "RS Umum Nurhayati Cikajang",
+  "RS Umum Daerah Malangbong",
+  "RS Medina",
+  "Rumah Sakit Annisa Queen",
+  "Rumah Sakit Nurhayati",
+  "Rumah Sakit Intan Husada Garut",
+  "bathesda",
+  "RSUD Dr Slamet Garut",
+  "Rumah Sakit Medina",
+  "Puskesmas Cikajang",
+  "RS Guntur",
+  "RSU Guntur",
+  "RSUD Pameungpeuk",
+  "RUMAH BERSALIN"
+ ],
+ "klinik": [
+  "Alfamart",
+  "Puskesmas Sukamulya",
+  "Puskesmas DTP Cisurupan",
+  "BKPM (Balai Kesehatan Paru Masyarakat) Garut",
+  "Pos Siaga Kesehatan",
+  "Puskesmas Cilimus",
+  "Klinik Nugraha",
+  "Posyandu Cempaka",
+  "Posyandu Glatik 1",
+  "Posyandu Mawar 3",
+  "Posyandu Pos Melati",
+  "Posyandu PTP Nusantara VIII",
+  "Puskesmas DTP Sindangratu",
+  "Puskesmas Kecamatan Pamulihan",
+  "Puskesmas Lembang",
+  "Puskesmas Pakuwon",
+  "Klinik Sahati Medika",
+  "Puskesmas Sukasenang",
+  "Klinik Nur Hayati Pameungpeuk",
+  "Posyandu Gandamekar 1",
+  "Puskesmas Bayongbong"
+ ],
+ "kampus": [
+  "Insitut Teknologi Garut",
+  "STIE Yasa Anggana",
+  "Institut Pendidikan Indonesia Garut",
+  "PPG Institut Pendidikan Indonesia Garut",
+  "PAUD",
+  "SDN KARYAMEKAR 1",
+  "SDN KARYAMEKAR 2",
+  "SMPN 2PASIRWANGI",
+  "STH GARUT",
+  "Universitas Garut"
+ ],
+ "sekolah": [
+  "MAN 3 Garut",
+  "SMK Negeri 1 Garut",
+  "SMKN 2",
+  "MI Kandang Kidul",
+  "SDN Cipancar 2 dan SDN Cipancar 5",
+  "SDN Mulyasari 2",
+  "SDN Sukaraja II",
+  "SD Cipancar 3 & 4",
+  "SDN Banjarsari 1",
+  "SDN Banjarsari 2",
+  "SDN Pananjung 1",
+  "SDN Pangauban 2",
+  "SMPN 1 Pamulihan",
+  "SMPN 3 Pakenjeng",
+  "SDN Pakenjeng 1",
+  "SDN Pananjung 2",
+  "SDN Sukarame 2",
+  "SDN Sukaratu II Jl Kampung Cigagak",
+  "TK SD SMP Islam Siliwangi",
+  "SDN Pakenjeng 2",
+  "SDN Sukaresmi 2",
+  "SMP Yos Sudarso",
+  "MI Paledang Karamatwangi",
+  "SDN Banjarsari 4",
+  "SDN Padasuka 1",
+  "SDN Sukaresmi 3",
+  "Madrasah Ash-Shofi",
+  "SDN Bayongbong 1",
+  "SDN Keramatwangi 1",
+  "SDN Keramatwangi 2",
+  "SMAN 23 Garut",
+  "SMK Negeri 4 Garut",
+  "SMPN 1 Bayongbong",
+  "MTs Ma'arif Sukawening",
+  "SD Pelangi Garut",
+  "SDN 1 NEGLASARI KADUNGORA",
+  "SDN 1 Pasanggrahan",
+  "SDN Bayongbong 2",
+  "SDN Jatiwangi 3",
+  "SDN Linggarjati 2",
+  "SDN Negeri I Pasawahan",
+  "SDN Regol",
+  "SMAN 24 Garut",
+  "SMAN 6 GARUT",
+  "SMK BINA KARYA MANDIRI",
+  "SMK Kesehatan Bhakti Kencana",
+  "SMK YABP Garut",
+  "SMP 1 Al Farisi",
+  "SMP 1 Leles",
+  "SMP 1 Tarogong",
+  "SMPN 1 Garut",
+  "SMPN 2 Garut",
+  "Pasundan",
+  "Pesantren Persatuan Islam 97 Cikajang",
+  "SD Negeri 1 Mancagahar",
+  "SD Negeri 3 Karangwangi",
+  "SD Negeri 3 Mancagahar",
+  "SD Regol 7",
+  "SD Sukawargi 1",
+  "SDN 1 Padaasih",
+  "SDN 2 & 3 Pasanggrahan",
+  "SDN 2 Garumukti",
+  "SDN 2 Panyindangan",
+  "SDN 3 Mekarmukti",
+  "SDN Balewangi 1",
+  "SDN Cikajang 1, 2",
+  "SDN Cikajang 3",
+  "SDN Cipaganti 1 dan 2",
+  "SDN Cisurupan 2",
+  "SDN Ngamplang 1 dan 2",
+  "SDN Padasuka 2",
+  "SDN Padasuka I-II",
+  "SDN Panawa",
+  "SDN Sirnagalih IV",
+  "SDN Sirnajaya III",
+  "SLTP 3",
+  "SLTP Negeri",
+  "SMA 11 Garut",
+  "SMA Negeri 15 Garut",
+  "SMAN 1 Garut",
+  "SMAN 16 Garut",
+  "SMK Ma'arif Sukawening",
+  "SMK Negeri 5 Garut",
+  "SMK Nurul Yaqin",
+  "SMK Nuurul Muttaqiin Cisurupan",
+  "SMK Plus Qurrota a'yun",
+  "SMKN 14 Garut",
+  "SMP 2 Tarogong",
+  "SMPI Cikajang",
+  "SMPN 1 Cisurupan",
+  "SMPN 1 Pasirwangi",
+  "SMPN 2 Cilawu",
+  "SMPN 2 Pamulihan",
+  "SMPN 3 Cisurupan",
+  "SMPN Cikajang"
+ ],
+ "bank": [
+  "BRI",
+  "Bank BJB",
+  "Bank Jabar Banten",
+  "BPR Intan Cikajang",
+  "Lippo",
+  "Bank BNI",
+  "BNI"
+ ],
+ "showroom_kendaraan": [
+  "Budi Jaya Toyota"
+ ],
+ "restoran_kafe": [
+  "Angringan Guntur",
+  "Fluffin Kitchen Bar",
+  "Cita Rasa",
+  "Cafe Latanza",
+  "Cafe SIMLIM",
+  "Coffee Time IPO",
+  "Point Coffee",
+  "RM Lele Lela",
+  "Kupansa",
+  "Cibiuk",
+  "Resort Boga Rasa",
+  "Baso Parahyangan",
+  "Bebek Surabaya",
+  "Cafe Cimoney",
+  "diagonal_koffie",
+  "Rumah Makan",
+  "Rumah Makan Saung Abah",
+  "Rumah Makan Sephia",
+  "Wan Samin A",
+  "Warnas Hampor",
+  "warung2",
+  "Asep Stroberi",
+  "Awit Sinar Alam",
+  "Ayam Goreng Darajat",
+  "Caffein",
+  "fastfood",
+  "Hangout",
+  "Joglo Abah",
+  "Keday Binong",
+  "Keday Binong Papandayan",
+  "Loko Cafe",
+  "Mie Bakso Nice",
+  "Nobar Tempat Ublag Garut",
+  "Nontronik",
+  "Ochimie Baso",
+  "Putra Tanjung",
+  "Sari Papandaya Resort",
+  "Seaside café",
+  "Warung Nasi Intan Sari"
+ ],
+ "supermarket": [
+  "Super Indo",
+  "Aladin",
+  "Yogya",
+  "Garut Plaza",
+  "Pasar Sukawening",
+  "Robinson Garut",
+  "Pasar Wanaraja"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Garut",
+  "Wanaraja",
+  "Pasirjengkol",
+  "Lebakjero",
+  "Bumiwaluya",
+  "Karangsari",
+  "Cibatu",
+  "Cipeundeuy",
+  "Warungbandrek",
+  "Leles",
+  "Pangkalan Udara Pameungpeuk",
+  "Terminal Guntur Melati"
+ ],
+ "pabrik": [
+  "bulu mata",
+  "DODOLPicnik",
+  "Endies Leather Suplier",
+  "Industri Kerajinan Kulit",
+  "Kerajinan Kulit",
+  "Pabrik",
+  "Pabrik Kerajinan",
+  "Penyamakan dan Pengrajin Kulit Cantik"
+ ],
+ "sarana_olahraga": [
+  "Mandala Arena",
+  "GOR Serbaguna Pangauban",
+  "GOR Tanjung",
+  "GOR Sirnajaya",
+  "Jayaraga",
+  "Kerkop",
+  "Lapangan Kerkop",
+  "Golf Course Ngamplang",
+  "GOR Daya Mukti Bayongbong",
+  "GOR Desa Bayongbong"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Garut",
+  "Masjid Agung Cisurupan",
+  "Masjid Agung Wanaraja"
+ ]
 }

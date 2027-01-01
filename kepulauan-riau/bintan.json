@@ -251,6 +251,376 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Bintan",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_hotel_di_Kepulauan_Riau",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Bintan",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pertemuan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Cendana Residence",
+  "Nam Hill Residence 2",
+  "Permata Waduk Asri",
+  "Perumahan Al Azhar",
+  "Perumahan Anggrek Mas",
+  "Perumahan Bukit Lengkuas",
+  "Perumahan Filofa",
+  "Perumahan Kijang Permai",
+  "Perumahan Kijang Seraya",
+  "Perumahan Villa Indah",
+  "Grand Pesona Mutiara 3",
+  "Grand Pesona Mutiara 4",
+  "Perumahan Anggrek Bintan Dua",
+  "Perumahan Bambu Kuning 2",
+  "Perumahan Bintan Taman Deli",
+  "Perumahan Citra Pelita 10",
+  "Perumahan Griya Lavender Asri 2",
+  "Perumahan Pesona Mutiara Permai",
+  "Perumahan Telaga Bintan",
+  "Pesona Mutiara Residence 2"
+ ],
+ "mall": [
+  "Lagoi Plaza"
+ ],
+ "gedung_perkantoran": [
+  "Kantor Telkom Kijang",
+  "BPBJ Kab Bintan",
+  "Kantor Dinas Pendidikan Kab Bintan",
+  "Kantor Dinas Sosial Kab Bintan",
+  "Kantor DPRD Kab Bintan",
+  "Kantor Polres Bintan",
+  "Kantor PTSP Kab Bintan",
+  "Kantor Kejari Kab Bintan"
+ ],
+ "apartemen": [
+  "Mess PT Alumina Indonesia",
+  "Perumahan Cendana Residence",
+  "Apartment 1",
+  "Apartment 3",
+  "Apartment 4",
+  "Apartment 5",
+  "Apartment 6",
+  "Apartment 10",
+  "Apartment 2",
+  "Apartment 7",
+  "Apartment 8",
+  "Apartment 9"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Angsana Resort & Spa",
+  "Banyan Tree Bintan",
+  "Bintan Lagoon Resort",
+  "Nikoi Island Resort",
+  "The Sanchaya",
+  "The Residence Bintan",
+  "Bintan Agro Beach Resort & Spa",
+  "Bintan Lagoon Villas",
+  "Club Med Ria Bintan",
+  "De Bintan Villa",
+  "Indra Maya Pool Villas",
+  "Nirwana Resort Hotel",
+  "Sahid Bintan Beach Resorts",
+  "Swiss-Belhotel Lagoi Bay",
+  "Villa Aarya",
+  "Banyu Biru Villa",
+  "Bintan Cabana Beach Resort",
+  "Bintan Spa Villa Beach Resort & Spa",
+  "Loola Adventure Resort",
+  "Mana Mana Beach Club",
+  "Mayang Sari Beach Resort",
+  "Grand Lagoi Hotel",
+  "Natra Bintan, A Tribute Portfolio Resort",
+  "Mövenpick Resort & Spa Bintan Lagoon",
+  "Four Points by Sheraton",
+  "Cassia Bintan Hotel",
+  "Hotel Sahid Raya Bintan",
+  "Bintan Pearl Beach Resort",
+  "The Spa Villa Bintan",
+  "The Sanchaya Bintan",
+  "Doulos Phos The Ship Hotel",
+  "Hotel Holiday Inn",
+  "Mutiara beach resort",
+  "Angsana Resort",
+  "Arty Hotel",
+  "Bintan Agro Beach Resort",
+  "Lagoi Bay Villas",
+  "Lagoi Inn",
+  "Nirwana Beach Club",
+  "Ria Bintan Golf lodge"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Urusan Agama Bintan Timur",
+  "Kantor Lurah Kijang Kota",
+  "Dinas Kebersihan dan Pertamanan",
+  "Kantor Badan Pengelola Pajak dan Retibusi Kabupaten Bintan",
+  "Kantor Bersama Samsat Kijang",
+  "PT. Pertamina TBBM Kijang",
+  "Dinas Ketahanan Pangan Bintan",
+  "Kantor PolSek Bintan Timur",
+  "Dinas Perpustakaan & Arsip Daerah Bintan",
+  "Dinas Perumahan dan Permukiman Kab. Bintan",
+  "Kantor BKAD Kabupaten Bintan",
+  "Kantor Kelurahan Gunung Lengkuas",
+  "Kantor Lurah Sungai Lekop",
+  "Dinas Pariwisata dan Kebudayaan",
+  "Kantor Camat Bintan Timur",
+  "Kantor Distrik Navigasi Kelas I Tanjungpinang",
+  "PDAM Tirta Kepri Cabang Kijang",
+  "Kantor Navigasi Kelas !",
+  "Kantor Urusan Agama Kecamatan Bintan Timur",
+  "Pos Hangar Bea Cukai Kijang",
+  "Kantor Camat Gunung Kijang",
+  "Kantor Desa Gunung Kijang",
+  "Kantor LPM BPD Desa Gunung Kijang",
+  "Kantor Pos Kijang",
+  "Kantor PTSP Kab Bintan",
+  "Kantor Kecamatan Teluk Sebong"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Kabupaten Bintan",
+  "RS Jiwa dan Ketergantungan Obat Engku Haji Daud",
+  "RSUD Kabupaten Bintan",
+  "RSJKO"
+ ],
+ "klinik": [
+  "Klinik Medika YAKESPEN Utama",
+  "Klinik Azzahra",
+  "Klinik Pratama Medika YAKESPEN UTAMA",
+  "Posyandu Mawar"
+ ],
+ "kampus": [
+  "STAIN Sultan Abdurrahman KEPRI"
+ ],
+ "sekolah": [
+  "Madrasah Ibtidaiyah Islamiyah Kijang",
+  "MTSN Bintan Timur",
+  "SD Negeri 010 Bintan Timur",
+  "SDN 007 Bintan Timur",
+  "SDN 016 Bintan Timur",
+  "SMK Negeri 1 Bintan Timur",
+  "Madrasah Ibtidaiah An Nur",
+  "SD Negeri 002 Bintan Timur",
+  "SD Negeri 008 Bintan Timur",
+  "SD Negeri 011 Bintan Timur",
+  "SD Negeri 017 Bintan Timur",
+  "SDN 003 TELUK SEBONG",
+  "Sekolah Al-Azhar Bintan",
+  "SMP Negeri 002 Bintan",
+  "SD Negeri 009 Bintan Timur",
+  "SD Negeri 012 Bintan Timur",
+  "SMA Negeri 1 Bintan Timur",
+  "SMA Negeri 1 Bintan Utara",
+  "SMA Negeri 1 Tambelan",
+  "SMA Negeri 1 Teluk Bintan",
+  "SMA Negeri 1 Teluk Sebong",
+  "SMA Negeri 1 Toapaya",
+  "SMP Negeri 3 Bintan",
+  "SD Negeri 013 Bintan Timur",
+  "SDN 003 Bintan Timur",
+  "SMP Negeri 1 Bintan",
+  "SMP Negeri 7 Bintan",
+  "MAN BINTAN",
+  "SDIT Imam Bukhari",
+  "SMP N 4 Bintan",
+  "SMP Tunas Bangsa"
+ ],
+ "bank": [
+  "Bank Central Asia",
+  "BNI",
+  "BRI",
+  "Bank Mandiri"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Yokatta Izakaya & Bar",
+  "Klon-Tong Deli Goods",
+  "Port 19 Restaurant",
+  "Pesanggrahan Caffee & Space",
+  "Kedai Kopi Jhon",
+  "Kokyo Coffee",
+  "Kedai Kopi Jali",
+  "Kedai Kopi Kongkow",
+  "Ayam Taliwang",
+  "Bintanpresso Coffee",
+  "Kedai Kopi Hawai",
+  "Kedai Kopi Maind",
+  "Ikan Bakar Pondok Ciung 2",
+  "Kedai Kopi Jembatan",
+  "Cafe Hang Tuah",
+  "Coffe House Cahya",
+  "Kedai Kopi Akam",
+  "Kedai Kopi Bola",
+  "Pecel Lele Gaul Rasa",
+  "Lontong Medan Bu Zubaidah",
+  "Hudanoya",
+  "Kedai Kopi Cucu Hawaii",
+  "Kedai Kopi Osamu",
+  "otak otak bu yana",
+  "otak otak cik siti",
+  "otak otak iza",
+  "otak otak kak ju",
+  "otak otak mak long",
+  "rumah makan&otakotak kak ita",
+  "Coffee Genics Bar & Resto",
+  "Kedai Kopi Amok",
+  "otak otak pak min",
+  "otak otak wati",
+  "Warung Lele Mas Gundul",
+  "Kampong Kelong seafood restaurant",
+  "NJ Cafe",
+  "otak otak cik ida",
+  "otak otak cik ros",
+  "otak otak mak bona",
+  "otak otak pak oteh",
+  "BBM Seafood BBQ Restaurant",
+  "Hot Pot Asian Grill",
+  "Kampoeng Nelayan",
+  "Mie Lendir Mantap",
+  "otak otak cik endang",
+  "otak otak mak ucu",
+  "Pizza Casa Italia",
+  "Ripples By The Pool",
+  "RM Bintan",
+  "RM Mak Datuak",
+  "Saffron",
+  "Spice",
+  "Teluk Bakau Bay View",
+  "The Cove",
+  "Waroeng Cek Bakar’s",
+  "Warung Yeah"
+ ],
+ "supermarket": [
+  "Zoom Swalayan",
+  "Mandiri Swalayan",
+  "Super Jess Swalayan"
+ ],
+ "gedung_pertemuan": [
+  "Balai Desa Gunung Kijang"
+ ],
+ "hub_transportasi": [
+  "Bandar Udara Tambelan",
+  "Bandar Bentan Telani",
+  "Pelabuhan Batu Licin",
+  "Bintan Lagoon Ferry Terminal"
+ ],
+ "pabrik": [
+  "PT. Pulau Bintan Djaya",
+  "Bestari Air Mineral",
+  "Sanford Air Mineral",
+  "Pepperl+Fuchs Bintan"
+ ],
+ "sarana_olahraga": [
+  "Laguna Bintan Golf Club",
+  "Bintan Lagoon Golf Course",
+  "Ria Bintan Golf Course"
+ ],
+ "tempat_ibadah_besar": []
 }

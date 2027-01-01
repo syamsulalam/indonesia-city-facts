@@ -235,6 +235,146 @@
     "url": "https://id.wikipedia.org/wiki/Kota_Sabang",
     "catatan": ""
    }
+  ],
+  "hotel": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Iboih_Inn_Aceh",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Sabang",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Iboih Inn Aceh",
+  "Sabang Hill",
+  "Anoi Itam Resort",
+  "Stone park",
+  "Casa Nemo",
+  "Fie resort",
+  "Flamboyant",
+  "Mata IE resort",
+  "Pulau Weh Resort",
+  "Reddoorz Hotel",
+  "The Pade Resort",
+  "Treetop Guesthouse & Bungalows"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Imigrasi Kelas II TPI Sabang",
+  "Kantor Walikota"
+ ],
+ "rumah_sakit": [
+  "RSUD Sabang",
+  "RSAL Sabang",
+  "Rumah Sakit Umum",
+  "RS. Al Jend. Lilipory"
+ ],
+ "klinik": [
+  "Puskesmas Cot Ba'u",
+  "Puskesmas"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SMA Negeri 1 Sabang",
+  "SMA Negeri 2 Sabang",
+  "SMP",
+  "Pesantren Terpadu Al-Mujaddid",
+  "SD 2"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Aci Rasa Coffee",
+  "Museum Sabang Cafe",
+  "Mas Doy Cafe",
+  "Monster Kitchen",
+  "Barracuda Restaurant",
+  "Da Dang Na",
+  "LA BOCA CHICA RESTAURANTE",
+  "Mama Mia",
+  "Tosaka Coffee",
+  "Cafe Olala",
+  "Dapu Kak Ita",
+  "Erick's Green House",
+  "Freddies",
+  "Gua Sarang",
+  "Sunset Beach Bamboo Bar and Bungalow",
+  "Iboih Inn",
+  "Mama's",
+  "O'ong - Norma Bungalows",
+  "Wander Weh Cafe",
+  "Wawa Bungalows",
+  "Zero cafe",
+  "Anis",
+  "Babah Alue",
+  "Bakso, sate",
+  "Bixio café",
+  "Cafe Sabang Fair",
+  "dee dees",
+  "Fina Dua",
+  "Fresh Coconut & local food",
+  "Green Restaurant",
+  "Hafizt Kupi",
+  "Le Café Blue",
+  "Mata IE resort",
+  "Putri Hijau Restaurant",
+  "Warung",
+  "Zero café & restaurant"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Maimun Saleh"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

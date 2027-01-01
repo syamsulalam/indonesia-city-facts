@@ -259,6 +259,263 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Bantaeng",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Bantaeng",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Thamrin La Bandu Residence III"
+ ],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Seruni",
+  "Kirei Hotel",
+  "Ahriani Hotel (4 star)"
+ ],
+ "gedung_pemerintah": [
+  "Mall Pelayanan Publik Kab. Bantaeng",
+  "Kantor Badan KB dan PP Kab. Bantaeng",
+  "Kantor Bupati Bantaeng",
+  "Kantor Camat Bissappu",
+  "Kantor Camat Pa'jukukang",
+  "Kantor DPRD Kab. Bantaeng",
+  "Kantor Kecamatan Bantaeng",
+  "Kantor Urusan Agama Kec. Bantaeng",
+  "Kantor Urusan Agama Kec. Uluere",
+  "Badan Pusat Statistik Kab. Bantaeng",
+  "Kantor Camat Eremerasa",
+  "Kantor Camat Gantarang Keke",
+  "Kantor Camat Sinoa",
+  "Kantor Camat Tompobulu",
+  "Kantor Camat Uluere",
+  "Kantor Desa Baruga",
+  "KANTOR DESA BIANGKEKE",
+  "Kantor Desa Biangloe",
+  "Kantor Desa Bontomarannu",
+  "Kantor Desa Nipa-Nipa",
+  "Kantor Kelurahan Bonto Atu",
+  "Kantor Lurah Bonto Sunggu",
+  "Kelurahan Tappanjeng",
+  "Balai Penyuluh Pertanian Kec. Uluere",
+  "Dinas Koperasi, UMKM, dan Perdagangan Kab. Bantaeng",
+  "Dinas Lingkungan Hidup Kab. Bantaeng",
+  "Dinas Pekerjaan Umum dan Penataan Ruang Kab. Bantaeng",
+  "Dinas Pemuda dan Olahraga Kab. Bantaeng",
+  "Dinas Perpustakaan dan Kearsipan Kab. Bantaeng",
+  "Kantor Camat Bantaeng",
+  "Kantor Desa Lumpangang",
+  "KANTOR DESA RAPPOA",
+  "Kantor Dinas Koperasi UKM",
+  "Kantor Dinas Perikanan Dan Kelautan",
+  "Kantor Pelayanan Pembendaharaan",
+  "Kantor UPP Jeneponto Wilker Bantaeng",
+  "Kantor Pegadaian Bantaeng"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Prof. Dr. H. Anwar Makkatutu",
+  "RS Umum Daerah Banyorang",
+  "RS Ibu dan Anak Pelangi Medica",
+  "International Hospital Prof Anwar Makkatutu Bantaeng",
+  "Rumah Sakit Bersalin H. Syarifah"
+ ],
+ "klinik": [
+  "Puskesmas Loka",
+  "Klinik Utama Mitra Medics Mandiri",
+  "PUSKESDES PASAR LAMBOCCA",
+  "Puskesmas Kassi-Kassi",
+  "Puskesmas Kota Bantaeng",
+  "Pustu Biangloe",
+  "Kompleks Puskesmas Kassi-Kassi"
+ ],
+ "kampus": [
+  "Balai Pelatihan Vokasi dan Produktivitas Bantaeng",
+  "area stikes"
+ ],
+ "sekolah": [
+  "MTs dan MA Muhammadiyah Panaikang",
+  "SDN 71 KASSI-KASSI",
+  "Gedung KNPI",
+  "Gedung Pramuka",
+  "MA GUPPI Biangloe",
+  "Ma'Arif Panaikang",
+  "MI MUHAMMADIYAH",
+  "MI Swasta Darul Ilmi Parassula",
+  "MTs GUPPI Biangloe",
+  "MTs Swasta Sinoa",
+  "Negeri No. 25",
+  "SD ERASAYYA",
+  "SD INP. SALLUANG",
+  "SD Inpres Loka",
+  "SD Inpres Sabbannyang",
+  "SD Inpres Tala-tala",
+  "SD Negeri 21 Tangnga-tangnga",
+  "SD Negeri 22 Beloparang",
+  "SD Negeri 26 Tino Toa",
+  "SD Negeri 5 Lembang Cina",
+  "SD Negeri No. 25",
+  "SDN 19 Landang",
+  "SMA Negeri 1 Bantaeng",
+  "SMA Negeri 2 Bantaeng",
+  "SMA Negeri 3 Bantaeng",
+  "SMA Negeri 4 Bantaeng",
+  "SMP Negeri 2 Bissappu",
+  "SMP Negeri 3 Bissappu",
+  "Kompleks SKB Tanetea",
+  "SD Inpres Be'lang",
+  "SD Negeri 2 Lembang Cina",
+  "SD Negeri 20 Tala-tala",
+  "SDN 43 Biangloe",
+  "Sekolah Dasar",
+  "SLB Negeri 1 Bantaeng",
+  "SMKN 1 Bantaeng",
+  "Kompleks Ponpes Hasyim Ashari",
+  "Kompleks SMK 2 Bantaeng",
+  "Kompleks SMK 3 Bantaeng",
+  "Madrasah Aliyah Muhammadiyah",
+  "Madrasah Tsanawiyah Muhammadiyah",
+  "SD Inpres Tappanjeng",
+  "SD Muhammadiyah",
+  "SD No. 6 Bantaeng",
+  "SMP Negeri 1 Pa'jukukang"
+ ],
+ "bank": [
+  "BRI",
+  "BNI",
+  "Bank Danamon",
+  "Bank Mandiri",
+  "Bank Sulselbar"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "ALA DAPUR MAMA IFRA",
+  "WARKOP TOKO BONE",
+  "Nasi Kuning Bang Abdul",
+  "Warung Bakso",
+  "Air Mata Cinta Cafe",
+  "cafe D'club",
+  "Warung Binaria",
+  "Aroma Laut",
+  "Rumah Makan Sera",
+  "Rumah Makan Sera II",
+  "Rumah Makan Tenda Biru",
+  "Warung Coto Makassar",
+  "Warung Sederhana (Cang Keng)",
+  "Warung Sop Saudara"
+ ],
+ "supermarket": [
+  "Alfa Midi",
+  "pasar lama"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Terminal Bantaeng",
+  "Terminal Penumpang Pelabuhan Banteang"
+ ],
+ "pabrik": [
+  "pabrik padi",
+  "bank mandiri bantaeng",
+  "Lantai pengeringan padi",
+  "Pabrik Gaba",
+  "Pabrik Gabah",
+  "Penggilingan Padi",
+  "Perbengkelan"
+ ],
+ "sarana_olahraga": [
+  "Lapangan Futsal",
+  "GOR Bantaeng",
+  "STADION MINI BANTAENG"
+ ],
+ "tempat_ibadah_besar": [
+  "Mesjid Raya Bantaeng"
+ ]
 }

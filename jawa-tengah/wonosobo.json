@@ -267,6 +267,260 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Wonosobo",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_pusat_perbelanjaan_di_Indonesia",
+    "catatan": ""
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Wonosobo",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Argopeni Indah"
+ ],
+ "mall": [
+  "Wonosobo Mall"
+ ],
+ "gedung_perkantoran": [
+  "Pasar Reco",
+  "benso",
+  "SDIT Insan Mulia Wonosobo",
+  "Gedung Adipura",
+  "Kantor Imigrasi",
+  "RITA Pasaraya"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Sindoro Sumbing",
+  "Sindoro Sumbing",
+  "Hotel Kresna",
+  "Hotel Sentro",
+  "Duta Homestay",
+  "Hotel Arjuna",
+  "Front One Harvest Hotel Wonosobo",
+  "Hotel Pison Wonosobo",
+  "Hotel Surya Asia"
+ ],
+ "gedung_pemerintah": [
+  "Badan Kepegawaian Daerah Kabupaten Wonosobo",
+  "Bappeda Wonosobo",
+  "Kantor Pemerintah Desa Surjoyo",
+  "Diskominfo Wonosobo",
+  "Kantor Kependudukan dan Catatan Sipil Wonosobo",
+  "Pendopo Kabupaten Wonosobo",
+  "Badan Kesatuan Bangsa dan Politik Kabupaten Wonosobo",
+  "Dewan Perwakilan Rakyat Daerah Wonosobo",
+  "Kantor Pertanahan / BPN Wonosobo",
+  "Kantor Satpol PP",
+  "Pendopo Bupai Wonosobo",
+  "Dinas Kependudukan dan Catatan Sipil Wonosobo",
+  "Komisi Pemilihan Umum Wonosobo",
+  "Kantor Samsat",
+  "Badan Penanggulangan Bencana Daerah",
+  "Inspektorat",
+  "Kantor Kecamatan Garung"
+ ],
+ "rumah_sakit": [
+  "RS Umum PKU Muhammadiyah Wonosobo",
+  "RS Umum Setjonegoro Wonosobo",
+  "RS Umum Islam Wonosobo",
+  "RS Umum AISs Wonosobo",
+  "RS Ibu dan Anak Adina",
+  "Rumah Sakit Umum Setjonegoro",
+  "Puskesmas Selomerto",
+  "Puskesmas Watumalang",
+  "RS Islam Wonosobo",
+  "PKU Muhammadiyah"
+ ],
+ "klinik": [
+  "PKD ( Poli Klinik Desa )",
+  "Puskesmas Kejajar 2",
+  "Puskesmas Mojotengah"
+ ],
+ "kampus": [
+  "Universitas Sains Quran (UNSIQ)"
+ ],
+ "sekolah": [
+  "SMK Negeri 1 Kalikajar",
+  "MTs Negeri Wonosobo",
+  "SD NEGERI 1 KALIWIRO",
+  "SMA Negeri 1 Wadaslintang",
+  "SD N GRUGU",
+  "Pondok Pesantren",
+  "SKB Wonosobo",
+  "SD Muhammadiyah Sudagaran Wonosobo",
+  "SMP Bhakti Mulia",
+  "SD Dieng",
+  "Don Bosco",
+  "SD Jlamprang",
+  "SD N",
+  "SD NEGERI 01 SUROJOYO",
+  "SD Negeri 1 Adiwarno",
+  "SD Negeri 1 Watumalang",
+  "SMA 1 Mojotengah",
+  "SMA 1 Wonosobo",
+  "SMA 2 Wonosobo",
+  "SMA Negeri 1 Watumalang",
+  "SMK Negeri 1 Kepil",
+  "SMP 2 Selomerto",
+  "SMP N Mojotengah",
+  "SMP Negeri 1 Watumalang",
+  "SMP Negeri 3 Selomerto",
+  "TKIT/KBIT Insan Mulia"
+ ],
+ "bank": [
+  "KSPPS MELATI",
+  "Bank BPD Jawa Tengah - Wonosobo",
+  "BCA",
+  "TAMZIS"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Sosis & Es Alun - Alun Sirandu",
+  "Ice Cream 77",
+  "Ayam Goreng Pop Parakan 1 Pak Lilik",
+  "Mie Ongklok Longkrang",
+  "Brother House",
+  "Mie Ongklok Bu Umi Wonosobo",
+  "Mie Ongklok Pak Muhadi",
+  "Rocket Chicken Sapen",
+  "Rumah Makan Wono Boga",
+  "Rumah Makan Taman Puring",
+  "AN Kopi",
+  "Restoran Dieng",
+  "Warung",
+  "Wono Boga",
+  "Bebek Goreng",
+  "Kiyo Restaurant (sandwich place)",
+  "Nasi Goreng",
+  "RM Haji Mahmud",
+  "Sari Rasa",
+  "Warung Makan Geprek Jago",
+  "Warung Sate Barokah"
+ ],
+ "supermarket": [
+  "Apotek Jogo Sehat",
+  "Surya Mart",
+  "Pasar Induk Wonosobo",
+  "TB Margo Rejeki",
+  "TRIO Wonosobo"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Aragon Shuttle stop",
+  "Garasi Bus Cebong Jaya",
+  "Subterminal",
+  "Terminal Mendolo",
+  "Terminal Sawangan"
+ ],
+ "pabrik": [
+  "Pabrik Teh Tambi Unit Bedakah",
+  "SPPG Selokromo",
+  "Pabrik Kayu",
+  "Parik Teh Tambi Tanjungsari"
+ ],
+ "sarana_olahraga": [
+  "Lapangan Sawangan",
+  "Lapangan Surojoyo"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Jami' Wonosobo",
+  "Masjid Sariagung"
+ ]
 }

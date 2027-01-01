@@ -227,6 +227,134 @@
     "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=03&pemda=01",
     "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Lima_Puluh_Kota",
+    "catatan": ""
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Wali Nagari",
+  "Kedai Harian Yance_Sofia"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Roemah Abdoe Cafe & Homestay",
+  "Roemah abdoe cafe and homestay",
+  "Abdi Homestay"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Wali Nagari Tj Haro Sikabu-kabu Pd Panjang",
+  "Sekretariat BAMUS Nagari Tj Haro Sikabu-kabu Pd Panjang,",
+  "Jorong Piladang",
+  "Kantor Bupati Lima Puluh Kota",
+  "Kantor Kepala Jorong Tiakar",
+  "Kantor Wali Nagari Batuhampar",
+  "Kantor Wali Nagari Suayan",
+  "Komplek Kantor Bupati Lima Puluh Kota"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah dr. Achmad Darwis"
+ ],
+ "klinik": [
+  "Puskemas Piladang"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SMK-PP Padang Mengatas",
+  "Pondok Pesantren Asy-Syamil",
+  "SMPN 2 Luak",
+  "SDN 04 Tanjung Haro Sikabu-kabu, Kec.Luak",
+  "SDN 01 Tanjung Haro Sikabu-kabu, Kec.Luak",
+  "SDN 02 Koto Tangah Batu Hampa",
+  "SDN 03 Tanjung Haro SIkabu-kabu , kec.Luak",
+  "SDN 05 Tanjung Haro Sikabu-kabu , Kec.Luak",
+  "SD NEGERI 02 SUNGAI ANTUAN",
+  "SMA Negeri 1 Guguak",
+  "SMA Negeri 1 Gunuang Omeh",
+  "SMA Negeri 1 Kapur IX",
+  "SMA Negeri 1 Pangkalan Koto Baru",
+  "SMA Negeri 1 Situjuah Limo Nagari",
+  "SMA Negeri 1 Suliki",
+  "UPTD SMPN 2 Mungka",
+  "Insan Cendekia Boarding School (ICBS) Harau",
+  "Pesantren Al Makmur",
+  "pesantren cahaya islam"
+ ],
+ "bank": [
+  "BRI cabang koto baru simalanggang"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Folka Space",
+  "Bumi Sikabu 2.0",
+  "Sawah Lenggek Sikabu",
+  "Roemah Abdoe Cafe",
+  "rumah bako resto",
+  "RM Bodi Caniago"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Raya Koto Tinggi",
+  "Masjid Raya Piladang",
+  "Masjid Agung Sawah Baruah"
+ ]
 }

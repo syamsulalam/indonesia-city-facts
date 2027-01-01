@@ -243,6 +243,279 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Luwu_Utara",
     "catatan": ""
    }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Luwu_Utara",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "New Java"
+ ],
+ "gedung_perkantoran": [
+  "Kantor Camat Baebunta"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Masamba Elegant",
+  "Wisma Samudera",
+  "Hotel Bukit Indah"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Desa Tokke",
+  "Kantor Desa Patila",
+  "Kantor Camat Baebunta",
+  "Kantor Bupati Luwu Utara",
+  "Kantor Desa Patoloan",
+  "Kantor Desa Rampoang",
+  "Kantor Pelayanan Samsat Masamba",
+  "Kantor Camat Sukamaju Selatan",
+  "Kantor Desa Benteng",
+  "Kantor Desa Karangan",
+  "Kantor Desa Mulyasari",
+  "Kantor Desa Rawamangun",
+  "Kantor Desa Sidoraharjo",
+  "Kantor Desa Sukadamai",
+  "Kantor Desa Sukamukti",
+  "Kantor KUA",
+  "Kantor Camat Bone-Bone",
+  "Kantor Camat Sukamaju",
+  "Kantor Desa Saptamarga",
+  "Kantor Lurah Bone-Bone",
+  "Kantor UPTD Disdik Bone-Bone",
+  "LKMD Sukamaju"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Andi Djemma Masamba",
+  "RS Umum Hikmah Masamba",
+  "RS Hikmah Sejahtera Sukamaju",
+  "Pos Kesehatan Desa Tokke",
+  "PUSKESMAS TANA LILI",
+  "RS Hikmah Masamba",
+  "RS Hikmah Sukamaju",
+  "RSUD Masamba"
+ ],
+ "klinik": [
+  "Puskesmas Bone-Bone",
+  "Pustu Patoloan",
+  "Puskesmas Sukamaju",
+  "Posyandu",
+  "POSKESDES Kappuna",
+  "POSKESDES Pongo",
+  "POSYANDU Cumi-Cumi",
+  "PUSTU Cendana Putih",
+  "PUSTU Lara",
+  "PUSTU Muktitama",
+  "PUSTU Sumpira",
+  "Klinik Risni",
+  "Puskesdes Bantimurung",
+  "PUSKESMAS Masamba",
+  "PUSKESMAS Sabbang",
+  "Puskesmas Wonokerto"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "Pondok Pesantren Al-Falah",
+  "MTs Muhammadiyah Bone-Bone",
+  "MA Al-Falah",
+  "MI Al-Falah",
+  "MTS Al-Falah",
+  "RA Al-Falah",
+  "SMP Negeri 1 Bone-Bone",
+  "TK Negeri Pembina",
+  "MI Nurul Ulum Sukaraya",
+  "SD Negeri 186 Lemahabang",
+  "UPT SD Negri 176 Tappong",
+  "MTs. Nurul Ulum Sukaraya",
+  "SMA Negeri 1 Baebunta",
+  "SMA Negeri 1 Limbong",
+  "SMA Negeri 1 Malangke Barat",
+  "SMA Negeri 1 Mappedeceng",
+  "SMA Negeri 1 Masamba",
+  "SMA Negeri 1 Sabbang",
+  "SMA Negeri 1 Seko",
+  "SMA Negeri 1 Sukamaju",
+  "SMA Negeri 1 Tana Lili",
+  "SMA Negeri 10 Sukamaju",
+  "SMA Negeri 11 Luwu Utara",
+  "SMA Negeri 19 Luwu Utara",
+  "SMA Negeri 2 Baebunta",
+  "SMA Negeri 2 Malangke",
+  "SMA Negeri 2 Masamba",
+  "SMA Negeri 2 Sabbang",
+  "SMA Negeri 3 Baebunta",
+  "SD Negeri 042 Radda",
+  "SD Negeri 043",
+  "SD Negeri 187 Bone-Bone",
+  "SD Negeri 188 Makunyi",
+  "SD Negeri 30",
+  "SDN 195 Sukaraya",
+  "SMA Negeri 4 Luwu Utara",
+  "MTs Misbahul Ulum Sukamaju",
+  "Pon Pes Sohifatussofa NW",
+  "SD Negeri 026 Baebunta",
+  "SD Negeri 158 Sidoraharjo",
+  "SD Negeri 166 Saptamarga",
+  "SD Negeri 174 Sukadamai",
+  "SD Negeri 175 Sukamukti",
+  "SD Negeri 178 Mulyorejo",
+  "SD Negeri 180 Rawamangun",
+  "SD Negeri 181 Rawamangun",
+  "SD Negeri 182 Wonokerto",
+  "SD Negeri 189 Bamba",
+  "SD Negeri 198 Karangan",
+  "SD Negeri 199 Sidomukti",
+  "SD Negeri 200 Sidomulyo",
+  "SD Negeri 202 Patila",
+  "SD NEGERI 204 SIDOBINANGUN",
+  "SD NEGERI 205 Tondok Tangga",
+  "SD NEGERI 206 RAMPOANG",
+  "SD Negeri 213 Kuluri",
+  "SD Negeri 215 Poreang",
+  "SD Negeri 237 Bungadidi",
+  "SD Negeri 238 Pembasean",
+  "SDN 122 Cendana Putih IV",
+  "SDN 123 Mekar Jaya",
+  "SDN 167 Tulung Indah I",
+  "SDN 173 Sukamaju",
+  "SDN 190 Muktisari",
+  "SDN 191 Banyurip",
+  "SMK Budi Bangsa",
+  "SMK Negeri 1 Luwu Utara",
+  "SMP Negeri 1 Baebunta",
+  "SMP Negeri 1 Sukamaju",
+  "SMP Negeri 1 Sukamaju Selatan",
+  "SMP Negeri 2 Bone-Bone",
+  "SMP Negeri 2 Mappedeceng",
+  "SMP Negeri 3 Sukamaju",
+  "SMP Negeri 5 Bone-Bone",
+  "SMP Negeri 6 Sidomukti",
+  "TK Andi Masa",
+  "TK Mawar",
+  "TK Pembina Nusa Bhakti Saptamarga",
+  "UPT SD Negeri 134 Cappasolo",
+  "UPT SD Negeri 177 Tokke",
+  "UPT SDN 164 Kaluku",
+  "UPT SDN 165 Salulemo",
+  "UPT SDN 255 Bantimurung"
+ ],
+ "bank": [
+  "BNI",
+  "BRI",
+  "Bank Mandiri",
+  "Bank Sulselbar",
+  "BRI Link",
+  "Mandiri Mitra Usaha",
+  "Credit Union Sauan Sibarrung",
+  "Koperasi Berkat"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Kedai Coklat Hikmat",
+  "Bakso Bengawan",
+  "Bakso Pak Senen",
+  "Balkon",
+  "Coto Dabu-Dabu",
+  "Hadabi Spesial Sambel Rica-Rica",
+  "Kedai NQ",
+  "Naya Tea Jus",
+  "RFC Bone-Bone",
+  "RM Alumni",
+  "RM Dapur Solo",
+  "Sari Laut",
+  "Sari Laut Avika",
+  "Sari Laut Podo Mampir",
+  "Solo Asri",
+  "Solo Indah (Solin)",
+  "The Khanza Coffe & Resto",
+  "Vin Cafe",
+  "Warung Barokah",
+  "Warung Kediri",
+  "Warung Makassar Abadi Trans",
+  "Zona Nyaman21"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Andi Jemma",
+  "Bandar Udara Seko",
+  "Bandar Udara Rampi"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Syuhada",
+  "Masjid Raya Eno Seko",
+  "Masjid Raya Baitul Makmur",
+  "Masjid Raya Nurul Mukmin"
+ ]
 }

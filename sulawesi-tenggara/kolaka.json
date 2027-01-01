@@ -243,6 +243,248 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Kolaka",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "menara_gedung_tinggi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Kolaka",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "BTN ANAIWOI VILLAGE RESIDENT",
+  "han city square",
+  "perumahan dosen",
+  "perumahan kelapa sawit"
+ ],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Pengadilan Agama Kolaka",
+  "Polres Kolaka"
+ ],
+ "apartemen": [
+  "Rusun USN"
+ ],
+ "menara_gedung_tinggi": [
+  "SMKN 1 Tanggetada"
+ ],
+ "hotel": [
+  "Hotel Holy Inn",
+  "Hotel Mekongga Indah",
+  "Hotel Pratama",
+  "Penginapan Cinta Maju",
+  "Wisma Mentari",
+  "Wisma Merpati",
+  "Wisma Mustika",
+  "Hotel Sutan Raja",
+  "Penginapan Pelita"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Desa Tondowolio",
+  "Kantor Pertanahan Kabupaten Kolaka",
+  "BAPPEDA Kolaka",
+  "Dinas Penddikan dan Kebudayaan Kolaka",
+  "Dishub Kabupaten Kolaka",
+  "DPRD Kabupaten Kolaka",
+  "Islamic Centre Kolaka",
+  "Kantor Badan KB Dan PP Kabupaten Kolaka",
+  "Kantor Bupati Kaloka",
+  "Kantor desa POPALIA",
+  "Kantor Dinas Pekerjaan Umum Kabupaten Kolaka",
+  "Kantor Kecamatan Latambaga",
+  "Kantor Kecamatan Pomaala",
+  "Kantor Kecamatan Tangketada",
+  "Kantor Kejaksaan Negeri Kolaka",
+  "Kantor Kelurahan Kolakaasih",
+  "Kantor Kelurahan Wolulu",
+  "Kantor KPU Kolaka",
+  "Kantor Pelayanan Perbendaharaan Negara Kolaka",
+  "Kantor Pengadilan Agama Kolaka",
+  "KPP Kolaka",
+  "Pengadilan Negeri Kolaka",
+  "Stasiun Meteorologi Pomalaa Kolaka",
+  "Kantor BPS Kolaka",
+  "Kantor Dinas Kependudukan Dan Pencatatan Sipil Kabupaten Kolaka",
+  "Kantor Kecamatan Baula",
+  "Kantor Kecamatan Wundulako",
+  "Kantor Kelurahan Kowioha"
+ ],
+ "rumah_sakit": [
+  "RS Benyamin Guluh Kolaka",
+  "RS Antam Nikel Pomalaa",
+  "RS Ibu dan Anak Budi Medika",
+  "RS Umum Harifa",
+  "RS Benyamin Guluh",
+  "RSU Kolaka"
+ ],
+ "klinik": [
+  "Poskesdes Tondowolio",
+  "Puskesmas Pomalaa"
+ ],
+ "kampus": [
+  "LAB TERPADU USN KOLAKA",
+  "UNIVERSITAS SEMBILAN BELAS NOVEMBER KOLAKA (USN KOLAKA)",
+  "Farmasi USN Kolaka"
+ ],
+ "sekolah": [
+  "Kantor Bapersikom Kabupaten Kolaka",
+  "Mts Negeri 1 Kolaka Polsek Kolaka",
+  "SD negeri 1 Lamokato",
+  "SD negeri 2 Lamokato",
+  "SD Negeri 4 Lamokato",
+  "SDN 1 POPALIA",
+  "SMK Negeri 1 Kolaka",
+  "SMP NEGRI 2 TANGETADA",
+  "SMPS Rex Mundi Pomalaa",
+  "MTS.s Annurain Tondowolio",
+  "SDN 1 Tanggetada",
+  "SDN 1 Tondowolio",
+  "SMP Negeri 1 Kolaka"
+ ],
+ "bank": [
+  "BNI",
+  "Bank Mandiri",
+  "Bank Muamalat",
+  "Kantor BRI KC Kolaka",
+  "Bank BTN Khairil Anwar",
+  "Bank Panin Khairil Anwar",
+  "Bank Sultra Pomalaa"
+ ],
+ "showroom_kendaraan": [
+  "Wuling Motors Kolaka"
+ ],
+ "restoran_kafe": [
+  "Restoran Triple Seven",
+  "Fast Food",
+  "Rumah Makan Adnan"
+ ],
+ "supermarket": [
+  "Top Swalayan"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Sangia Nibandera",
+  "Pomala Airport",
+  "Terminal Bus Sabilambo",
+  "Pelabuhan ASDP Kolaka"
+ ],
+ "pabrik": [
+  "Terminal BBM Kolaka"
+ ],
+ "sarana_olahraga": [
+  "Gor popalia",
+  "Paragliding Sani Sani"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Kolaka",
+  "mesjid raya anaiwoi",
+  "mesjid raya popalia"
+ ]
 }

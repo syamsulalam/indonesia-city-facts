@@ -275,6 +275,196 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Pemalang",
     "catatan": ""
    }
+  ],
+  "hotel": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Pemalang",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Pemalang",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Akasia Budget Hotel",
+  "GM Hotel",
+  "Hotel Dewi Sri",
+  "Hotel Dina",
+  "Hotel Grand Royal",
+  "Hotel Kencana",
+  "Hotel Murni",
+  "Hotel Pemalang",
+  "Hotel Podomoro",
+  "Hotel Regina",
+  "Hotel Segoro",
+  "Panorama Hotel",
+  "SB Hotel",
+  "Sentana Mulia Hotel",
+  "The Winner Hotel",
+  "Wisma Paragon Pemalang",
+  "Hotel Kencana Pemalang",
+  "Hotel Moga"
+ ],
+ "gedung_pemerintah": [
+  "Gedung DPRD Kabupaten Pemalang",
+  "Balai Desa Banyumudal",
+  "Dinas Pendidikan Kecamatan Moga",
+  "Kantor Kecamatan Moga"
+ ],
+ "rumah_sakit": [
+  "RS Umum Muhammadiyah Mardhatillah",
+  "RS Umum Santa Maria Pemalang",
+  "RS Umum Prima Medika",
+  "RS Umum Islam Al-Ikhlas",
+  "RS Umum Siaga Medika Pemalang",
+  "RS Umum Comal Baru",
+  "RS Umum Daerah Dr. M. Ashari Pemalang",
+  "RS Muhammadiyah Rodliyah Achid",
+  "RS Harapan Sehat Pemalang",
+  "Puskesmas Pembantu Jatirejo",
+  "Puskesmas"
+ ],
+ "klinik": [
+  "Puskesmas Banyumudal Moga",
+  "Puskesmas Karangasem"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "MARKAZ SC",
+  "MUBTADIUL HUDA",
+  "SD Muhammadiyah Kebagusan",
+  "SMP Muhammadiyah 7 Ampelgading",
+  "SD Negeri 01/02 Jatirejo",
+  "SD Negeri 03 Sidokare",
+  "SMA ALFALAH",
+  "SMA N 1 RANDUDONGKAL",
+  "SMA PGRI RANDUDONGKAL",
+  "SMP ISLAM",
+  "SMA Muhamadiyah",
+  "SMP N 1 RANDUDONGKAL",
+  "SD KAMPUS 2",
+  "SMK Al Falah Moga",
+  "SMP Negeri 1 Moga",
+  "SD Negeri 03 Ujunggede",
+  "MI Dewi Masyithoh 01 Banyumudal",
+  "MI Dewi Masyithoh 02 Banyumudal",
+  "MI Muhammadiyah Banyumudal",
+  "MTs Ihsaniyah Banyumudal",
+  "SDN 04 Pesucen",
+  "SMP Islam Moga",
+  "SMP Muhammadiyah Terpadu Moga",
+  "SD Negeri 1 Banyumudal",
+  "SD Negeri 4 Banyumudal",
+  "SD Negeri 5 Banyumudal",
+  "SD Negeri 7 Banyumudal",
+  "SDN 02 Pesucen",
+  "SMA Negeri 1 Moga",
+  "SDN 02 Tumbal",
+  "SMPN 4 Comal"
+ ],
+ "bank": [
+  "BRI",
+  "BRI Unit Moga"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Sapa Coffee",
+  "Kencana",
+  "Mie Ayam Bakso Mantep Roso",
+  "Mie Bubub",
+  "pringjajar",
+  "Warung Tengah Sawah"
+ ],
+ "supermarket": [
+  "Pasar Moga",
+  "Pasar Randudongkal"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Pemalang",
+  "Comal",
+  "Petarukan",
+  "Terminal Lama"
+ ],
+ "pabrik": [
+  "Konveksi",
+  "PG Sumberharjo"
+ ],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Randudongkal",
+  "Masjid Agung Pemalang"
+ ]
 }

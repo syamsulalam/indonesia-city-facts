@@ -235,6 +235,89 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Simeulue",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Simeulue",
+    "catatan": ""
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Camat Simeulue Barat"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Kita Surf Resort"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Camat Simeulue Barat"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Kabupaten Simeulue"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "SD Negeri 1 Sinabang",
+  "SMA Negeri 1 Alafan",
+  "SMA Negeri 1 Salang",
+  "SMA Negeri 1 Simeulue Tengah",
+  "SMA Negeri 1 Sinabang",
+  "SMA Negeri 1 Teupah Tengah",
+  "SMA Negeri 2 Alafan",
+  "SMA Negeri 2 Simeulue Tengah",
+  "SMA Negeri 2 Sinabang",
+  "SMA Negeri 2 Teluk Dalam",
+  "SMA Negeri 3 Simeulue Tengah",
+  "SMA Negeri 3 Teupah Selatan",
+  "SMA Negeri 5 Simeulue Barat",
+  "SMP Negeri 1 Simeulue Timur"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Lasikin",
+  "Terminal Sinabang"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

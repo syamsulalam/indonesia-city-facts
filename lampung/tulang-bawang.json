@@ -235,6 +235,257 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Tulang_Bawang",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Tulang_Bawang",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Kepala Kampung Kagungan Rahayu",
+  "bengkel alex",
+  "Konter Ryuga Cell & Service Elektro"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Sari Bakung",
+  "Hotel Tiara",
+  "Le'Man Hotel",
+  "Sapadia Hotel Tulang Bawang"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Kampung Tri Mulya Jaya",
+  "Balai Kampung Tri Mulya Jaya",
+  "Balai Kampung Dwi Warga Tunggal Jaya",
+  "Gedung Kesenian RA Kartini",
+  "Balai Kampung Moris Jaya",
+  "Dinas Kependudukan dan Pencatatan Sipil Kabupaten Tulang Bawang",
+  "Kejaksaan Negeri Tulang Bawang",
+  "ATR/BPN Kantah Tulang Bawang",
+  "Badan Pendapatan Daerah Kab. Tulang Bawang",
+  "Bagian Pengadaan Barang dan Jasa Setda. Kab Tulang Bawang",
+  "Balai POM Kabupaten Tulang Bawang",
+  "BAPPERIDA Kab. Tulang Bawang",
+  "BKPSDM Kab. Tulang Bawang",
+  "BPKAD Kab. Tulang Bawang",
+  "Dinas Kesehatan Kab. Tulang Bawang",
+  "Dinas Ketahanan Pangan, Tanaman Pangan, Hortikultura, dan Perkebunan Kab. Tulang Bawang",
+  "DINAS KOMUNIKASI DAN INFORMATIKA KAB. TULANG BAWANG",
+  "Dinas Koperasi, UKM dan Perdagangan Kabupaten Tulang Bawang",
+  "Dinas Lingkungan Hidup Kab. Tulang Bawang",
+  "Dinas Pendidikan Kab. Tulang Bawang",
+  "Dinas Pengendalian Penduduk dan Keluarga Berencana Kab. Tulang Bawang",
+  "Dinas Perikanan Kab. Tulang Bawang",
+  "Dinas Peternakan dan Kesehatan Hewan Kab. Tulang Bawang",
+  "Dinas PUPR Kab. Tulang Bawang",
+  "Dinas Sosial Kab. Tulang Bawang",
+  "Dinas Tenaga Kerja dan Transmigrasi Kab. Tulang Bawang",
+  "Inspektorat Tulang Bawang",
+  "Kantor Baznas Kab. Tulang Bawang",
+  "Kantor Bupati Kab. Tulang Bawang",
+  "Kantor Dinas Kepemudaan, Olahraga dan Pariwisata Kab. Tulang Bawang",
+  "Kantor Kampung Dwi Warga Tunggal Jaya",
+  "Kantor Kampung Tri Dharma Wirajaya",
+  "Kantor Kementerian Agama Kab. Tulang Bawang",
+  "Kantor Pajak KP2KP Menggala",
+  "KESBANGPOL Tulang Bawang",
+  "Lapangan Upacara Pemkab Tulang Bawang",
+  "Mall Pelayanan Publik Tulang Bawang",
+  "Pengadilan Agama Tulang Bawang",
+  "Pengadilan Negeri Menggala",
+  "Rumah Dinas Kajari Kab. Tulang Bawang",
+  "Satpol PP Kab. Tulang Bawang",
+  "Balai Kampung Bumi Dipasena Agung",
+  "Balai Kampung Tri Mukti Jaya",
+  "Balai Kampung Tri Tunggal Jaya",
+  "Bidang Pengairan Dinas PUPR Kab. Tulang Bawang",
+  "BPBD Tulang Bawang",
+  "DPRD Tulang Bawang",
+  "Kantor Kampung Banjar Agung",
+  "Kantor Kampung Gedung Harapan",
+  "Kantor Kampung Gedung Rejo Sakti",
+  "Kantor Kampung Moris Jaya",
+  "Kantor Kampung Tri Mukti Jaya",
+  "Kantor Kampung Tri Tunggal Jaya",
+  "Kantor Kecamatan Banjar Agung",
+  "Kantor Kecamatan Gedung Aji",
+  "Kantor Kecamatan Penawar Aji",
+  "KUA Banjar Agung",
+  "PLHUT Kemenag Tulang Bawang",
+  "Rumah Dinas Ketua DPRD Tulang Bawang",
+  "Rumah Dinas Sekdakab Tulang Bawang",
+  "Rumah Dinas Wakil Bupati Tulang Bawang"
+ ],
+ "rumah_sakit": [
+  "RS Umum Mutiara Bunda",
+  "RS Umum Penawar Medika",
+  "RS Umum Daerah Menggala Tulang Bawang",
+  "RS Mutiara Bunda"
+ ],
+ "klinik": [
+  "POSYANDU Dahlia",
+  "PUSKESMAS Banjar Agung 1",
+  "PUSKESMAS Pembantu Unit 3 Banjar Agung",
+  "Puskesmas Gedung Aji",
+  "Puskesmas Tiuh Tohou",
+  "Pustu Tiuh Tohou"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SD Negeri 1 Tri Mulya Jaya",
+  "SMK Negeri 1 Banjar Agung",
+  "SMP Negeri 1 Banjar Agung",
+  "SMA Negeri 1 Banjar Agung",
+  "SD Negeri 2 Moris Jaya",
+  "SD Negeri 1 Moris Jaya",
+  "SD Negeri 1 Sukamaju",
+  "SDN 1 Gunung Sakti",
+  "SMAN 1 Menggala",
+  "SMPN 2 Menggala",
+  "PONDOK PESANTREN DARUSSALAM SYAFA'AT",
+  "PPTQ. JAMAL YUSUF AL HADDAD",
+  "SD Negeri 1 Dwi Warga Tunggal Jaya",
+  "SD Negeri 1 Tri Dharma Wirajaya",
+  "SD Negeri 1 Tri Tunggal Jaya",
+  "SD Negeri 1 Tunggal Warga",
+  "SD Negeri 2 Dwi Warga Tunggal Jaya",
+  "SD Negeri 2 Tri Dharma Wira Jaya",
+  "SD Negeri 3 Moris Jaya",
+  "SDN 1 Bangun Rejo",
+  "SDN 1 Bina Bumi",
+  "SDN 1 Gedung Harapan",
+  "SDN 1 Gedung Rejo Sakti",
+  "SDN 1 Sukarame",
+  "SMAN 1 Meraksa Aji",
+  "SMP Negeri 1 Teladas",
+  "SMP Negeri 2 Banjar Agung",
+  "SMP Negeri 3 Banjar Agung",
+  "SMPN 1 BANJAR MARGO",
+  "SMPN 2 Meraksa Aji"
+ ],
+ "bank": [
+  "BRI",
+  "Bank Lampung Menggala"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Ayam Geprek Eng'Rama",
+  "Bakso Pak Enduts",
+  "Bakso Pakde",
+  "Kuro coffee",
+  "Lesehan Teh Neneng",
+  "Mia Ayam & Bakso Bu Warniti",
+  "Resto Barokah 2",
+  "Restoran 2 Putri",
+  "Restoran Mitra Swalayan",
+  "RM Ayam Geprek",
+  "RM Khas Jawa",
+  "RM Padang",
+  "RM Pecel Lele",
+  "RM Sari Laut",
+  "RM Saung Kanda",
+  "RM Tri Rahayu",
+  "RM Yogya H. Rohmad",
+  "Rumah Cak Nur",
+  "Rumah Makan 77",
+  "Rumah Makan Asia",
+  "Rumah Makan Podo mampir",
+  "Sate Finza",
+  "Sate Pak Ndut",
+  "Warung Bakso Portal",
+  "Warung Bejo",
+  "Warung Makan Bandung",
+  "Warung Makan Erda",
+  "Warung Makan Indomie",
+  "Warung Makan Surya",
+  "Warung Makan Yangkung",
+  "Warung Wiwin",
+  "Yummy Thai Tea"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Pangkalan Udara Pangeran M. Bun Yamin",
+  "Terminal Menggala Kota",
+  "Antasena Jetty - Transit Point",
+  "Dermaga Pancing",
+  "Penyebrangan Hasan Bulan"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "STADION TIUH TOHOU"
+ ],
+ "tempat_ibadah_besar": [
+  "Islamic Center Menggala"
+ ]
 }

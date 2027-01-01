@@ -243,6 +243,428 @@
     "url": "https://id.wikipedia.org/wiki/Kota_Pangkalpinang",
     "catatan": ""
    }
+  ],
+  "perumahan_elit": [
+   {
+    "url": "https://www.ciputra.com/en/portfolio/citraland-botanical-city-pangkal-pinang-en/",
+    "catatan": ""
+   }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Bangka_Trade_Center",
+    "catatan": ""
+   },
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_pusat_perbelanjaan_di_Indonesia",
+    "catatan": ""
+   },
+   {
+    "url": "https://id.wikipedia.org/wiki/Transmart_Pangkalpinang",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Pangkalpinang",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [
+  "CitraLand Botanical City Pangkal Pinang"
+ ],
+ "perumahan": [
+  "Perumahan Tanjung Bunga",
+  "Permata Sriwijaya Estate",
+  "Perumahan Bukit Intan Asri",
+  "Perumahan Bukit Merapin",
+  "Perumahan Graha Puri",
+  "Perumahan Greenland",
+  "Perumahan Tampuk Pinang Pura"
+ ],
+ "mall": [
+  "BTC Mall",
+  "Plaza Pangkalpinang",
+  "Puncak Mall",
+  "Puncak Plaza",
+  "Bangka Trade Center",
+  "Transmart Pangkalpinang",
+  "Pangkalpinang Plaza",
+  "Trans Mall Pangkal Pinang"
+ ],
+ "gedung_perkantoran": [
+  "PT. BPRS Bangka Belitung",
+  "Bengkel Motor Jaya",
+  "Pencucian Motor",
+  "STIH PERTIBA",
+  "Surya Mart Minimarket",
+  "Toko Pakan Hewan",
+  "Warung Makan",
+  "Bintang Travel",
+  "Cordela",
+  "Pertokoan",
+  "STIE PERTIBA"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Menumbing",
+  "Serata Terrace",
+  "Serata Terrace Hotel",
+  "Cordela",
+  "Hotel Aksi II",
+  "Hotel Centrum",
+  "Hotel Sabrina",
+  "Hotel Wisma Jaya",
+  "Swiss-Belhotel",
+  "Aston",
+  "Bangka City Hotel",
+  "Brilliant Inn",
+  "Damai Inn",
+  "Grand Safran",
+  "Hotel Griya Tirta",
+  "Hotel Jati Wisata",
+  "Hotel Xinlu",
+  "PIA Hotel",
+  "Puncak Budget Hotel",
+  "Renz Hotel",
+  "Sun Hotel Pangkal Pinang",
+  "Victory Inn"
+ ],
+ "gedung_pemerintah": [
+  "Dinas Kearsipan dan Perpustakaan Provinsi Kepulauan Bangka Belitung",
+  "Dinas Perpustakaan dan Kearsipan Kota Pangkalpinang",
+  "UPT BKN Pangkalpinang",
+  "Kantor Gubernur Kep. Bangka Belitung",
+  "Bakuda Prov. Kep. Bangka Belitung",
+  "Bappeda Prov. Kep. Bangka Belitung",
+  "Inspektorat Prov. Kep. Bangka Belitung",
+  "Direktorat Jenderal Perbendaharaan Kanwil Prov. Bangka Belitung",
+  "Kantor Kelurahan Bintang",
+  "Kantor Kelurahan Masjid Jamik",
+  "Kantor Kecamatan Rangkui",
+  "Kantor Komisi Pemilihan Umum",
+  "Kantor Walikota Pangkalpinang",
+  "Rumah Dinas Walikota Pangkalpinang",
+  "Gedung Serbaguna Kartika",
+  "Kantor Kelurahan Asam",
+  "Kantor Kelurahan Parit Lalang",
+  "Kantor Kelurahan Pintu Air",
+  "Samsat Pangkal Pinang",
+  "Badan Gizi Nasional",
+  "Balai Nikah Kecamatan Rangkui",
+  "BPJS Ketenagakerjaan",
+  "Bulog kantor cabang Bangka",
+  "Dinas Kependudukan dan Pencatatan Sipil",
+  "Dinas Pangan dan Pertanian",
+  "Diskominfo Pangkal Pinang",
+  "Gedung Tudung Saji",
+  "Kantor Lurah Gedung Nasional",
+  "Kejaksaan Negeri Pangkal Pinang",
+  "Kelurahan Sriwijaya",
+  "Kepolisian Bidang Kedokteran dan Kesehatan",
+  "Komisi Pemilihan Umum kota Pangkal Pinang",
+  "KPKNL Kantor Pelayanan Kekayaan Negara dan Lelang",
+  "Ombudsman RI Bangka Belitung",
+  "PDAM Kota Pangkalpinang",
+  "PDAM Tirta Pinang kota Pangkal Pinang",
+  "PLN UP3 Bangka",
+  "Taspen"
+ ],
+ "rumah_sakit": [
+  "RSUD Depati Hamzah",
+  "RS Bakti Timah Pangkalpinang",
+  "RS Kalbu Intan Medika",
+  "RS Primaya Bhakti Wara",
+  "RSIA Dzakirah",
+  "RSIA Muhaya",
+  "RSIA Rona",
+  "Rumah Sakit Bakti Timah (RSBT)",
+  "Gedung Geriatri Lanjut Usia",
+  "IGD",
+  "Patologi Anatomi & UTDRS",
+  "Rumah Sakit DKT Bangka",
+  "Rumah Sakit Katolik Bhakti Wara",
+  "RS Rhanaka"
+ ],
+ "klinik": [
+  "Puskesmas Pembantu Keramat",
+  "Puskesmas Melintang",
+  "Puskesmas Parit Lalang",
+  "Puskesmas Pembantu Pintu Air",
+  "Klinik Riska",
+  "Sun Clinic",
+  "Klinik dan Apotek Sarma",
+  "Huang Medical Clinic",
+  "IHC Klinik Pratama",
+  "Klinik Pratama Bakti Wara",
+  "Klinik Salam Sarma",
+  "Praktek Dokter Bersama Cortex",
+  "Puskesmas Taman Sari"
+ ],
+ "kampus": [
+  "Universitas Atma Jaya",
+  "Bruderan Budi Mulia",
+  "STIE IBEK;STIH Pertiba",
+  "STIE Pertiba",
+  "STIKES Abdi Nusa"
+ ],
+ "sekolah": [
+  "SD dan SMP Santa Theresia 1",
+  "SD Negeri 43",
+  "SMK Tunas Karya",
+  "SD Negeri 1",
+  "SD Negeri 11",
+  "SD Negeri 42 Pangkalpinang",
+  "SD Negeri 19 Pangkalpinang",
+  "SD Negeri 2 Pangkalpinang",
+  "SD Negeri 33",
+  "SD Negeri 68 Pangkalpinang",
+  "SD Negeri 69",
+  "Sekolah Lanjutan Tingkan Pertama Negeri 7 (SLTPN 7)",
+  "SMKN 2 Pangkalpinang",
+  "SMP Budi Mulia",
+  "SMP Negeri 5 Pangkalpinang",
+  "TK ADHYAKSA",
+  "Madrasah Aliyah Negeri 1 (MAN Model)",
+  "SD MIN 2",
+  "SMP Negeri 1 Pangkalpinang",
+  "Madrasah Tsanawiyah Negeri 1",
+  "Sanggar Kegiatan Belajar",
+  "SD Negeri",
+  "SD Negeri 1 Atap",
+  "Sekolah Kebangsaan Penang",
+  "sekolah kebangsaan penang 2",
+  "Sekolah kebangsaan penang 3",
+  "Sekolah tinggi penang",
+  "SMA Negeri 1",
+  "SMA Negeri 3 Pangkalpinang",
+  "SMP dan SMA Santo Yosef",
+  "Laboratorium Komputer",
+  "Perpustakaan SMA N 3",
+  "SD Negeri 10 Pangkalpinang",
+  "SD Negeri 53 Pangkal Pinang",
+  "SD Negeri 6 Pangkal Pinang",
+  "SD Negeri 7 Pangkal Pinang",
+  "SD, SMP & SMA Swadaya Pangkal Pinang",
+  "SDN 15",
+  "Sekolah Pembinaan",
+  "SMA Negeri 2 Pangkalpinang",
+  "SMA Negeri 4 Pangkalpinang",
+  "SMEA Negeri 1 Pangkalpinang",
+  "SMK Negeri 4 Pangkalpinang",
+  "SMP Negeri 10 Pangkalpinang",
+  "SMP Negeri 2 Pangkalpinang",
+  "SMP Negeri 7 Pangkalpinang",
+  "STM Negeri Pangkalpinang",
+  "TK - SD Santa Theresia II"
+ ],
+ "bank": [
+  "BNI",
+  "BRI",
+  "Bank Central Asia",
+  "Bank Mandiri",
+  "Bank Syariah Indonesia",
+  "OCBC",
+  "Bank Sumsel Babel",
+  "CIMB Niaga",
+  "Bank BRI",
+  "Bank BTN",
+  "Bank Mega",
+  "Bank SMBC",
+  "Bank Sumselbabel Syariah",
+  "BPR Berkah Serumpun Mandiri",
+  "Danamon",
+  "J Trust Bank",
+  "Nobu National Bank",
+  "Permata Bank"
+ ],
+ "showroom_kendaraan": [
+  "Jagorawi Motor",
+  "Honda Niaga Bangka",
+  "Mitsubishi Lautan Berlian",
+  "Toyota Istana Agung"
+ ],
+ "restoran_kafe": [
+  "Warkop Aming",
+  "Kedai 8",
+  "RM. Ita",
+  "T-cafe",
+  "Jukai Japanese Cheesecake",
+  "Bakso Karno",
+  "Cafe Adus",
+  "Kantin Widya Lestari",
+  "Manifesto Coffee Bar & Eatery",
+  "Maroka cafe",
+  "Pantai Pasir Padi",
+  "RM. Fuk Sin",
+  "RM. Pagi Sore",
+  "Rumah Makan Permata Bundo",
+  "Simpang Ampek Lampu Merah",
+  "Alam Kapau",
+  "Almaz Fried Chicken Pangkalpinang",
+  "Bakso & Mie Ayam Teras Solo",
+  "Bakso Sarjana",
+  "Baturusa Coffee",
+  "Bolak Balik",
+  "D'Barleys",
+  "Efendi Coffee",
+  "Hook Beans & Bites!",
+  "Kopi Greenland",
+  "La Terrase",
+  "Lempah Kuning Muket",
+  "Lempah Kuning PC46",
+  "Nasi Goreng Asna",
+  "Pagi Sore",
+  "Papa Wu Noodle",
+  "Pempek Bang Hend 10 Ulu",
+  "Perahu",
+  "Pizza Hut",
+  "Rumah Makan Padang Pagi Sore",
+  "Serasee",
+  "Siniluk",
+  "Tan Kasteel",
+  "Tanuki Sushi",
+  "TOMORO Coffee",
+  "Tung Tau",
+  "Wakop Papa",
+  "Warung Penjol",
+  "Ase Cafe",
+  "Bangka Garage",
+  "Graha Otak-otak",
+  "J.CO",
+  "Martabak Acau",
+  "Otak-otak Ase",
+  "Rawon Setan",
+  "Rumah Jendela Cafe",
+  "Seafood Mr. Adox"
+ ],
+ "supermarket": [
+  "Surya Mart",
+  "Toko Ida Taufik",
+  "Toko Ida Adi",
+  "TJ Mart",
+  "Bangka Trade Center"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Terminal Kampung Keramat",
+  "Pangkalpinang",
+  "Terminal Girimaya",
+  "Terminal Penumpang"
+ ],
+ "pabrik": [
+  "Badan Sertifikasi dan Pengendalian Mutu Lada",
+  "Harian Bangka Pos"
+ ],
+ "sarana_olahraga": [
+  "Stadion Depati Amir",
+  "GOR Indoor Depati Bahrin",
+  "Lapangan Olahraga SMA Negeri 3",
+  "GOR Depati Amir"
+ ],
+ "tempat_ibadah_besar": [
+  "Katedral St. Yosef",
+  "Masjid Raya Pangkalpinang",
+  "Masjid Agung Qubah Timah"
+ ]
 }

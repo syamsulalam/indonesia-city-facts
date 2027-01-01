@@ -243,6 +243,260 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Bolaang_Mongondow",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Bolaang_Mongondow",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Dinas Perdagangan & ESDM",
+  "Masjid An Nuur Maelang",
+  "AULA DESA MOPUYA UTARA",
+  "DINAS PERTANIAN",
+  "Jr Wales",
+  "KANTOR DESA MOPUYA SELATAN",
+  "KANTOR DESA MOPUYA UTARA 2",
+  "KANTOR DINAS PENDIDIKAN DAN KEBUDAYAAN",
+  "KANTOR KECAMATAN DUMOGA UTARA",
+  "Kantor Pertanahan Kab. Bolaang Mongondow",
+  "warung",
+  "BALAI DESA",
+  "Bangunan persawahan",
+  "Bangunan serba guna",
+  "Bangunan tambahan",
+  "Bangunan Tambahan/ Perpustakaan",
+  "BPU MOPOTOBATU DESA MAELANG",
+  "KANTOR BRIMOB BOLIAN",
+  "Kantor Camat Sangtombolang 1",
+  "Kantor Desa",
+  "Kios",
+  "Kios Elgio",
+  "PLN SUBRAYON",
+  "Ruko",
+  "rumah wisata",
+  "SD Negeri 1 Maelang",
+  "tribun lapangan"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Totabuan (with WiFi)",
+  "Hotel Brenda",
+  "Hotel mulia"
+ ],
+ "gedung_pemerintah": [
+  "Dinas Perdagangan & ESDM",
+  "Dinas Penanaman Modan dan PTSP",
+  "Badan Keuangan Daerah",
+  "Kantor Bupati Bolaang Mongondow",
+  "Balai Penyuluhan KB Dumoga 4",
+  "Cabang Kejaksaan Negeri Kotamobagu di Dumoga",
+  "DPRD Kabupaten Bolaang Mongondow",
+  "Kantor Camat Dumoga Timur",
+  "Kantor desa mogoyunggung",
+  "Kantor Pertanahan Kab. Bolaang Mongondow",
+  "Sekretariat PANWASLU",
+  "alai/Kantor Desa Mogoyunggung I",
+  "AULA DESA MOPUYA UTARA",
+  "Badan Perencanaan Pembangunan Penanaman Modal Dan Statistik Bolaang Mongondow",
+  "Balai Desa Bolaang 1",
+  "BALAI DESA MOPUYA UTARA",
+  "Balai Desa Tadoy",
+  "Balaidesa Dondomon",
+  "Dinas Pekerjaan Umum Perumahan Dan Sumber Daya Air Bolaang Mongondow",
+  "DINAS PERTANIAN",
+  "KANTOR BIIP BOLAANG",
+  "Kantor Camat Bolaang",
+  "Kantor Camat Sangtombolang",
+  "Kantor Desa Bangomolunow",
+  "Kantor Desa Lolan",
+  "KANTOR DESA MOPUGAD SELATAN",
+  "KANTOR DESA MOPUGAD UTARA",
+  "KANTOR DESA MOPUYA SELATAN",
+  "KANTOR DESA MOPUYA SELATAN SATU",
+  "KANTOR DESA MOPUYA UTARA 2",
+  "Kantor Desa Solimandungan Satu",
+  "KANTOR DESA TUMOKANG BARU",
+  "KANTOR DESA TUMOKANG TIMUR",
+  "KANTOR DINAS PENDIDIKAN DAN KEBUDAYAAN",
+  "Kantor Kecamatan Bolaang Timur",
+  "KANTOR KECAMATAN DUMOGA UTARA",
+  "Kantor Kelurahan Inobonto Satu",
+  "Kantor Kementerian Agama Bolaang Mongondow",
+  "KUA Kecamatan Bolaang Timur",
+  "KUA Kecamatan Dumoga Timur",
+  "Lantor KOTAKU BOLAANG",
+  "Sekretariat Panwaslu Kecamatan Dumoga Tengah",
+  "BALAI DESA",
+  "BPU",
+  "KORAMIL 1303-12/SANGTOMBOLANG",
+  "KORAMIL 1303-12;KORAMIL 1303-12/SANGTOMBOLANG",
+  "Polsek Sangtombolang"
+ ],
+ "rumah_sakit": [
+  "RS Umum Datoe Binangkang",
+  "PUSKESMAS",
+  "Puskesmas Inobonto"
+ ],
+ "klinik": [
+  "Klinik Medika Jaya Mopuya",
+  "KLINIK SRI MEDIKA",
+  "Puskesmas Tadoy"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SDC Poigar 3",
+  "Bangunan Tambahan",
+  "SD Kristen V Inobonto Satu",
+  "SD Negeri 1 Bulud",
+  "SD Negeri 1 Pangian Tengah",
+  "SD Negeri 1 Poigar",
+  "SD Negeri 2 Ingsil",
+  "SD Negeri 2 Nanasi",
+  "SD Negeri 2 Pangian",
+  "SD Negeri 2 Poigar",
+  "SD Negeri 2 Sinsingon",
+  "SDN Mobuya",
+  "SMA PGRI Nanasi",
+  "SMP Kristen Nanasi",
+  "SMP Negeri 1 Poigar",
+  "SD Negeri 1 Inobonto Satu",
+  "SD Negeri 1 Maelang",
+  "SDN 2 Langagon",
+  "SDN 2 MOPUSI",
+  "SDN Domisil",
+  "SEKOLAH",
+  "SMK Negeri Satu Bolaang",
+  "SMP 4 Lolayan",
+  "SMP Batu Merah",
+  "SMP Negeri 5 Bolaang"
+ ],
+ "bank": [
+  "BRI",
+  "BANK PRISMA DANA",
+  "BANK SULUT"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Coffee Time",
+  "Kaffeteria Coffee",
+  "RM kesia",
+  "RM. Puncak Lolanan",
+  "Tania Resto Mini",
+  "Torang Mantik",
+  "Kedai Rafi Rafi",
+  "Pondok Katu Alika",
+  "RM. Minahasa",
+  "RM. Pulau Tiga",
+  "Rumah Akbah",
+  "Warung Dua Putri",
+  "Warung Rm Umi Iga"
+ ],
+ "supermarket": [
+  "KIOS Maju Bersama Dumoga",
+  "Toko Campuran",
+  "Pasar Maelang"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Raja Loloda Mokoagow"
+ ],
+ "pabrik": [
+  "Bangunan tambahan",
+  "Gilingan padi",
+  "SPBU PERTAMINA KOSIO"
+ ],
+ "sarana_olahraga": [
+  "Lapangan Desa Padang Lalow",
+  "Lapangan Desa Pangian Tengah"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Ar Rayan",
+  "PURA AGUNG DALEM SEGENING",
+  "Pura dadia agung maha Gatra Pasek sanak Sapta resi",
+  "Pura dadie Arya tangkas Kori agung",
+  "PURA MERAJAN AGUNG"
+ ]
 }

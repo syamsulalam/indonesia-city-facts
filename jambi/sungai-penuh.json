@@ -243,6 +243,333 @@
     "url": "https://id.wikipedia.org/wiki/Kota_Sungai_Penuh",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Sungai_Penuh",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Komplek Perumahan Walikota"
+ ],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Desa Koto Dian",
+  "Kantor Desa Cempaka",
+  "Kantor Desa Koto Lolo",
+  "Kantor Desa Koto Tuo",
+  "Kantor Desa Permai Indah",
+  "Kantor Desa Permanti",
+  "Kantor Desa Sri Menanti",
+  "Kantor Kepala Desa Simpang Tiga Rawang",
+  "Kantor Desa Koto Baru",
+  "Kantor Desa Koto Padang",
+  "Kantor Desa Tanjung Karang",
+  "Kantor Kepala Desa Sembilan",
+  "Bank Jambi Cabang Sungai Penuh",
+  "Kantor Kepala Desa Tanjung Bunga",
+  "Kantor Balai Besar TNKS",
+  "Kantor Camat Tanah Kampung",
+  "Kantor Desa Koto Panap",
+  "Kantor DPRD Sungai Penuh",
+  "Kantor Camat Hamparan Rawang",
+  "Kantor Wali Kota Sungai Penuh",
+  "Kejaksaan Negeri Sungai Penuh",
+  "Kantor Camat Koto Baru",
+  "Kantor Camat Sungai Penuh",
+  "Kantor Desa Tanjung",
+  "Kantor Kepala Desa Koto Tengah",
+  "Kantor Pos",
+  "Kantor Urusan Agama",
+  "Polisi Militer",
+  "Pos Lalu Lintas",
+  "Telkom Sungai Penuh",
+  "Baznas",
+  "Mako Polres Kerinci",
+  "UPTD Pendidikan",
+  "Kantor DPRD Kerinci",
+  "Kantor Yayasan Pondok Pesantren Nujumul Huda"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Matahari 2",
+  "Kayu Manis",
+  "Hotel Masgo",
+  "Hotel Jaya Wisata",
+  "Hotel Matahari",
+  "Grand Kerinci Hotel",
+  "hotel mahkota"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Desa Koto Dian",
+  "Kantor Desa Aur Duri",
+  "Kantor Desa Cempaka",
+  "Kantor Desa Koto Lolo",
+  "Kantor Desa Koto Renah",
+  "Kantor Desa Koto Tuo",
+  "Kantor Desa Lawang Agung",
+  "Kantor Desa Permai Indah",
+  "Kantor Desa Permanti",
+  "Kantor Desa Sri Menanti",
+  "Kantor Desa Sumur Anyir",
+  "Kantor Kelurahan Pondok Tinggi",
+  "Kantor Kepala Desa Simpang Tiga Rawang",
+  "Kantor Desa Air Teluh",
+  "Kantor Desa Amar Sakti",
+  "Kantor Desa Debai",
+  "Kantor Desa Dusun Diilir",
+  "Kantor Desa Gedang",
+  "Kantor Desa Kampung Diilir",
+  "Kantor Desa Karya Bakti",
+  "Kantor Desa Koto Baru",
+  "Kantor Desa Koto Beringin",
+  "Kantor Desa Koto Duo",
+  "Kantor Desa Koto Keras",
+  "Kantor Desa Koto Lebu",
+  "Kantor Desa Koto Padang",
+  "Kantor Desa Koto Pudung",
+  "Kantor Desa Koto Teluk",
+  "Kantor Desa Koto Tengah",
+  "Kantor Desa Koto Tinggi",
+  "Kantor Desa Kumun Hilir",
+  "Kantor Desa Kumun Mudik",
+  "Kantor Desa Larik Kemahan",
+  "Kantor Desa Maliki Air",
+  "Kantor Desa Muara Jaya",
+  "Kantor Desa Paling Serumpun",
+  "Kantor Desa Pasar Baru",
+  "Kantor Desa Pelayang Raya",
+  "Kantor Desa Pinggir Air",
+  "Kantor Desa Pondok Agung",
+  "Kantor Desa Renah Kayu Embun",
+  "Kantor Desa Sandaran Galeh",
+  "Kantor Desa Seberang",
+  "Kantor Desa Sumur Gedang",
+  "Kantor Desa Sungai Jernih",
+  "Kantor Desa Sungai Liuk",
+  "Kantor Desa Talang Lindung",
+  "Kantor Desa Tanjung",
+  "Kantor Desa Tanjung Karang",
+  "Kantor Desa Tanjung Muda",
+  "Kantor Desa Ulu Air",
+  "Kantor Kelurahan Pasar Sungai Penuh",
+  "Kantor Kelurahan Sungai Penuh",
+  "Kantor Kepala Desa Sembilan",
+  "Kantor Desa Koto Dumo",
+  "Kantor Kelurahan Dusun Baru",
+  "Baru Debai",
+  "Kantor Desa Pendung Hiang",
+  "Kantor Kepala Desa Tanjung Bunga",
+  "Kantor Balai Besar TNKS",
+  "Kantor Camat Tanah Kampung",
+  "Kantor Desa Koto Panap",
+  "Komplek Kantor DPRD Sungai Penuh",
+  "Kantor Camat Hamparan Rawang",
+  "Kantor Desa Mekar Jaya",
+  "Kantor Camat Kumun Debai",
+  "Kantor Camat Pondok Tinggi",
+  "Kantor Camat Sungai Bungkal",
+  "Kantor Wali Kota Sungai Penuh",
+  "Kejaksaan Negeri Sungai Penuh",
+  "Dinas Perpustakaan dan Kearsipan",
+  "Kantor Camat Koto Baru",
+  "Kantor Camat Pesisir Bukit",
+  "Kantor Camat Sungai Penuh",
+  "Kantor Kepala Desa Koto Tengah"
+ ],
+ "rumah_sakit": [
+  "RSUD H. Bakri",
+  "RSUD Mayjen H.A Thalib",
+  "RS DKT Sungai Penuh",
+  "RS Melati Sungai Penuh",
+  "RSUD Mayjend H.A. Thalib",
+  "Rumah Sakit DKT"
+ ],
+ "klinik": [
+  "Puskesmas Tanah Kampung",
+  "Puskesmas Sungai Bungkal",
+  "Puskesmas Desa Gedang",
+  "Puskesmas Koto Lolo",
+  "Puskesmas Kumun",
+  "Puskesmas Sungai Liuk",
+  "Puskesmas Sungai Penuh",
+  "Klinik Beralin Sriati",
+  "Klinik Bersalin Melati",
+  "Puskesmas Koto Baru",
+  "Puskesmas Rawang",
+  "Klinik Bersalin Budi Setia"
+ ],
+ "kampus": [
+  "IAIN Kerinci",
+  "STKIP Muhammadiyah Sungai Penuh",
+  "Sekolah Tinggi Ilmu Ekonomi Sakti Alam Kerinci",
+  "Sekolah Tinggi Ilmu Administrasi Nusantara Sakti"
+ ],
+ "sekolah": [
+  "SMK Negeri 2 Sungai Penuh",
+  "SD Negeri 25 Desa Gedang",
+  "SD Negeri 51 Kumun Mudik",
+  "SDN 50 Kumun Hilir",
+  "SMP Negeri 3 Sungai Penuh",
+  "SMP Negeri 8 Sungai Penuh",
+  "SD Negeri 52 Ulu Air",
+  "SD Negeri 54 Muara Air",
+  "SD Negeri 57/XI Kumun Mudik",
+  "SD Negeri 58 Koto Dumo",
+  "SMA Negeri 2 Sungai Penuh",
+  "SMA Negeri 3 Sungai Penuh",
+  "SMA Negeri 4 Sungai Penuh",
+  "SMK Negeri 3 Sungai Penuh",
+  "SMP Negeri 6 Sungai Penuh",
+  "SD Negeri 70 Pertiwi",
+  "SMA Negeri 1 Sungai Penuh",
+  "SMK Negeri 4 Sungai Penuh",
+  "MAN 2 Sungai Penuh",
+  "MIS 7 Kumun",
+  "SD Negeri 006/XI Aur Duri",
+  "SD Negeri 010/XI Pondok Agung",
+  "SD Negeri 8 Pasar Sungai Penuh",
+  "SMK Negeri 5 Sungai Penuh",
+  "SMP Negeri 11 Sungai Penuh",
+  "SD Negeri 019/XI Sungai Jernih",
+  "SD Negeri 64 Koto Tuo",
+  "SMK Negeri 1 Sungai Penuh",
+  "MI 9 Tanah Kampung",
+  "SD Negeri 001/XI Sungai Penuh",
+  "SD Negeri 16 Talang Lindung",
+  "SD Negeri 161 Koto Lanang",
+  "SD Negeri 29 Cempaka",
+  "SD Negeri 31 Kampung Dalam",
+  "SD Negeri 37 Koto Keras",
+  "SD Negeri 40 Koto Limau Manis",
+  "SD Negeri 55 Pinggir Air",
+  "SD Negeri 62 Koto Baru",
+  "SD Negeri 66 Tanjung Bunga",
+  "SD Negeri 67 Koto Tengah",
+  "SMP Negeri 2 Sungai Penuh",
+  "SMP Negeri 5 Sungai Penuh",
+  "SMP Negeri 9 Kerinci",
+  "MAN 1 Sungai Penuh",
+  "SD Negeri 053/XI Air Teluh",
+  "MTs Negeri 1 Sungai Penuh",
+  "SD Negeri 004/XI Sungai Penuh",
+  "SD Negeri 015/XI Lawang Agung",
+  "SD Negeri 021/XI Lawang Agung",
+  "SD Negeri 002/XI Sungai penuh",
+  "SMP Negeri 4 Sungai Penuh",
+  "PAUD",
+  "SD LB",
+  "SDN 299/III",
+  "SMA DB"
+ ],
+ "bank": [
+  "Bank Jambi Cabang Sungai Penuh",
+  "Bank BNI 46",
+  "BRI Sungai Penuh"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Warung Sagala",
+  "Korintji Heritage",
+  "RM Alam Bangkeh",
+  "Tuah Sepakat Pak Haji"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Terminal Lama Sungai Penuh"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "GOR Sungai Penuh",
+  "Stadion Pancasila"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Raya Jam'iyyatul Islamiyah",
+  "Masjid Raya Koto Keras",
+  "Masjid Agung Pondok Tinggi",
+  "Masjid Raya Koto Lolo",
+  "Masjid Raya Rawang",
+  "Masjid Raya Sungai Penuh"
+ ]
 }

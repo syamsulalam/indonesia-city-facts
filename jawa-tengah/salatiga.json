@@ -259,6 +259,484 @@
     "url": "https://id.wikipedia.org/wiki/Kota_Salatiga",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Salatiga",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Taman Mutiara",
+  "Perumahan Argomulyo RT 4 /RW X Ledok",
+  "Puri Wahid Regency"
+ ],
+ "mall": [
+  "Luwes Swalayan Salatiga",
+  "Mall Ramayana",
+  "Aneka Jaya",
+  "Roma"
+ ],
+ "gedung_perkantoran": [
+  "BRI",
+  "Kantor Kecamatan Sidomukti",
+  "Kantor Kelurahan Tingkir Tengah",
+  "Kantor Kelurahan Kutowinangun Kidul",
+  "Kantor Kelurahan Pulutan",
+  "Bank BNI",
+  "Dinas Pendidikan Kota Salatiga",
+  "Kantor Kelurahan Blotongan",
+  "Kantor Kelurahan Cebongan",
+  "Kantor Kelurahan Dukuh",
+  "Kantor Kelurahan Kecandran",
+  "Kantor Kelurahan Kumpulrejo",
+  "Kantor Kelurahan Ledok",
+  "KUA Kecamatan Sidomukti",
+  "KUA Kecamatan Sidorejo",
+  "Teknologi Kartu Indonesia",
+  "Balai Besar Litbang Vektor dan Reservoir Penyakit (B2P2VRP) Salatiga",
+  "BPR Bank Salatiga",
+  "Dinas Kependudukan dan Catatan Sipil Salatiga",
+  "Kantor Kelurahan Bugel",
+  "Kantor Kelurahan Kauman Kidul",
+  "Kantor Kelurahan Tegalrejo",
+  "Pos Indonesia",
+  "AJB Bumiputera",
+  "Bank Mega",
+  "Dipo 66",
+  "Maybank",
+  "Plasa Telkom",
+  "PLN",
+  "Kantor Kelurahan Mangunsari",
+  "Kantor Kelurahan Noborejo",
+  "Kantor Kelurahan Sidorejo Lor",
+  "Pegadaian",
+  "Ruko Pancasila",
+  "Surabaya Motor",
+  "BTPN",
+  "PDAM",
+  "Ruko Kaloka",
+  "Benteng Hock",
+  "Kejaksaan Negeri Salatiga",
+  "Aneka Jaya",
+  "Ruko Fatmawati",
+  "ruko pasar raya",
+  "ATM Center",
+  "Indomobil Nissan Datsun Salatiga",
+  "Wijaya Square"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "d'Emmerick Salib Putih Hotel Salatiga",
+  "Hotel Surya Indah Salatiga",
+  "Kayu Arum Resort & Spa",
+  "Diponegoro House",
+  "Grand Wahid Hotel Salatiga",
+  "Hotel Mutiara",
+  "Hotel Maya",
+  "Laras Asri Resort and Spa",
+  "Wisma Baptis Bukit Soka Salatiga",
+  "Hotel Le Beringin",
+  "Front One Gosyen Hotel",
+  "Oemah Djari Kitchen dan Hotel Syariah Salatiga"
+ ],
+ "gedung_pemerintah": [
+  "BPBD Kota Salatiga",
+  "Dinas Kesehatan Kota Salatiga",
+  "Dinas Lingkungan Hidup Kota Salatiga",
+  "Kantor Kecamatan Sidomukti",
+  "Badan Pusat Statistik Kota Salatiga",
+  "BPJS Kesehatan Kota Salatiga",
+  "Dinas Perhubungan Kota Salatiga",
+  "Kantor Kecamatan Argomulyo",
+  "Kantor Kelurahan Gendongan",
+  "Kantor Kelurahan Kalibening",
+  "Kantor Kelurahan Salatiga",
+  "Kantor Kecamatan Tingkir",
+  "Kantor Kelurahan Sidorejo Kidul",
+  "Kantor Kelurahan Tingkir Tengah",
+  "Dinas Pertanian Dan Perkebunan Balai Benih dan Tanaman Perkebunan",
+  "Kantor Kelurahan Kalicacing",
+  "Kantor Kelurahan Kutowinangun Kidul",
+  "Kantor Kelurahan Randuacir",
+  "Kantor Kelurahan Tingkir Lor",
+  "Dinas Pendidikan Kota Salatiga",
+  "Kantor Kelurahan Kumpulrejo",
+  "Dinas Kependudukan dan Catatan Sipil Salatiga",
+  "Gedung Pertemuan Daerah Salatiga",
+  "JOGLO polres",
+  "Kantor Kecamatan Sidorejo",
+  "Kantor Kelurahan Kutowinangun Lor",
+  "Kantor Kelurahan Mangunsari",
+  "Kantor Kelurahan Sidorejo Lor",
+  "DPRD Kota Salatiga",
+  "Kantor Walikota Salatiga",
+  "Kejaksaan Negeri Salatiga",
+  "KPP Pratama Salatiga",
+  "Kementerian Agama Kota Salatiga",
+  "Dinas Pekerjaan Umum dan Penataan Ruang Kota Salatiga",
+  "Dinas Perumahan dan Kawasan Permukiman Kota Salatiga"
+ ],
+ "rumah_sakit": [
+  "RSUD Kota Salatiga",
+  "RS Paru dr. Ario Wirawan",
+  "RSIA Hermina Mutiara Bunda Salatiga",
+  "RST Dr. Asmir (DKT)",
+  "RS Puri Asih Salatiga",
+  "RS Sejahtera Bhakti",
+  "RS Syifaa Rohmani",
+  "RSUD Salatiga",
+  "RS DKT",
+  "Rumah Sakit Umum Ananda",
+  "RS Hermina Salatiga",
+  "RSU & Holistik Sejahtera Bhakti Salatiga",
+  "Rumah Sakit Islam Tunas Harapan"
+ ],
+ "klinik": [
+  "Puskesmas Sidorejo Kidul",
+  "Puskesmas Kalicacing",
+  "Puskesmas Cebongan",
+  "Puskesmas Mangunsari",
+  "Puskesmas Pembantu Nanggulan",
+  "Puskesmas Sidorejo Lor",
+  "Puskesmas Pembantu Gendongan",
+  "Puskesmas Tegalrejo",
+  "Puskesmas Pembantu Pulutan",
+  "Klinik Zamathera",
+  "Puskesmas Pembantu Blotongan",
+  "Puskesmas Pembantu Domas",
+  "Puskesmas Pembantu Kauman Kidul",
+  "Puskesmas Pembantu Margosari",
+  "Puskesmas Pembantu Menur",
+  "Puskesmas Pembantu Ploso",
+  "Puskesmas Pembantu Slumut",
+  "PUSKESMAS Pembantu Tingkir Tengah",
+  "Klinik Pratama Hestiwirasakti",
+  "Aura Medika",
+  "Klinik NL",
+  "Klinik Pratama Wira Dharmmesti Polres Salatiga"
+ ],
+ "kampus": [
+  "IAIN Salatiga",
+  "Politeknik Bhakti Semesta",
+  "STIE AMA Salatiga",
+  "Fakultas Bahasa & Sastra UKSW",
+  "Universitas Kristen Satya Wacana",
+  "Kampus 2 IAIN",
+  "Kampus 3 UIN Salatiga",
+  "IMLAC",
+  "Sekolah Tinggi Teologi Berea",
+  "Universitas Kristen Satya Wacana Fakultas Teknik Informatika"
+ ],
+ "sekolah": [
+  "SMA Negeri 2 Salatiga",
+  "SMA Negeri 1 Salatiga",
+  "SMP Negeri 3 Salatiga",
+  "Pondok Putri Misykatul Atsar",
+  "SMP Kristen 02 Eben Haezer",
+  "SD Kristen 03 Eben Haezer",
+  "SD Negeri Dukuh 02 Salatiga",
+  "SD Negeri Ledok 5",
+  "SD Negeri Mangunsari 01 Salatiga",
+  "SD Negeri Pulutan 2",
+  "TK Kristen 03 Eben Haezer",
+  "SMK Bhakti Nusatara Salatiga",
+  "SMK Negeri 1 Salatiga",
+  "SMP Negeri 4 Salatiga",
+  "SMP Negeri 5 Salatiga",
+  "SMP Negeri 7 Salatiga",
+  "TK.SD Kanisius Gendongan",
+  "Jungle School",
+  "SD Negeri Kumpulrejo 02",
+  "SD Negeri Kumpulrejo 1",
+  "SMKS PGRI 2 Salatiga",
+  "SMKS PGRI 3 Salatiga",
+  "SD Negeri Cebongan 02",
+  "SMA Kristen 1 Salatiga",
+  "SMP Stella Matutina",
+  "Mountainview Christian School",
+  "SD Negeri Salatiga 06",
+  "SMA Negeri 3 Salatiga",
+  "SD Negeri Salatiga 05",
+  "SMP Muhammadiyah Plus Salatiga",
+  "SMP Negeri 1 Salatiga",
+  "TK-SD Kanisius Cungkup",
+  "MTs NU Salatiga",
+  "SD Islam Al-Azhar 22",
+  "SD St. Theresiana Marsudirini 77",
+  "SMP Negeri 6 Salatiga",
+  "SMP Negeri 8 Salatiga",
+  "KB Marsudirini Sang Timur",
+  "MAN Salatiga",
+  "MTsN Salatiga",
+  "SD Kristen 1 & TK Kristen 2",
+  "SD Negeri Kalicacing 02",
+  "SD Negeri Salatiga 01",
+  "SD Negeri Salatiga 02-09",
+  "SMP Muhammadiyah Salatiga",
+  "SMP Negeri 2 Salatiga",
+  "TK Marsudirini Sang Timur",
+  "SD Negeri Sidorejo Lor 06",
+  "SMP Negeri 10 Salatiga",
+  "MI Asas Islam",
+  "MI Ma'arif Mangunsari",
+  "SD Marsudirini 78",
+  "SD Muhammadiyah Plus Kota Salatiga",
+  "SD Negeri Kutowinangun 05",
+  "SD Tahfidzul Quran SDTQ Hati Beriman Salatiga",
+  "SD-SMP Bethany",
+  "SMK Muhammadiyah Salatiga",
+  "SMK Negeri 03 Salatiga",
+  "Ex SMA Theresiana",
+  "MI Ma'arif Tingkir Lor",
+  "Muhsolla Rohmatul Ummah",
+  "Pondok Pesantren",
+  "Pondok Pesantren Al-Qur'an Al-Ahkami",
+  "PONPES Mahasiswa Mutiara Hati",
+  "SD Dukuh 5",
+  "SD Islam Kurma Salatiga",
+  "SD N 06 Ledok",
+  "SD N Gendongan 02",
+  "SD N Kutowinangun",
+  "SD N Kutowinangun 01",
+  "SD N Kutowinangun 08",
+  "SD N Kutowinangun 10",
+  "SD N Ledok 01",
+  "SD N Sidorejo Kidul 02",
+  "SD N Tegalrejo 5",
+  "SD N Tingkir Lor 01",
+  "SD N Tingkir Lor 02",
+  "SD N Tingkir Tengah 01",
+  "SD N Tingkir Tengah 02",
+  "SD Negeri 1 Blotongan",
+  "SD Negeri Ledok 2, 7, 9 Salatiga",
+  "SD Negeri Salatiga 03, 10",
+  "SD Negeri Sidorejo Lor 01",
+  "SD Negeri Sidorejo Lor 05",
+  "SD Negeri Tegalrejo 1 dan 2",
+  "SD Sidorejo Kidul 03",
+  "SD Tegalrejo 4 Salatiga",
+  "SDN Dukuh 1",
+  "SMK Negeri 2 Salatiga",
+  "SMP Negeri 9 Salatiga",
+  "SMP Pangudi Luhur Salatiga",
+  "TPA Masithoh Dayaan"
+ ],
+ "bank": [
+  "BRI",
+  "Bank Central Asia",
+  "Bank Jateng",
+  "BRI Nanggulan",
+  "Bank BNI",
+  "Bank Mandiri Syariah",
+  "Bank Mandiri",
+  "BPR Bank Salatiga",
+  "BTPN Syariah KFO Sidorejo",
+  "Bank Mega",
+  "Maybank",
+  "BTPN",
+  "Permata Bank Salatiga",
+  "Bank BTN",
+  "Bank Mandiri Taspen",
+  "Bank Muamalat",
+  "BNI",
+  "Bukopin",
+  "UOB",
+  "CIMB Niaga",
+  "Danamon"
+ ],
+ "showroom_kendaraan": [
+  "Honda Salatiga Jaya",
+  "Suzuki Salatiga - SST",
+  "Mitsubishi Salatiga",
+  "Nasmoco Salatiga",
+  "Wuling Salatiga"
+ ],
+ "restoran_kafe": [
+  "Pizza Hut",
+  "Warung Es & Pempek Bu Ida",
+  "Story Salatiga Kemiri 1",
+  "Mixue",
+  "Neo Cafe & Coffee Shop",
+  "Story Salatiga",
+  "Hanna Resto",
+  "Ayam Geprak Bang Topan (Cemara Raya)",
+  "Bakso Soka Roso",
+  "Joglo Ki Penjawi",
+  "Kantin Ratna",
+  "Soto Kuali Bu Mayah",
+  "The Prak",
+  "Cosmo cafe n shisa",
+  "MAYA KARAOKE",
+  "Tahu Campur & Soto Ayam Mbak Siti",
+  "Warteg Riski",
+  "Hola! Cafe",
+  "Kalimera",
+  "Kedai Ngangeni & Hot Platoo",
+  "Yege Steak Keboen",
+  "Bakso ABC Sari Roso",
+  "Hustle Kafe",
+  "Kay Ramen",
+  "Nasgor Babi Om Sobo",
+  "Star Steak",
+  "Warung Joglo Bu Rini",
+  "Coffee house prijaji",
+  "Mie Ayam Coba Rasa",
+  "Pasco Passion Of Chocolate",
+  "Teak tree Restaurant",
+  "BakSen Sinode",
+  "Bakso Desa",
+  "Banyoe Angkringan",
+  "Cafe Ole",
+  "Dolan Sawah",
+  "Koinonia",
+  "Kopi Kenangan",
+  "KS Steak",
+  "Nasi Goreng Pak Kimpul",
+  "Oshi Ramen",
+  "Singkong Keju D-9 Salatiga",
+  "Soto Bening Boyolali Mbok Roes",
+  "Soto Seger Hj. Fatimah",
+  "Starbucks",
+  "Aulia Resto & Cafe",
+  "Ayam Goreng & Bakar Joyo",
+  "Belikopi",
+  "Burjo AA Thea",
+  "Joglo kembar",
+  "Kofibrü",
+  "Odde Cafe",
+  "Paprika Resto",
+  "Pinog Coffee",
+  "Rumah Makan Banyu Bening",
+  "Rumah Makan Mina Kencana",
+  "Soto Ayam Sate Kerang Pak No",
+  "Soto Pojok"
+ ],
+ "supermarket": [
+  "Super Indo",
+  "ADA BARU",
+  "Bio Fresh Mart",
+  "Niki Wae"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Terminal Angkot Tamansari",
+  "Terminal Tingkir"
+ ],
+ "pabrik": [
+  "PT. Agric Amarga Jaya",
+  "PT. Formulatrix Indonesia (Salatiga)"
+ ],
+ "sarana_olahraga": [
+  "GOR Pondok Misykatul Atsar",
+  "Stadion Kridanggo",
+  "Pemandian Kalitaman"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Kauman Salatiga",
+  "Masjid Raya Darul Amal"
+ ]
 }

@@ -235,6 +235,230 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Bangka",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Bangka",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pertemuan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Batavia Bangka Beach Residence"
+ ],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kelurahan Sri Menanti"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Bos Hotel Sungailiat",
+  "Novila Boutique & Resort Hotel",
+  "Parai Tengiri Hotel & Resort",
+  "City Resort Belinyu Bangka Belitung",
+  "Hans Hotel",
+  "ST12 Hotel"
+ ],
+ "gedung_pemerintah": [
+  "Dinas Pendidikan dan Kebudayaan Kabupaten Bangka",
+  "Kantor Bupati Bangka",
+  "Kejaksaan Negeri",
+  "Pelayanan Pajak Daerah Kabupaten Bangka",
+  "Kantor Camat",
+  "Kantor desa karya makmur",
+  "Kantor Lurah Kuday",
+  "PDAM Tirta Bangka cabang Belinyu"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Dr. (HC) Ir. Soekarno",
+  "RS Umum Daerah Depati Bahrin",
+  "RS Bakti Timah Sungailiat",
+  "RS Umum Daerah DR. Eko Maulana Ali",
+  "RS Umum Daerah Sjafrie Rachman Puding Besar",
+  "RS Jiwa Daerah dr. Samsi Jacobalis",
+  "RSUDP Bangka Belitung",
+  "RSUD Dr. (HC) Ir. Soekarno",
+  "RSUD DR. Eko Maulana Ali",
+  "Rumah Sakit Medika Stania",
+  "Klinik Utama Bakti Timah Belinyu",
+  "Kompleks RSUD Sungailiat",
+  "RSJ Prov.Kep.Bangka Belitung",
+  "RSUD",
+  "UPT PSC-SPGOT Sepintu Sedulang"
+ ],
+ "klinik": [
+  "Puskesmas Riau Silip",
+  "Puskesmas Gunung Muda"
+ ],
+ "kampus": [
+  "Universitas Bangka Belitung",
+  "Pusdiklat PT Timah Pemali",
+  "Politeknik Manufaktur Bangka (former Polman Timah)",
+  "Pesantren Kemuja"
+ ],
+ "sekolah": [
+  "UPTD SD Negeri 24 Sungailiat",
+  "Pesantren Kemuja",
+  "SD Negeri 1 Belinyu",
+  "SD Negeri 1 Sungailiat",
+  "SD Negeri 18 Sungailiat",
+  "SMP, SMA, SMK Yayasan Pendidikan Nasional",
+  "SMPN 1 Sungailiat",
+  "SMPN 2 Merawang",
+  "TK, SD Santa Agnes, SMP Santo Yosef",
+  "UBB"
+ ],
+ "bank": [
+  "Bank Sumsel Babel Syariah Sungailiat",
+  "Bank BCA Capem Sungailiat",
+  "Bank BNI Capem Sungailiat",
+  "Bank Sumsel-Babel",
+  "BTN",
+  "Bank Central Asia",
+  "Bank Mandiri",
+  "Bank BRI",
+  "Bank Sinarmas",
+  "BRI",
+  "BSI",
+  "J Trust Bank",
+  "Panin Bank"
+ ],
+ "showroom_kendaraan": [
+  "Yamaha Sales, Service, Parts"
+ ],
+ "restoran_kafe": [
+  "AN Kopi Bubuk Sungailiat Bangka",
+  "RM Hikmah Minang",
+  "Restauran Buluh Perindu",
+  "Restoran Pelangi",
+  "Gacoan Mie Pedas",
+  "Nasi Goreng Mas Sigit",
+  "Pagoda Hill",
+  "Tung Tau",
+  "Valecious Cafe Parai Beach Resort"
+ ],
+ "supermarket": [
+  "Puncak Supermarket & Department Store",
+  "Asoka"
+ ],
+ "gedung_pertemuan": [
+  "Golden Ballroom"
+ ],
+ "hub_transportasi": [
+  "Pelabuhan Mendo",
+  "Mini Bus to Pangkal Pinang"
+ ],
+ "pabrik": [
+  "Crumb Rubber Factory Karini Utama"
+ ],
+ "sarana_olahraga": [
+  "Lap. Bola Kemuja",
+  "Sarana Olahraga Tamansari"
+ ],
+ "tempat_ibadah_besar": [
+  "Mesjid Agung Sungailiat",
+  "Puri Tri Agung"
+ ]
 }

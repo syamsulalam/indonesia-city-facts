@@ -227,6 +227,139 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Maluku_Barat_Daya",
     "catatan": ""
    }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Maluku_Barat_Daya",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "INA DOW"
+ ],
+ "gedung_pemerintah": [
+  "Balai KB Kecamatan Letti",
+  "Balai Penyuluhan KB Kecamatan Babar Timur",
+  "South West Maluku Regency Office",
+  "AULA KECAMATAN",
+  "Balai Desa",
+  "Balai Desa Lewah",
+  "BUMDES ABUSUR",
+  "BUMDES LEBELAU",
+  "CABJARI WONRELI",
+  "DESA ABUSUR",
+  "DESA KOTALAMA",
+  "DESA LEBELAU",
+  "DESA LEKLOOR",
+  "DESA NOMAHA",
+  "DESA OIRATA BARAT",
+  "DESA OIRATA TIMUR",
+  "EX - PENGADILAN WONRELI",
+  "EX - UPTD PERTANIAN",
+  "KECAMATAN KISAR UTARA",
+  "KECAMATAN PP. TERSELATAN",
+  "KORAMIL KISAR",
+  "LAPAS WONRELI",
+  "PASAR BARU",
+  "POLSEK KISAR",
+  "POSAL KISAR",
+  "RUDIN KAPOLSEK KISAR",
+  "RUDIN POLSEK KISAR",
+  "RUDIN TNI",
+  "UPTD BANDARA JOHN BAKKER - KISAR",
+  "UPTD PELABUHAN KISAR - WONRELI",
+  "XXX"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Tiakur",
+  "Puskesmas"
+ ],
+ "klinik": [
+  "Puskesmas Ustutun"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "LEBELAU",
+  "NOMAHA",
+  "SD Inpres Lewah",
+  "SD Kristen Ustutun",
+  "SD Negeri 7 Uspisera",
+  "SD Negeri Sinairusi",
+  "SEKOLAH ABUSUR",
+  "SEKOLAH OIRATA",
+  "SMA ABUSUR",
+  "SMA NEGERI 4 PP. TERSELATAN",
+  "SMA WONRELI",
+  "SMK INA HOI RIWA",
+  "SMK LEBELAU",
+  "SMP LEBELAU",
+  "SMP NEGERI 1 PP. TERSELATAN",
+  "SMP Negeri Sinairusi",
+  "SUMPALI",
+  "TK DHARMA WANITA 1 WONRELI",
+  "WONRELI"
+ ],
+ "bank": [
+  "BANK PD MALUKU WONRELI",
+  "BRI WONRELI"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Moa",
+  "Bandar Udara John Becker",
+  "Dermaga Lorita"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

@@ -227,6 +227,101 @@
     "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=21&pemda=15",
     "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
    }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Muna_Barat",
+    "catatan": ""
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Dina"
+ ],
+ "gedung_pemerintah": [
+  "Polsek Tiworo Tengah",
+  "Kantor Camat Maginti",
+  "Kantor Camat Tiworo Tengah",
+  "Kantor Desa Kembar Maminasa",
+  "Kantor Dinas Perindag Muna Barat",
+  "Balai Desa Mekar Jaya"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Kabupaten Muna Barat"
+ ],
+ "klinik": [
+  "Puskesmas Labokolo",
+  "Puskesmas Tiworo Tengah"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "Pondok Pesantren Al-Asyafi'iyyah",
+  "SD Negeri 2 Maginti",
+  "SD Negeri 2 Tiworo Tengah",
+  "SD Negeri 3 Timoro Tengah",
+  "SD Negeri 4 Tiworo Tengah",
+  "SD Negeri 6 Maginti",
+  "SD Negeri 6 Tiworo Tengah",
+  "SD Negeri 8 Tikep",
+  "SMA Negeri 1 Maginti",
+  "SMA Negeri 1 Tikep",
+  "SMP Negeri Satap 2 Maginti",
+  "TK PGRI Kalawesi"
+ ],
+ "bank": [
+  "Bank BRI Unit Kambira",
+  "Bank Sultra Kantor Cabang Pembantu Kambara"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Sugimanuru Muna"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

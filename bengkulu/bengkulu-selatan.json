@@ -227,6 +227,195 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Bengkulu_Selatan",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Bengkulu_Selatan",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor BPN Bengkulu Selatan",
+  "Kantor Camat Manna",
+  "Kantor Bupati Bengkulu Selatan",
+  "Kantor Camat Air Nipis",
+  "Kantor Camat Kedurang",
+  "Kantor Camat Pasar Manna",
+  "Kantor Camat Pino",
+  "Kantor Camat Pino Raya",
+  "Kantor Camat Seginim",
+  "Kantor Desa Gunung Kayo",
+  "Kantor Desa Lubuk Sirih Ilir",
+  "Kantor Desa Lubuk Sirih Ulu",
+  "Kantor Desa Nanjungan",
+  "Kantor Desa Padang Burnai",
+  "Kantor Kepala Desa Durian Sebatang",
+  "Kantor Kepala Desa Pasar Pino",
+  "Kantor Lurah Gunung Mesir",
+  "Kantor Lurah Kota Medan",
+  "Kantor Lurah Padang Kapuk",
+  "Kantor Lurah Pasar Baru",
+  "Kantor Lurah Pasar Bawah",
+  "Kantor Lurah Pasar Mulia",
+  "Indomaret Pino Raya",
+  "KUA Kedurang Ilir",
+  "Kantor Camat Bunga Mas",
+  "Kantor Camat Kota Manna",
+  "Kantor Camat Ulu Manna",
+  "Kantor Desa Batu Kuning",
+  "Kantor Kelurahan Pada Sialang"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Duta Beach",
+  "Hotel Rhona Vika",
+  "Sinar Sekundang"
+ ],
+ "gedung_pemerintah": [
+  "Kantor BPN Bengkulu Selatan",
+  "Kantor Camat Manna",
+  "Kantor Bupati Bengkulu Selatan",
+  "Kantor Camat Air Nipis",
+  "Kantor Camat Kedurang",
+  "Kantor Camat Pasar Manna",
+  "Kantor Camat Pino",
+  "Kantor Camat Pino Raya",
+  "Kantor Camat Seginim",
+  "Kantor Desa Gunung Kayo",
+  "Kantor Desa Lubuk Sirih Ilir",
+  "Kantor Desa Lubuk Sirih Ulu",
+  "Kantor Desa Nanjungan",
+  "Kantor Desa Padang Burnai",
+  "Kantor Kementerian Agama Kabupaten Bengkulu Selatan",
+  "Kantor Kepala Desa Durian Sebatang",
+  "Kantor Kepala Desa Pasar Pino",
+  "Kantor Lurah Gunung Mesir",
+  "Kantor Lurah Kota Medan",
+  "Kantor Lurah Padang Kapuk",
+  "Kantor Lurah Pasar Baru",
+  "Kantor Lurah Pasar Bawah",
+  "Kantor Lurah Pasar Mulia",
+  "Dinas Pendidikan dan Kebudayaan Bengkulu Selatan",
+  "Kantor Camat Kedurang Ilir",
+  "Kejaksaan Negeri Manna"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Hasanuddin Damrah Manna",
+  "RS As-syifa",
+  "RSUD Hasanuddin Damrah Manna"
+ ],
+ "klinik": [
+  "Puskesmas Talang Randai"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SMAN 1 Bengkulu Selatan",
+  "SD Negeri 21 Bengkulu Selatan",
+  "SD Negeri 35 Bengkulu Selatan",
+  "SD Negeri 38 Bengkulu Selatan",
+  "SD Negeri 61 Bengkulu Selatan",
+  "SD Negeri 62 Bengkulu Selatan",
+  "SD Negeri 69 Bengkulu Selatan",
+  "SD Negeri 70 Bengkulu Selatan",
+  "SD Negeri 78 Bengkulu Selatan",
+  "SD Negeri 98 Bengkulu Selatan",
+  "SMP Negeri 3 Bengkulu Selatan",
+  "SMP Negeri 30 Bengkulu Selatan",
+  "SMP Negeri 7 Bengkulu Selatan",
+  "SDN 71 Bengkulu Selatan",
+  "SMA Negeri 6 Bengkulu Selatan",
+  "SMK Negeri 4 Bengkulu Selatan",
+  "SMK Negeri 5 Bengkulu Selatan",
+  "SMP Negeri 10 Bengkulu Selatan",
+  "SMP Negeri 12 Bengkulu Selatan",
+  "SMP Negeri 13 Bengkulu Selatan",
+  "SMP Negeri 16 Bengkulu Selatan",
+  "SMP Negeri 19 Bengkulu Selatan",
+  "SMP Negeri 2 Bengkulu Selatan",
+  "SMP Negeri 21 Bengkulu Selatan",
+  "SMP Negeri 5 Bengkulu Selatan",
+  "SDN 37 Bengkulu Selatan",
+  "SMA Negeri 10 Bengkulu Selatan",
+  "SMPN 14 Bengkulu Selatan",
+  "SMPN 15 Bengkulu Selatan",
+  "SMPN 8 Bengkulu Selatan",
+  "SMPN 4 Bengkulu Selatan",
+  "MAN 1 Bengkulu Selatan",
+  "TK Negeri 19 Bengkulu Selatan",
+  "SMAN 5 Bengkulu Selatan"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "RM Denai Taragak",
+  "RM Ranah Pesisir",
+  "RM Surya Jaya"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Terminal Gunung Ayu"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Gedung Olah Raga"
+ ],
+ "tempat_ibadah_besar": []
 }

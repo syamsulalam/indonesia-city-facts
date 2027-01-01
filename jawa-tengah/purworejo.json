@@ -243,6 +243,414 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Purworejo",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_pusat_perbelanjaan_di_Indonesia",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Purworejo",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pertemuan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Diponayan"
+ ],
+ "mall": [
+  "Jodo Plaza",
+  "Swalayan Bin Nawawi",
+  "Pasar Seren",
+  "Surya"
+ ],
+ "gedung_perkantoran": [
+  "Surya Minang Rm",
+  "Gudang Bulog",
+  "PETAMINI",
+  "Toko Buku dan Percetakan Sukses"
+ ],
+ "apartemen": [
+  "terminal purworejo",
+  "Hotel Bintang 3"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Plaza",
+  "Hotel Bagelen",
+  "Hotel Giri Purwo",
+  "Hotel Hanida",
+  "Hotel Intan",
+  "Hotel Kencana",
+  "Hotel Massagus",
+  "Hotel Sawunggalih Kutoarjo",
+  "Hotel Suronegaran",
+  "Sanjaya Inn Hotel"
+ ],
+ "gedung_pemerintah": [
+  "Kepala Desa Watukuro",
+  "DINAS PERTANIAN PETERNAKAN KELAUTAN dan PERIKANAN (DPPKP) KABUPATEN PURWOREJO",
+  "Kantor Kepala Desa Kebon Gunung",
+  "Rutan Purworejo",
+  "Kantor Desa Ganggeng",
+  "Kantor Desa Kebon Gunung",
+  "Kantor Pertanian",
+  "Kejaksaan Negeri Kabupaten Purworejo",
+  "Dinas Kepemudaan Olahraga dan Pariwisata Kabupaten Purworejo",
+  "Kepala Desa Sangubanyu",
+  "SAMSAT Purworejo",
+  "Dinas Kesehatan Kabupaten Purworejo",
+  "Kantor Pemerintah Desa Ngasinan",
+  "KUA Grabag I",
+  "Balai Desa Dlangu",
+  "Balai Desa Kaliurip",
+  "Balai Desa Kedungagung",
+  "BALAI DESA KETUG",
+  "Balai Desa Langenrejo",
+  "Balai Desa Lubang Dukuh",
+  "Balai Desa Nambangan",
+  "Balai Desa Purwosari",
+  "Kantor Balai Desa Rowodadi",
+  "Kantor Balai Desa Sumbersari",
+  "Kantor Balai Desa Tamansari",
+  "Kantor bupati Purworejo",
+  "Kantor desa Bendungan",
+  "Kantor Desa Majir",
+  "Kantor Desa Wonorejo Kulon",
+  "Kantor Kecamatan Purwodadi",
+  "Kantor Kelurahan Cangkrep Lor",
+  "Kantor Kepala Desa Kedungsri",
+  "Koramil 06/Butuh",
+  "Panitia Pemilihan Kecamatan Butuh",
+  "Pegadian",
+  "PNPM",
+  "Balai Pertemuan Cangkrep Lor",
+  "Bappeda Purworejo",
+  "Kantor DPRD Kabupaten Purworejo",
+  "Kantor Kecamatan Butuh",
+  "Kantor Kecamatan Purworejo",
+  "kantor kepala desa bener",
+  "Kantor KONI Kabupaten Purworejo",
+  "Pemerintah Desa Nglaris",
+  "Pendopo Kabupaten Purworejo",
+  "Pendopo Kecamatan Purworejo"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Dr. Tjitrowardojo Purworejo",
+  "RS Umum Kasih Ibu Purworejo",
+  "RS Umum Panti Waluyo Yakkum Purworejo",
+  "RS Umum Budi Sehat Purworejo",
+  "RS Amanah Umat Purworejo",
+  "RS Umum Daerah R.A.A Tjokronegoro",
+  "RS Umum Ananda Purworejo",
+  "RS Umum Islam Purworejo",
+  "RS Ibu dan Anak Permata",
+  "RS Umum Aisyiyah",
+  "RS Umum Palang Biru Kutoarjo",
+  "RS Umum Purwa Husada",
+  "Puskesmas Grabag",
+  "Saras Husada General Hospital",
+  "POLINDES",
+  "Puskesmas",
+  "Puskesmas Cangkrep",
+  "Puskesmas Kutoarjo",
+  "Rumah Sakit Bersalin Ibu dan Anak (RSBIA) Kasih Ibu",
+  "Rumah Sakit Budi Sehat",
+  "Rumah Sakit Islam Pureworejo",
+  "Rumah Sakit Panti Waluyo",
+  "Rumah Sakit Umum Aisyiyah Purworejo",
+  "RS PKU Muhammadiyah Kutoarjo",
+  "Rumah Sakit DKT tentara",
+  "Rumah Sakit Palang Biru Kutoarjo",
+  "Susteran ADM"
+ ],
+ "klinik": [
+  "Puskesmas Pembantu Butuh II Kedung sri",
+  "Puskesmas Purworejo",
+  "PKD Ngasinan",
+  "Puskesmas Sruwohrejo",
+  "UPT Puskesmas Kecamatan Bener"
+ ],
+ "kampus": [
+  "Universitas Muhammadiyah Purworejo"
+ ],
+ "sekolah": [
+  "SMA N 8 Purworejo",
+  "SMKN 3 PUrworejo",
+  "SD Muhammadiyah Purwodadi",
+  "SMA Negeri 2 Purworejo",
+  "SMA Negeri 7 Purworejo",
+  "POS PAUD BINTANG KEJORA",
+  "SD Negeri Jenarwetan 2",
+  "SD Negeri Ngasinan",
+  "MA. AN Nawawi Berjan",
+  "MTs Negeri 3 Purworejo",
+  "SD Negeri 2 Butuh",
+  "SD Negeri Kaliurip",
+  "SDN Kebon Gunung",
+  "SMK Penabur",
+  "TK Tri Peni",
+  "Eks SD Abean Butuh",
+  "KANTOR DESA WONOREJOWETAN",
+  "MI Imam Puro Lubang Indangan",
+  "MI SALAFIYAH WARENG",
+  "MTS IMAM PURO",
+  "Paud Karomah",
+  "Pondok Pesantren Darussalam",
+  "Ponpes Hidayatul Ummah",
+  "SD Negeri 1 Butuh",
+  "SD Negeri Bakurejo",
+  "SD Negeri Bendungan",
+  "SD Negeri Keburusan",
+  "SD Negeri Kedungagung",
+  "SD Negeri Kedungsari",
+  "SD Negeri Kepuh",
+  "SD NEGERI KETUG",
+  "SD NEGERI LANGENREJO",
+  "SD Negeri Lubang Lor",
+  "SD NEGERI LUGU",
+  "SD Negeri Rowodadi",
+  "SD Negeri Sidomulyo",
+  "SD Negeri Sruwohdukuh",
+  "SDN 2 Bayem",
+  "SDN Dlangu",
+  "SDN DUDU KULON",
+  "SDN Klepu",
+  "SDN Majir",
+  "SDN Sruwoharjo",
+  "SDN Wonorejokulon",
+  "SMA Negeri 11 Purworejo",
+  "SMA Negeri 3 Purworejo",
+  "SMAN 1 Purworejo",
+  "SMAN 6",
+  "SMK Negeri 6 Purworejo",
+  "SMP Negeri 14 Purworejo",
+  "SMP Negeri 28 Purworejo",
+  "SMP PGRI Butuh",
+  "TK Pertiwi",
+  "TK Teratai Indah",
+  "TK.paud tanjung Anom",
+  "Eks rumah pemilik HKS",
+  "MA Ma'arif NU Ngasinan",
+  "SD Muhammadiyah Kutoarjo Kampus 1",
+  "SD Muhammadiyah Kutoarjo kampus 2",
+  "SD Negeri 1 Meranti",
+  "SD Negeri 1 Seren",
+  "SD Negeri 2 Meranti",
+  "SD Negeri 2 Seren",
+  "SD Negeri Gintungan",
+  "SD Negeri Kepatihan Purworejo",
+  "SD Negeri Purworejo 1",
+  "SD Negeri Seboropasar",
+  "SD Negeri Secang",
+  "SD Negeri Sidomukti",
+  "SDIT Ulul Albab Purworejo",
+  "SDN Kliwonan",
+  "SDN Pangen Gudang",
+  "Sekolah Dasar Negeri 2 Mudalrejo",
+  "Sekolah Paud",
+  "SMA 1 Purworejo",
+  "SMA Negeri 5 Purworejo",
+  "SMK TI KARTIKA CENDIKIA PURWOREJO",
+  "SMP Negeri 1 Purworejo",
+  "SMP Negeri 2 Purworejo",
+  "SMP Negeri 22 Purworejo",
+  "SMP Negeri 3 Girimulyo",
+  "SMP Negeri 33 Purworejo",
+  "SMP Negeri 35 Purworejo"
+ ],
+ "bank": [
+  "BRI",
+  "DANAMON",
+  "Mandiri Taspen",
+  "Bank Rakyat Indonesia (BRI) Sangubanyu",
+  "Bank BRI",
+  "Bank Jateng",
+  "Balai Desa Kaligono",
+  "Bank BCA KCP Kutoarjo",
+  "Bank BRI (Persero)",
+  "Bank Mandiri - KCP Kutoarjo",
+  "FIFGROUP"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "WARUNG MAK MINAH",
+  "Rumah Mangrove Komangjo Foundation",
+  "Resto & Cafe H. Dargo",
+  "Sambel Layah Purworejo",
+  "Warung Lesehan Mbak Tin",
+  "Waroeng Makan Mbak Tin",
+  "Oye Oye Pizza and Platter",
+  "Bebek Goreng Pak H.Dargo",
+  "Cozy Coffee Corner Purworejo",
+  "Dawet Hitam Asli Pak Wagiman",
+  "Pangena Family Resto & Coffee Shop",
+  "Pecel Lele Cak Parto",
+  "Salero Minang Group",
+  "Soto Ayam dan Bakso",
+  "Angkringan Mbak Sum",
+  "Bakmi Jowo Mas Yono",
+  "Bakso Rudal",
+  "Kopi Cawang 3",
+  "Rumah Makan Berkah Minang",
+  "Sate Kambing & Gule Haji Mustofa",
+  "Sate Tambak",
+  "Warung Bakso Sugeng",
+  "Warung Makan Reny",
+  "Ayam Geprek Move On",
+  "Bakso & Mi Ayam Ceker Mas Nano",
+  "Bakso Freedom",
+  "Bakso Pak SUKAR",
+  "Bebek Goreng H. Slamet",
+  "Keik Tape 57 Purworejo",
+  "Mbah Marsoem",
+  "Romansa Kuliner",
+  "Rumah Makan Ayam Goreng Laos",
+  "Sate Kambing Pak Jazim",
+  "Sop KBM Purworejo",
+  "Soto Kharisma",
+  "Soto Salur Bu Mul",
+  "Soto Seger",
+  "Soto Semarang",
+  "Tebing Gunung Gajah",
+  "The Smith Caffe",
+  "Warung Sate Kambing & Gule Makmur Winong"
+ ],
+ "supermarket": [
+  "berkah kolor purworejo",
+  "Toko Mangunsastro"
+ ],
+ "gedung_pertemuan": [
+  "Arsip & Lainnya",
+  "Gor SMAN6"
+ ],
+ "hub_transportasi": [
+  "Butuh",
+  "Jenar",
+  "Kutoarjo",
+  "Wojo",
+  "terminal purworejo",
+  "Pool PO Sumber Alam",
+  "Terminal Purwodadi",
+  "Pool DAMRI Purworejo"
+ ],
+ "pabrik": [
+  "PSPDN Jatimalang",
+  "PT Unggulrejo Wasono"
+ ],
+ "sarana_olahraga": [
+  "Kolam Renang Alam Tirta",
+  "Kolam Renang Titra Lestari"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Kedungagung",
+  "Masjid Agung Purworejo"
+ ]
 }

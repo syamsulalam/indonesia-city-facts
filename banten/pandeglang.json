@@ -243,6 +243,316 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Pandeglang",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_hotel_di_Banten",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Pandeglang",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Kepala Desa Ganggaeng",
+  "Mall Pelayanan Publik (MPP)",
+  "DPRD Pandeglang",
+  "Majelis Taklim Kadubadak",
+  "Yayasan Pondok Pesantren Kadubadak"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Krakatau Surf Carita Cottage",
+  "Mutiara Carita Cottage",
+  "Wira Carita Cottage",
+  "Ciputih Beach Resort",
+  "Pulau Umang Resort",
+  "Kalicaa Villa Tanjung Lesung",
+  "Tanjung Lesung Beach Hotel",
+  "Horison Altama",
+  "Coconut Island",
+  "Orange Syariah",
+  "Blue Ocean Resort"
+ ],
+ "gedung_pemerintah": [
+  "Graha Pancasila",
+  "Badan Diklat Kepegawaian Kab. Pandeglang",
+  "Dinas Pustaka dan Arsip Kab. Pandeglang",
+  "Kantor BKD Kab.",
+  "Pendopo Pandeglang",
+  "RT 03/RW 06 Kp. Klapa Koneng",
+  "Kantor Dinas Pariwisata Kab. Pandeglang",
+  "Kelurahan Pandeglang",
+  "RW 006 Banyuasih",
+  "RW 006 Tangkilsari",
+  "RW 008 Banyuasih",
+  "Kantor Camat Mekarjaya",
+  "Kantor Kepala Desa Ganggaeng",
+  "Mall Pelayanan Publik (MPP)",
+  "Kantor Kepala Desa Kadubelang",
+  "RT 002 Kp. Campaka Barat",
+  "RT 003 Kp. Campaka Timur",
+  "RT 003 Kp. Jaralang",
+  "RT 01 RW 08 Kp. Pamatang Kanyere",
+  "RT 01/RW 01 Kp. Muara Jaralang",
+  "RT 01/RW 07 Kp. Bandar Jaya",
+  "RT 02/RW 01 Kp. Jatiwangi",
+  "RT 02/RW 08 Kp. Pamatang Kanyere",
+  "RT 03/RW 01 Kp. Muara Jaralang",
+  "RT 03/RW 07 Kp. Cipenyu",
+  "RT 03/RW 08 Kp. Darowak",
+  "RW 001 Banyuasih",
+  "RW 007 Banyuasih",
+  "Dinas Kependudukan dan Pencatatan Sipil",
+  "DPRD Pandeglang",
+  "Kantor BPKD Pandeglang",
+  "Kantor Bupati Pandeglang",
+  "Kantor Desa Babakanlor",
+  "Kantor Kepala Desa Gunungcupu",
+  "Kantor Kepala Desa Kadujangkung",
+  "Kantor Kepala Desa Medong",
+  "Kantor Kepala Desa Mekarjaya",
+  "Kantor Kepala Desa Pareang",
+  "Kantor Kepala Desa Rancabugel",
+  "Kantor Kepala Desa Sukamulya",
+  "Komplek Kantor SPTN II Handeuleum",
+  "RT 01/RW 02 Kp. Camara 1",
+  "RT 01/RW 04 Kp. Pamatang Laban",
+  "RT 02/RW 03 Kp. Sukasari",
+  "RT 02/RW 04 Kp. Pamatang Laban",
+  "RT 02/RW 07 Kp. Pamatang Bunar",
+  "RT 03 RW 04 Kp. Cangkeuteuk",
+  "RT 03/RW 02 Kp. Gembreng",
+  "RT 04/RW 02 Kp. Kadu",
+  "Rumah Dinas Bupati Pandeglang",
+  "RW 002 Banyuasih",
+  "RW 003 Banyuasih",
+  "RW 004 Banyuasih",
+  "RW 005 Banyuasih",
+  "Kantor Camat Pageleran",
+  "Kantor Desa Citeureup",
+  "Kantor Desa Pageleran",
+  "Kantor Kecamatan Carita",
+  "Kantor Kepala Desa Wirasinga",
+  "kantor kevamatan cimanuk",
+  "Kelurahan Cigadung",
+  "Bojen, Sobang, Pandeglang, Banten 42289",
+  "DESA KUPAHANDAP",
+  "Kantor Desa",
+  "Kantor Desa Gombong",
+  "Kantor Desa Tanjungjaya",
+  "Kantor Desa Ujungjaya",
+  "Kantor Kecamatan Pulosari",
+  "Kantor Kecamatan Sumur",
+  "Kantor Lurah Seruni",
+  "Kantor Lurah Taman Jaya",
+  "Kantor Wilayah Kerja Tamanjaya",
+  "Pos Ujung Kulon",
+  "Stasiun Riset Arboretum Tanjung Lame"
+ ],
+ "rumah_sakit": [
+  "RS SHL",
+  "RS Umum Daerah Berkah Pandeglang",
+  "RS Ibu dan Anak Permata Ibunda",
+  "RS Alinda Husada",
+  "RS Umum Aulia Pandeglang",
+  "RSUD",
+  "RSUD Banten",
+  "RSUD Berkah Pandeglang",
+  "Puskesmas Cimanuk",
+  "RSIA Permata Ibunda"
+ ],
+ "klinik": [
+  "Klinik Krakatau Medika",
+  "Klinik Qiara Medika",
+  "Klinik Annaafi",
+  "Klinik Mata Saruni",
+  "Klinik Pandowo Sakti",
+  "Puskesmas Labuan",
+  "Mawar 3",
+  "Mawar 4",
+  "Mawar 5",
+  "Puskesmas Carita",
+  "Pustu Kp. Cisaat",
+  "Klinik Bougenville",
+  "Klinik Yasmin",
+  "Mawar 1",
+  "Posyandu Kadukolecer",
+  "Posyandu Kp. Cisaat",
+  "Posyandu Mawar Merah III Margaluyu",
+  "Pustu Banyuasih",
+  "UPT Puskesmas Labuan"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "Pondok Pesantren Modern Al Mizan 2 Putri",
+  "SMKN 5 Pandeglang",
+  "SMPN 1 Cikeusik",
+  "SMP Negeri 5 Cimanggu",
+  "SD Negeri Banyuasih 3",
+  "SD Negeri Tangkil Sari 3",
+  "SMP Negeri 1 Cikedal",
+  "SMP Negeri 2 Sumur",
+  "SMP Negeri 3 Cigeulis",
+  "SMP Negeri 3 Panimbang",
+  "SMP Negeri 3 Sumur",
+  "SD Negeri 1 Batubantar",
+  "SD Negeri Babakanlor 2",
+  "SD Negeri Babakanlor 3",
+  "SD Negeri Banyuasih 1",
+  "SD Negeri Banyuasih 2",
+  "SD Negeri Banyuasih 4",
+  "SD Negeri Citeureup 3",
+  "SD Negeri Mekarjaya 2",
+  "Madrasah Ibtidaiah Al-Khaeriyah",
+  "MTS Nurul Huda Banyusih",
+  "SD Negeri Cigorondong",
+  "SD Negeri Gombong 3",
+  "SD Negeri Gombong 7",
+  "SD Negeri Gombong 8",
+  "SD Negeri Kertajaya 1",
+  "SD Negeri Kupahandap",
+  "SD Negeri Mekarsari 1",
+  "SD Negeri Mekarsari 6",
+  "SD Negeri Sumber Jaya 3",
+  "SD Negeri Tamanjaya 2",
+  "SD Negeri Tamanjaya 3",
+  "SD Negeri Tanjung Jaya 3",
+  "SD Negeri Tunggaljaya 1",
+  "SD Negeri Tunggaljaya 2",
+  "SD Negeri Ujungjaya 2",
+  "SMP Negeri 1 Pageleran",
+  "MDTA Al-Ikhwan",
+  "Perpustakaan SD",
+  "Pesantren Darul Falah",
+  "SD Negeri 03 Cigondang",
+  "sekalah",
+  "Sekolah Dasar",
+  "Sekolah Dasar Pagerbatu 2",
+  "SMKN 2 Pandeglang",
+  "al mumin",
+  "lapanagan sekolah",
+  "MAN 3 Panimbang",
+  "Mathlaul Huda",
+  "Pesantren Margaluyu",
+  "pondodok pesantren",
+  "Pondok Pesantren As-Syifa",
+  "SD Negeri 1 Citeureup",
+  "SD Negeri Babakanlor 1",
+  "SDN Kaduh Hauk 01",
+  "SMA 1 PANDEGLANG",
+  "sma negeri 8 pandeglang",
+  "SMAN 16 Pandeglang",
+  "SMP NEGERI 1 KARANGTANJUNG",
+  "SMP Negeri 1 Sumur"
+ ],
+ "bank": [
+  "BRI",
+  "Bank Mandiri",
+  "Bank BRI KCP Cisekeut",
+  "BRI Link",
+  "BRI Unit Caringin",
+  "Bank Jabar Banten"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "RM Cep Udin Angeun Lada",
+  "Rumah Makan Padang Chaniago",
+  "Nyenil",
+  "Rumah Makan Padang"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "terminal mengger",
+  "Bandar Udara Salakanagara"
+ ],
+ "pabrik": [
+  "Pengolahan Padi",
+  "pabrik beras"
+ ],
+ "sarana_olahraga": [
+  "Stadion Badak Pandeglang",
+  "Stadion Berkah Pandeglang"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Assalafie Caringin",
+  "Masjid Agung Ar-Rahman"
+ ]
 }

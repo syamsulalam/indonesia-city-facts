@@ -227,6 +227,86 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Kepulauan_Sula",
     "catatan": ""
    }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Kepulauan_Sula",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "Dinas Kearsipan dan Perpustakaan",
+  "Kantor Agraria /BPN",
+  "Kantor Bupati Kabupaten Kepulauan Sula"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Sanana",
+  "PUSKESMAS Pohea",
+  "Rumah Sakit Umum Sanana"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "SMA Negeri 1 Mangoli Barat",
+  "SMA Negeri 1 Mangoli Timur",
+  "SMA Negeri 1 Mangoli Utara",
+  "SMA Negeri 1 Sanana",
+  "SMA Negeri 1 Sulabesi Tengah",
+  "SMA Negeri 1 Sulabesi Timur",
+  "SMA Negeri 3 Sulabesi Barat",
+  "SMA Negeri Sulabesi Barat",
+  "SDN 1 Joho",
+  "SLB Negeri sanana",
+  "SMP Negeri 1 Sanana"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Emalamo",
+  "Mangole Airport"
+ ],
+ "pabrik": [
+  "Sulamina"
+ ],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

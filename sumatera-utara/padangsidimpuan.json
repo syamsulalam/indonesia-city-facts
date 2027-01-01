@@ -243,6 +243,235 @@
     "url": "https://id.wikipedia.org/wiki/Kota_Padangsidimpuan",
     "catatan": ""
    }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_pusat_perbelanjaan_di_Indonesia",
+    "catatan": ""
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Kota_Padangsidimpuan",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Padangsidimpuan",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "Plaza Anugerah Sidempuan",
+  "Sidimpuan City Walk"
+ ],
+ "gedung_perkantoran": [
+  "Bank BNI",
+  "BPJS Kesehatan",
+  "Kantor Camat Padangsidimpuan Angkola Julu",
+  "Badan Pusat Statistik",
+  "Jasa Raharja",
+  "Pasar Raya Sangkumpal Bonang",
+  "Perusahaan Listrik Negara",
+  "Plaza Anugerah"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Mega Permata",
+  "Hotel Natama",
+  "Hotel Surya",
+  "Sip Irok Nauli Hotel",
+  "Hotel Istana III"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Wali Kota Padangsidimpuan",
+  "Gapensi Kabupaten Tapanuli Selatan",
+  "Kantor Bupati Tapanuli Selatan",
+  "MESS",
+  "Dinas Kesejahteraan dan Sosial",
+  "Badan Pusat Statistik Kota Padangsidimpuan",
+  "BPJS Kesehatan",
+  "BPS Kota Padangsidimpuan",
+  "DPRD Kota Padangsidempuan",
+  "Kantor Camat Padangsidimpuan Angkola Julu",
+  "Kantor Kesatuan Bangsa dan Politik",
+  "Kantor Pelayana Payak Pratama",
+  "Kejaksaan Negri Padang Sidempuan",
+  "KORPRI",
+  "Pengadilan Negeri Padang Sidempuan",
+  "Badan Pusat Statistik",
+  "Dinas Pekerjaan Umum",
+  "Dinas Pendidikan Daerah Kota Padangsidimpuan",
+  "PKK",
+  "Kantor Pengurus Cabang",
+  "Kantor Urusan Agama",
+  "Kementerian Agama Kantor Kota Padansidimpuan",
+  "KPRI",
+  "LSM Gerhanna",
+  "P2TP2A",
+  "Pemerintah Kota Padangsidimpuan"
+ ],
+ "rumah_sakit": [
+  "RSUD Kota Padangsidimpuan",
+  "RS Inanta",
+  "RS Metta Medika Padangsidimpuan",
+  "RS TNI AD Padangsidimpuan",
+  "Rumah Sakit Tni Ad - UDG",
+  "Rumah Sakit Umum Daerah"
+ ],
+ "klinik": [
+  "Dr. H.Rizal",
+  "Klinik Santa Elisabeth",
+  "Obstetrician & Gynaecologist"
+ ],
+ "kampus": [
+  "Institut Agama Islam Negeri",
+  "SMA 5",
+  "MAN 1 Padangsidimpuan",
+  "SMK Swasta Panca Dharma",
+  "SMP NEGRI-5",
+  "SMA Negeri 3 Padangsidempuan",
+  "Univ. Muhammadiyah Tapanuli Selatan",
+  "Fakultas Pertanian Agroteknologi",
+  "MAN 2 Padangsidimpuan",
+  "SMK Pertanian Pembangunan Negri",
+  "SMKN 2 Padangsidimpuan",
+  "SMPN 4 Padangsidimpuan"
+ ],
+ "sekolah": [
+  "GKPA",
+  "SD 200209/25",
+  "SD Negeri 200101 Padangsidimpuan",
+  "SDN 200103",
+  "Taman Kanak-Kanak",
+  "SMA Negeri 7 Padangsidimpuan",
+  "SMP NEGRI-6",
+  "SMPN 1 Padang Sidempuan",
+  "SMP NEGRI-2",
+  "SMP Swasta Kesuma Indah",
+  "SD Negeri 200501 Padangsidimpuan",
+  "SMA Negeri 1 Padangsidimpuan",
+  "SMA Negeri 2 Padangsidimpuan",
+  "SMKN 1 Padangsidimpuan",
+  "SMP Negeri 10 P. Sidimpuan",
+  "Huria Kristen Batak Protestan",
+  "SDN 200208",
+  "SDN 200405 Hutaimbaru",
+  "SMP Negeri 8 Padang Sidempuan",
+  "Akbid Mitra Syuhada",
+  "Akper Syuada P. Sidempuan",
+  "MIN-2",
+  "SD Xaverius",
+  "SMA Kesuma Indah",
+  "SMA Nurul Ilmi",
+  "TKIP"
+ ],
+ "bank": [
+  "BTPN",
+  "BRI",
+  "Bank Mandiri",
+  "Bank Sumut",
+  "Bank Indonesia",
+  "Bank Muamalat"
+ ],
+ "showroom_kendaraan": [
+  "Daihatsu",
+  "Toyota",
+  "Indamobil Prima Niaga",
+  "Suzuki CV Bintang Motor"
+ ],
+ "restoran_kafe": [
+  "#WaroengANas",
+  "Bufet Anda",
+  "Frekick cafe & Karaoke",
+  "Madina",
+  "Masakan Padang",
+  "Pondok Warkem"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "QS Futsal",
+  "Stadion Hm. Nurdin Nasution"
+ ],
+ "tempat_ibadah_besar": [
+  "Agung Al-Abror",
+  "Masjid Raya Nurul Majid",
+  "Raya"
+ ]
 }

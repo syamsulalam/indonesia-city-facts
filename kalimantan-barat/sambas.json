@@ -251,6 +251,266 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Sambas",
     "catatan": ""
    }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Sambas",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "Toko Pretty ATK",
+  "Nana Shop",
+  "Toko Aluk"
+ ],
+ "gedung_perkantoran": [
+  "Tempat Pelelangan Ikan"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Puncak",
+  "Grand Hotel",
+  "Natuna Penginapan",
+  "Hotel Duyung Permai 2",
+  "Hotel Kelapa Gading",
+  "Hotel Masa Pemangkat",
+  "Penginapan Himalaya",
+  "Penginapan Duyung Permai 1",
+  "Hotel Sambas Indah",
+  "Taman Rekreasi Tanjung Batu"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Camat Pemangkat",
+  "Kantor Desa Sempalai",
+  "Kantor Desa Gugah Sejahtera",
+  "Dinas Perpustakaan dan Kearsipan Kabupaten Sambas",
+  "Dinas Sosial, Pemberdayaan Masyarakat dan Desa Kab. Sambas",
+  "Kantor Kecamatan Sebawi",
+  "Pelabuhan Perikanan Nusantara",
+  "Kantor Bea Cukai Sintete",
+  "Kantor Kecamatan Jawai",
+  "Kantor Kecamatan Paloh",
+  "Kantor Kecamatan Sajad",
+  "Kantor Kecamatan Sajingan Besar",
+  "Kantor Kecamatan Subah",
+  "Kantor Kecamatan Tebas",
+  "Kantor Kecamatan Tekarang",
+  "Kantor Pelayanan dan Pengawasan Bea Cukai Pelabuhan",
+  "Kantor Desa Tempapan Hulu",
+  "Kantor Kecamatan Galing",
+  "Kantor Kecamatan Jawai Selatan",
+  "Kantor Kecamatan Salatiga",
+  "Kantor Kecamatan Sejangkung",
+  "Kantor Kecamatan Selakau",
+  "Kantor Kecamatan Selakau Timur",
+  "PLN RAYON SEKURA",
+  "Pos Lintas Batas Negara Aruk",
+  "Kantor Imigrasi Kelas II TPI Sambas",
+  "Gedung Keberbakatan",
+  "Kantor Imigrasi Aruk"
+ ],
+ "rumah_sakit": [
+  "RSUD Sambas",
+  "RS Santa Elizabeth",
+  "RSUD Pemangkat",
+  "Regional General Hospital",
+  "Amkur Maternity Hospital"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "Madrasah Tsanawiyah Negeri Sekolah",
+  "SDN 14 Karti",
+  "SMP Amkur Sekolah",
+  "LKP INHOA JAWAI",
+  "Madrasah Ibtidaiyah Negeri Pemangkat",
+  "SDN 35 Sepandan",
+  "SMKN 2 Pemangkat",
+  "Majelis Taklim (MT) Al-Mukminin",
+  "Sentosa Pemangkat",
+  "SD Negeri 14 Sebangkau",
+  "SDN 19 Sebatuan"
+ ],
+ "bank": [
+  "Bank Mandiri",
+  "BCA Kantor Kas",
+  "BNI",
+  "Bank Kalbar Capem Sajingan",
+  "Bank Mandiri KCP Aruk"
+ ],
+ "showroom_kendaraan": [
+  "Sales Toyota Sambas"
+ ],
+ "restoran_kafe": [
+  "ZahrAisyah coffe shopp and wifi",
+  "Kantin Santai",
+  "Toko Kopi Harum Manis",
+  "Bakmi Vegetarian",
+  "Toko Kopi Hong Kong",
+  "Toko Kopi Wisata",
+  "Warung Apung Ajun",
+  "Warung Kopi Asan N Jono",
+  "Bakmi Afat",
+  "Bakmi L&L",
+  "Cafe Sahabat Karaoke Room",
+  "Harles Cafe",
+  "Hoi Pak Phin",
+  "Lili",
+  "Nasi Ayam Serasi 28",
+  "Nia Cafe",
+  "Restoran Seafood 78-78",
+  "Semari Bahari",
+  "Toko Kopi Mawar",
+  "Warkop Kita Selamanya",
+  "Warung Kopi Achau",
+  "Warung Mal Las",
+  "Bieber Coffee Corner",
+  "Cafe Banana",
+  "Cafe Pondok 26",
+  "Chao Pan",
+  "Happy Day",
+  "Pondok Mertua",
+  "Restoran Sanyo",
+  "Rumah Makan Roda Beringin",
+  "Bakmie L&L",
+  "Es Buble Nayla",
+  "Kopi Tiam",
+  "Martabak Special",
+  "Restoran Pondok Indah",
+  "Warung Hijau",
+  "Bakmi Theu Siu",
+  "Dek Kapal",
+  "Ferry terminal food stalls",
+  "Kota Tiga",
+  "Rujak Chun Ku",
+  "Rumah Makan Afat",
+  "Rumah Makan Anugrah",
+  "Small food stall",
+  "Toko Chunkin",
+  "Toko Hoki Pemangkat",
+  "AR Café",
+  "Gedung Megah",
+  "Kantin Ridho",
+  "Kantin Ulan",
+  "Kedai Oke",
+  "Mantap Coffee",
+  "Pondok Citra Rasa JA",
+  "Warkop Enak",
+  "Warkop Suke Lalu"
+ ],
+ "supermarket": [
+  "UJPS",
+  "CV Hamka",
+  "CV Ipong",
+  "CV ISA",
+  "Makmur Jaya Fishindo",
+  "PT Ajin Liu Samudra",
+  "Sumber Laut Borneo Equator",
+  "Pasar Buah Pemangkat",
+  "Kopi Lucky Pemangkat"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Liku",
+  "Sintete",
+  "Penjajab Ferry Port",
+  "Pelabuhan Penyebrangan Ceremai",
+  "Pelabuhan Penyebrangan Sumpit",
+  "Tebas Kuala",
+  "Northern Paloh river motorbike ferry jetty",
+  "Paloh river motorbike ferry south",
+  "Penyeberangan Ciremai",
+  "Dermaga Penyebrangan Ceremai",
+  "Dermaga Penyebrangan Sumpit",
+  "Fisherman harbor, boats to Tanjung Datu",
+  "Penyeberangan motor",
+  "Tebas Seberang"
+ ],
+ "pabrik": [
+  "Bandeng Presto"
+ ],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Vihara Tri Dharma Bumi Raya Pemangkat"
+ ]
 }

@@ -219,6 +219,148 @@
     "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=08&pemda=14",
     "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Tulang_Bawang_Barat",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Tulang_Bawang_Barat",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  ".SLH Gunung Agung",
+  "Dinas Pendidikan Kabupaten Tulang Bawang Barat",
+  "Balai Penyuluhan KB"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Berugo Cottage"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Bupati Tulang Bawang Barat",
+  "Kantor DPRD Tulangbawang Barat",
+  "BKSDA Tubaba",
+  "Disdukcapil Tubaba",
+  "SAMSAT Tulang Bawang"
+ ],
+ "rumah_sakit": [
+  "RS Ibu dan Anak Ummi Athayya",
+  "RS Umum Daerah Tulang Bawang Barat",
+  "RS Umum Asy-Syifa Medika",
+  "RSUD TUBABA",
+  "POSYANDU",
+  "PUSTU",
+  "Asy-Syifa",
+  "RS PKU Muhammadiyah"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "SDN 01 Mulya Jaya",
+  "TK Buah Hati",
+  "SDN 03 Gunung Agung",
+  "SDN 04 Gunung Agung",
+  "SMA Negeri 3 Tulangbawang Tengah",
+  "TPA"
+ ],
+ "bank": [
+  "Bank Lampung",
+  "Bank Mandiri Daya Asri",
+  "BRI",
+  "BRI Syariah",
+  "IndigO"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Kedai Puteranet",
+  "RM Wong Kampung",
+  "Wong Jowo"
+ ],
+ "supermarket": [
+  "Toko Baru",
+  "Toko Geo"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Pool Damri Dayamurni"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Stadion Mini Kagungan Ratu"
+ ],
+ "tempat_ibadah_besar": [
+  "islamic Center Tubaba"
+ ]
 }

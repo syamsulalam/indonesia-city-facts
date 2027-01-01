@@ -259,6 +259,354 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Merangin",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Merangin",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Merangin",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Indomaret",
+  "Alfamart",
+  "Citra Dewi Servis",
+  "Kantor Desa Ulak Makam",
+  "Dendeng Batokok Pusako",
+  "Kantor Camat",
+  "Kantor Camat Bangko",
+  "Kantor Desa Sinar Gading",
+  "Kantor Kelurahan Pasar Atas Bangko",
+  "Kelurahan",
+  "Saimen",
+  "dr. Eka Siloe, SpTHT-KL",
+  "Idola Advertising",
+  "Kantor Camat Bangko Barat",
+  "Kantor Camat Batang Masumai",
+  "Kantor Camat Jangkat",
+  "Kantor Camat Jangkat Timur",
+  "Kantor Camat Nalo Tantan",
+  "Kantor Camat Pamenang Barat",
+  "Kantor Camat Pamenang Selatan",
+  "Kantor Camat Renah Pamenang",
+  "Kantor Camat Tabir Lintas",
+  "Kantor Camat Tiang Pumpung",
+  "Kantor Desa Marus Jaya",
+  "Kantor Desa Muara Delang",
+  "Kantor Desa Pinang Merah",
+  "Kantor Desa Rejosari",
+  "Kantor Desa Tambang Emas",
+  "Kantor Desa Tanjung Mudo",
+  "Kantor Kepala Desa",
+  "Kantor Kepala Desa Bunga Antoi",
+  "Kantor Kepala Desa Nibung",
+  "Kantor Kepala Desa Titian Teras",
+  "Kantor Lurah Pematang Kandis",
+  "Kantor Pos Rantau Panjang",
+  "Kantor TNKS Wilayah I",
+  "Klinik Kecantikan Axella",
+  "KUA Bangko",
+  "Pos Polisi Pasar Bawah",
+  "Toko Dua Putri",
+  "Apotek Hidayah",
+  "Eks KRPH Tabir",
+  "Kantor Camat Sungai Manau",
+  "Kantor Desa Gading Jaya",
+  "KUA Tabir Timur",
+  "Light Cell",
+  "Sinar Tomyam",
+  "Kantor Camat Pamenang",
+  "Kantor Camat Tabir",
+  "Kantor Camat Tabir Barat",
+  "Kantor Desa",
+  "Kantor Desa Beluran Panjang",
+  "Kantor Desa Lubuk Napal",
+  "Kantor Desa Mampun Baru",
+  "Kantor Desa Tanjung Ilir",
+  "Kantor Desa Tanjung Lamin",
+  "Kantor Kepala Desa Sungai Manau",
+  "Kantor Lurah Dusun Baru",
+  "KPU Kabupaten Merangin",
+  "KUD Sumber Makmur"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Family Inn",
+  "Hotel Permata",
+  "Setia Makmur"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Bupati Merangin",
+  "Kantor Desa Limbur Merangin",
+  "Kantor Desa Ulak Makam",
+  "BKSDA Wilayah I Bangko",
+  "Kantor Camat",
+  "Kantor Camat Bangko",
+  "Kantor Desa Sinar Gading",
+  "Kantor Kelurahan Pasar Atas Bangko",
+  "Kelurahan",
+  "BALITBANG Kabupaten Merangin",
+  "Kantor Camat Bangko Barat",
+  "Kantor Camat Batang Masumai",
+  "Kantor Camat Jangkat",
+  "Kantor Camat Jangkat Timur",
+  "Kantor Camat Nalo Tantan",
+  "Kantor Camat Pamenang Barat",
+  "Kantor Camat Pamenang Selatan",
+  "Kantor Camat Renah Pamenang",
+  "Kantor Camat Tabir Lintas",
+  "Kantor Camat Tiang Pumpung",
+  "Kantor Desa Marus Jaya",
+  "Kantor Desa Muara Delang",
+  "Kantor Desa Pinang Merah",
+  "Kantor Desa Rejosari",
+  "Kantor Desa Tambang Emas",
+  "Kantor Desa Tanjung Mudo",
+  "Kantor Kelurahan Dusun Bangko",
+  "Kantor Kepala Desa",
+  "Kantor Kepala Desa Bunga Antoi",
+  "Kantor Kepala Desa Nibung",
+  "Kantor Kepala Desa Titian Teras",
+  "Kantor Lurah Pematang Kandis",
+  "Kantor TNKS Wilayah I",
+  "KPHP Merangin",
+  "KUA Bangko",
+  "Dinas PUPR",
+  "DPRD Merangin",
+  "Kantor Camat Pangkalan Jambu",
+  "Kantor Desa Bukit Batu",
+  "Bappeda Merangin",
+  "Kantor Kepala Desa Kungkai"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Kolonel Abundjani Bangko",
+  "RS Andimas",
+  "RS Merangin Medical Centre",
+  "RS Raudhah",
+  "RSD Kol. Abundjani"
+ ],
+ "klinik": [
+  "Puskesmas Bangko",
+  "Puskesmas Muara Delang",
+  "Puskesmas Pamenang",
+  "Puskesmas Pematang Kandis",
+  "Puskesmas Pembantu Karang Berahi",
+  "Puskesmas Simpang Limbur",
+  "Puskesmas Tabir Lintas",
+  "Puskesmas Bangko Barat",
+  "Puskesmas Pasar Baru",
+  "Puskesmas Pembantu Guguk",
+  "Puskesmas Rantau Panjang",
+  "Puskesmas Simpang Parit",
+  "Puskesmas Sungai Jering",
+  "Puskesmas Sungai Manau",
+  "Puskesmas Pembantu Tiga Alur"
+ ],
+ "kampus": [
+  "Sekolah Tinggi Ilmu Kesehatan Merangin",
+  "IAI Syekh Maulana Qori"
+ ],
+ "sekolah": [
+  "SD Negeri 269 Sungai Bulian",
+  "SD Negeri 239 Bunga Antoi I",
+  "SD Negeri 268 Bunga Antoi II",
+  "SD Negeri 274 Muara Delang",
+  "MTs Azzakariyah",
+  "SD Negeri 1 Bangko",
+  "SD Negeri 100 Pamenang",
+  "SD Negeri 102 Markeh",
+  "SD Negeri 14 Air Batu",
+  "SD Negeri 149 Pinang Merah",
+  "SD Negeri 187 Rantau Deras",
+  "SD Negeri 2 Bangko",
+  "SD Negeri 205 Air Batu",
+  "SD Negeri 209 Renah Alai",
+  "SD Negeri 228 Air Batu",
+  "SD Negeri 234 Tanjung Mudo",
+  "SD Negeri 241 Muara Delang",
+  "SD Negeri 289 Lubuk Pungguk 2",
+  "SD Negeri 293 Sungai Bulian",
+  "SD Negeri 46 Desa Baru",
+  "SD Negeri 78 Tiangko",
+  "SD Negeri 94 Tanjung Mudo",
+  "SMA Negeri 18 Merangin",
+  "SMA Negeri 3 Merangin",
+  "MAS Azzakariyah",
+  "MAS Haqqul Yaqin",
+  "MIS Nurul Islam",
+  "MTs Al-Irsyadiyah",
+  "MTs Negeri 7 Merangin",
+  "MTsS Haqqul Yaqin",
+  "SD IT Permata Hati",
+  "SD Negeri 113 Muara Madras",
+  "SD Negeri 118 Karang Berahi",
+  "SD Negeri 120 Rantau Deras",
+  "SD Negeri 126 Muara Jernih",
+  "SD Negeri 131 Muara Panco",
+  "SD Negeri 132 Sungai Jering",
+  "SD Negeri 136 Pulau Tengah",
+  "SD Negeri 139 Pulau Tengah IV",
+  "SD Negeri 143/VI Kungkai",
+  "SD Negeri 145 Salam Buku",
+  "SD Negeri 177 Guguk",
+  "SD Negeri 189 Pinang Merah",
+  "SD Negeri 194 Tambang Emas I",
+  "SD Negeri 20 Muara Madras",
+  "SD Negeri 22 Pulau Tengah I",
+  "SD Negeri 221 Sungai Kapas I",
+  "SD Negeri 24 Muara Jernih",
+  "SD Negeri 255 Sungai Kapas II",
+  "SD Negeri 270 Muara Panco",
+  "SD Negeri 290 Simpang Limbur",
+  "SD Negeri 291 Salam Buku",
+  "SD Negeri 302 Bunga Antoi III",
+  "SD Negeri 42 Rantau Deras",
+  "SD Negeri 5 Kungkai I",
+  "SD Negeri 51 Pulau Baru",
+  "SD Negeri 65 Karang Berahi I",
+  "SD Negeri 97 Rantau Panjang",
+  "SD Negeri 99 Tambang Nibung",
+  "SMA IT Permata Hati",
+  "SMA Negeri 1 Merangin",
+  "SMA Negeri 4 Merangin",
+  "SMK-SPP Merangin",
+  "SMP IT Permata Hati",
+  "SMP Negeri 1 Merangin",
+  "SMP Negeri 20 Merangin",
+  "SMP Negeri 39 Merangin",
+  "SMP Negeri 41 Merangin",
+  "SMP Negeri 46 Merangin",
+  "MAS Al-Irsyadiyah",
+  "MAS Sungai Manau",
+  "SDN 198 Ulak Makam",
+  "SMA Negeri 12 Merangin",
+  "SMA Negeri 15 Merangin",
+  "SMA Negeri 16 Merangin",
+  "SMK 14 Merangin",
+  "SMK Negeri 7 Merangin",
+  "SMK Negeri 9 Merangin",
+  "SMP Negeri 12 Merangin",
+  "SMP Negeri 13 Merangin",
+  "SMP Negeri 24 Merangin",
+  "SMP Negeri 3 Merangin",
+  "SMP Negeri 4 Merangin",
+  "SMP Negeri 40 Merangin",
+  "SMP Negeri 58 Merangin",
+  "SMP Negeri 6 Merangin",
+  "SD 146 Mentawak",
+  "SMPN 6 Merangin",
+  "Pesantren Asy'ariyah",
+  "SD 169 Meranti I",
+  "TK Makarti Mukti Tama",
+  "TK Putra III"
+ ],
+ "bank": [
+  "BRI",
+  "BNI",
+  "Bank Jambi",
+  "BRI Cabang Bangko"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Dendeng Batokok Pusako",
+  "Mlangun Coffee",
+  "RM Khaysa",
+  "RM Mama Kamek",
+  "RM Netral",
+  "Saimen",
+  "Dua Putri",
+  "RM Akbar",
+  "RM Dua Putri",
+  "Sinar Tomyam",
+  "Dendeng Batokok",
+  "Nasi Padang",
+  "RM Anita",
+  "Sinar Mutiara"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Terminal Angdes Bangko",
+  "Terminal Pulau Tujuh"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Baitul Makmur",
+  "Masjid Raya Al-Istiqomah",
+  "Masjid Agung Baitussalam",
+  "Masjid Raya Asy-Syuhada"
+ ]
 }

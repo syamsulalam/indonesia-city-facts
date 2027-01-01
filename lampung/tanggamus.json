@@ -235,6 +235,268 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Tanggamus",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Tanggamus",
+    "catatan": ""
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Alfamart",
+  "Kantor Kepala Pekon Rantau Tijang",
+  "Kantor Kepala Pekon Tiuh Memon"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Red Doorz"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Kepala Pekon Rantau Tijang",
+  "Kantor Kepala Pekon Tiuh Memon",
+  "KUA Kecamatan Pugung",
+  "Balai Pekon Sukajadi",
+  "Bapperinda Kabupaten Tanggamus",
+  "Dewan Perwakilan Rakyat Daerah (DPRD) Kabupaten Tanggamus",
+  "Dinas Koperasi, Industri dan Perdagangan Kabupaten Tanggamus",
+  "Dinas Lingkungan Hidup Kabupaten Tanggamus",
+  "Dinas Pariwisata dan Ekonomi Kreatif Kabupaten Tanggamus",
+  "Dinas Pendidikan Kabupaten Tanggamus",
+  "Dinas Pertanian",
+  "Kantor Bupati Tanggamus",
+  "Kantor Kecamatan Pugung",
+  "Kejaksaan Negeri Kabupaten Tanggamus",
+  "Kementerian Agama Kabupaten Tanggamus",
+  "Pengadilan Agama Kabupaten Tanggamus",
+  "Badan Penanggulangan Bencana Daerah Kabupaten Tanggamus",
+  "Balai Dea Karang Anyar",
+  "Balai Desa",
+  "balai pekon sukamulya",
+  "Balai Pekon Way Jaha",
+  "Dinas Kesehatan Kabupaten Tanggamus",
+  "Dinas Pekerjaan Umum dan Perumahan Rakyat Kabupaten Tanggamus",
+  "Dinas Pemberdayaan Perempuan dan Perlindungan Anak (PPA) Kabupaten Tanggamus",
+  "Inspektorat Kabupaten Tanggamus"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Batin Mangunang",
+  "RS Panti Secanti"
+ ],
+ "klinik": [
+  "Bagus Dental",
+  "Klinik Anugrah Bunda",
+  "Puskesmas Karang Anyar",
+  "puskesmas sukamulya"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SD Negeri Tanjung Raja",
+  "SMP Negeri 2 Cukuh Balak",
+  "SD Negeri 1 Kejadian Lom",
+  "SDN 1 Tiuh Memon",
+  "SDN Sinar Agung",
+  "SD N 1 Sukamulya",
+  "SDN 2 Way Jaha",
+  "SDN 3 Tiuhmemon",
+  "SMKN 1 Pugung",
+  "UPT Pendidikan Pugung",
+  "LKP Smart Student Computer",
+  "MI Al-Falah Ciparai",
+  "MIN 1 Suka Mulya",
+  "MTs Al Falah Sinar Gunung",
+  "SD Negeri 1 Tanjung Agung",
+  "SDN 1 Guring",
+  "SDN 1 Rantau Tijang",
+  "SDN 2 Rantau Tijang",
+  "SDN 2 Sukamulya",
+  "SDN Binjai Wangi",
+  "SDN Karang Anyar",
+  "sma suka mulya",
+  "SMPN 1 Pugung",
+  "TPA Al-Hikmah"
+ ],
+ "bank": [
+  "Bank Mandiri",
+  "Bank Syariah Indonesia",
+  "BNI",
+  "BRI",
+  "Bank Danamon",
+  "Bank Lampung",
+  "Bank Lampung Cab. Kota Agung"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Bakso Simpang Tangkit",
+  "Beringin Kopi",
+  "Kedai Cahaya Bunda",
+  "Kedai Kopi Mantap",
+  "Lesehan dan Nasgor Mas Dzaki",
+  "RM Teluk Bayur",
+  "Rumah Makan Langgeng",
+  "Rumah Makan Pardi",
+  "Rumah Makan Telago Indah",
+  "sate Madura Pandawa",
+  "Angkringan Akang Bob",
+  "Annung Soto",
+  "Bakmi Jawa",
+  "Bakso 18 Mantuuulll",
+  "Bakso Bakar Bang Nadi",
+  "Bakso Bang Iwan",
+  "Bakso Goyang Lidah Mas Ateng",
+  "Bakso Iwan Ceria",
+  "Bakso Mang Lampung",
+  "Bakso Mas Gendut",
+  "Bakso Sumiasih",
+  "Boyen Ketring",
+  "Cafe & Bar Zikri",
+  "Cafe Jalur Gaza",
+  "Cafe Siyado",
+  "D'Teras Cafe",
+  "Dowbool Food",
+  "Frezh Cafe",
+  "Habib Ali Ilun",
+  "Ira Catering",
+  "Iwan Galau",
+  "Jagung Bakar Selera Anda",
+  "Kantin Wawa",
+  "Kedai Korban Janji",
+  "Kedai Laman",
+  "Kedai Rigel",
+  "Ketoprak Empok",
+  "Lamban Kuliner",
+  "Lesehan Zahra",
+  "Makan di Kota Agung",
+  "Martabak Roti Bakar Mas Gani",
+  "Masjid Solihin Sukamerindu",
+  "Mie Ayam Mas Sumari",
+  "Mie Ayam Ragil",
+  "Mie Tektek Pak Tuki",
+  "Nasi Uduk Baru",
+  "Otak otak Cin Awa",
+  "Otak otak Ibu Yuli",
+  "Otak otak Ita",
+  "Pecel Ibu Amah",
+  "Pecel Lele Mang Udin",
+  "Pisang Ijo Amanda",
+  "Pizzang Hits",
+  "Pondok Kelapa",
+  "RM AA Yoga 1",
+  "RM Mak Rossi",
+  "Rumah Makan Ajo Sayang",
+  "RUmah Makan Ampera",
+  "Rumah Makan Bahari",
+  "Rumah Makan BUANA Pekhos Pati",
+  "Rumah Makan Dani",
+  "Rumah Makan Pondok Bambu",
+  "Rumah Makan Pondok Daun",
+  "Rumah Makan Pondok Manggis",
+  "Rumah Makan Talago Minang",
+  "Rumah Makan Yani",
+  "Sastra Pratama Cafe",
+  "Saung Bangkit",
+  "Seblak EKY",
+  "Seblak Mama",
+  "TAhu Bandung",
+  "toko Fikri",
+  "Tongseng Ayam Mr. Jawa",
+  "Ulan Asse",
+  "Warkop Baraya",
+  "Warung Bi Cik",
+  "Warung Genis",
+  "Warung Ibu Is",
+  "Warung Makan Abah Sukmara",
+  "Warung Makan Adinda",
+  "Warung Nasi Uduk Parjo",
+  "Warung Tincu",
+  "Wr Gian",
+  "Wr Susi",
+  "Zimzim Bakso"
+ ],
+ "supermarket": [
+  "Toko Bentara",
+  "indomaret gisting atas"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Damri"
+ ],
+ "pabrik": [
+  "PT JAPFA Confeed Indonesia"
+ ],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Gereja Katolik St.Paulus Kota Agung",
+  "Masjid Taqwa Banjar Agung"
+ ]
 }

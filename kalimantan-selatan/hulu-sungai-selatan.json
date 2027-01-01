@@ -227,6 +227,364 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Hulu_Sungai_Selatan",
     "catatan": ""
    }
+  ],
+  "hotel": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_hotel_di_Kalimantan_Selatan",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kalimantan_Selatan",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Mecca",
+  "Hotel Loksado Permai",
+  "Rumah Jainuddin",
+  "Hotel Grand Sandaga Syariah",
+  "Hotel Mutia",
+  "Air Panas Hotel",
+  "Amandir River Lodge"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Desa Gumbil",
+  "Kantor Desa Baluti",
+  "Kantor Desa Batu Laki",
+  "Kantor Desa Durian Rabung",
+  "Kantor Desa Hariti",
+  "Kantor Desa Jelatang",
+  "Kantor Desa Malutu",
+  "Kantor Desa Mawangi",
+  "Kantor Desa Padang Batung",
+  "Kantor Desa Pakan Dalam",
+  "Kantor Desa Pengambau Hulu",
+  "Kantor Desa Sungai Mandala",
+  "Kantor Kecamatan Daha Barat",
+  "Kantor Kecamatan Daha Selatan",
+  "Kantor Kelurahan Jambu Hilir",
+  "Kantor Desa Asam",
+  "Kantor Desa Badaun",
+  "Kantor Desa Bajayau",
+  "Kantor Desa Bajayau Lama",
+  "Kantor Desa Bakarung",
+  "Kantor Desa Balah Paikat",
+  "Kantor Desa Bamban",
+  "Kantor Desa Bamban Utara",
+  "Kantor Desa Bangkau",
+  "Kantor Desa Banjar Baru",
+  "Kantor Desa Banua Hanyar",
+  "Kantor Desa Baru",
+  "Kantor Desa Baruh Jaya",
+  "Kantor Desa Baruh Kembang",
+  "Kantor Desa Batang Kulur Kanan",
+  "Kantor Desa Batu Bini",
+  "Kantor Desa Bayanan",
+  "Kantor Desa Bumi Berkat",
+  "Kantor Desa Habirau",
+  "Kantor Desa Habirau Tengah",
+  "Kantor Desa Halunuk",
+  "Kantor Desa Hamak Timur",
+  "Kantor Desa Hamak Utara",
+  "Kantor Desa Hamayung",
+  "Kantor Desa Hamayung Utara",
+  "Kantor Desa Haratai",
+  "Kantor Desa Hulu Banyu",
+  "Kantor Desa Ida Manggala",
+  "Kantor Desa Jembatan Merah",
+  "Kantor Desa Kapuh",
+  "Kantor Desa Karang Jawa",
+  "Kantor Desa Karasikan",
+  "Kantor Desa Loklahung",
+  "Kantor Desa Loksado",
+  "Kantor Desa Lumpangi",
+  "Kantor Desa Madang",
+  "Kantor Desa Malinau",
+  "Kantor Desa Mandala Murung Mesjid",
+  "Kantor Desa Muning Baru",
+  "Kantor Desa Muning Tengah",
+  "Kantor Desa Murung Raya",
+  "Kantor Desa Paharangan",
+  "Kantor Desa Pakapuran Kacil",
+  "Kantor Desa Pandak Daun",
+  "Kantor Desa Pandan Sari",
+  "Kantor Desa Panggandingan",
+  "Kantor Desa Panggungan",
+  "Kantor Desa Paramaian",
+  "Kantor Desa Parigi",
+  "Kantor Desa Paring Agung",
+  "Kantor Desa Pasungkan",
+  "Kantor Desa Pihanin Raya",
+  "Kantor Desa Samuda",
+  "Kantor Desa Siang Gantung",
+  "Kantor Desa Sungai Garuda",
+  "Kantor Desa Sungai Kali",
+  "Kantor Desa Sungai Kupang",
+  "Kantor Desa Sungai Pinang",
+  "Kantor Desa Sungai Raya Selatan",
+  "Kantor Desa Sungai Raya Utara",
+  "Kantor Desa Tabat Padang",
+  "Kantor Desa Tambak Bitin",
+  "Kantor Desa Tambangan",
+  "Kantor Desa Tamiyang",
+  "Kantor Desa Tanah Bangkang",
+  "Kantor Desa Taniran Kubah",
+  "Kantor Desa Taniran Selatan",
+  "Kantor Desa Tanjung Selor",
+  "Kantor Desa Tawia",
+  "Kantor Desa Telaga Bidadari",
+  "Kantor Desa Telaga Sili-Sili",
+  "Kantor Desa Teluk Haur",
+  "Kantor Desa Teluk Labak",
+  "Kantor Desa Tumbukan Banyu",
+  "Kantor Kecamatan Angkinang",
+  "Kantor Kecamatan Daha Utara",
+  "Kantor Kecamatan Kandangan",
+  "Kantor Kecamatan Loksado",
+  "Kantor Kecamatan Padang Batung",
+  "Kantor Kecamatan Simpur",
+  "Kantor Kelurahan Tibung Raya",
+  "Kantor Desa Amawang Kiri",
+  "Kantor Desa Amawang Kiri Muka",
+  "Kantor Desa Ambutun",
+  "Kantor Desa Angkinang",
+  "Kantor Desa Angkinang Selatan",
+  "Kantor Desa Bago Tanggul",
+  "Kantor Desa Balanti",
+  "Kantor Desa Balimau",
+  "Kantor Desa Bamban Selatan",
+  "Kantor Desa Bariang",
+  "Kantor Desa Batang Kulur Tengah",
+  "Kantor Desa Gambah Dalam",
+  "Kantor Desa Gambah Dalam Barat",
+  "Kantor Desa Gambah Luar",
+  "Kantor Desa Gambah Luar Muka",
+  "Kantor Desa Hamak",
+  "Kantor Desa Kaliring",
+  "Kantor Desa Kalumpang",
+  "Kantor Desa Karang Bulan",
+  "Kantor Desa Karang Jawa Muka",
+  "Kantor Desa Karang Paci",
+  "Kantor Desa Kayu Abang",
+  "Kantor Desa Lokbinuang",
+  "Kantor Desa Longawang",
+  "Kantor Desa Lungau",
+  "Kantor Desa Malilingin",
+  "Kantor Desa Mandala",
+  "Kantor Desa Pakuan Timur",
+  "Kantor Desa Pandulangan",
+  "Kantor Desa Panjampang Bahagia",
+  "Kantor Desa Pantai Ulin",
+  "Kantor Desa Sirih",
+  "Kantor Desa Sirih Hulu",
+  "Kantor Desa Telaga Langsat",
+  "Kantor Kecamatan Sungai Raya",
+  "Kantor Kecamatan Telaga Langsat",
+  "Kantor Kelurahan Kandangan Barat",
+  "Kantor Kelurahan Kandangan Kota",
+  "Kantor Kelurahan Kandangan Utara",
+  "Kantor Desa Simpur",
+  "Kantor Desa Sungai Paring",
+  "Kantor Desa Wasah Hilir",
+  "Kantor Desa Wasah Hulu"
+ ],
+ "rumah_sakit": [
+  "RSUD Brigjend. H. Hasan Basry",
+  "RS Rem 101 Kandangan",
+  "RS Pahlawan Medical Centre",
+  "RS Ceria Kandangan",
+  "RS Permata Bunda Kandangan",
+  "RS Sumber Jaya Sehat d.h Pahlawan Medika Center",
+  "RSUD Daha Sejahtera"
+ ],
+ "klinik": [
+  "Puskesmas Pembantu Sungai Pinang",
+  "Puskesmas Pembantu Baruh Jaya",
+  "Puskesmas Pembantu Hantarukung",
+  "Poskesdes Hamak",
+  "Poskesdes Ulin",
+  "Puskesmas Kaliring",
+  "Puskesmas Kandangan",
+  "Puskesmas Telaga Langsat",
+  "Puskesmas Wasah Hulu",
+  "Klinik Cahaya Imani",
+  "Puskesmas Angkinang",
+  "Puskesmas Nagara",
+  "Puskesmas Pembantu Bangkau"
+ ],
+ "kampus": [
+  "STAI Darul Ulum Kandangan"
+ ],
+ "sekolah": [
+  "SD Negeri Kapuh Padang",
+  "SD Negeri Panggandingan",
+  "SD Negeri Paramaian",
+  "SD Negeri Tambak Bitin 1",
+  "SD Negeri Banua Hanyar 1",
+  "SD Negeri Baruh Jaya 1",
+  "SD Negeri Baruh Jaya 2",
+  "SD Negeri Kenanga",
+  "SD Negeri 3 Tambangan",
+  "SD Negeri Ida Manggala",
+  "SD Negeri Kapuh Tengah 2",
+  "SD Negeri Sungai Pinang 2",
+  "SMA Negeri 2 Kandangan",
+  "SMK Negeri 1 Daha Selatan",
+  "SMK Negeri 2 Kandangan",
+  "SMP Negeri 4 Daha Selatan",
+  "MI Negeri 9 Hulu Sungai Selatan",
+  "MTs Negeri 3 Hulu Sungai Selatan",
+  "SD Negeri Karang Jawa Muka 1",
+  "SD Negeri Masimpan",
+  "SMA Negeri 1 Daha Utara",
+  "SD Negeri 2 Pengambau Hulu",
+  "SD Negeri Ambutun 2",
+  "SD Negeri Angkinang",
+  "SD Negeri Baru",
+  "SD Negeri Batang Alai",
+  "SD Negeri Bumi Thaibah",
+  "SD Negeri Gambah Luar Selatan",
+  "SD Negeri Hamak Timur",
+  "SD Negeri Kayu Abang 2",
+  "SD Negeri Madang 1",
+  "SD Negeri Pandulangan",
+  "SD Negeri Seranggan 1",
+  "SD Negeri Sungai Kali 2",
+  "SD Negeri Tambak Pipi'i",
+  "SD Negeri Tawia Timur",
+  "SMA Negeri 1 Kandangan",
+  "SMA Negeri 1 Simpur",
+  "SMA Negeri 3 Kandangan",
+  "SMP Negeri 6 Daha Selatan Satu Atap",
+  "Madrasah Diniyah Darul Falah",
+  "MAN 1 Kandangan",
+  "MI Al-Husna Pandulangan",
+  "MTs Sullamussa'adah",
+  "Pondok Pesantren Al-Baladul Amin",
+  "Pondok Pesantren Ibnu Mas'ud Putra",
+  "SDN",
+  "SDN BAJAYAU TENGAH 1",
+  "SDN Kandangan Kota 2",
+  "SDN Kandangan Kota 4",
+  "SDN Kandangan Utara 2",
+  "SDN Loklahung",
+  "SDN SIANG GANTUNG",
+  "SDN Tanuhi",
+  "SDN Wasah Hilir 1",
+  "SDN Wasah Hilir 2",
+  "SDN Wasah Hulu",
+  "SDN Wasah Tengah",
+  "SMA DAHA BARAT",
+  "SMP 7 KANDANGAN",
+  "SMP Negeri 1 Loksado",
+  "SMP Negeri 1 Simpur"
+ ],
+ "bank": [
+  "BRI Unit Angkinang"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Warung",
+  "Warung Hj. Iyan",
+  "Warung Ketupat & Nasi Mama Ifah",
+  "Warung Makan Kami",
+  "Cabang Warung Hijau",
+  "Depot Rezeki",
+  "Kedi Jones",
+  "Rumah Makan",
+  "Warung Gamin",
+  "Warung Hijau",
+  "Warung Makan Mama Alfi",
+  "Warung Makan Mama Rara",
+  "Warung Makan Nurlia Lamongan",
+  "Warung Mama Ridha",
+  "Warung Soto Bawah Asam Kasturi"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Terminal Bus Kandagan",
+  "Terminal Agribisnis Angkinang",
+  "Terminal Kandangan"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Family Futsal",
+  "GOR Kandangan",
+  "Stadion Sepakbola Ganda"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung At-Taqwa"
+ ]
 }

@@ -267,6 +267,268 @@
     "url": "https://id.wikipedia.org/wiki/Kota_Bukittinggi",
     "catatan": ""
    }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_pusat_perbelanjaan_di_Indonesia",
+    "catatan": ""
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Bukittinggi",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "Plaza Bukittinggi"
+ ],
+ "gedung_perkantoran": [
+  "Al-Kautsar",
+  "Kadai Pak Dinar",
+  "Balai Kota Bukittinggi",
+  "Polres Bukit Tinggi"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Pusako Hotel Bukittinggi",
+  "Padi Ecolodge",
+  "Novotel Bukittingi",
+  "The Hills Bukittinggi Hotel & Convention",
+  "Hotel Platinum",
+  "Grand Kartini Hotel",
+  "Hotel Asia",
+  "Khartini Hotel",
+  "Grand Malindo Hotel",
+  "Homestay Mama",
+  "Hotel Jogja",
+  "De kock bed & breakfast",
+  "Kareem Syariah Hostel Benteng Pasar Atas, Bukittinggi City",
+  "Orchid Hotel",
+  "Rajawali",
+  "Royal Denai",
+  "ambum suri",
+  "Ananda Hotel",
+  "Bamel 134",
+  "Benhas Hotel",
+  "Benteng Hotel",
+  "Bunda Hotel",
+  "Dahlia",
+  "Grand Gallery Hotel Restaurant",
+  "Grand Rocky Hotel",
+  "Hotel D'enam",
+  "Hotel Gajahmada",
+  "Hotel Imran",
+  "Hotel Mersi",
+  "hotel Mountain View",
+  "Hotel Sari",
+  "Hotel Srikandi",
+  "Hotel Tigo Balai",
+  "Hotel Yany",
+  "Maison Hotel",
+  "Minang International Hotel",
+  "Nirwana",
+  "Prima Dini Hotel",
+  "Royal Denai View",
+  "Singgalang",
+  "Singgalang Indah",
+  "Starli",
+  "Surya",
+  "Syari'ah Homestay"
+ ],
+ "gedung_pemerintah": [
+  "KPKNL Bukittinggi"
+ ],
+ "rumah_sakit": [
+  "RSUD Dr. Achmad Mochtar",
+  "RS Ibnu Sina Bukittinggi",
+  "RS Madina Bukittinggi",
+  "RS Sitawa Sidingin",
+  "RS TNI AD Bukittinggi",
+  "RSUP Drs. Muhammad Hatta",
+  "Rumah Sakit Madina Bukittinggi",
+  "Posyandu Balita",
+  "Puskesmas",
+  "RS TENTARA",
+  "Rumah Sakit Ibnu Sina",
+  "Rumah Sakit Otak Dr. M.Hatta",
+  "Rumah Sakit Tentara Bukittinggi"
+ ],
+ "klinik": [],
+ "kampus": [
+  "Kampus UIN"
+ ],
+ "sekolah": [
+  "SMA Negeri 5 Bukittinggi",
+  "SMA Negeri 1 Bukittinggi",
+  "SMA Negeri 4 Bukittinggi",
+  "SD Negri 07",
+  "SMPN 1 Bukittinggi",
+  "SDN 12 Bukit Cangang",
+  "SMP IT Syech M. Djamil Djambek",
+  "SMP Negeri 6 Bukittinggi",
+  "SD Negeri 03 Pakan Labuah",
+  "SD Negeri 06 Bukittinggi",
+  "SMK Negeri 1 Bukittinggi",
+  "SMP Negeri 8 Bukit Tinggi",
+  "rabbani islamic college",
+  "SDN 17 Pakan kurai",
+  "SMUN 3"
+ ],
+ "bank": [
+  "BCA KCU BUKITTINGGI",
+  "BRI",
+  "Bank Syariah Indonesia",
+  "BNI",
+  "Bank Nagari",
+  "Maybank",
+  "Mega",
+  "Bank BCA",
+  "Bank BTN"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Ikan Bakar Panorama",
+  "Martabak Kaka Since 1923",
+  "Nasi Kapau UNi Lis",
+  "Mona Lisa",
+  "Palanta Soto H.Minah",
+  "Rosse Cafe & Resto",
+  "Ampera Anna",
+  "Ankies Cafe",
+  "Apache Cafe",
+  "Baroena",
+  "Bedudal",
+  "CK Center",
+  "Coffee House Jacyga",
+  "De kock cafe",
+  "E'Cafe",
+  "Hau's Tea",
+  "Jaya Bunda",
+  "La Ricie Cafe",
+  "Nasi goreng mama",
+  "Nasi Goreng Nasi Soto",
+  "Roti'O",
+  "Ruketsu",
+  "Rutah makan famili Benteng",
+  "Sani Cafe",
+  "Sederhana",
+  "serba cokelat",
+  "Simpang Raya",
+  "Turret Cafe",
+  "Ummak Cafe",
+  "Wisata Kuliner",
+  "Art Cafe. Nice view point.",
+  "Bebek Garing Tengah Sawah",
+  "cumon ptk",
+  "Gauang",
+  "Kopigo",
+  "Mouara",
+  "Nasi Kapau Linda",
+  "Pical Ayang",
+  "Pisang Panggang H. M. Zen",
+  "Pondok nasi tia",
+  "Restoran Selamat (Best Rendang)",
+  "RM Randang Gubadak",
+  "RM Simpang Raya",
+  "Rumah Makan & Restoran Simpang Raya",
+  "Tin H Minah"
+ ],
+ "supermarket": [
+  "psar atas",
+  "ANATAMA",
+  "Hoki Store",
+  "Niagara Swalayar Supermarket",
+  "Ramayana Bukittinggi",
+  "Budiman Swalayan",
+  "Kantor Lurah Parit Antang",
+  "niagara"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Aur Kuning",
+  "Minibus to Padang (25.000 IDR May 2026)"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Merlin"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Raya Bukittinggi",
+  "Mesjid Agung"
+ ]
 }

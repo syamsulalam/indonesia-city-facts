@@ -243,6 +243,286 @@
     "url": "https://jambi.bps.go.id/id/statistics-table/2/MjE2NiMy/x.html",
     "catatan": "BPS table: Jumlah Perjalanan Wisatawan Nusantara Menurut Kabupaten/Kota Tujuan (Perjalanan); jumlah 12 bulan (Januari-Desember)"
    }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Sarolangun",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "Ceria Toserba"
+ ],
+ "gedung_perkantoran": [
+  "Alfamart",
+  "Indomaret Simpang Pauh",
+  "KPHP Limau",
+  "Bank Jambi",
+  "Hotel Abadi",
+  "Kantor Desa Simpang Kertopati",
+  "Kantor Kepala Desa Mandiangin",
+  "Samsat Sarolangun",
+  "Ceria Toserba",
+  "Dinas Nakertrans",
+  "Kantor Camat Air Hitam",
+  "Kantor Camat Batang Asai",
+  "Kantor Camat Cermin Nan Gadang",
+  "Kantor Camat Limun",
+  "Kantor Camat Mandiangin Timur",
+  "Kantor Camat Pauh",
+  "Kantor Desa Bernai Dalam",
+  "Kantor Desa Karang Mendapo",
+  "Kantor Desa Pangedaran",
+  "Kantor Kepala Desa Bangun Jayo",
+  "Kantor Kepala Desa Batu Ampar",
+  "Kantor Kepala Desa Kute Jaye",
+  "Kantor Kepala Desa Taman Dewa",
+  "Kantor Lurah Pasar Sarolangun",
+  "Kantor Lurah Sukasari",
+  "Pasar Bawah Sarolangun",
+  "RM Mangrit",
+  "Toko JM",
+  "Dinas Tanaman Pangan, Hortikultura dan Perkebunan",
+  "Kantor Camat Bathin VIII",
+  "Kantor Kepala Desa Panti",
+  "Kantor Lurah Limbur Tembesi",
+  "Kantor Pos Sarolangun",
+  "Koramil Pauh",
+  "Toko 3 R",
+  "Toko Eci",
+  "Toko Fajar",
+  "Kantor Camat",
+  "Kantor Desa",
+  "Kantor Kepala Desa",
+  "Kantor Kepala Desa Rangkiling Simpang",
+  "Kantor Lurah Aur Gading",
+  "Toko M. Zulkarnaini W"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Abadi"
+ ],
+ "gedung_pemerintah": [
+  "KPHP Limau",
+  "Kantor Desa Simpang Kertopati",
+  "Kantor Kepala Desa Mandiangin",
+  "Samsat Sarolangun",
+  "Dinas Nakertrans",
+  "Dinas Perpustakaan dan Arsip Daerah",
+  "Kantor Camat Air Hitam",
+  "Kantor Camat Batang Asai",
+  "Kantor Camat Bathin VIII",
+  "Kantor Camat Cermin Nan Gadang",
+  "Kantor Camat Limun",
+  "Kantor Camat Mandiangin Timur",
+  "Kantor Camat Pauh",
+  "Kantor Desa Bernai Dalam",
+  "Kantor Desa Karang Mendapo",
+  "Kantor Desa Pangedaran",
+  "Kantor Kepala Desa Bangun Jayo",
+  "Kantor Kepala Desa Batu Ampar",
+  "Kantor Kepala Desa Kute Jaye",
+  "Kantor Kepala Desa Taman Dewa",
+  "Kantor Lurah Pasar Sarolangun",
+  "Kantor Lurah Sukasari",
+  "UPTD Pendidikan Kecamatan Sarolangun",
+  "Badan Kepegawaian dan Pengembangan Sumber Daya Manusia (BKPSDM)",
+  "Balai Taman Nasional Bukit Dua Belas",
+  "BKPSDM",
+  "Dinas Ketahanan Pangan",
+  "Dinas Perhubungan Sarolangun",
+  "Kantor Camat Pelawan",
+  "Kantor Camat Sarolangun",
+  "Kantor Kepala Desa Ladang Panjang",
+  "Kantor Kepala Desa Panti",
+  "Kantor Lurah Limbur Tembesi"
+ ],
+ "rumah_sakit": [
+  "RS Langit Golden Medika",
+  "RS Umum Daerah Prof. Dr. H. Chatib Quzwain",
+  "RSUD Chatib Quzwain"
+ ],
+ "klinik": [
+  "Puskesmas Singkut",
+  "Puskesmas Pauh",
+  "Puskesmas Limbur Tembesi",
+  "Puskesmas Mandiangin",
+  "Puskesmas Pelawan",
+  "Puskesmas Pembantu Sungai Baung",
+  "Puskesmas Singkut V",
+  "Puskesmas Sungai Baung",
+  "Puskesmas Butang Baru",
+  "Puskesmas Pembantu",
+  "Puskesmas Pembantu Gurun Tuo Simpang",
+  "Puskesmas Sarolangun"
+ ],
+ "kampus": [
+  "STAI Ma'arif Sarolangun",
+  "STIT Darul Ulum"
+ ],
+ "sekolah": [
+  "SMP IT Al-Ikhlas",
+  "SD IT Al Manar",
+  "MAS Al Manar",
+  "MIS Attahdiriyah",
+  "SD Negeri 1 Pasar Sarolangun",
+  "SD Negeri 105 Sungai Baung",
+  "SD Negeri 107 Panti",
+  "SD Negeri 125 Taman Dewa",
+  "SD Negeri 170 Mentawak Baru",
+  "SD Negeri 51 Gurun Tuo Simpang",
+  "SD Negeri 60 Payo Lebar I",
+  "SD Negeri 7 Gurun Tuo Simpang",
+  "SD Negeri 81 Muaro Air Duo",
+  "SMP Al Manar",
+  "MAS Wali Songo",
+  "MTs Negeri 2 Sarolangun",
+  "MTs Negeri 4 Sarolangun",
+  "MTs Negeri 6 Sarolangun",
+  "MTsS Wali Songo",
+  "SD IT Rahmatul Ummah",
+  "SD Negeri 101 Ranggo",
+  "SD Negeri 103 Datuk Nan Duo",
+  "SD Negeri 138/VII Bangun Jayo",
+  "SD Negeri 150/VII Kasiro II",
+  "SD Negeri 216 Simpang Kertopati",
+  "SD Negeri 3 Pasar Sarolangun",
+  "SD Negeri 43/VII Karang Mendapo",
+  "SD Negeri 49 Ladang Panjang",
+  "SD Negeri 50 Pauh",
+  "SD Negeri 6 Karang Mendapo",
+  "SD Negeri 73 Gurun Mudo",
+  "SMA Negeri 3 Sarolangun",
+  "SMK Negeri 2 Sarolangun",
+  "SMP IT Rahmatul Ummah",
+  "SMP Kanjeng Sepuh",
+  "SMP Negeri 11 Sarolangun",
+  "SMP Negeri 13 Sarolangun",
+  "SMP Negeri 22 Sarolangun",
+  "SMP Negeri 7 Sarolangun",
+  "SMP Negeri 8 Sarolangun",
+  "SMP Negeri 9 Sarolangun",
+  "MAS Tanjung",
+  "SD Negeri 64 Sukasari",
+  "SMA Negeri 7 Sarolangun",
+  "SMK Kanjeng Sepuh",
+  "SMK Negeri 11 Sarolangun",
+  "SMK Negeri 13 Sarolangun",
+  "SMK Negeri 14 Sarolangun",
+  "SMP Al-Hidayah",
+  "SMP Negeri 2 Sarolangun",
+  "SMP Negeri 21 Sarolangun",
+  "SMP Negeri 36 Sarolangun",
+  "SMP Negeri Satu Atap 8 Sarolangun",
+  "SMA Al-Hidayah",
+  "SKB Kabupaten Sarolangun",
+  "TK Pembina",
+  "MDT Asasunnajah",
+  "TK Kajang Lako"
+ ],
+ "bank": [
+  "BRI Unit Mandi Angin",
+  "Bank Jambi",
+  "Bank Mandiri"
+ ],
+ "showroom_kendaraan": [
+  "Dipo"
+ ],
+ "restoran_kafe": [
+  "RM Bang Ade",
+  "Dendeng Batokok Wo",
+  "RM Bayang Sani",
+  "RM Mangrit"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Terminal Bus Sarolangun"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Agung As-Sulthon",
+  "Masjid Agung Al-Falah Sarolangun"
+ ]
 }

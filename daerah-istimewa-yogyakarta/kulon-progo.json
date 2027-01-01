@@ -275,6 +275,366 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Kulon_Progo",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "menara_gedung_tinggi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Kulon_Progo",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Griya Pengasih",
+  "Perumahan Bumi Progo Sejahtera"
+ ],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Alfamart",
+  "BKPSDM Kulon Progo",
+  "BNI",
+  "Kawaan Ruko Pasar Bendo Kebonharjo Samigaluh",
+  "Balai Desa Gulurejo",
+  "Kantor PDAM Tirta Binangun",
+  "Ruang PPKA",
+  "Balai Desa Temon Kulon",
+  "Balai Pertemuan Kalurahan Ngargosari",
+  "Bank Nusamba Temon",
+  "Gereja Kristen Jawa Temon",
+  "Masjid Nurul Huda Temon",
+  "PAUD Temon Kulon",
+  "SD Bopkri Temon",
+  "SD Temon Kulon",
+  "SMK Muhammadiyah 1 Temon"
+ ],
+ "apartemen": [
+  "Apartemen",
+  "Asrama"
+ ],
+ "menara_gedung_tinggi": [
+  "Novotel",
+  "Bennet",
+  "Swiss-Belhotel Yogyakarta International Airport",
+  "Morazen"
+ ],
+ "hotel": [
+  "Novotel",
+  "Ibis",
+  "Swiss-Belhotel Yogyakarta International Airport",
+  "Ketemon Hotel",
+  "Morazen"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Desa Jatimulyo",
+  "Balai Desa Gulurejo",
+  "Balai Desa Kebonrejo",
+  "Kantor Kelurahan Hargowilis",
+  "Dinas Kependudukan Dan Pencatatan Sipil Kabupaten Kulon Progo",
+  "Dinas Kesehatan Kulon Progo",
+  "Kantor Kapanewon Pengasih",
+  "Badan Pertanahan Nasional",
+  "Balai Desa Bendungan",
+  "Balai Desa Hargotirto",
+  "Balai Desa Karangsari",
+  "BPMD Kabupaten Kulon Progo",
+  "Dinas Kesehatan",
+  "DPRD Kab Kulon Progo",
+  "Kantor BPJS Kulon Progo",
+  "Kantor Desa Salamrejo",
+  "Kantor Kalurahan Bumirejo",
+  "Kantor Kalurahan Garongan",
+  "Kantor Kecamatan Samigaluh",
+  "Kantor Pegadaian Sentolo",
+  "Kecamatan Wates",
+  "Satpol PP Kulon Progo",
+  "Balai Desa Wijimulyo",
+  "Dinas Perhubungan Kab. Kulonprogo",
+  "UPT Pengujian Kendaraan Bermotor Dishub Kulon Progo"
+ ],
+ "rumah_sakit": [
+  "RS Umum Queen Latifa",
+  "RSU Santo Yusup Boro",
+  "RS Umum PKU Muhammadiyah Nanggulan",
+  "RS Umum Pura Raharja Medika",
+  "RS Umum Daerah Wates",
+  "RS Umum Kharisma Paramedika",
+  "RS Umum Daerah Nyi Ageng Serang",
+  "RS Umum Rizki Amalia Medika",
+  "Puskesmas Pembantu Gulurejo",
+  "RSUD Wates",
+  "Puskesmas Kokap II",
+  "Klinik Laras Hati",
+  "NMM Konsultan Psikologi Kulon Progo",
+  "Puskesmas Panjatan 2",
+  "Puskesmas Pengasih 1",
+  "RS PKU Muhamadiyah Nanggulan",
+  "Puskesmas Galur II",
+  "Puskesmas Girimulyo 2",
+  "Puskesmas Pengasih 2",
+  "Puskesmas Sentolo I"
+ ],
+ "klinik": [
+  "Klinik Padma Paradina",
+  "Puskesmas Nanggulan",
+  "Puskesmas Temon 1",
+  "Puskesmas Temon 2",
+  "Puskesmas Samigaluh 2, Kulon Progo Yogyakarta"
+ ],
+ "kampus": [
+  "Asrama Mahasiswa UNY Kampus Wates",
+  "Gedung Layanan Akademik UNY",
+  "GOR UNY Kampus Wates",
+  "IKIP PGRI Wates",
+  "UNY Kampus Wates",
+  "SD Negeri Lebeng",
+  "Universitas Negeri Yogyakarta Kampus Wates"
+ ],
+ "sekolah": [
+  "SMP Muhammadiyah 1 Wates",
+  "SMK Ma'arif 1 Temon",
+  "Pondok Pesantren Nurul Haromain Sentolo",
+  "SMA N 1 SAMIGALUH",
+  "MA Al-Ichsan Nanggulan",
+  "MA Ma'arif Nurul Haromain",
+  "MTs Al-Ichsan Nanggulan",
+  "MTs Ma'arif Nurul Haromain",
+  "Pondok Pesantren Al-Miftah Kauman",
+  "SD Kebonrejo",
+  "SD kembang",
+  "SD N Banarejo",
+  "SD N Mendiro",
+  "SD N NGALIYAN",
+  "SD N NGARGOSARI",
+  "SD N TRAYU",
+  "SD Negeri Gunungdani",
+  "SD Negeri Sermo II",
+  "SDN Beji",
+  "SDN Kalimenur",
+  "SDN Kesatriaan",
+  "SDN Ngentakrejo",
+  "SMA N 1 Temon",
+  "SMK Kesehatan Citra Semesta Indonesia",
+  "SMP Bopkri Wates",
+  "SMPN 2 Lendah",
+  "SD N Bendungan 4",
+  "SD N Sembungan",
+  "SD Negeri Cabean",
+  "SD Negeri Pengkol",
+  "SDN Kebonharjo",
+  "SMA N 2 Wates",
+  "SMA Negeri 1 Wates",
+  "SMK YPKK",
+  "SMP Kanisius Wates",
+  "SMP N 2 SAMIGALUH",
+  "SMP N 2 Wates",
+  "SMP Negeri 4 Wates",
+  "MI Pagerharjo",
+  "MTS Negeri Janten",
+  "MTS Negeri Sidoharjo",
+  "Pondok PesantrenNurul Dholam Pengasih",
+  "SD Karangsari 2",
+  "SD N Gegulu",
+  "SD Negeri 1 Dekso",
+  "SD Negeri 2 Dekso",
+  "SD Negeri 2 Nanggulan",
+  "SD Negeri Banjarharjo",
+  "SD Negeri Blumbang",
+  "SD Negeri Kalikutuk",
+  "SD Negeri Punukan",
+  "SD Negeri Wates 4",
+  "SD Ngesong",
+  "SD Ngulakan 2",
+  "SD Pantaran",
+  "SD pendem",
+  "SD Percobaan Wates",
+  "SD Sendangsari",
+  "SD Tegalsari",
+  "SDN Kedungrejo Pengasih Kulonprogo",
+  "SDN Kepek",
+  "SMAN 1 Pengasih",
+  "SMK Ma'arif 1 Nanggulan",
+  "SMK N 1 Nanggulan",
+  "SMKN 1 Pengasih",
+  "SMKN 2 Pengasih",
+  "SMP Muhammadiyah 1 Sentolo",
+  "SMP N 1 Wates",
+  "SMP N 2 Nanggulan",
+  "SMP Negeri 2 Kalibawang",
+  "SMP Negeri 2 Kokap",
+  "SMP Negeri 4 Samigaluh",
+  "SMPN 1 Temon",
+  "SMPN 1 Wates Unit II",
+  "TK Masyitoh",
+  "TK Pertiwi Pamardi Putra 4"
+ ],
+ "bank": [
+  "BNI",
+  "Badan Usaha Binanun Babar Anyar Desa Kebonharjo. Usaha Simpan Pinjam",
+  "Bank Nusamba Temon",
+  "BRI Kulon Progo",
+  "Bank BPD"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Ayam Goreng Bu Hartin",
+  "rumah makan bu darmi",
+  "burjo",
+  "Karsa Cafe",
+  "Mie Ayam Baso Ceker Miri",
+  "Tahuleg Bu Setun Sudi Mampir",
+  "Geblek Menoreh View",
+  "Kedai Kopi Gong Kulon Progo",
+  "Starbucks",
+  "Kedai Kuliner Kembang Langit",
+  "Kopi Klotok Menoreh",
+  "RIZ BAKERY & CAFE",
+  "Mahaloka Paradise",
+  "YU SUM",
+  "Angkingan (Modern) Tjakruk",
+  "ayam geprek shadian",
+  "D'Srupat Sruput",
+  "Gendhis Resto",
+  "Mie Ayam Ceker dan Bakso Mr. Kiting",
+  "Rumah Makan Pandansari",
+  "Terasloka",
+  "Warung Gepuro",
+  "Warung Makan Lesehan Bu Bono",
+  "Kedai Kopi Pari",
+  "nasi padang",
+  "Skiph",
+  "Warung Afif",
+  "Warung Makan Bu Rosella",
+  "warung mie ayam",
+  "Angkringan Gaul",
+  "Bu Hartin",
+  "D'WEDHANK WISATA SUROLOYO",
+  "Geblek Pari",
+  "Kopi Ampirono",
+  "Kopi Mego",
+  "Mie Ayam Baso @Kriyanan",
+  "PAWON WIDOSARI",
+  "Warung"
+ ],
+ "supermarket": [
+  "BISA MART BUMDES BINANGUN SEJAHTERA NGARGOSARI"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Yogyakarta International Airport",
+  "Wates",
+  "Kedundang",
+  "Sentolo",
+  "Bandar Udara Internasional Yogyakarta",
+  "Terminal Wates",
+  "Terminal"
+ ],
+ "pabrik": [
+  "Pabrik Rokok"
+ ],
+ "sarana_olahraga": [
+  "GOR Desa Wijimulyo"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Kulon Progo"
+ ]
 }

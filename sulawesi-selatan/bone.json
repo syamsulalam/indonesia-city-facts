@@ -219,6 +219,424 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Bone",
     "catatan": ""
    }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Bone",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "Viterna Bone",
+  "Xsport Bone",
+  "ERIK PARFUM"
+ ],
+ "gedung_perkantoran": [
+  "Bone Trade Centre",
+  "Kantor Desa Bune",
+  "Kantor Desa Waetuo",
+  "Penggilingan Beras Empat Saudara",
+  "apotek",
+  "Penjual Bakso",
+  "Permandian Alam Waetuo",
+  "toko",
+  "WR MOTOR BONE"
+ ],
+ "apartemen": [
+  "asrama putri"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Rio Rita",
+  "HOTEL WISATA",
+  "Wisma Matajang",
+  "Bang Ucok Homestay"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Desa Mattiro Deceng",
+  "DETASEMEN C PELOPOR",
+  "Dinas Kesehatan Kab. Bone",
+  "KEJAKSAAN NEGERI BONE",
+  "SATPAS POLRES BONE",
+  "Dinas Kehutanan dan Perkebunan Kab. Bone",
+  "DINAS PERDAGANGAN KAB. BONE",
+  "Dinas Pertanian Tanaman Pangan, Hortikultura Dan Perkebunan",
+  "Kantor Camat Tanete Riattang",
+  "Dinas Peternakan Kab. Bone",
+  "Kantor Distarkim Bone",
+  "Kantor Kelurahan Manurunge",
+  "Kantor PDAM Wae Manurung Kab. Bone",
+  "Rumah Dinas Lapas Watampone",
+  "Kantor Bupati Bone",
+  "Kantor Urusan Agama Kec. Ajangale",
+  "Balai Penyuluh KB Kec. Ajangale",
+  "Balai Penyuluhan KB Kec. Salomekko",
+  "Kantor Camat Ajangale",
+  "Kantor Camat Salomekko",
+  "Kantor Lurah Pompanua",
+  "Kantor Lurah Tanabatue",
+  "Kantor Urusan Agama Kec. Salomekko",
+  "ATR/ BPN Bone",
+  "Badan Penanggulangan Bencana Daerah",
+  "Kantor Kelurahan Pappolo",
+  "Kantor Lurah Pancaitana",
+  "Sekretariat KKKS - KKG - OPS Kec. Ajangale",
+  "Balai Pertemuan Desa Poleonro",
+  "DPRD Kabupaten Bone"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Tenriawaru Bone",
+  "RS Umum Daerah La Mappapenning",
+  "RS Umum Daerah Datu Pancaitana",
+  "RS Hapsah",
+  "RS Tk. IV DR. M. Yasin Bone",
+  "RS Hamuna",
+  "Klinik Ayu Medika",
+  "Klinik Hapsah",
+  "Klinik Madani"
+ ],
+ "klinik": [
+  "Poskesdes Pappolo",
+  "Puskesmas Ajangale",
+  "Posyandu",
+  "Puskesmas Salomekko",
+  "KLINIK NURANNISA AL ISLAMIAH",
+  "Puskesmas Tanah Batue"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SDN 39 Pappolo",
+  "SD Negeri 178 Binuang",
+  "SD Inpres 12/79 Binuang",
+  "SMPN 3 Libureng Kab.Bone",
+  "SD Negeri 2 Manurunge",
+  "SDN 7 Manurunge",
+  "MTs Swasta Asadiyah Uloe",
+  "Sekolah Islam Athirah Boarding School Bone",
+  "SMA Negeri 5 Watampone",
+  "SD Inpres 10/73 Unyi",
+  "SD Inpres 6/75 Pancaitana",
+  "SD Negeri 91 Uloe",
+  "SD Negeri 92 Uloe",
+  "SMA Negeri 1 Patimpeng",
+  "SMA Negeri 1 Salomekko",
+  "SMA Negeri 1 Sibulue",
+  "SMA Negeri 1 Tonra",
+  "SMA Negeri 1 Ulaweng",
+  "SMA Negeri 1 Watampone",
+  "SMA Negeri 11 Bone",
+  "SMA Negeri 14 Bone",
+  "SMA Negeri 16 Bone",
+  "SMA Negeri 17 Bone",
+  "SMA Negeri 18 Bone",
+  "SMA Negeri 2 Bone",
+  "SMA Negeri 2 Watampone",
+  "SMA Negeri 20 Bone",
+  "SMA Negeri 22 Bone",
+  "SMA Negeri 23 Bone",
+  "SMA Negeri 24 Bone",
+  "SMA Negeri 25 Bone",
+  "SMA Negeri 26 Bone",
+  "SMA Negeri 27 Bone",
+  "SMA Negeri 29 Bone",
+  "SMA Negeri 3 Watampone",
+  "SMA Negeri 30 Bone",
+  "SMA Negeri 4 Bone",
+  "SMA Negeri 4 Watampone",
+  "SMA Negeri 5 Bone",
+  "SMA Negeri 6 Bone",
+  "SMA Negeri 8 Bone",
+  "SMP Negeri 1 Salomekko",
+  "MTS AL-HIDAYAH BAKKE",
+  "SD & SMP TAPONG",
+  "SD Laniti",
+  "SD Tanah Batue",
+  "SDN 209 KAJAOLALIDDONG",
+  "SDN 210 LALIDDONG",
+  "SMP NEGERI 4 BAREBBO",
+  "MTSN Baburrahman Waetuo",
+  "SD INP 10/73 Waetuo",
+  "SD INP 6/75 Poleonro",
+  "SD Negeri 108 Pompanua",
+  "SD Negeri 162 Poleonro",
+  "SDN 16 CELLU",
+  "SDN 42 Waetuo",
+  "TK Polesumange Waetuo"
+ ],
+ "bank": [
+  "BRI branch Bone",
+  "Bank Mega",
+  "Bank BTN",
+  "Bank Mandiri",
+  "Bank Sulselbar Cabang Bone",
+  "BRI",
+  "PT Mandala Multi Finance",
+  "PT MEGA FINANCE",
+  "BPR Hasamitra Cabang Bone",
+  "BRI Unit Bukaka",
+  "CIMB Mikro Laju Bone"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Kafe SORE",
+  "RABICA Coffee n Cake",
+  "Fort Café & Music",
+  "Warkop A1",
+  "AA Food & Drink",
+  "Arabian Coffee & Food",
+  "C'Bezt Fried Chicken",
+  "Calon Sarjana",
+  "COFFEE SOCIETY",
+  "D'HOME COFFEE eatery and cafe",
+  "Doctors Cafe",
+  "Eight Outdoor Garden Coffee",
+  "FISHOLIC COFFEE",
+  "KEDAI MORSY",
+  "Queen Pastry & Bakery (Chef Alfira Lukman)",
+  "Rumah Kopi 33",
+  "Warkop Afika",
+  "Warkop Mappasitujue",
+  "Warkop Sahabat",
+  "Warkop ToManurung",
+  "4 CM",
+  "Ainun Jaya",
+  "AR_FOOD AND DRINK",
+  "Barcode Bone",
+  "Cafe Partea",
+  "Cafe Sehat Padaidi",
+  "Dapur MICHIKO",
+  "DoubL3_N Cafe n Resto",
+  "EIGHTY SEVEN CAFE",
+  "HANG OUT DRINK & FOOD",
+  "Heroes Family Karaoke",
+  "Jalkot SI dicawacawai",
+  "KEDAI MANTUL",
+  "Kpk Coffee and Foods",
+  "Lesehan Ladina Watampone",
+  "Lesehan Surabaya",
+  "Nasi Kuning Syantik",
+  "Oke Mie Food n Drink",
+  "Palekko Sidrap",
+  "PERMATA CATERING",
+  "Pondok Pangsit Korem",
+  "Raja Banana Cafe",
+  "Riceboxku Bone",
+  "RM Bringin Jaya",
+  "RM. Larista Watampone",
+  "RM. LUMAYAN BONE",
+  "RM. Prasmanan Flamboyan",
+  "RM. SUNDA Karasa",
+  "Rumah Makan Cobek Sari Watampone",
+  "Rumah Makan Setia Budi",
+  "Rumah Pangsit Mas Kis",
+  "Seruni Catering Cabang Bone",
+  "Uttitonji Kafe",
+  "Victoria Restaurant",
+  "Warkop 23",
+  "Warkop 588",
+  "Warkop Beringin",
+  "Warkop Gema Bone",
+  "Warkop Gemilang Bone",
+  "Warkop Idola",
+  "Warkop Lapmer",
+  "Warkop Makmur",
+  "Warkop Merdeka",
+  "Warkop Orde One",
+  "Warung Ibu'e",
+  "Warung Mantap Bakso Limboto",
+  "Warung Pangkep Sop Konro",
+  "Warung Pecel Mas Eko",
+  "Warung Pepes (WAPES) Bone",
+  "Bakso Bakar Adem Ayem",
+  "Bakso Mas Gareng",
+  "Banana.ID",
+  "BFC Bone Fried Chicken",
+  "Cafe JanjiJiwa",
+  "Cafe Kartika Toddopuli",
+  "Cafe MEKAR",
+  "Centro Cafe",
+  "Coto Makassar Dg Sikki",
+  "Es Teler Sulawesi",
+  "Jurnal Kopi",
+  "Kafe Mas Bro",
+  "Kedai Kopi 17",
+  "Martabak Artomoro 1",
+  "Omer Coffee House",
+  "Orion Coffee",
+  "Pabbalurelletunu (Pa'RT)",
+  "PAP Street Food",
+  "Raja Coffee",
+  "Restoran Lamongan Mr. Tekno",
+  "Rinn Cafe Park",
+  "RM Rono Nasi Kuning",
+  "RM. Ayam Taliwang",
+  "RM. Daeng Tare",
+  "Roti Kenari 47",
+  "Rumah Makan MINANG JAYA",
+  "Rumah Makan New RAMAYANA",
+  "Rumah Makan Thai Sing",
+  "Saoraja Food",
+  "Terang Bulan & Martabak DEN BAGAS",
+  "Uttitonji Food and Coffee",
+  "Warkop La Galigo",
+  "Warkop OGIL",
+  "Warkop ORBA ONE",
+  "Warung BAKSO ISTIMEWA",
+  "Warung Lesehan Mas Bejo",
+  "Warung Makan Asmoro Qondi",
+  "Warung Makan Monggo Mampir",
+  "Warung Makan Pak De",
+  "Warung Mutiara Solo",
+  "Warung Pojok",
+  "Anre Kampong \"Kopi Joss\"",
+  "Bakso Bakar Rasa Rindu",
+  "Boulevard Cafe",
+  "Bubur Ayam & Ketoprak Cirebon",
+  "Coffee Cars Bone",
+  "COTO MAKASSAR VETERAN",
+  "Dapur Ayie",
+  "Depot Mie Ijo",
+  "Dynasty Resto",
+  "Fast Food Restaurant",
+  "Kantin Nurfaizah Polres Bone",
+  "Kedai Kampoeng Coffee",
+  "Kedai Mango Thai Bone",
+  "Kusuka Coffee n Break",
+  "Lesehan Tepi Sawah Merdeka",
+  "Madura Satay Ahmad Munir",
+  "Manunggal Cafe",
+  "OM CANG Ayam Goreng",
+  "Penjual Pisang Peppe",
+  "Raja Gurih",
+  "RM. Kepiting Bone",
+  "Rumah Makan Hidayah",
+  "Sari Laut Mas Udin",
+  "Sate Madura",
+  "Solo Indah Korem Chicken Satay",
+  "Warkop Sederhana",
+  "Warkop Walannae",
+  "Warung \"Rian Kirana\" masakan rumahan",
+  "Warung Ayam Penyet",
+  "Warung Bakso Mas Rasyid",
+  "Warung Bakso Mutiara Solo",
+  "Warung Benteng",
+  "Warung Coto Makassar",
+  "Warung Lamongan",
+  "Warung Makan Dua Putri",
+  "Warung Pangkep \"H. Madjid\"",
+  "Warung Sederhana",
+  "Xiexieboba.bone",
+  "Rasta Cafe & Futsal",
+  "Warung Konro Merdeka",
+  "Kafe",
+  "warung makan"
+ ],
+ "supermarket": [
+  "Snack Kiloan Bone",
+  "Toko \"Normal\"",
+  "SURYA INDAH MH. THAMRIN SWALAYAN",
+  "Toko Basalamah",
+  "TOKO SRC SATU TUJUH",
+  "TOKO VARIA MAJU",
+  "desa lanca baru"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Arung Palakka",
+  "Terminal Penumpang Pelabuhan Bajoe"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Stadion La Patau",
+  "LAPANGAN SEPAKBOLA LAMELLONG"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Raya Mattiro Deceng",
+  "Masjid Agung Bone"
+ ]
 }

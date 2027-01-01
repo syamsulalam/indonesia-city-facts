@@ -251,6 +251,220 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Agam",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Hotel_Maninjau_Indah",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Agam",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "CV. Graha Sungkai",
+  "Kantor Camat Tanjung Mutiara",
+  "Kantor Wali Nagari Tigo Balai",
+  "Kantor Wali Nagari Tiku Selatan",
+  "PLN PADANG LUAR",
+  "Tapian Ratu Camp",
+  "Kantor Wali Nagari Koto Rantang",
+  "Sekretariat Pemuda Balai Baru Tiku"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Maninjau Indah",
+  "Tan Dirih",
+  "Muaro Guesthouse",
+  "Sumatra Ecoresort"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Wali Nagari Duo Koto",
+  "PPSDM Kemendagri Regional Bukittinggi",
+  "Dinas Arsip dan Perpustakaan Kabupaten Agam",
+  "Kantor Camat Tanjung Mutiara",
+  "Kantor Wali Nagari Tigo Balai",
+  "Kantor Wali Nagari Tiku Selatan",
+  "asrama polisi",
+  "Kantor Walinagari Salareh Aia Timur",
+  "Rumah dinas"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Lubuk Basung",
+  "RS Ibu dan Anak Rezki Bunda",
+  "RSUD Lubuk Basung",
+  "PUSKESMAS Ps. Ahad",
+  "KLINIK AISYAH",
+  "Puskesmas Lasi",
+  "puskesmas maninjau",
+  "Puskesmas Tiku",
+  "Pustu Batunanggai"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "SD Negeri 21 Taluak IV Suku",
+  "SMA Negeri 1 Tanjung Raya",
+  "SMAN 1 Matur",
+  "SMAN 1 Tanjung Mutiara",
+  "SMP Negeri 3 Sungai Pua",
+  "SD Negeri 14 Simpang Ampek",
+  "SMA Negeri 1 Ampek Angkek",
+  "SMA Negeri 1 Banuhampu",
+  "SMA Negeri 1 Baso",
+  "SMA Negeri 1 IV Koto",
+  "SMA Negeri 1 Kamang Magek",
+  "SMA Negeri 1 Lubuk Basung",
+  "SMA Negeri 1 Tilatang Kamang",
+  "SMA Negeri 2 Lubuk Basung",
+  "SMA Negeri 3 Lubuk Basung",
+  "SMA Negeri Agam Cendekia",
+  "SMA Negeri 2 IV Koto",
+  "Kompleks SMA N 1 Canduang",
+  "SD N 06 Lasi Mudo",
+  "SDN 07 Lasi Tuo",
+  "MDA Tarbiyyah Islamiyah",
+  "MTsS Terpadu Koto Baru",
+  "SDN 01 Batang Palupuh",
+  "SDN 10 Koto Baru",
+  "MDA Muhammadiyyah Koto Baru",
+  "SDN 23 Koto Baru",
+  "SMPN 2 Tilatang Kamang",
+  "SMPN 3 Palembayan",
+  "TK Perwati Koto Baru",
+  "SD Jorong Batang Masang",
+  "SD Negeri 12 Padang Lua",
+  "SDN 05 Kayu Pasak",
+  "SDN 19 Koto Tinggi",
+  "SMA Negeri 1 Matur",
+  "SMA Negeri 2 Palembayan",
+  "SD Negeri 01 Pasar Tiku",
+  "SDN 21 IV angkek",
+  "SDN 33 Koto Alam",
+  "SDN Balai Limo",
+  "SMK Negeri 1 Matur",
+  "SMP Negeri 2 IV Koto",
+  "TK Aiysyiyah Koto Baru"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [
+  "M Gee Motor",
+  "Mobil 79"
+ ],
+ "restoran_kafe": [
+  "Cafe Kapatoman",
+  "Kadai dapen",
+  "Bakso Mas Tom",
+  "Zalino Waterfront",
+  "Beach Guesthouse - Bagoes Café (Restaurant)",
+  "gorengan ajo",
+  "Kagé Eatery",
+  "House of Rafflesia Luwak Coffee",
+  "Minori Bento",
+  "Restoran Obay",
+  "Rumah Makan Puti Minang",
+  "sederhana",
+  "Warung Lesehan Sampan",
+  "Waterfront Zalino",
+  "Abdul",
+  "Café and Restaurant",
+  "Coffee laboratory",
+  "RM Kelok Manih",
+  "Rumah Makan EVi",
+  "Simpang Raya",
+  "Sonia's restaurant",
+  "Tapian Rajo",
+  "Taruko Coffee & Resto"
+ ],
+ "supermarket": [
+  "Pakan Baso",
+  "Pakan Sinayan",
+  "Pasar Inspres Lubuk Basung",
+  "Pakan Kamih",
+  "Pakan Salasa, Magek"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Simpang Padang Tarab (Eks)",
+  "PT NPM Vircansa Tour Bus",
+  "bus to padang"
+ ],
+ "pabrik": [
+  "Gilingan Padi"
+ ],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Raya Koto Gadang",
+  "Mesjid Raya Bayur"
+ ]
 }

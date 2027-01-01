@@ -435,6 +435,538 @@
     "url": "https://id.wikipedia.org/wiki/Kota_Madiun",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_pusat_perbelanjaan_di_Indonesia",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Madiun",
+    "catatan": ""
+   },
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Madiun",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Citra Puri Kalingga",
+  "Perumahan Nirwana Land",
+  "Citra Puri Majapahit",
+  "Grand Svarnabhumi",
+  "Perumahan Griya Banjarasri",
+  "Perumahan Marshall Mansion"
+ ],
+ "mall": [
+  "Suncity Mall Madiun",
+  "Lawu Plaza Madiun",
+  "Plaza Madiun",
+  "Mall Madiun",
+  "Timbul Jaya Plaza",
+  "Presiden Plaza",
+  "Lawu Plaza",
+  "Matahari",
+  "Sun City Mall"
+ ],
+ "gedung_perkantoran": [
+  "Lawu Plaza",
+  "Foto Copy “Jitu”",
+  "Astra Daihatsu Madiun",
+  "Lumea Beauty House",
+  "Balai Desa Purwosari",
+  "Yamaha Mataram Sakti Madiun",
+  "Plaza Madiun",
+  "PLN ULP Caruban",
+  "Kampus PSDKU UNS Kabupaten Madiun",
+  "Kantor Desa Kaliabu",
+  "Omah Brem",
+  "SDN KALIABU 1",
+  "SDN KALIABU 2",
+  "SDN Kaliabu 3",
+  "TK Desa Kaliabu 1",
+  "TPA Kaliabu",
+  "Balai Desa Tulung",
+  "Fotocopy",
+  "KB. Harapan Permata Bunda",
+  "KERAJINAN KAYU",
+  "Las Hadi",
+  "Polindes Desa Kaliabu"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Sarangan Pernai",
+  "Hotel Asri Syariah",
+  "Hotel Aston",
+  "favehotel Madiun",
+  "Hotel Amaris",
+  "Hotel Merdeka",
+  "Hotel Rachmad Jati",
+  "The Sun Hotel Madiun",
+  "Villa Kandangan"
+ ],
+ "gedung_pemerintah": [
+  "Kantor DPRD Kota Madiun",
+  "KPP Pratama Madiun",
+  "Balai Kota Madiun",
+  "Kantor Kelurahan Ngegong",
+  "Satuan Polisi Pamong Praja",
+  "UPT Pelatihan Kerja (BLK) Madiun",
+  "Bangunsari",
+  "Kantor Kecamatan Kartoharjo Madiun",
+  "Kantor Kelurahan Sogaten",
+  "Posbankum Kelurahan Ngegong",
+  "Asrama Haji Kota Madiun",
+  "BAKORWIL MADIUN",
+  "Dinas Pekerjaan Umum dan Penataan Ruang Kabupaten Madiun",
+  "Dinas Perdagangan, Koperasi dan Usaha Mikro Kabupaten Madiun",
+  "Kantor Kecamatan Dolopo",
+  "Kantor Kelurahan Josenan",
+  "Kantor Kepala Desa Mejayan",
+  "Kantor Pos Kare",
+  "PDAM Kota Madiun",
+  "Pengadilan Negeri",
+  "Rumah Dinas Walikota Madiun",
+  "Badan Pendapatan Daerah (BAPENDA) Kabupaten Madiun",
+  "Bakesbangpol Kabupaten Madiun",
+  "Balai Desa Kresek",
+  "Bappeda Kabupaten Madiun",
+  "BKD Kab. Madiun",
+  "BPKAD Pemerintah Kabupaten Madiun",
+  "Dinas Lingkungan Hidup Kab. Madiun",
+  "Dispora Kabupaten Madiun",
+  "Gedung Padepokan Madiun Kampung Pesilat",
+  "Inspektorat Kab. Madiun",
+  "Kantor BKPH Caruban",
+  "Kantor Desa Glonggong",
+  "Kantor Kecamatan Mejayan",
+  "Kantor Kecamatan Taman",
+  "Kantor Kelurahan Krajan",
+  "kantor kepala desa sidomulyo",
+  "Kantor Pemerintah Kabupaten Madiun (Graha Eka Kapti)",
+  "Kantor Perpustakaan dan Kearsipan Kabupaten Madiun",
+  "Kelurahan Kanigoro",
+  "kelurahan kartoharjo",
+  "Kemenag Kab. Madiun",
+  "Koramil Mejayan",
+  "PDAM Caruban",
+  "Pendopo ROnggo Djomeno",
+  "Pengadilan Agama Kota Madiun",
+  "Pengujian Kendaran Bermotor (Kir) Dinas Perhubungan Kabupaten Madiun",
+  "Perpustakaan Kabupaten Madiun",
+  "PMD Kab. Madiun",
+  "SATPOL PP Kab. Madiun",
+  "TPK Caruban"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Caruban",
+  "RS Umum Daerah Dungus",
+  "RS Umum Daerah Dolopo",
+  "RSUD Kota Madiun",
+  "RSUD Dr. Soedono",
+  "RS Griya Husada Madiun",
+  "RS Islam Siti Aisyah",
+  "RS Manguharjo",
+  "RS Santa Clara",
+  "RS TNI-AD Madiun",
+  "RSIA Al-Hasanah",
+  "Rumah Sakit Umum Daerah Dr. Soedono Madiun",
+  "Puskesmas Balerejo",
+  "RSUD Caruban",
+  "Rumah Sakit Griya Husada",
+  "Rumah Sakit Islam Aisyah Madiun",
+  "Puskesmas Saradan",
+  "Puskesmas Simo",
+  "RS Paru Dungus",
+  "RSUD Dolopo",
+  "RSUD Paru Dungus",
+  "Rumah Sakit TNI-AD (DKT)"
+ ],
+ "klinik": [
+  "Puskesmas Pembantu Klegen",
+  "Puskesmas Ngegong",
+  "Puskesmas Sawahan",
+  "Puskesmas Mejayan",
+  "Posyandu Balita 1",
+  "Puskesmas Milir",
+  "Clinic Pak Heri",
+  "Laboratorium Klinik Kimia Farma"
+ ],
+ "kampus": [
+  "Kampus PSDKU UNS Kabupaten Madiun",
+  "Politeknik Negeri Madiun",
+  "Politeknik Negeri Madiun Kampus 2",
+  "Politeknik Perkeretaapian Indonesia Madiun"
+ ],
+ "sekolah": [
+  "SMA Negeri 1 Madiun",
+  "SMA Negeri 5 Madiun",
+  "SMP Negeri 4 Madiun",
+  "MIT Bakti Ibu Kota Madiun",
+  "PKBM Ka-Er",
+  "Taman Pendidikan Al-Quran Al-Hikmah",
+  "SD Negeri Klegen 1 Madiun",
+  "SDN 03 Kartoharjo",
+  "SMK Negeri 04 Madiun",
+  "SMK Negeri 1 Wonoasri",
+  "SD Negeri 02 Mojorejo",
+  "SD Negeri Sawahan",
+  "SDN Garon 02",
+  "SMP 1 Balerejo",
+  "Madrasah Aliyah Fatwa Alim Tulung",
+  "SD 02 Kartoharjo / Kahuripan",
+  "SD Negeri Glonggong",
+  "SD Negeri Kebonagung 1",
+  "SMAN 2 Caruban",
+  "SMPN 1 Madiun",
+  "MI Islamiyah Madiun",
+  "SD Negeri Pandean 1",
+  "SMKN 1 Madiun",
+  "SMKN 3 Kimia Madiun",
+  "SMPN 1 Jiwan",
+  "Kampus Polindo Madiun",
+  "MI Thoriqul Huda",
+  "MTs",
+  "MTsN 11 Madiun",
+  "Primary School",
+  "SD Negeri 02 Kanigoro",
+  "SDN 1 Mejayan",
+  "SDN Balerejo 1",
+  "SDN Glonggong 03",
+  "SDN Sidomulyo 01",
+  "SMA Negeri 1 Geger",
+  "SMAK PGRI 1 Mejayan",
+  "SMAN 1 Mejayan",
+  "SMAN 1 Wungu",
+  "SMK Negeri 5 Madiun",
+  "SMK PGRI 1 Mejayan",
+  "SMKN 1 Mejayan",
+  "SMPN 1 Mejayan",
+  "SMPN 1 Wungu",
+  "Farmasi School",
+  "MAN 3 Madiun",
+  "MAN Mejayan",
+  "MI Bahrul Ulum Buluh",
+  "MI Bunga Bangsa",
+  "MI Kresna",
+  "MI Salafiyah Barek",
+  "MIN 2 Madiun",
+  "MIN Doho",
+  "MTsN 5 Caruban",
+  "MTsN Kembang Sawit",
+  "RA Fatwa Alim",
+  "SD Endrakila",
+  "SD Guntur",
+  "SD Mlilir 1",
+  "SD Negeri 01 Manisrejo",
+  "SD Negeri Josenan",
+  "SD Negeri Slambur",
+  "SD Pandean 01",
+  "SDN 03 Jatisari",
+  "SDN Bacem",
+  "SDN Balerejo 2",
+  "SDN Kresek 1",
+  "SDN Kresek 2",
+  "SDN Singgahan",
+  "SDN Wungu 1",
+  "SDN Wungu 2",
+  "SDN Wungu 3",
+  "SLB dharma wanita Kebonsari",
+  "SLB Putra Idhata Dolopo",
+  "SMA Muhammadiyah",
+  "SMA Negeri 1 Dolopo",
+  "SMAN 2",
+  "SMK PGRI Wonoasri",
+  "SMK Santo Yusuf",
+  "SMK Taman Siswa Madiun",
+  "SMKN 1 GEGER",
+  "SMKN 1 Kebonsari",
+  "SMP 2 Mejayan",
+  "SMP Muhammadiyah",
+  "SMP Muhammadiyah 2 Caruban",
+  "SMP N 1 Dolopo",
+  "SMP Negeri 1 Saradan",
+  "SMP Negeri 11 Madiun",
+  "SMP Negeri 2 Dolopo",
+  "SMPN 02 Geger",
+  "SMPN 03 Madiun",
+  "SMPN 1 Kebonsari",
+  "SMPN 2",
+  "SMPN 2 Jiwan",
+  "SMPN 2 Kebonsari",
+  "TKK, SDK, SMPK, SMKK St. Bernardus Madiun"
+ ],
+ "bank": [
+  "BNI",
+  "BRI",
+  "Bank BPR Jatim",
+  "bank jatim",
+  "Bank Mandiri",
+  "pegadaian",
+  "Bank BRI cabang perintis kemerdekaan",
+  "BCA Bank",
+  "BCA",
+  "PNM Madiun"
+ ],
+ "showroom_kendaraan": [
+  "Astra Daihatsu Madiun",
+  "Karya Mandiri Motor"
+ ],
+ "restoran_kafe": [
+  "Ayam Goreng Kemangi",
+  "Billions Coffee",
+  "Hakui Kopi",
+  "Coffee Toffee",
+  "Ayam Goreng Nelongso",
+  "Ayam Goreng Pemuda",
+  "Nawasena Garden",
+  "Coffee Sport Center",
+  "Bakso dan Sop Buntut Kondang",
+  "Bovia Steak",
+  "Ayam Pecak Pak Pur",
+  "Es Teh Desa",
+  "Warmindo Sport Center",
+  "i-club",
+  "Koi Ramen Klub",
+  "Rumah Makan Joglo Tirto Ngrowo",
+  "110 Coffee",
+  "Ayam Bakar SB",
+  "Warung Bu Yanti",
+  "Dapur Mamskyy",
+  "Penyetan Tentrem Roso 88",
+  "Pitstop",
+  "Kedai Kita",
+  "Kedai Swasana",
+  "Sate Ayam Ponorogo “Mbak Tari”",
+  "Warung Mak Cik Margo Enjoy 1",
+  "Warung Makan “Melati - Bu Nur”",
+  "Kantin Bengawan",
+  "Lapak Sor Jembatan Rindang Khinanti",
+  "Lestari Abadi",
+  "Mie Ayam Setiyaki",
+  "Sego Sambel “Mbak Luk”",
+  "Warisan Mamaku",
+  "Warung DPR",
+  "Warung Kopi Budaya",
+  "Warung Makan Bu Mia",
+  "Warung Mie Ayam “Pak Item”",
+  "Es Teh Syadam",
+  "Kedai Mbak Fia",
+  "Kopi Riungsenja",
+  "Lapak PKK Kelurahan Mojorejo",
+  "Lontong Tahu Telor “Mak Bibit”",
+  "Parmato Bundo Masakan Padang",
+  "Waroeng Steak Bledek",
+  "Warung Bu Asih",
+  "Warung Bu Dewi",
+  "Warung Bu Djunarti",
+  "Warung Jowo Pojok Ngrowo",
+  "Warung Siang Malam Bu Tumi",
+  "Chatime",
+  "Epic Cafe Madiun",
+  "Kedai Enek-enek.Ae",
+  "Nasi Tempong Mak Ros",
+  "Omah Cabe Madiun",
+  "Pizza Hut",
+  "Point Coffee",
+  "Roti Panggang Asin & Manus",
+  "Seblak Dower Teh Ocha",
+  "Warung Ndeso",
+  "Warung Oregano",
+  "Lampuabang",
+  "Mie Ayam Putra Gunung Kidul 2",
+  "Nasi Pecel Bang Rokhim",
+  "Omah Mie Bali 21",
+  "Teh Jogja",
+  "Warung Bu Warno 88",
+  "Warung’e Arya",
+  "Angkringan Rejeki",
+  "Ayam Jumbo Pak Poen",
+  "Bakso Mie Ayam Bunda 3",
+  "Kedai Poedji",
+  "Mie Ayam Putra Gunung Kidul",
+  "Paratamu",
+  "Rid Barn Cafe",
+  "Rujak Petis Pojok Mbak Pur",
+  "Sambel Welud Mba Ninik",
+  "Soto Ndeso Ayam Kampung Bu Wartinah",
+  "Teras. Serayu",
+  "Tropicali",
+  "Uma Yum Cha",
+  "Warkop RR",
+  "Waroeng Kopi Solar",
+  "Warung Makan Sate Gule Kambing Ngegong",
+  "Warung Moro Wareg “Bu Min”",
+  "Warung Nasi Pecel Bu El",
+  "Warung Slow Capten",
+  "Angkringan & Warung Makan WTB",
+  "Bebek Goreng H. Slamet",
+  "Depot Nasi Pecel \"S. Wiryo\"",
+  "Gado-Gado & Tahu Campur Pak Tomo",
+  "Kedai Wakamsi",
+  "Lesehan Barokah",
+  "Lesehan Pondok Catur Kresek",
+  "Rumah Makan Titin",
+  "Sate Gule Kambing Muda Dungus Madiun",
+  "SURYA SARADAN",
+  "trikopi",
+  "Warkop Natapurna Sogaten",
+  "Warung Bu Joko",
+  "Warung Doyok",
+  "Warung Grojokan Mas Bini",
+  "Warung Makan Mba Wiwin",
+  "WARUNG MAKAN MBOK DARMI",
+  "Warung Pak Rudi",
+  "Warung Pendopo Mbak Ning",
+  "Warung Pletes",
+  "Warung Yuni Sarah",
+  "Icha Oriental Tarzan",
+  "ikio cafe",
+  "Lombok Ijo",
+  "Nasi Pecel mbak Evi caruban",
+  "Ngemplok By Fam",
+  "Rumah Makan BOOM",
+  "Rumah makan Padang Parmato Bundo",
+  "Sleko Kopi rumahan",
+  "Syam Warung CAPING GUNUNG",
+  "Waroeng Lesung Kresek",
+  "Warung Makan Lesehan Wong Desa"
+ ],
+ "supermarket": [
+  "PHOTO COPY",
+  "Carrefour",
+  "Super Indo",
+  "Toko Bahan Bangunan Banjar",
+  "garuda",
+  "Hypermart",
+  "Sun City Mall"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Madiun",
+  "Babadan",
+  "Caruban",
+  "Saradan",
+  "Terminal Caruban",
+  "Terminal Purboyo",
+  "Terminal Tipe B Caruban"
+ ],
+ "pabrik": [
+  "Pabrik Gula Kanigoro",
+  "Kandang Ayam",
+  "Pabrik plastik PT. MITRA JUA ABADI"
+ ],
+ "sarana_olahraga": [
+  "Stadion Wilis",
+  "Stadion Pangeran Timoer",
+  "Lapangan Belakang Smager"
+ ],
+ "tempat_ibadah_besar": [
+  "Islamic Center Madiun",
+  "Masjid Agung Al-Basyariah",
+  "Masjid Agung Baitul Hakim Kota Madiun"
+ ]
 }

@@ -227,6 +227,127 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Mandailing_Natal",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Mandailing_Natal",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Cemara Madina"
+ ],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Studio Radio Start FM",
+  "Telkom Panyabungan"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Istana",
+  "Madina Sejahtera Hotel",
+  "Hotel zam zam",
+  "Redina Hotel"
+ ],
+ "gedung_pemerintah": [
+  "KPUD Madina",
+  "Badan Perencanaan Pembangunan Daerah Kabupaten Mandailing Natal",
+  "Kantor Bupati Mandailing Natal"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Panyabungan",
+  "RS Umum Armina Madina Panyabungan",
+  "RS Umum Permata Madina Panyabungan",
+  "RS Umum Daerah dr. Husni Thamrin",
+  "RSUD Panyabungan",
+  "Rumah Sakit Armina Panyabungan",
+  "Rumah Sakit Umum Daerah Panyabungan"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "SMP N 2 Panyabungan",
+  "Pesantren Darul Ikhlas Dalanlidang",
+  "SD 142590 Dalanlidang",
+  "SD N",
+  "SD N 1468468 Aek Galoga",
+  "SMA N 1 Panyabungan",
+  "SMK N 1 Panyabungan",
+  "SD N 144450 Pidoli"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Rumah makan paranginan",
+  "tempat berjualan makanan",
+  "Wisman Resaurant"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Abdul Haris Nasution",
+  "Terminal Kotanopan"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Raya al-Abror",
+  "Masjid Raya Kotanopan",
+  "Masjid Raya Panyabungan"
+ ]
 }

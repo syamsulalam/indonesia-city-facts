@@ -203,6 +203,113 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Boven_Digoel",
     "catatan": ""
    }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Boven_Digoel",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "camppttu",
+  "mess PTTU asiki"
+ ],
+ "gedung_perkantoran": [
+  "Kantor TSE Group"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "Kantor Bupati Boven"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Boven Digoel",
+  "RS Bergerak Kabupaten Boven Digoel",
+  "Klinik Asiki"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "MTs Hidayatullah",
+  "SMA Negeri 1 Tanah Merah",
+  "SMA Negeri Asiki"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "No Kopi No Hepi"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Tanah Merah",
+  "Bandar Udara Mindiptana",
+  "Bandar Udara Bomakia",
+  "Bandar Udara Manggelum",
+  "Bandar Udara Wanggemalo",
+  "Bandar Udara Yaniruma",
+  "Dewok",
+  "JAIR",
+  "Kaesah",
+  "Waliburu",
+  "Lapangan Terbang Korowai Batu",
+  "Pelabuhan Ampera Tanah Merah",
+  "Subur Boven Digoel",
+  "Wagai"
+ ],
+ "pabrik": [
+  "Industri PT. Korindo Abadi"
+ ],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

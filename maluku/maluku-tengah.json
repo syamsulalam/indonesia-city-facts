@@ -227,6 +227,356 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Maluku_Tengah",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Maluku_Tengah",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pertemuan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Ai village"
+ ],
+ "mall": [],
+ "gedung_perkantoran": [
+  "SMA Alhilal Tehoru",
+  "PT Anugrah Tehoru Manise",
+  "TPQ An-Nur",
+  "Kantor Sentar Bisnis Nusa Karya",
+  "Tk. Tomia Baru",
+  "Koperasi dan UKM",
+  "PT.TELKOM",
+  "Lembaga Pemasyarakatan Banda"
+ ],
+ "apartemen": [
+  "Mess Pos SAR Banda"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Baba Lagoon Hotel",
+  "The Maulana Hotel",
+  "The Natsepa Resort",
+  "Cilu Bintang Estate",
+  "Onemay Hotel",
+  "Mahu Lodge and Diving",
+  "Hotel Irene",
+  "Mutiara Guesthouse",
+  "Gamalama",
+  "Hotel Selecta",
+  "Penginapan Pulau Terapung",
+  "Cape Paperu Resort & Spa",
+  "D'Kabong Sirih Homestay",
+  "Homestay Rahmat",
+  "Hotel Ribka",
+  "Penginapan Likes",
+  "Rifan Guest House"
+ ],
+ "gedung_pemerintah": [
+  "Balai Taman Nasional Manusel",
+  "Balai Desa",
+  "Balai Warga",
+  "kantor KPLP DISHUB",
+  "Balai Desa Kanikeh",
+  "KANDEPAG",
+  "Kantor BAPPLITBANGDA",
+  "Kantor BNPB",
+  "Kantor Dinas Kominfo",
+  "Kantor Kominfo",
+  "Kantor CAPIL, BAPENDA, BKPMD, DISBUDPAR",
+  "Kantor Desa / Negeri Administratif Tanah Rata",
+  "Kantor Dinas Pendidikan",
+  "Kantor Pengadilan",
+  "Kantor Resort Mosso Balai taman Nasional Manusela",
+  "Koperasi dan UKM",
+  "Pengadilan Agama",
+  "Perpustakaan Daerah",
+  "Balai Desa Liang",
+  "Kantor Bupati",
+  "Kelurahan Ampera",
+  "Aula Kantor Camat Kecamatan Tehoru",
+  "Balai Dusun Selumena",
+  "Kantor Camat Salahutu",
+  "Kantor Resort Saunulu, SPTN Wil.II Tehoru, Balai TN Manusela",
+  "Pendopo",
+  "Kantor Kelurahan Hollo",
+  "Balai Negeri Namto",
+  "Baruga Negeri Tanah Rata",
+  "Kantor BKSDA Banda",
+  "Kantor BMKG Banda",
+  "Kantor BPN Kampung Baru",
+  "Kantor Camat Banda",
+  "Kantor Desa Dwiwarna",
+  "Kantor Desa Merdeka",
+  "Kantor Desa Rajawali",
+  "Kantor Desa/Negeri Kampung Baru",
+  "Kantor Kejaksaan Banda Neira",
+  "Kantor KUA Banda",
+  "Kantor Vulkanologi dan Mitigasi Bencana Banda Neira",
+  "Lembaga Pemasyarakatan Banda",
+  "Pos SAR Banda",
+  "Stasiun Radio Pantai Banda Neira",
+  "UPT Samsat Banda"
+ ],
+ "rumah_sakit": [
+  "RS Umum Saparua",
+  "RS Umum Daerah dr. Ishak Umarella",
+  "RS Umum Masohi",
+  "RS Umum Daerah Banda",
+  "RSU KOTA MASOHI",
+  "Rumah Sakit Dr. Ishak Umarella",
+  "RSUD Saparua",
+  "RSUD Banda"
+ ],
+ "klinik": [
+  "Puskesmas Tehoru",
+  "Poskesdes",
+  "Poskosdes Namasula",
+  "Pustu",
+  "PUSTU HATUMETE",
+  "pustu mosso",
+  "Rumah Pintar",
+  "Poskesdes Sakanusa",
+  "Puskesmas Tulehu",
+  "Puskesmas Allang",
+  "Puskesmas Ameth",
+  "Puskesmas Haruku-Sameth",
+  "Puskesmas Hila",
+  "Puskesmas Hitu",
+  "Puskesmas Pembantu (Pustu) Tanah Rata",
+  "Puskesmas Pelauw",
+  "Puskesmas Neira",
+  "Posyandu Melati"
+ ],
+ "kampus": [
+  "Poltek Banda",
+  "Universitas Banda Neira UBN"
+ ],
+ "sekolah": [
+  "SD Negeri supulessy",
+  "smp 159 maluku tengah",
+  "SMP Negeri 73 maluku tengah",
+  "MIN 4 Maluku Tengah",
+  "MTs Alhilaal Tehoru",
+  "SD 261 Maluku Tengah",
+  "SD INPRES 103",
+  "SD MADRASAH",
+  "SD Muhammadiyah Suhuputih",
+  "SD N 311",
+  "SMA 51 MALTENG",
+  "SMA Alhilal Tehoru",
+  "SMA Muhammadiyah Misa",
+  "SMA N 25",
+  "SMK Negeri 59 Maluku Tengah",
+  "SMP ALHILAL",
+  "SMP N 51",
+  "Tsanawiyah",
+  "SD NEGERI 102 MALUKU TENGAH",
+  "SD Negeri 272 Maluku Tengah",
+  "SD Negeri 45 Maluku Tengah",
+  "SD Negeri 47 Maluku Tengah",
+  "SD NEGERI 62 MOSSO",
+  "SD Negeri 74",
+  "SDN 115 Maluku Tengah",
+  "SDN Salamahu, Misa",
+  "SMA PGRI 14 hatu",
+  "SMP 36",
+  "SMP Negeri 111 Maluku Tengah",
+  "SMP NEGERI MOSSO",
+  "SMP PGRI HATU",
+  "Kawasan Sekolah",
+  "MTs",
+  "SD Kristen Saunulu",
+  "SD Negeri 287 Maluku Tengah",
+  "sd negeri 38 malteng",
+  "SD Inpres Sakanusa",
+  "SDN 2 MALUKU TENGAH",
+  "SMA Negeri 9 Maluku Tengah",
+  "SMP NEGERI 5 LEIHITU",
+  "madrasa ibtidaiyah",
+  "SD KRISTEN HATU",
+  "SD Negeri Kariuw",
+  "SD Kristen Piliana",
+  "SMA NEGERI 2 LEIHITU",
+  "SMP Negeri 105 Maluku Tengah",
+  "SD Negeri MAraina",
+  "Madrasah Aliyah Negeri Banda Neira",
+  "Madrasah Tsanawiyah Neira",
+  "PAUD Ar- Rasyid Neira",
+  "SD Gotong Royong Saptamarga",
+  "SD INPRES KAITETU",
+  "SD NEGERI 106 MALUKU TENGAH",
+  "SD YPPK Kanikeh",
+  "SDN 1 Neira",
+  "SDN 2 Banda Neira",
+  "SDN 235 Maluku Tengah",
+  "SDN 4 Neira",
+  "SDN 92 Maluku Tengah",
+  "SMK Negeri 3 Maluku Tengah",
+  "Smp N 3 Tehoru Satu atap",
+  "Smp N 3 Tehou Satu Atap",
+  "SMP Negeri 1 Banda Neira",
+  "SMP Negeri 4 Tehoru",
+  "SMP PGRI Banda",
+  "Kumber school",
+  "Madrasah Ibtidaiyah",
+  "SD Inpres Namto D2",
+  "SD Inpres Tanah Rata",
+  "SMA Negeri 1 Masohi",
+  "SMAN 1 Maluku Tengah",
+  "SMP Negeri 1 masohi",
+  "SMP Negeri 6 Satap Banda",
+  "TK Aisyiah Bustanul Athfal",
+  "Walang school"
+ ],
+ "bank": [
+  "BANK BRI UNIT",
+  "Bank Moderen",
+  "BANK MALUKU",
+  "Bank Maluku Malut",
+  "Bank BRI",
+  "Bank Mandiri"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Rumah Makan Putra Sunda",
+  "Rumah Makan Transit",
+  "Restoran",
+  "Dulang patita Kuliner & cafe",
+  "Arabica cafe",
+  "Café DKRF",
+  "Delfika",
+  "Indon. food",
+  "Kedai Es Kamitri (cendol,dll)",
+  "Kedai Kopi Serenade",
+  "Nama Sawar",
+  "Nutmeg cafe",
+  "Paparisa Bandrey",
+  "RM Dulang Raja",
+  "Angkringan Bumneg Dwiwarna",
+  "best place for fruits and Rujak",
+  "Forest view Cafe",
+  "Kafe Kayu Manis",
+  "Kafe Paparipi",
+  "Kafe Walang Pasir Putih Malole",
+  "RM Sidodadi",
+  "Rumah Makan Abhy",
+  "Rumah Makan Kampung Baru",
+  "Syifa Cafe",
+  "Terang Bulan Mas Bro",
+  "Warung Makan Ibu Nanang",
+  "Warung Makan Saung Kuning"
+ ],
+ "supermarket": [
+  "Supermarkt"
+ ],
+ "gedung_pertemuan": [
+  "Gedung OK Makatita"
+ ],
+ "hub_transportasi": [
+  "Bandar Udara Bandaneira",
+  "Bandar Udara Amahai",
+  "Bandar Udara Wahai",
+  "Pelabuhan Banda Naira",
+  "Pelabuhan Laut Tehoru",
+  "Tambatan Perahu Pondok",
+  "Hila-Tahoku pelabuhan speedboat",
+  "Kota Saparua",
+  "Terminal Binaya"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Raya Ukhuwah",
+  "Masjid Raya Tehoru"
+ ]
 }

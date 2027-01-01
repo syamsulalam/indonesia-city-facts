@@ -251,6 +251,155 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Tapanuli_Utara",
     "catatan": ""
    }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Tapanuli_Utara",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Tapanuli_Utara",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Arirang27 Homestay",
+  "Wisma Muara Nauli",
+  "Boli-Boli Hotel",
+  "Hotel Bali",
+  "Hotel Safari",
+  "Hineni Hotel",
+  "Hotel Pasifik",
+  "Noah Hotel"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Bupati Tapanuli Utara",
+  "Dinas Ketenagakerjaan Kabupaten Tapanuli Utara",
+  "Dinas Koperasi Usaha Kecil Dan Menengah",
+  "Dinas Sosial",
+  "Kantor Kepala Desa",
+  "Kantor Pengacara Negara",
+  "Kantor Urusan Agama",
+  "Dharma Wanita Persatuan",
+  "Kantor Camat Pahae Julu",
+  "Mess Pemprovsu Tarutung",
+  "Kantor Kementarian Agama",
+  "Kantor Kepala Desa Silangkitang",
+  "Kantor Kepala Desa Sitoluama"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Tarutung",
+  "RS Umum Sint Lucia",
+  "Rumah Sakit Umum Tarutung"
+ ],
+ "klinik": [
+  "Puskesmas Pembantu Pansurnapitu",
+  "Puskesmas Sarulla",
+  "Praktek Bidan"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SMK St. Nahanson Parapat Sipoholon",
+  "SD Negeri Siambolas, Desa Paniaran",
+  "SMA Swasta HKBP 1 Tarutung",
+  "Madrasah Nurul Hasanah",
+  "Madrasah Tsanawiyah Swasta",
+  "SD Negeri 173243 Aek Botik",
+  "SD Negeri 173120 Hutabarat",
+  "SD Negeri 173239 Pangaloan",
+  "SMP Negeri 5 Adiankoting"
+ ],
+ "bank": [
+  "BRI",
+  "Bank Rakyat Indonesia",
+  "Bank Sumut"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Tadaima Coffe",
+  "Afternoon Cafe and kitchen",
+  "Restaurant Bali",
+  "Rumah Makan Islam",
+  "Rumah Makan Khas Batak & Pemandian Air Panas"
+ ],
+ "supermarket": [
+  "Alfamidi"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Internasional Sisingamangaraja XII",
+  "Angkut Terminal"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Raya Al Jihad",
+  "Masjid Raya al-Munawwar",
+  "Masjid Raya as-Salam"
+ ]
 }

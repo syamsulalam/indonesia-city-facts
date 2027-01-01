@@ -267,6 +267,217 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Bondowoso",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_pusat_perbelanjaan_di_Indonesia",
+    "catatan": ""
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Bondowoso",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Bondowoso",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Citra Raya Residence",
+  "Kelapa Gading Regency",
+  "Permata Bataan"
+ ],
+ "mall": [
+  "Citiplaza Bondowoso"
+ ],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Ijen View",
+  "Baratha Hotel & Coffee",
+  "Grand Padis Hotel",
+  "Ijen View",
+  "Palm Hotel",
+  "Catimor",
+  "Ijen View Hotel & Resort",
+  "Rollaas"
+ ],
+ "gedung_pemerintah": [
+  "KANTOR DESA DAWUHAN",
+  "balai desa",
+  "Kantor Desa Kalianyar",
+  "Kantor DPRD Kab. Bondowoso",
+  "Kantor Desa Maesan",
+  "Bappeda Bondowoso",
+  "Kantor Bupati Bondowoso",
+  "Kantor Kepala Desa Pejagan",
+  "Kantor Samsat Bondowoso",
+  "Kominfo BONDOWOSO",
+  "Pengadilan Agama Bondowoso",
+  "Kantor Desa Suger Lor",
+  "Kantor Desa Sukowiryo",
+  "Kantor Desa Taman",
+  "Kantor Kecamatan Grujugan",
+  "Kantor Kecamatan Jambesari",
+  "Kantor Kepala Desa Pancoran",
+  "Kantor PDAM Bondowoso",
+  "Kantor Urusan Agama Maesan",
+  "KantorDesa Penanggungan",
+  "Komisi Pemilihan Umum Bondowoso"
+ ],
+ "rumah_sakit": [
+  "RS Umum dr. H. Koesnadi Bondowoso",
+  "RS Bhayangkara Bondowoso",
+  "RS Mitra Medika Bondowoso",
+  "RS Cahya Medika",
+  "Puskesmas Tlogosari",
+  "RS Bhayangkara",
+  "RS NU",
+  "RSUD Koesnadi",
+  "Rumah Sakit Mitra Medika"
+ ],
+ "klinik": [
+  "puskesmas desa",
+  "Puskesmas Grujugan"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "Kantor SD Kalianyar",
+  "SD Kalianyar",
+  "Mts",
+  "sekolah SD impres 2",
+  "SDN KARANGMELOK 2",
+  "SMA Muhammadiyah Bondowoso",
+  "SMP Katholik Bondowoso",
+  "MI At-Taqwa",
+  "MISNURULULUMCINDOGO",
+  "MTS At-Taqwa",
+  "Ponpes Fajrul Huda wal Iman",
+  "SD Pejaten 1",
+  "SD Pejaten 2",
+  "SDN Dabasah 01",
+  "SDN Dabasah 02",
+  "SDN Dabasah 03",
+  "SDN Dabasah 5",
+  "SDN Kotakulon 1",
+  "SMA Negeri 1 Tenggarang",
+  "SMA Negeri 3 Bondowoso",
+  "SMAN 2 Bondowoso",
+  "SMP 1 Bondowoso",
+  "SMP Negeri 2 Tenggarang",
+  "SMP Negeri 3 Bondowoso",
+  "SMP Negeri 6 Bondowoso",
+  "SMPN 4 Bondowoso",
+  "TK At-Taqwa"
+ ],
+ "bank": [
+  "Koprasi BPR",
+  "BNI",
+  "BRI",
+  "Bank BPD Jatim",
+  "Bank Mandiri",
+  "BTPN"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "KOPI PERSAHABATAN | KOPI IJEN BONDOWOSO",
+  "Conato Cafe",
+  "Mie dan Bakso Pak Kromo",
+  "Awanna Resto & Cafe",
+  "Bakso",
+  "Photokopi",
+  "The Terras"
+ ],
+ "supermarket": [
+  "Pasar Maesan",
+  "Indomaret Wonosari",
+  "Pasar Wonosari"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Terminal Bondowoso"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Gelora PELITA",
+  "Stadion Magenda"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Bondowoso"
+ ]
 }

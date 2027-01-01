@@ -243,6 +243,160 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Bengkayang",
     "catatan": ""
    }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Bengkayang",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Kahyangan Resort Bengkayang",
+  "Lala Golden Bengkayang"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Desa Aris",
+  "Kantor Desa Capkala",
+  "Kantor Desa Cipta Karya",
+  "Kantor Desa Karimunting",
+  "Kantor Desa Karya Bhakti",
+  "KANTOR DESA KUMBA",
+  "Kantor Desa Mandor",
+  "Kantor Desa Pawangi",
+  "Kantor Desa Rukmajaya",
+  "Kantor Desa Sebandut",
+  "Kantor Desa Serindu",
+  "Kantor Desa Setanduk",
+  "Kantor Desa Suka Bangun",
+  "Kantor Desa Suka Maju",
+  "Kantor Desa Sungai Duri",
+  "Kantor Desa Sungai Jaga A",
+  "Kantor Desa Sungai Jaga B",
+  "Kantor Desa Sungai Keran",
+  "Kantor Desa Sungai Pangkalan I",
+  "Kantor Desa Sungai Pangkalan II",
+  "Kantor Desa Sungai Raya",
+  "Kantor Kecamatan Capkala",
+  "Kantor Kecamatan Sungai Betung",
+  "Kantor Kecamatan Sungai Raya",
+  "PLBN Jagoi Babang",
+  "Kantor Desa Bani Amas",
+  "Kantor Desa Belimbing",
+  "Kantor Desa Gua",
+  "Kantor Desa Lamolda",
+  "Kantor Desa Lesabela",
+  "Kantor Desa Magmagan Karya",
+  "Kantor Desa Sekida",
+  "Kantor Desa Setia Budi",
+  "Kantor Desa Tiga Berkat",
+  "Kantor Kecamatan Bengkayang",
+  "Kantor Kecamatan Ledo",
+  "Kantor Kecamatan Lembah Bawang",
+  "Kantor Kecamatan Samalantan",
+  "Kantor Kelurahan Bumi Emas",
+  "Kantor Kelurahan Sebalo",
+  "Kantor Desa Malo Jelayan",
+  "Kantor Desa Sengkaruh",
+  "Kantor Kecamatan Lumar",
+  "Kantor Kecamatan Teriak",
+  "Poskesdes Sengkaruh"
+ ],
+ "rumah_sakit": [
+  "RSU Bethesda Serukam",
+  "RSUD Bengkayang",
+  "Rumah Sakit Bethesda Serukam"
+ ],
+ "klinik": [
+  "Poskesdes Sengkaruh",
+  "Poskesdes Malo Jelayan",
+  "Puskesmas Lumar"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SDN 05 Saparan",
+  "SMPN 02 Jagoi Babang",
+  "SDN 01 KETIAT",
+  "SDN 02 BENGKAYANG",
+  "SDN 03 BENGKAYANG",
+  "SDN 03 MADAS",
+  "SDN 04 Bengkayang",
+  "SDN 04 SEKARUH",
+  "SDN 05 TEMU",
+  "SDN 06 BELANGKO",
+  "SDN 07 DUNGKAN",
+  "SDN 07 SEBALO",
+  "SDN 08 SENTIBAK",
+  "SDN 09 RANGKANG",
+  "SDN 13 TRANS RANGKANG",
+  "SDN 15 BENTENG",
+  "SDN05 LAMA SEMALAT"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "PADMA"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Pangkalan Udara Harry Hadisoemantri"
+ ],
+ "pabrik": [
+  "Patiware"
+ ],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

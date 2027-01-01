@@ -243,6 +243,165 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Tanjung_Jabung_Timur",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Tanjung_Jabung_Timur",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Desa Lambur I",
+  "Kantor Bupati Tanjung Jabung Timur",
+  "Kantor Camat Rantau Rasau",
+  "Kantor Kepala Desa Jatimulyo",
+  "Kantor Camat Dendang",
+  "Kantor Camat Geragai",
+  "Kantor Camat Mendahara",
+  "Kantor Camat Mendahara Ulu",
+  "Kantor Camat Muara Sabak Barat",
+  "Kantor Camat Nipah Panjang",
+  "Kantor Camat Sadu",
+  "Kantor Desa Bukit Tempurung",
+  "Kantor Desa Sungai Rambut",
+  "Kantor Desa Sungai Tering",
+  "Kantor Desa Sungai Toman",
+  "Kantor Kelurahan Rantau Indah",
+  "Kantor Kepala Desa Sido Mukti",
+  "Kantor Lurah Bandar Jaya",
+  "Kantor Lurah Kampung Singkep",
+  "Kantor Lurah Parit Culum I",
+  "Polsek Mendahara Ulu",
+  "Kantor Lurah"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "Perpustakaan Umum Daerah Muara Sabak",
+  "Kantor Desa Lambur I",
+  "DPRD Tanjabtim",
+  "Kantor Bupati Tanjung Jabung Timur",
+  "Kantor Camat Rantau Rasau",
+  "Kantor Kepala Desa Jatimulyo",
+  "Kantor Camat Dendang",
+  "Kantor Camat Geragai",
+  "Kantor Camat Mendahara",
+  "Kantor Camat Mendahara Ulu",
+  "Kantor Camat Muara Sabak Barat",
+  "Kantor Camat Nipah Panjang",
+  "Kantor Camat Sadu",
+  "Kantor Desa Bukit Tempurung",
+  "Kantor Desa Sungai Rambut",
+  "Kantor Desa Sungai Tering",
+  "Kantor Desa Sungai Toman",
+  "Kantor Kelurahan Rantau Indah",
+  "Kantor Kepala Desa Sido Mukti",
+  "Kantor Lurah Bandar Jaya",
+  "Kantor Lurah Kampung Singkep",
+  "Kantor Lurah Parit Culum I",
+  "Kejaksaan Negeri",
+  "BPN Tanjabtim",
+  "Kantor Camat Berbak",
+  "KPHP Tanjung Jabung Timur",
+  "Manggala Agni Daops Bukit Tempurung"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Nurdin Hamzah",
+  "RSUD Nurdin Hamzah"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "SMP Negeri 16 Tanjung Jabung Timur",
+  "SD Negeri 37 Sungai Raya",
+  "SD Negeri 175 Kota Kandis Dendang",
+  "SD Negeri 213 Kota Raja",
+  "SD Negeri 216 Dendang",
+  "SD Negeri 29 Pangkal Duri",
+  "SD Negeri 56 Sungai Rambut",
+  "SD Negeri 6 Pangkal Duri",
+  "SD Negeri 62 Mendahara Tengah",
+  "SMPN 9 Tanjung Jabung Timur",
+  "MAS Subulussalam",
+  "MTs Subulussalam",
+  "SD Negeri 100 Jatimulyo",
+  "SD Negeri 146 Tanjung Solok",
+  "SD Negeri 149 Tri Mulya",
+  "SD Negeri 234 Sungai Aur",
+  "SD Negeri 3 Tanjung Solok",
+  "SD Negeri 30 Kampung Laut",
+  "SD Negeri 64 Sungai Ayam",
+  "SD Negeri 95 Rantau Indah",
+  "SD Negeri 97 Catur Rahayu",
+  "SMP Negeri 22 Tanjung Jabung Timur",
+  "SMP Negeri 25 Tanjung Jabung Timur",
+  "MIS Subussalam",
+  "SD Negeri 215 Sei Toman",
+  "SMA Negeri 6 Tanjung Jabung Timur",
+  "SMA Negeri 7 Tanjung Jabung Timur",
+  "SMP Negeri 30 Tanjung Jabung Timur",
+  "SMP Negeri 31 Tanjung Jabung Timur",
+  "Madrasah"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "RM Aulya",
+  "B Café"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Gelora Paduka Berhala"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung"
+ ]
 }

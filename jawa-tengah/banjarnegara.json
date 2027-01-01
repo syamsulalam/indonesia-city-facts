@@ -267,6 +267,223 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Banjarnegara",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Banjarnegara",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "perumahan warga"
+ ],
+ "mall": [
+  "Depo Pelita Banjarnegara"
+ ],
+ "gedung_perkantoran": [
+  "Kantor Kepala Desa Kalimandi",
+  "Kompleks Ruko Gembongan",
+  "Kementrian Agama - Kantor Urusan Agama Kecamatan Wanadadi",
+  "Gedung Golkar",
+  "Bank Surya Yuda",
+  "Kantor Desa Plumbungan",
+  "PAUD Plumbungan",
+  "SD 3 Plumbungan"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Garuda",
+  "Awana farmhouse",
+  "Homestay Limaran",
+  "Hotel Nyaman"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Kepala Desa Kalimandi",
+  "Kantor Pelayanan Perbendaharaan Negara Banjarnegara",
+  "Kantor Kecamatan Sigaluh",
+  "Dinas Perhubungan Kab. Banjarnegara",
+  "Kantor Kepala Desa Gembongan",
+  "Kantor Urusan Agama Kecamatan Sigaluh",
+  "Kantor Kecamatan Wanayasa",
+  "Polres Banjarnegara",
+  "Balai Desa Batur",
+  "Kantor Kecamatan Batur",
+  "Kantor Samsat Banjarnegara",
+  "Pendapa Dipayudha Adigraha",
+  "Polsek Sigaluh"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Hj. Anna Lasmanah Banjarnegara",
+  "RS Umum Islam Banjarnegara",
+  "RS Umum Emmanuel",
+  "RS Umum PKU Muhammadiyah Banjarnegara",
+  "Raudha Medical Center",
+  "RSUD Hj. Anna Lasmanah Kolopaking",
+  "PKD Plumbungan",
+  "Puskesmas 1 Batur",
+  "Puskesmas Pembantu Desa Kecepit"
+ ],
+ "klinik": [
+  "Markas PMI Kabupaten Banjarnegara",
+  "Pusksmas 1 Sigaluh"
+ ],
+ "kampus": [
+  "STIT Tunas Bangsa",
+  "Politeknik Banjarnegara"
+ ],
+ "sekolah": [
+  "SD Negeri 1 Derik",
+  "SD Negeri 2 Gembongan",
+  "MI Muhammadiyah Bawang",
+  "TK Pertiwi",
+  "TK PGRI CIPTORINI",
+  "Pondok Modern Sabillurrosyad Muhammadiyah Banjarnegara Kampus 1",
+  "SMK Negeri 2 Bawang",
+  "RA Guppi Gembongan",
+  "SD N 1 Tempuran",
+  "SD N 1 Wanayasa",
+  "SMA Negeri 1 Sigaluh",
+  "SMP N 1 Wanayasa",
+  "SMP Negeri 1 Bawang"
+ ],
+ "bank": [
+  "Bank Surya Yuda",
+  "BRI",
+  "Bank Jateng KCP Wanadadi",
+  "Bni"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Doyan Ayam Batur, Banjarnegara",
+  "Serayu Adventure Indonesia",
+  "The Pikas",
+  "Warung",
+  "Food & Wool Shop",
+  "Laylee",
+  "Rumah Makan Henny"
+ ],
+ "supermarket": [
+  "Dieng Grosir & Ritel",
+  "Kompleks Ruko Desa Gembongan-Sigaluh",
+  "Pasar Madukara",
+  "Pasar Salak Banjarnegara"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Terminal Banjarnegara"
+ ],
+ "pabrik": [
+  "Penggilingan Beras 쌀 도정기",
+  "PT. Falcata Jaya Makmur Banjarnegara",
+  "PT Serayu Makmur Kayuindo"
+ ],
+ "sarana_olahraga": [
+  "Lapangan 'Cindemas' Gembongan",
+  "Lapangan Desa Clapar",
+  "Lapangan SD Negeri 2 Gembongan",
+  "Lapangan",
+  "Lapangan Desa Sigaluh",
+  "Lapangan Mantrianom",
+  "Stadion Banjarngara"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Islamic Center Ash-Shiddiq"
+ ]
 }

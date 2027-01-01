@@ -219,6 +219,126 @@
     "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=27&pemda=01",
     "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Halmahera_Tengah",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "CAPIL"
+ ],
+ "apartemen": [
+  "Tanjung Ulie Camp（丹江坞）",
+  "rusunawa wedana"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Weda Resort"
+ ],
+ "gedung_pemerintah": [],
+ "rumah_sakit": [
+  "RS Umum Daerah Weda",
+  "Wedas Hospital"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "ALI PATANI",
+  "ALIA PATANI",
+  "SD IMRES YEYSOWO",
+  "SEKOLAH TK",
+  "SIFF",
+  "SMK 7 HALTENG",
+  "MTS",
+  "SD SIF",
+  "SD WAILEGI",
+  "SD YEYSOWO",
+  "SMA Negeri 1 Halmahera Tengah",
+  "SMA Negeri 2 Halmahera Tengah",
+  "SMA Negeri 4 Halmahera Tengah",
+  "SMA Negeri 6 Halmahera Tengah",
+  "SMA Negeri 7 Halmahera Tengah",
+  "SMA Negeri 9 Halmahera Tengah",
+  "SMP 2 HALTENG"
+ ],
+ "bank": [
+  "Bank BRI",
+  "BNI",
+  "Mandiri"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Kedai Rumah Katu Puncak Goyeng",
+  "YOMA cafe & eatery"
+ ],
+ "supermarket": [
+  "Pasar Fidi Weda"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Terminal Fidi Weda",
+  "Pelabuhan Laut Weda",
+  "Lapangan Terbang Weda PT Nikel"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

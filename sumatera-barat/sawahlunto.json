@@ -235,6 +235,151 @@
     "url": "https://id.wikipedia.org/wiki/Kota_Sawahlunto",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Khas_Ombilin_Sawahlunto",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Kota_Sawahlunto",
+    "catatan": ""
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Sawahlunto",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "saka ombilin heritage A",
+  "ClubHouse Saka Ombilin"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Khas Ombilin Hotel",
+  "Saka Ombilin Heritage Hotel",
+  "saka ombilin heritage A",
+  "saka ombilin herigae hotel",
+  "ClubHouse Saka Ombilin",
+  "Hotel khas ombilin",
+  "Vila W 14"
+ ],
+ "gedung_pemerintah": [
+  "Balai Kota Sawahlunto"
+ ],
+ "rumah_sakit": [
+  "RSUD Kota Sawahlunto",
+  "Rumah Sakit Umum Daerah Sawahlunto",
+  "Puskesmas Silungkang"
+ ],
+ "klinik": [
+  "Pondok Bersalin Desa Kumbayau"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SD Islam Terpadu Islahul Ummah",
+  "TK-SD Santa Lucia Sawahlunto",
+  "SD Negeri 10 Tanah Lapang",
+  "SD Negeri 13 Pasar Remaja",
+  "SDN 05 MUARO KALABAN"
+ ],
+ "bank": [
+  "Bank Mandiri",
+  "BRI",
+  "PT. Bank Syariah Mandiri"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Berested Resto KTV",
+  "Pisang Krenyes Silungkang",
+  "de ombilin resto"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Muaro Kalaban",
+  "Sawahlunto"
+ ],
+ "pabrik": [
+  "Sizing Plant",
+  "Anyaman Lidi Bunga Tanjung"
+ ],
+ "sarana_olahraga": [
+  "Lapangan Bola Kaki Kumbayau",
+  "Lapangan Pacuan Kuda Bukit Kandih"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Raya Silungkang"
+ ]
 }

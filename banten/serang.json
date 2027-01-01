@@ -425,6 +425,410 @@
     "url": "https://id.wikipedia.org/wiki/Kota_Serang",
     "catatan": ""
    }
+  ],
+  "perumahan_elit": [
+   {
+    "url": "https://www.ciputra.com/en/portfolio/citraland-puri-serang/",
+    "catatan": ""
+   }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_pusat_perbelanjaan_di_Jakarta",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_hotel_di_Banten",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Serang",
+    "catatan": ""
+   },
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Serang",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [
+  "CitraLand Puri Serang"
+ ],
+ "perumahan": [
+  "Grand Sutera Kragilan",
+  "Cluster East Valley",
+  "Cluster Edelweiss",
+  "Cluster Freesia",
+  "Cluster South Leaf",
+  "Cluster Westwood",
+  "Grand Maja Residence",
+  "Grand Sukawana",
+  "Kayla Pabuaran Residence",
+  "Kayla Panamping Residence",
+  "Kiara Garden 2",
+  "Palima Indah Residence",
+  "Perumahan Puri Anggrek",
+  "Perumahan Untung Suropati",
+  "Senopati Estate",
+  "Banten Metropolis Residence",
+  "Perumahan Ciujung Damai",
+  "Wilmar Residence"
+ ],
+ "mall": [
+  "Mall of Serang",
+  "Serang Mall",
+  "Lotemart"
+ ],
+ "gedung_perkantoran": [
+  "Kantor Bupati Serang",
+  "Kantor Kepala Desa Argawana",
+  "Kantor Kepala Desa Beberan",
+  "Kantor Kepala Desa Cemplang",
+  "Kantor Kepala Desa Ciherang",
+  "Kantor Kepala Desa Gunungsari",
+  "Kantor Kepala Desa Kaserangan",
+  "Kantor Kepala Desa Pasanggrahan",
+  "Kantor Kepala Desa Sindangmandi",
+  "Kantor Kepala Desa Sukarena",
+  "Kantor Kepala Desa Tanjungsari",
+  "Kantor Walikota Serang",
+  "Kantor Arsip dan Perpustakaan Daerah",
+  "Kantor Bappeda",
+  "Kantor Gubernur Banten",
+  "Kantor Kementerian Agama Kabupaten Serang",
+  "Mal Pelayanan Publik",
+  "Badan Pengelolaan Pajak Daerah",
+  "Dinas Pendidikan Provinsi Banten",
+  "Kantor DPRD Serang",
+  "Kantor Inspektorat",
+  "PLN Banten Utara",
+  "pabrik"
+ ],
+ "apartemen": [
+  "Perumahan Puri Anggrek",
+  "Rusunawa Margaluyu",
+  "apart serang"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Marbella Anyer Hotel",
+  "Hawaii Anyer Resort and Spa",
+  "Jayakarta Anyer Hotel",
+  "Pondok Layung Anyer Resort",
+  "Villa Marina Anyer",
+  "Pisita Resort Anyer",
+  "Sanghyang Indah Resort Anyer",
+  "Nuansa Bali Anyer",
+  "Mambruk Anyer Hotel",
+  "The Banten Beach Resort Anyer",
+  "Wisma Musro Anyer",
+  "Hotel Patra Anyer",
+  "Resort Prima Anyer",
+  "Lesemar Hotel",
+  "Le Dian Hotel",
+  "Forbis Hotel",
+  "PISITA ANYER",
+  "Swiss BelInn"
+ ],
+ "gedung_pemerintah": [
+  "BPBD Kabupaten Serang",
+  "Kantor Bupati Serang",
+  "Kantor Kepala Desa Argawana",
+  "Kantor Kepala Desa Beberan",
+  "Kantor Kepala Desa Cemplang",
+  "Kantor Kepala Desa Ciherang",
+  "Kantor Kepala Desa Gunungsari",
+  "Kantor Kepala Desa Kaserangan",
+  "Kantor Kepala Desa Pasanggrahan",
+  "Kantor Kepala Desa Sindangmandi",
+  "Kantor Kepala Desa Sukarena",
+  "Kantor Kepala Desa Tanjungsari",
+  "Kantor Walikota Serang",
+  "KP3B",
+  "Kantor Arsip dan Perpustakaan Daerah",
+  "Kantor Bappeda",
+  "Kantor Gubernur Banten",
+  "Kantor Kementerian Agama Kabupaten Serang",
+  "Mal Pelayanan Publik",
+  "Badan Pengelolaan Pajak Daerah",
+  "Dinas Pariwisata, Kepemudaan dan Olahraga",
+  "Dinas Pendidikan Provinsi Banten",
+  "DPMPTSP Banten",
+  "Kantor Desa Bojong Catang",
+  "Kantor DPRD Serang",
+  "Kantor Inspektorat",
+  "Komplek Pemerintahan Kab. Serang",
+  "DPMPTSP Kota Serang",
+  "KONI Banten",
+  "Pendopo Gubernur Provinsi Banten",
+  "Bappeda Kota Serang",
+  "Kantor Desa Baros",
+  "Kantor Kecamatan Baros"
+ ],
+ "rumah_sakit": [
+  "RSUD Kota Serang",
+  "RSUD Banten",
+  "RSUD Dr. Drajat Prawiranegara",
+  "RS Achmad Wardi",
+  "RS Benggala",
+  "RS Budi Asih",
+  "RS Fatimah",
+  "RS Ibunda Serang",
+  "RS Kencana Serang",
+  "RS Sari Asih Serang",
+  "RSIA Puri Garcia",
+  "RS Bhayangkara Tk IV Polda Banten",
+  "RS Otika Medika",
+  "RS Kurnia Serang",
+  "RS Tonggak Husada",
+  "RS Umum Adhyaksa Banten",
+  "RS Permata Serdang",
+  "RS Hermina Ciruas",
+  "Ahli Gigi Serang",
+  "RS BHAYANGKARA BANTEN",
+  "RSUD Dr. Dradjat Prawiranegara",
+  "Rumah Sakit Hermina Ciruas",
+  "RSU Adhyaksa Banten",
+  "RSUD Provinsi Banten",
+  "Bethsaida Hospital"
+ ],
+ "klinik": [
+  "Klinik Kimia Farma Ahmad Yani Serang",
+  "Klinik Kimia Farma 253 Benggala",
+  "Puskesmas Cikeusal",
+  "Puskesmas Walantaka",
+  "Bidan Verawati",
+  "Puskesmas Kibin",
+  "Griya Sehat 146 Metode PAZ Alkasaw",
+  "Klinik Ikhlas Medika",
+  "Pukesmas Bojonegara"
+ ],
+ "kampus": [
+  "Universitas Pamulang Kampus Serang",
+  "IAIN SMH Banten",
+  "UIN Sultan Maulana Hasanuddin",
+  "Universitas Sultan Ageng Tirtayasa",
+  "Universitas Serang Raya",
+  "Universitas Sultan Ageng Tirtayasa FKIP"
+ ],
+ "sekolah": [
+  "SD Negeri Pangawinan",
+  "SDN Gembor",
+  "Madrasah Aliyah Raudhatul Ulum Anyer",
+  "Pondok Pesantren Fajrul Karim Cinangka",
+  "SD Negeri IV Anyer",
+  "SDIT Ibadurrahman Ciruas",
+  "SMP Negeri 1 Anyer",
+  "SD Negeri Cikerai 2",
+  "SD Negeri Karang Setra",
+  "SD Negeri Tegal",
+  "SDN Gambar",
+  "Madrasah Diniyah Al Khairiyah",
+  "Raudhatul Athfal Darussalam",
+  "SDIT & SMPIT Raudhatul Jannah Serang",
+  "SMAN 1 Kramatwatu",
+  "SD Negeri Sadah",
+  "SDIT Bina Bangsa",
+  "Sekolah Mardi Yuana",
+  "Man 2 kota serang",
+  "SD Negeri Kedaleman 2",
+  "SD Negeri Salatuhur",
+  "Sekolah Tinggi Perikanan Karangantu",
+  "Cendekia Islamic School",
+  "Mathla'ul Anwar Kepuh",
+  "MDT. AL-MUSYAYADDAH Susukan",
+  "Pondok Sesantren AL INAYAH",
+  "SD Negeri Baros 1",
+  "SD Negeri Catang 1",
+  "SD Negeri Catang 2",
+  "SD Negeri Cikeusal 1",
+  "SD Negeri Cikeusal 2",
+  "SD Negeri Kemang",
+  "SD Negeri Sukaratu",
+  "SD Negeri Walantaka 1",
+  "SDN Sengir",
+  "SMA Negeri 1 Cinangka",
+  "SMA Negeri 1 Kibin",
+  "SMA Negeri 2 Kota Serang",
+  "SMP Negeri 1 Cikeusal",
+  "SMP Negeri 3 Tunjung Teja",
+  "SMP Negeri 9 Kota Serang",
+  "SMP-SMA Islam Nurul Fikri Boarding School Banten"
+ ],
+ "bank": [
+  "BRI",
+  "ATM CIMB Niaga",
+  "BCA Cabang Utama Serang",
+  "Nikomas NISP"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Nasi Uduk Nazwa",
+  "Tekwan Sagu Bunda El",
+  "Cafe Taman Limasan",
+  "Dum Dum Original Cafe",
+  "Salawasna Coffee",
+  "Rumah Makan Sunset",
+  "Kafe Kenangan",
+  "Ma'em Yuk Cilegon",
+  "Restoran Ayam Bakar",
+  "Bakso Arema H.Anas 1",
+  "Restoran Abah Juned",
+  "mixue kragilan",
+  "Pondok Ikan Bakar BM",
+  "Rest Area KM 68 Serang",
+  "Rumah Makan S Rizki",
+  "Elbe",
+  "Gadu Gadu Good",
+  "Kembang Sari",
+  "Syahrul's Home"
+ ],
+ "supermarket": [
+  "HepiFresh",
+  "Alfamidi",
+  "Carrefour",
+  "Indomart Puri Anggrek",
+  "Pasar Bandung Boboko",
+  "pusat kurma serang",
+  "Tahu Susu Jombang dan Aneka Makanan Bu Ade JJ"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Cikeusal",
+  "Karangantu",
+  "Tonjong Baru",
+  "Catang",
+  "Jambu Baru",
+  "Serang",
+  "Walantaka",
+  "Pangkalan Udara Gorda",
+  "Terminal Pakupatan Serang",
+  "Pelabuhan BBJ Bojonegara"
+ ],
+ "pabrik": [
+  "aula aup kampus serang",
+  "PT Energi Kesejahteraan Indonesia",
+  "PT. Indohara",
+  "PT. Citra Baru Steel",
+  "PT. Malindo Feedmill, TBK",
+  "PT. Ocean Asia Industri",
+  "Hua Hok",
+  "Indo Prima Perkasa, PT",
+  "Peleburan",
+  "PT MITSUBA INDONESIA (Cab Cikande)",
+  "Wind sand mining"
+ ],
+ "sarana_olahraga": [
+  "GOR Maulana Yusuf",
+  "Banten International Stadium",
+  "Stadion Maulana Yusuf"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Banten",
+  "Masjid Raya Citra Garden BMW",
+  "Masjid Agung Raudatul Jannah",
+  "Masjid Agung Serang",
+  "Masjid Agung Tanara",
+  "Masjid Raya Cinangka"
+ ]
 }

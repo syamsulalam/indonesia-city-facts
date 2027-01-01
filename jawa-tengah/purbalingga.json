@@ -267,6 +267,372 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Purbalingga",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_pusat_perbelanjaan_di_Indonesia",
+    "catatan": ""
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Purbalingga",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pertemuan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Grand Safira Patemon",
+  "Graha Milenium City",
+  "Permata Karsen Regency",
+  "Permata Perwira Kalimanah",
+  "Permata Regency",
+  "Perumahan Citra Perwira Patemon",
+  "Perumahan Griya Romansa Patemon"
+ ],
+ "mall": [
+  "Eka Surya Plaza Purbalingga"
+ ],
+ "gedung_perkantoran": [
+  "Alfamart",
+  "Ruko Pak Botak (Pak Agus)",
+  "Warung Strowberry",
+  "ATR/BPN Kabupaten Purbalingga",
+  "GAPOKTAN SUKSES MAKMUR",
+  "Kantor Kecamatan Purbalingga",
+  "Pasar Kutasari",
+  "Bank Jateng Cabang Purbalingga",
+  "BRI Cabang Purbalingga",
+  "BUMDES",
+  "Kantor Kepala Desa Jingkang"
+ ],
+ "apartemen": [
+  "contoh1"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Utama",
+  "Red Doorz near Alun-alun Purbalingga",
+  "Braling Grand Hotel Purbalingga"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Kepala Desa Purbayasa",
+  "Balai Desa Karangklesem",
+  "Kantor Desa Blater",
+  "Balai Desa Karangjambe",
+  "Kantor Kepala Desa Beji",
+  "Balai Desa Lambur",
+  "Kantor Kepala Desa Karangbanjar",
+  "Kantor Kepala Desa Kedungwuluh",
+  "ATR/BPN Kabupaten Purbalingga",
+  "Balaidesa Kalimanah Wetan",
+  "Kantor Kecamatan Bojongsari",
+  "Kantor Kecamatan Karanganyar",
+  "Kantor Kecamatan Purbalingga",
+  "Kantor Kepala Desa Sidakangen",
+  "Kantor Pemerintahan Kecamatan Bobotsari",
+  "Balai Desa Bojongsari",
+  "Balai Desa Karangtengah",
+  "Balai Desa Pegandekan",
+  "Balai Desa Serang",
+  "Dinas Pendidikan Kecamantan Karangjambu",
+  "Kantor Desa Bandingan",
+  "Kantor Kecamatan Karang Reja",
+  "Kantor Kecamatan Karangjambu",
+  "Keluarga Berencana Kecamatan Karangjambu",
+  "KUA Karanganyar",
+  "Pendopo Kecamatan Karangjambu",
+  "Penyuluh Pertanian Kecamatan Karangjambu",
+  "Babakan Village Office",
+  "Balai Desa Kalikabong",
+  "Balaidesa Kalikajar",
+  "Dinas Pekerjaan Umum Kabupaten Purbalingga",
+  "Dinas Perhubungan Kabupaten Purbalingga",
+  "Kantor BKKBN Kecamatan Kaligondang",
+  "Kantor Dinas Pendidikan Kecamatan Kaligondang",
+  "Kantor Kepala Desa Kalikajar",
+  "KPU Kabupaten Purbalingga"
+ ],
+ "rumah_sakit": [
+  "RS Umum Nirmala",
+  "RS Umum Daerah Panti Nugroho",
+  "RS Umum Daerah dr. R. Goeteng Taroenadibrata",
+  "RS Ibu dan Anak Ummu Hani",
+  "RS Umum Harapan Ibu",
+  "RS Umum Siaga Medika Purbalingga",
+  "RS Islam At-Tin Husada Purbalingga",
+  "RS Ibu dan Anak MPH Purbalingga",
+  "RS Umum PKU Muhammadiyah Purbalingga",
+  "RSUD dr R. Goeteng Taroenadibrata",
+  "Markas & Klinik PMI Kabupaten Purbalingga",
+  "RSUD SIAGA MEDIKA",
+  "Klinik PMI Kab. Purbalingga",
+  "Puskesmas Kalimanah",
+  "Puskesmas Kutasari",
+  "PKD Desa Karanglewas",
+  "PKD Sangkanayu",
+  "puskesmas",
+  "Puskesmas Karanganyar",
+  "Puskesmas Kejobong",
+  "Persatuan Dokter Gigi Indonesia",
+  "Puskesmas Kalikajar",
+  "RSU Nirmala"
+ ],
+ "klinik": [
+  "Bidan Astrid",
+  "PKD Desa Beji",
+  "BIDAN LIS PUJI M",
+  "bidan sudinah",
+  "Posyandu Mawar 2",
+  "Poskesdes"
+ ],
+ "kampus": [
+  "Fakultas Teknik Universitas Jenderal Soedirman",
+  "UIN Prof. K.H. Saifuddin Zuhri Kampus II Purbalingga"
+ ],
+ "sekolah": [
+  "SMKN 1 Purbalingga",
+  "SDN 2 Kutabawa",
+  "SD Negeri 1 Gandasuli",
+  "MI Ma'arif NU Rabak",
+  "MTs Desa Karangklesem",
+  "paud",
+  "SD Negeri 1 Karangklesem",
+  "TK Pertiwi 2 Kutabawa",
+  "MI Desa Karangklesem",
+  "SDN 3 Kutabawa",
+  "TPQ",
+  "SMP N 1 Karangjambu",
+  "TPA RA Diponegoro",
+  "Rumah Quran",
+  "SD N 1 Sangkanayu",
+  "SD N 3 SERANG",
+  "SD Negeri 1 Kutabawa",
+  "SMA N 1 Purbalingga",
+  "SMP N 1 Bojongsari",
+  "SMP Negeri Kalimanah",
+  "MI Muhammadiyah 1 Karangtengah",
+  "MTs Muhammadiyah Bandingan",
+  "SD Kristen Bina Harapan Purbalingga",
+  "SD N 1 Karangtengah",
+  "SD N 2 Sangkanayu",
+  "SD Negeri 1 Sidakangen",
+  "SDN 1 Bojongsari",
+  "SMP Muhammadiyah 8",
+  "SMP Negeri Kejobong",
+  "TK Negeri Pembina Bojongsari",
+  "Lab. FISIKA",
+  "Lab. OTKP",
+  "MI YINUBA",
+  "MTs Ma'arif NU 06 BJS",
+  "PONDOK PESANTREN",
+  "Pondok Pesantren Tunas Ilmu",
+  "Ponpes Nurul Barokah",
+  "Ruang BK",
+  "Ruang Seni Budaya",
+  "SD N 1 Karangjambe",
+  "SD N 1 Tanalum",
+  "SD Negeri 1 Babakan",
+  "SD Negeri 1 Kalikajar",
+  "SD Negeri 2 Kalikajar",
+  "SD Negeri 2 Kalimanah Wetan",
+  "SD Negeri 2 Kembaran Kulon",
+  "SDN 01 Blater",
+  "SDN 1 Purbalingga Kidul",
+  "SDN 1 SERAYULARANGAN",
+  "SDN Kalimanah 1 Purbalingga",
+  "SMA Ma'arif NU Karanganyar",
+  "SMA N 1 Kemangkon",
+  "SMA N Kutasari",
+  "SMK N 1 Karangjambu",
+  "SMK Negeri 1 Purbalingga",
+  "SMK UNU BOJONGSARI",
+  "SMK Widya Manggala Purbalingga",
+  "SMK YPT 1 Purbalingga",
+  "SMK YPT 2 Purbalingga",
+  "SMKN 1 Bojongsari",
+  "SMP N 1 Kalimanah Purbalingga",
+  "SMP Negeri 1 Kemangkon",
+  "SMPN 2 Kutasari",
+  "SMPN 2 MREBET",
+  "SMPN Karanganyar"
+ ],
+ "bank": [
+  "BRI",
+  "Bank BRI",
+  "Bank BRI Unit Kaligondang",
+  "BPR BKK",
+  "Bank Artha Perwira BJS",
+  "Bank Rakyat Indonesia",
+  "Bank Surya Yudha",
+  "BPR BKK Purbalingga BJS",
+  "NSCfinance Bojongsari"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Pizza Hut",
+  "Gule Melung Bu Hadi",
+  "Bakso Alam Segar Slinga",
+  "Nicky's Pizza & Bakery",
+  "SensaMie Kedai Makanan dan Minuman",
+  "Kebab Mamapapa Owabong",
+  "Kedai Jogobar",
+  "Mendoan Brontak Bu Yanti",
+  "Mie Hotplate 8 Steak",
+  "Mie Pasar Lama Purbalingga",
+  "Queen Smoothies",
+  "RM Gazebo Klawing Sonten",
+  "RM Padang Pondok Baselo",
+  "RM.BILBA",
+  "SAMBAL MIANA",
+  "Warung Bakso Sari Rasa",
+  "Warung Mamake",
+  "Ayam Bakar & Goreng Presto Kang Raswo",
+  "Ayam Bakar, Goreng & Kampung Doraemon BJS",
+  "Berkah Nikmat",
+  "Bubur Kacang Ijo & Ketan Hitam",
+  "CILOR UFO",
+  "Kopi Bathok Purbalingga",
+  "LAVA COKLAT",
+  "Martabak Oishi",
+  "Mi Ayam Aditya",
+  "Mi Pasar Baru Jakarta",
+  "Mie Ayam Bang Kamso",
+  "RM Bundo",
+  "Rocket Chicken Bojongsari",
+  "RUMAH MAKAN PELANGI",
+  "Sate",
+  "Sop Buah dan Jus Buah Wijaya",
+  "Titik Mula cafe"
+ ],
+ "supermarket": [
+  "BILBA MASKER DAN AKSESORI"
+ ],
+ "gedung_pertemuan": [
+  "Gedung Serbaguna Desa Beji",
+  "Balai Pertemuan Karangbanjar",
+  "Gedung Kong Kwan"
+ ],
+ "hub_transportasi": [
+  "Bandar Udara Jenderal Besar Sudirman",
+  "Purbalingga Bus Station",
+  "Sub-Terminal Bojongsari",
+  "Terminal Bus Bobotsari, Purbalingga",
+  "Terminal Bukateja"
+ ],
+ "pabrik": [
+  "Pabrik Sohun Beji",
+  "Pabrik kayu pak fauzi",
+  "PABRIK BATAKO",
+  "PABRIK GERGAJI KAYU",
+  "PABRIK KAYU LAPIS",
+  "PERAJIN KAYU DAN BAHAN BAGUNAN",
+  "Konveksi 3/1",
+  "PT HM Sampoerna",
+  "PT.PINUSA DIRGANTARA"
+ ],
+ "sarana_olahraga": [
+  "Lapangan Sidakangen",
+  "lapangan bola",
+  "Lapangan Karangpetir",
+  "Stadion Goentoer Darjono",
+  "GOR Goentoer Darjono Purbalingga",
+  "GOR Purbalingga"
+ ],
+ "tempat_ibadah_besar": []
 }

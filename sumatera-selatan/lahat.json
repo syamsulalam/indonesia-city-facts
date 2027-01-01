@@ -243,6 +243,132 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Lahat",
     "catatan": ""
    }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_pusat_perbelanjaan_di_Indonesia",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "menara_gedung_tinggi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Lahat",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "Citimall Lahat",
+  "Indomaret Jarai"
+ ],
+ "gedung_perkantoran": [
+  "Kantor Camat Tanjung Sakti Pumi",
+  "Kantor Camat Tanjung Sakti Pumu"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [
+  "Office Site Mining"
+ ],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "KANTOR CAMAT LAHAT",
+  "Kantor Camar Merapi Timur",
+  "Kantor Camat Tanjung Sakti Pumi",
+  "Kantor Camat Tanjung Sakti Pumu",
+  "SECATA RINDAM 2 SRIWIJAYA"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Tipe D Tanjung Tebat",
+  "RS Umum Daerah Kabupaten Lahat",
+  "RS Ibu dan Anak Adellia Graha Medika",
+  "RS Tk. IV Lahat",
+  "RS AR Bunda Assalaam lahat",
+  "Rumah Sakit Umum Daerah Lahat"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "SD 12 Tanjung Bulan",
+  "SD Tanjung Sakti",
+  "SMPN 1 Tanjung Sakti Pumi",
+  "SMAN 1 Tanjung Sakti Pumi",
+  "SMPN 2 Tanjung Sakti Pumi",
+  "Sma Negeri 1 Jarai",
+  "SDN 6 Kikim Barat",
+  "SMPN 2 Kikim Barat"
+ ],
+ "bank": [
+  "Bank Bri Jarai"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [],
+ "supermarket": [
+  "Citimall"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Lahat",
+  "Banjarsari",
+  "Saung Naga",
+  "Sukaraja",
+  "Bunga Mas",
+  "Merapi",
+  "Muara Lawai",
+  "Suka Cinta"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

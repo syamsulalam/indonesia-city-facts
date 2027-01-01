@@ -227,6 +227,136 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Way_Kanan",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Way_Kanan",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Kepala Kampung Kali Awi",
+  "Kantor Kepala Kampung Tiuh Baru",
+  "SMP N 3 Negri Agung"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Penginapan Jeme Kite"
+ ],
+ "gedung_pemerintah": [
+  "Balai Kampung Kiling-Kiling",
+  "Kantor Kepala Kampung Kali Awi",
+  "Kantor Kepala Kampung Tiuh Baru",
+  "Balai Desa Pisang Indah"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Zainal Abidin Pagar Alam",
+  "RS Umum Haji Kamino",
+  "Klinik dan Persalinan AMANDA",
+  "RS Zainal Abidin Pagar Alam",
+  "Posyandu Way pisang"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "MA Guppi Banjit",
+  "SDN 03 Argomulyo",
+  "MTs Guppi Banjit",
+  "SDN 01 Argomulyo",
+  "SDN 02 Argomulyo",
+  "SMA Negeri 1 Negeri Besar",
+  "SMP Negeri 2 Negeri Besar",
+  "SMPN 2 Baradatu",
+  "SD N 1 Gunung Labuhan",
+  "SD N CUGAH",
+  "SD N Gunung Katun",
+  "SMK N1 BARADATU"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "BASECAMP PELOR BAND",
+  "RM Simpang Setia",
+  "Minuman Segar Sari",
+  "Nasi Uduk mbokde Toyah",
+  "RM Mbah Petruk",
+  "RM Mbak War"
+ ],
+ "supermarket": [
+  "Indomaret Simpang Perikanan",
+  "Toko Amanda"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Blambangan Umpu",
+  "Giham",
+  "Negeri Agung",
+  "Way Pisang",
+  "Bandar Udara Gatot Subroto",
+  "Tanjungrajo",
+  "Waytuba"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Karang Agung",
+  "Masjid Agung At Taqwa Baradatu"
+ ]
 }

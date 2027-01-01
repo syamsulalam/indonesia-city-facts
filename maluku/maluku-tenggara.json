@@ -227,6 +227,136 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Maluku_Tenggara",
     "catatan": ""
    }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Maluku_Tenggara",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "SURYA INN",
+  "Suita"
+ ],
+ "gedung_pemerintah": [
+  "Kepala Ohoi Dian Pulau"
+ ],
+ "rumah_sakit": [
+  "RS Umum Karel Sadsuitubun",
+  "RS Hati Kudus Langgur",
+  "Public Health Center",
+  "Pustu Wab"
+ ],
+ "klinik": [
+  "Puskesmas",
+  "Pustu Wab"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SD NASKAP EVU",
+  "SMP Wab",
+  "SD Inpres Yatway",
+  "SD Kirsten Ohoira",
+  "SD Kristen Elaar",
+  "SD Kristen Madwaer",
+  "SD Kristen Warbal",
+  "Sd Naskat Abean",
+  "SD Naskat Ohoidertutu",
+  "SD Naskat Ohoitom",
+  "SD Naskat Rumaat",
+  "SDN Lengga",
+  "SDN Mastur",
+  "SDN Mastur Baru",
+  "SDN Tenbuk Denwet",
+  "SDS Al-Hilaal Uf Maar",
+  "SDS Kristen Ohojseb",
+  "SDS NAS Katolik Wain",
+  "SMA Negeri 2 Kei Kecil",
+  "SMA Negeri 3 Kei Kecil",
+  "SMK Negeri Ohoinoi",
+  "SMP Kirsten Ohoira",
+  "SMP Naskat St. Andreas Rumaat",
+  "SMP Negeri 2 Kei Kecil",
+  "SMP Negeri 5 Kei Kecil",
+  "SMP Negeri 8 Kei Kecil",
+  "SMP Pancasila Ohoidertutu"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Evalin Café",
+  "Forganza cafe",
+  "Green Hill Café",
+  "Jadelfa Cafe",
+  "Joko Warung",
+  "Ten Cafe",
+  "The Malinan",
+  "Viera Cafe & Resto Ngurbloat"
+ ],
+ "supermarket": [
+  "Gota",
+  "Gota Supermarket"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Karel Sadsuitubun",
+  "Pangkalan Udara Dominicus Dumatubun",
+  "Bus to Goa Hawang"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

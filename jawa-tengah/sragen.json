@@ -267,6 +267,399 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Sragen",
     "catatan": ""
    }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_pusat_perbelanjaan_di_Indonesia",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Sragen",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "Jumbo Mall",
+  "GARASI BUS BADRUL MUNIR",
+  "Garasi Vape Gondang",
+  "PB. Dewi Sri Makmur",
+  "Toko alkha",
+  "toko bu tutik",
+  "Toko Mentari"
+ ],
+ "gedung_perkantoran": [
+  "Indomaret",
+  "Parkir Pengunjung RSU Sarila Husada",
+  "MINISO - SRAGEN",
+  "Pertashop Teguhan",
+  "Padang Murah",
+  "SPBU Pertamina Taman Asri",
+  "Insta Car Wash",
+  "Bank Mandiri",
+  "Gedung Bioskop",
+  "Perum Pegadaian",
+  "Toko Keramik dan Granit Makmur Jaya",
+  "Kantor Kepala Desa Kalikobok",
+  "Kantor Kepala Desa Kecik",
+  "Kantor Kepala Desa Padas",
+  "Kantor Pengurus Majelis Wakil Cabang Nahdlatul'Ulama",
+  "UD Sumber Rejeki"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Exo's home stay"
+ ],
+ "gedung_pemerintah": [
+  "Dinas Tenaga Kerja Kabupaten Sragen",
+  "Kantor Bupati Sragen",
+  "Dinas Pengendalian Penduduk, Keluarga Berencana, Pemberdayaan Perempuan dan Perlindungan Anak (DPPKBP3A) Kabupaten Sragen",
+  "Kantor Kelurahan Plumbungan",
+  "Kantor Kepala Desa Gondang",
+  "Kantor Kecamatan Gondang",
+  "Kantor Kwaran Gondang",
+  "Korwil Bidang Pendidikan Kecamatan Gondang",
+  "Perpustakaan Daerah kecamatan Gondang",
+  "Sekretariat Forum Kesehatan Desa Gringging",
+  "Badan Kepegawaian",
+  "Balai Penyuluhan KB Gondang",
+  "BLH",
+  "Desa Gringging Sambung Macan",
+  "DINAS PU",
+  "Dinas Sosial",
+  "Gedung IPHI",
+  "Gedung PWRI Gondang",
+  "Gedung Serba Guna Gondang",
+  "Kantor BPP Gondang",
+  "Kantor Dinas Sosial Cabang Gondang",
+  "Kominfo Sragen",
+  "Panti Rehabilitasi Dinas Sosial",
+  "Desa Binaan Imigrasi Surakarta",
+  "Kantor Balai Desa Mojokerto",
+  "Kantor Desa Pilang",
+  "Kantor Kecamatan Kalijambe",
+  "Layanan Paspor MPP Sragen"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah dr. Soehadi Prijonegoro",
+  "RS Umum Sarila Husada",
+  "RS Umum Saras Ibnu Sina Sukowati",
+  "RS Umum Assalam",
+  "RS Umum Mardi Lestari Sragen",
+  "RS Umum Islam Amal Sehat Sragen",
+  "RS Umum Daerah Sukowati Tangen",
+  "RS Ibu dan Anak Restu Ibu",
+  "RS Umum Daerah dr. Soeratno Gemolong",
+  "RS Umum Islam Yakssi Gemolong",
+  "RS Umum Rizky Amalia",
+  "RS Umum PKU Muhammadiyah Sragen",
+  "RSUD Sukowati Tangen",
+  "RSUD Sragen",
+  "RSU Sarila Husada",
+  "RS. Islam Amal Sehat Sragen",
+  "Klinik AR-ROKHIM",
+  "Klinik Gumilang Larasati",
+  "Mardi Lestari",
+  "Puskesmas Pembantu (Pustu) Desa Mojokerto",
+  "Pustu Pilang",
+  "RSU As-Salam",
+  "RSUD DR. Soeratno Gemolong"
+ ],
+ "klinik": [
+  "Klinik Pratama Rawat Jalan Prasma Diagnostika",
+  "Puskesmas Sidoharjo",
+  "Puskesmas Kalijambe",
+  "Puskesmas Gondang",
+  "Klinik Pratama Rawat Inap Rifda Medica",
+  "Klinik IGD Margo Husodo",
+  "Klinik Pratama Ponco Rahayu",
+  "Klinik Prima Husada",
+  "Posyandu ngawen",
+  "Puskesmas Jenar"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "KB &TK WALISONGO SRAGEN",
+  "SDN 2 NGEPRINGAN",
+  "SMA Negeri 1 Gondang",
+  "SMP Negeri 2 Sragen",
+  "SMPN 2 Gondang",
+  "KB & TKIT AZ zahra Gondang",
+  "Mts Muhammadiyah 7 Sambi",
+  "Paud Khotidjah",
+  "POS Paud Melati Gringging",
+  "SD Negeri Glonggong",
+  "SD Negeri Sambi 2",
+  "SDN Banaran III",
+  "SDN Gondang 5",
+  "SDN Gondang 7",
+  "SDN Gringging 2",
+  "SDN Gringging 3",
+  "SDN Gringging 4",
+  "SDN Gringging I",
+  "SDN Jambeyan 2",
+  "SDN SAMBI 1",
+  "SDN SAMBI 3",
+  "SLB Putra Harapan",
+  "SMAN 1 Sambungmacan",
+  "SMP Negeri 1 Gondang",
+  "TK Aisiyah",
+  "TK Pertiwi 1 Gringging",
+  "TK Pertiwi 2 Gringging",
+  "TK Pertiwi 3 Gringging",
+  "TK Pertiwi 4 Gringging",
+  "KB - TK Santun dan Mulia Nusantara",
+  "KB dan TK Qur'ani Al Falah",
+  "MI Ma'arif Istiqomah",
+  "Pondok Pesantren Walisongo Sragen",
+  "SD Muhammadiyah Plus",
+  "SD N Mojokerto 1",
+  "SD N Mojokerto 3",
+  "SD N Mojokerto 4",
+  "SD Negeri 1 Kedungupit Sragen",
+  "SD Negeri 1 Teguhan",
+  "SD Negeri Guworejo 2",
+  "SD Negeri Kedungupit 3",
+  "SD Negeri Pandak 2",
+  "SD Negeri Sidoharjo 2",
+  "SD Negeri Sidoharjo 3",
+  "SD Negeri Sine",
+  "SD Negeri Tangkil 4",
+  "SDN Mojodoyong 1",
+  "SDN Mojodoyong 2",
+  "Sekolah Luar Biasa (SLB) Negeri Sragen",
+  "SMA Muhammadiyah 1 Sragen",
+  "SMK Dian Kirana 1 Sragen",
+  "SMK Muhammaduyah 9 Gondang",
+  "SMK Widya Wisata",
+  "SMP Darul Ihsan Muhammadiyah",
+  "SMP Walisongo",
+  "SMPN 1 Karangmalang",
+  "TK Ma'arif Istiqomah",
+  "TK Pertiwi Mojokerto",
+  "TK Pertiwi Mojokerto 1",
+  "TK Pertiwi Mojokerto 4",
+  "TK PGRI Mojokerto",
+  "Akademi Keperawatan YAPPI Sragen",
+  "MA NU Gondang",
+  "MTS N 1 Sragen",
+  "Pondok pesantren",
+  "Ponpes An Najah Gondang",
+  "SD N Banaran 02",
+  "SD N Gemolong 01",
+  "SD Negeri 1 Gondang",
+  "SD Negeri 4 Sragen",
+  "SD Negeri Japoh 2",
+  "SDIT Al Jabar",
+  "SDN 4 Gondang",
+  "SMA Muhammadiyah 02 Gemolong",
+  "SMK N 01 Miri, Sragen",
+  "SMP Al-Basyir",
+  "SMP An Najah Gondang",
+  "SMP Negeri 1 Tangen"
+ ],
+ "bank": [
+  "BRI",
+  "BNI",
+  "PD. BPR Djoko Tingkir",
+  "Bank Jateng",
+  "Bank Mayapada",
+  "Bank Mandiri",
+  "Bank BRI Saradan",
+  "Bank BRI UNIT Gondang Sragen",
+  "Bank BRI UNIT Sambi Sragen",
+  "Bank Syariah Sragen",
+  "Bmt \"Nu Sejahtera\"",
+  "BPR BKK Karangmalang Cabang Gondang",
+  "KPC Bank BRI",
+  "PD. BPR BKK Karangmalang (Kantor Pusat)",
+  "PT. BFi Finance Indonesia Tbk - KCP Sragen",
+  "Bank BRI",
+  "Bank Bukopin"
+ ],
+ "showroom_kendaraan": [
+  "Dr Mob Purwodadi",
+  "Daihatsu"
+ ],
+ "restoran_kafe": [
+  "Rumah Kopi Sragen",
+  "Ayam Campus Express",
+  "Bakso Alex Sragen",
+  "Bakmi Jowo Mie Lekhek",
+  "soto girin",
+  "BELIKOPI",
+  "Bakmi jowo mie lethek",
+  "agung jaya motor",
+  "Ayam penyet SP (super pedas)",
+  "Cafedangan Garasi",
+  "Pizza House",
+  "Saudi Arabian Kebab Sragen 3",
+  "Taman Kuliner Djos Gandhos",
+  "Warung Kopi Handayani",
+  "Warung Lesehan",
+  "Warung Lesehan \" Lumintu \"",
+  "Warung Makan & Minum",
+  "Warung Makan Mak Janti",
+  "ABG Bumes Sragen",
+  "Angkringan (Kelurahan Gondang) Trio",
+  "Angkringan Teras Gondang (TG 19)",
+  "Bakso Bulakrejo",
+  "Bakso Mie Ayam Mba Nenti",
+  "Cabe Rawit",
+  "CEMARA Warung Makan & Pemancingan",
+  "Ciloran Jetis Yanti",
+  "Domino beer",
+  "GEPREK GONDANG",
+  "Hadzimah Rampai Toys",
+  "Janji jiwa sgn gemolong sragen",
+  "Kedai Ayam Panggang Dewa Sragen",
+  "Kedai Dawet Hitam Purworeo",
+  "Kedai MASITTA 맛있다",
+  "Lesehan KONDANG ROSO",
+  "RATNA DEWI food",
+  "Resto Ikan Bakar Solo",
+  "RM Cengkir Gading",
+  "RM Wahyu Sejati",
+  "RM. Padang Minang Sepakat Sragen (Asli Masakan Padang)",
+  "Rocket Chicken Gondang",
+  "Rumah asap spesial sambel gami sragen",
+  "Sate Kambing \" Pak Min \"",
+  "Soto Gobyos Kare Ayam Mas Sur",
+  "Soto kwali daging sapi djenk prapti cinta pertiwi",
+  "TOKO JUAN",
+  "Toko Kelontong Berlian",
+  "Toko kurma ajwa dan tunisia",
+  "Wag Maka Mbak Dwi",
+  "warung HUSNA wal BAROKAH",
+  "WARUNG MAKAN BY CATERING BISMILLAH",
+  "Warung Makan Sedap Mantap Barokah 354",
+  "Warung Seblak Special Kurniasari",
+  "WM Omah Jowo",
+  "WR.Pelangi mie ayam& bakso sido rejo",
+  "Bakmi Ring Road",
+  "Bakso Khas Malang"
+ ],
+ "supermarket": [
+  "Onta Supermoto MX Shop",
+  "Jumbo Mall"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Kebonromo",
+  "Kedungbanteng",
+  "Salem",
+  "Sragen",
+  "Sumberlawang",
+  "Masaran",
+  "Terminal Sumberlawang",
+  "Pilangsari",
+  "Sub Terminal Batu Jamus",
+  "Terminal Gemolong Baru",
+  "Terminal Sangiran",
+  "Terminal Pilangsari"
+ ],
+ "pabrik": [
+  "Lumbung Padi"
+ ],
+ "sarana_olahraga": [
+  "Stadion Taruna"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Raya Al Falah Sragen",
+  "Masjid Sultan Agung",
+  "Masjid Raya Desa Sambi",
+  "Masjid Agung Baitul Muttaqiin",
+  "Masjid Agung Kalijambe"
+ ]
 }

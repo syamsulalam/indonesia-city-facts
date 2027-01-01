@@ -227,6 +227,460 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Tabalong",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_hotel_di_Kalimantan_Selatan",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kalimantan_Selatan",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Warung Pecel Ponorogo",
+  "BNI",
+  "Dinas Lingkungan Hidup Kabupaten Tabalong",
+  "karmina",
+  "minimarket maritza",
+  "tambal ban",
+  "Java Meubel"
+ ],
+ "apartemen": [
+  "Kantor PT. JML"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Jelita Tanjung",
+  "Hotel Aston Tanjung",
+  "Aston Tanjung",
+  "Hotel Al-Afwan",
+  "Hotel Arofah",
+  "Hotel Daffa",
+  "Hotel Hikmah 1",
+  "Hotel Pandan Sari",
+  "Hotel Jelita"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Kecamatan Bintang Ara",
+  "Kantor Desa Kasiau Raya",
+  "Kantor Desa Mangkusip",
+  "Kantor Desa Masukau",
+  "Kantor Desa Murung Karangan",
+  "Kantor Desa Purui",
+  "Kantor Desa Seradang",
+  "Kantor Desa Teratau",
+  "Kantor Desa Waling",
+  "KUA Tanta",
+  "Kantor Desa Bintang Ara",
+  "Kantor Desa Harus",
+  "Kantor Desa Marindi",
+  "Kantor Desa Muang",
+  "Kantor Desa Nalui",
+  "Kantor Desa Tanta Hulu",
+  "Kantor Kecamatan Muara Uya",
+  "Kantor Kecamatan Upau",
+  "Kantor Kelurahan Agung",
+  "Kantor Desa Ampukung",
+  "Kantor Desa Argo Mulyo",
+  "Kantor Desa Barimbun",
+  "Kantor Desa Binjai",
+  "Kantor Desa Bumi Makmur",
+  "Kantor Desa Bungin",
+  "Kantor Desa Burum",
+  "Kantor Desa Hapalah",
+  "Kantor Desa Kembang Kuning",
+  "Kantor Desa Kitang",
+  "Kantor Desa Lokbatu",
+  "Kantor Desa Lukbayur",
+  "Kantor Desa Muara Uya",
+  "Kantor Desa Padangin",
+  "Kantor Desa Pamarangan Kanan",
+  "Kantor Desa Pasar Panas",
+  "Kantor Desa Sungai Buluh",
+  "Kantor Desa Suriyan",
+  "Kantor Desa Takulat",
+  "Kantor Desa Tanta",
+  "Kantor Desa Tantaringin",
+  "Kantor Desa Telaga Itar",
+  "Kantor Desa Usih",
+  "Kantor Desa Walangkir",
+  "Kantor Desa Warukin",
+  "Kantor Desa Wirang",
+  "Kantor Kecamatan Haruai",
+  "Kantor Kecamatan Muara Harus",
+  "Kantor Kecamatan Tanta",
+  "Kantor Kelurahan Belimbing",
+  "Kantor Kelurahan Belimbing Raya",
+  "Gedung DPRD Kabupaten Tabalong",
+  "Kantor Desa Bahungin",
+  "Kantor Desa Bangkiling",
+  "Kantor Desa Bangkiling Raya",
+  "Kantor Desa Banua Lawas",
+  "Kantor Desa Banua Rantau",
+  "Kantor Desa Banyu Tajun",
+  "Kantor Desa Batang Banyu",
+  "Kantor Desa Bilas",
+  "Kantor Desa Binturu",
+  "Kantor Desa Catur Karya",
+  "Kantor Desa Dambung Raya",
+  "Kantor Desa Garunggung",
+  "Kantor Desa Habau",
+  "Kantor Desa Habau Hulu",
+  "Kantor Desa Halangan",
+  "Kantor Desa Halong",
+  "Kantor Desa Hariang",
+  "Kantor Desa Hayup",
+  "Kantor Desa Hegar Manah",
+  "Kantor Desa Jaro",
+  "Kantor Desa Jirak",
+  "Kantor Desa Juai",
+  "Kantor Desa Kambitin",
+  "Kantor Desa Kambitin Raya",
+  "Kantor Desa Kampung Baru",
+  "Kantor Desa Kaong",
+  "Kantor Desa Karangan Putih",
+  "Kantor Desa Kinarum",
+  "Kantor Desa Kupang Nunding",
+  "Kantor Desa Madang",
+  "Kantor Desa Mahe Seberang",
+  "Kantor Desa Manduin",
+  "Kantor Desa Mantuil",
+  "Kantor Desa Masingai I",
+  "Kantor Desa Masingai II",
+  "Kantor Desa Masintan",
+  "Kantor Desa Murung Baru",
+  "Kantor Desa Nawin",
+  "Kantor Desa Palapi",
+  "Kantor Desa Paliat",
+  "Kantor Desa Pamarangan Kiwa",
+  "Kantor Desa Pangelak",
+  "Kantor Desa Pasar Batu",
+  "Kantor Desa Pematang",
+  "Kantor Desa Pudak Setegal",
+  "Kantor Desa Purai",
+  "Kantor Desa Sungai Anyar",
+  "Kantor Desa Sungai Durian",
+  "Kantor Desa Sungai Kumap",
+  "Kantor Desa Sungai Pimping",
+  "Kantor Desa Sungai Rukam I",
+  "Kantor Desa Sungai Rukam II",
+  "Kantor Desa Suput",
+  "Kantor Desa Talan",
+  "Kantor Desa Tamiyang",
+  "Kantor Desa Tamunti",
+  "Kantor Desa Wayau",
+  "Kantor Kecamatan Banua Lawas",
+  "Kantor Kecamatan Kelua",
+  "Kantor Kecamatan Tanjung",
+  "Kantor Kelurahan Jangkung",
+  "Kantor Kelurahan Mabuun",
+  "Kantor Kelurahan Pembataan",
+  "Kantor Kelurahan Pulau",
+  "Kantor Kelurahan Tanjung",
+  "Kantor Desa Kasiau",
+  "Kantor Desa Lano",
+  "Kantor Desa Mangkupum",
+  "Kantor Desa Namun",
+  "Kantor Desa Pulau Ku'u",
+  "Kantor Desa Simpung Layung",
+  "Kantor Desa Solan",
+  "Kantor Desa Uwie",
+  "Kantor Kecamatan Jaro",
+  "Kantor Kecamatan Murung Pudak",
+  "Kantor Bupati",
+  "Kantor Bupati Tabalong",
+  "Kantor Desa Kapar",
+  "Kantor Desa Mahe Pasar",
+  "Kantor Desa Puain Kiwa",
+  "Kantor Kelurahan Sulingan"
+ ],
+ "rumah_sakit": [
+  "RSUD H. Badaruddin",
+  "RS Pertamina",
+  "RS Pertamina Tanjung",
+  "PUSKESMAS MURUNG PUDAK",
+  "Puskesmas Banua Lawas",
+  "RSUD Badaruddin Kasim"
+ ],
+ "klinik": [
+  "Puskesmas Pembantu Padangin",
+  "Polindes Mangkupum",
+  "Puskesmas Haruai",
+  "Puskesmas Pembantu Masingai",
+  "Polindes Bilas",
+  "Poskesdes Hayup",
+  "Puskesmas Bintang Ara",
+  "Puskesmas Jaro",
+  "Puskesmas Mabuun",
+  "Puskesmas Muara Harus",
+  "Puskesmas Muara Uya",
+  "Puskesmas Upau",
+  "Poskesdes Batang Banyu",
+  "Poskesdes Kambitin Raya",
+  "Poskesdes Pangi"
+ ],
+ "kampus": [
+  "Institut Teknologi Sapta Mandiri Kampus IIC Pasar Panas"
+ ],
+ "sekolah": [
+  "MTs Negeri 5 Tabalong",
+  "SD Negeri 1 Sungai Rukam I",
+  "SD Negeri 2 Pasar Batu",
+  "SD Negeri 2 Sungai Rukam I",
+  "SD Negeri Kampung Baru",
+  "SD Negeri Mahe Pasar 1",
+  "SD Negeri Pasar Arba",
+  "SD Negeri Pugaan",
+  "SMK Negeri 2 Tanjung",
+  "SMP Negeri 1 Pugaan",
+  "TK Anak Bangsa",
+  "MA Negeri Kelua",
+  "MA Negeri Pugaan",
+  "MTs Negeri Kelua",
+  "MTs Negeri Murung Pudak",
+  "MTs Negeri Pugaan",
+  "MTs Negeri Tantaringin",
+  "SD Negeri 1 Bilas",
+  "SD Negeri 1 Kinarum",
+  "SD Negeri 1 Pangelak",
+  "SD Negeri 1 Pulau Ku'u",
+  "SD Negeri 2 Agung",
+  "SD Negeri 2 Belimbing",
+  "SD Negeri 2 Hayup & SMP Negeri 9 Haruai",
+  "SD Negeri 2 Jaing Hilir",
+  "SD Negeri 2 Kinarum",
+  "SD Negeri 2 Palapi",
+  "SD Negeri 3 Belimbing Raya",
+  "SD Negeri Ampukung Hulu",
+  "SD Negeri Batang Banyu",
+  "SD Negeri Cempaka Putih (tutup)",
+  "SD Negeri Hariang",
+  "SD Negeri Haus",
+  "SD Negeri Kupang Nunding",
+  "SD Negeri Paliat",
+  "SD Negeri Pari-Pari",
+  "SD Negeri Ribang 1",
+  "SD Negeri Simpung Layung 1",
+  "SD Negeri Simpung Layung 2",
+  "SD Negeri Takulat",
+  "SD Negeri Tanta",
+  "SD Negeri Uwie 2",
+  "SMA Negeri 1 Tanjung",
+  "SMA Negeri 1 Upau",
+  "SMK Negeri 1 Jaro",
+  "SMP Negeri 1 Banua Lawas",
+  "SMP Negeri 1 Murung Pudak",
+  "SMP Negeri 1 Tanta",
+  "SMP Negeri 10 Haruai",
+  "SMP Negeri 3 Tanta",
+  "SMP Negeri 4 Murung Pudak",
+  "SMP Negeri 8 Muara Uya",
+  "MI Negeri Pampanan",
+  "MTs Negeri Ampukung",
+  "SD Negeri 1 Belimbing",
+  "SD Negeri 1 Bongkang",
+  "SD Negeri 1 Jaing Hilir",
+  "SD Negeri 1 Kapar",
+  "SD Negeri 1 Masingai I",
+  "SD Negeri 1 Masingai II",
+  "SD Negeri 1 Nawin Hilir",
+  "SD Negeri 1 Pasar Batu",
+  "SD Negeri 1 Waling",
+  "SD Negeri 1.2 Mangkusip",
+  "SD Negeri 2 Kapar",
+  "SD Negeri 2 Nawin Hilir",
+  "SD Negeri 4 Belimbing Raya",
+  "SD Negeri Ampukung",
+  "SD Negeri Asam Pauh",
+  "SD Negeri Bingkai Sari",
+  "SD Negeri Bintang Ara",
+  "SD Negeri Burum",
+  "SD Negeri Duyun Baru",
+  "SD Negeri Kapar Hulu",
+  "SD Negeri Kasiau Raya",
+  "SD Negeri Kayu Gatah",
+  "SD Negeri Mantuyup",
+  "SD Negeri Masukau Luar",
+  "SD Negeri Padangin",
+  "SD Negeri Pamarangan Kanan",
+  "SD Negeri Pamarangan Raya",
+  "SD Negeri Pampanan",
+  "SD Negeri Pangi",
+  "SD Negeri Sungai Buluh 2",
+  "SD Negeri Sungai Rumbia",
+  "SD Negeri Tanta Hulu",
+  "SD Negeri Tanta Timur",
+  "SD Negeri Usih",
+  "SD Negeri Usih 1",
+  "SD Negeri Warukin",
+  "SMA Negeri 1 Bintang Ara",
+  "SMA Negeri 1 Haruai",
+  "SMA Negeri 1 Muara Harus",
+  "SMA Negeri 1 Tanta",
+  "SMK Negeri 1 Banua Lawas",
+  "SMP Negeri 1 Muara Harus",
+  "SMP Negeri 1 Upau",
+  "SMP Negeri 2 Haruai",
+  "SMP Negeri 2 Jaro",
+  "SMP Negeri 2 Pugaan",
+  "SMP Negeri 2 Upau",
+  "SMP Negeri 5 Muara Uya",
+  "SMP Negeri 6 Haruai",
+  "SMP Negeri 7 Haruai",
+  "SMP Negeri 7 Muara Uya",
+  "SMP Plus Murung Pudak",
+  "MI Nurul Huda",
+  "MTs & MA Ihya Ulumuddin",
+  "SD Negeri 1 Binjai & SMP Negeri 9 Muara Uya",
+  "SD Plus Murung Pudak",
+  "SMA Negeri 1 Muara Uya",
+  "SMK Negeri 1 Haruai & SMP Negeri 3 Haruai",
+  "SMP Negeri 6 Tanjung",
+  "TK Tunas Maya",
+  "MA Sulaiman Yasin",
+  "SD Negeri 3 Jaro",
+  "SD Negeri Meho",
+  "MI Negeri 1 Tabalong",
+  "MTs Negeri 1 Tabalong",
+  "Pondok Pesantren Daru Toha Almusthafa",
+  "SD Negeri 1 Walangkir",
+  "SD Negeri Dahur",
+  "SD Negeri Karangan Putih",
+  "SD Negeri Mahe Seberang",
+  "SD Negeri Pasar Minggu",
+  "SD Negeri Suput 2",
+  "SMA Negeri 1 Jaro",
+  "SMA Negeri 1 Kelua",
+  "SMA Negeri 2 Tanjung",
+  "SMA Negeri 3 Tanjung",
+  "SMK Negeri 1 Pugaan",
+  "SMP Negeri 1 Kelua",
+  "SMP Negeri 4 Haruai",
+  "Langgar Raudhatul Jannah",
+  "MI Miftahul Alim",
+  "MI Sabilurrasyad",
+  "MIS Hidayatul Mustaqim",
+  "SD Negeri Salikung",
+  "SD Negeri Sungai Kumap",
+  "SDIT An-Nahl",
+  "SMP Negeri 8 Tanjung"
+ ],
+ "bank": [
+  "BNI",
+  "BCA",
+  "Bank Mandiri"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Warung Pecel Ponorogo",
+  "Warung Paliat Hj. Mariam Jainuddin",
+  "Warung Makan Mirna (Khas Banjar)",
+  "Warung Banyuwangi Hikun"
+ ],
+ "supermarket": [
+  "mm flasher Service hp, Komputer dan laptop"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Warukin",
+  "Terminal Mabuun"
+ ],
+ "pabrik": [
+  "Mechanical Draft Cooling",
+  "Pusat Pengumpul Produksi Manunggul"
+ ],
+ "sarana_olahraga": [
+  "Lapangan Andalas",
+  "Lapangan Golf Pertamina EP Tanjung Field",
+  "Stadion Saraba Kawa"
+ ],
+ "tempat_ibadah_besar": []
 }

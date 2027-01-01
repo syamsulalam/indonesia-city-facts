@@ -227,6 +227,100 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Tapanuli_Tengah",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Tapanuli_Tengah",
+    "catatan": ""
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Lurah Tapian Nauli II"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Borneo",
+  "PIA"
+ ],
+ "gedung_pemerintah": [
+  "Dinas Pengendalian Penduduk dan Keluarga Berencana",
+  "Kantor Lurah Tapian Nauli II",
+  "Arkenas Lab-Barus",
+  "Arkenas-Barus",
+  "Kantor Kecamatan Sosorgadong"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Pandan"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "MAN 2 Tapanuli Tengah",
+  "SD Negeri 153008 Sorkam Kanan 1",
+  "SD Negeri 153058 Siantar Ca",
+  "SD Negeri 156311 Sorkam Kanan",
+  "SMA Negeri 1 Sorkam Barat",
+  "SMK Negeri 1 Sosorgadong",
+  "SMP Negeri 1 Sorkam Barat",
+  "SMP Negeri 1 Sosorgadong",
+  "SMK TIK Tri Mulia Bhakti",
+  "SMP Muhammadiyah 27",
+  "SD Muhammadiyah Sorkam Kanan",
+  "SMAN II PLUS MATAULI"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [],
+ "supermarket": [
+  "BouUpik"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Dr. F.L. Tobing",
+  "Sibolga"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

@@ -259,6 +259,273 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Bireuen",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Bireuen",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pertemuan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "RR SmartPay",
+  "Perumdam Krueng Peusangan",
+  "KANTOR SAK BIREUEN",
+  "Badan Pengembangan Dayah",
+  "Dinas BMCK & Perumahan Rakyat Kabupaten Bireuen",
+  "Pasar baru Birueun"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Purnamaraya"
+ ],
+ "gedung_pemerintah": [
+  "Terminal Type B Kabupaten Bireuen",
+  "Dinas Kesehatan Kabupaten Bireuen",
+  "Laboratorium kesehatan daerah kabupaten Bireuen",
+  "Dinas Sosial Kabupaten Bireuen",
+  "Dinas Pertanian dan Perkebunan",
+  "Gedung Farmasi Kabupaten Bireuen",
+  "Kantor Camat Jeumpa",
+  "Kantor Desa Geulumpang Payong",
+  "Kantor Keuchiek Gampong Juli Seutuy",
+  "Mahkamah Syariah Bireuen",
+  "Gedung Serba Guna",
+  "Kantor SAMSAT Bireuen",
+  "Kantor Urusan Agama Jeumpa",
+  "Posko Tim reaksi cepat Biruen",
+  "SATUAN POLISI PAMONG PRAJA DAN WILAYATUL HISBAH",
+  "Kantor Desa Kukue",
+  "Kantor Camat Jeunieb",
+  "Kantor Camat Juli",
+  "Kantor Camat Peusangan",
+  "Kantor Bupati Bireuen",
+  "Pajak Pratama",
+  "Pengadilan Negeri Bireuen Kelas IB",
+  "Departemen Agama Bireuen",
+  "PLN Bireuen",
+  "tagana bireuen"
+ ],
+ "rumah_sakit": [
+  "RS Umum Telaga Bunda",
+  "RS Umum Daerah Dr. Fauziah Bireun",
+  "RS Umum Malahayati",
+  "RS Umum Jeumpa Hospital",
+  "RS Umum Avicenna",
+  "RS Umum Bireuen Medical Center",
+  "Praktek Bersama Meutuah",
+  "BIREUEN MEDICAL CENTER",
+  "Puskesmas Jeunieb"
+ ],
+ "klinik": [
+  "Praktek Mandiri Perawat",
+  "POSKESDES ALUE SIJUEK",
+  "Posyandu Ranup Lampuan",
+  "Puskesdes Krueng Juli Barat",
+  "Praktek Mandiri",
+  "Puskemas Jeumpa",
+  "UPTD Pukesmas Juli",
+  "Pengobatan Tradisional Terkilir",
+  "Klinik Mata Gading",
+  "Bireuen Medical Clinic",
+  "Puskesmas Bireuen",
+  "Puskesmas Peusangan"
+ ],
+ "kampus": [
+  "IAI Almuslim Aceh",
+  "Universitas Islam Kebangsaan Indonesia",
+  "Universitas Almuslim Aceh",
+  "UNIVERSITAS ALMUSLIM"
+ ],
+ "sekolah": [
+  "Kawasan Sekolah Dasar Negeri 14 Peudada",
+  "Pondok Pesantren Rahmania Sulaimaniyah",
+  "Sekolah Dasar Negeri 14 Peudada",
+  "SMP Negeri 1 Jeumpa",
+  "UPTD SD NEGERI 2 JEUMPA",
+  "Yayasan Pendidikan Islam",
+  "Yayasan Pendidikan Islam Asjadi Darussa'adah Aceh",
+  "Balai Pengajian Hidayatullah",
+  "SDN 16 Simpang Mamplam",
+  "MIN 21 Bireuen",
+  "MTsN Jeunieb",
+  "SD Negeri 14",
+  "SD NEGERI 7 JEUMPA",
+  "MIN Jeunieb",
+  "PESANTREN ALMUSLIM",
+  "SD Negeri 18 Juli",
+  "SD Negeri Cot Bada",
+  "SMA Negeri 3 Samalanga",
+  "MIN Balee Seutui",
+  "SMA Negeri 1 Jangka",
+  "SMA Negeri 1 Jeumpa",
+  "SMA Negeri 1 Jeunieb",
+  "SMA Negeri 1 Kutablang",
+  "SMA Negeri 1 Makmur",
+  "SMA Negeri 1 Pandrah",
+  "SMA Negeri 1 Peulimbang",
+  "SMA Negeri 1 Peusangan",
+  "SMA Negeri 1 Peusangan Selatan",
+  "SMA Negeri 1 Peusangan Siblah Krueng",
+  "SMA Negeri 1 Samalanga",
+  "SMA Negeri 1 Simpang Mamplam",
+  "SMA Negeri 2 Kutablang",
+  "SMA Negeri 2 Samalanga",
+  "Sukma Bangsa",
+  "TK Nurul Hilal",
+  "MAN Bireuen",
+  "MIN Bireuen",
+  "MIN COT BADA",
+  "MTSN 5 BIREUEN",
+  "Pesantren Cot Bada",
+  "SD Negeri 12 Bireuen",
+  "SD Negeri Balee Seutui",
+  "SD Negeri Cot Ijue",
+  "SMA Negeri 1 Bireuen",
+  "SMA Negeri 2 Bireuen",
+  "SMK Negeri 1 Bireuen",
+  "SMK Negeri 1 Jeumpa",
+  "SMP Negeri 1 Peusangan",
+  "SMP Negeri 2 Bireuen"
+ ],
+ "bank": [
+  "Bank Aceh",
+  "BANK BSI",
+  "Bank Mandiri"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Pondo Klep Cureh",
+  "Jameun Kupie",
+  "VEVEIRESTO",
+  "Warung kopi",
+  "PANTEUE KUPI SARENA",
+  "Mie Aceh Bang Din",
+  "Bakso Gropol",
+  "Bina Ata Kana",
+  "Ayam Lepas",
+  "Bireuen Partee",
+  "Ventilla",
+  "Warkop Voa"
+ ],
+ "supermarket": [
+  "Pondo Market Cureh",
+  "Pondo Market Pulo Kiton",
+  "Pondo Market & Klep Express",
+  "PENang",
+  "Suzuya Supermarket",
+  "Pante Pirak"
+ ],
+ "gedung_pertemuan": [
+  "AULA M.A JANGKA"
+ ],
+ "hub_transportasi": [
+  "Kutablang",
+  "Geurugok",
+  "Terminal Type B Kabupaten Bireuen",
+  "Terminal Bus Bireuen",
+  "Terminal Bis Matangglumpang Dua"
+ ],
+ "pabrik": [
+  "Penggilingan padi"
+ ],
+ "sarana_olahraga": [
+  "Stadion Cot Gapu",
+  "Gedung Olah Raga"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Bireuen"
+ ]
 }

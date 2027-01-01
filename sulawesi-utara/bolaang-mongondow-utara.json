@@ -219,6 +219,148 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Bolaang_Mongondow_Utara",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Bolaang_Mongondow_Utara",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Pasar Baru Bolangitang"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel De Keakar",
+  "Penginapan Rafika",
+  "Hotel Boroko",
+  "Hotel Rafika",
+  "Hotel tri putra"
+ ],
+ "gedung_pemerintah": [
+  "Kantor BKPP Bolaang Mongondow Utara",
+  "Gedung DPRD Bolaang Mongondow Utara",
+  "Kantor Kejaksaan Negeri Boroko",
+  "Kantor Bupati Bolaang Mongondow Utara",
+  "Kantor Kecamatan Bolangitang Barat",
+  "Kantor Kecamatan Bolangitang Timur",
+  "Kantor Polres Boroko",
+  "Bapelitbang Bolmut",
+  "Dinas Pariwisata Bolmut",
+  "Dinas Pertanian Bolmut",
+  "Dinas PPKBPPPA Bolmut",
+  "Dinas PU Bolaang Mongondow Utara",
+  "Diskominfo Dan Persandian Bolmut",
+  "Disnakertrans Bolmut",
+  "Disperindagkop Dan UKM Bolmut",
+  "DPMD Bolaang Mongondow Utara",
+  "Kantor Dinas Kesehatan",
+  "KPU Bolaang Mongondow Utara",
+  "Kejaksaan Negeri Boroko"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Bolaang Mongondow Utara",
+  "RS Umum Bintauna",
+  "RSUD Bolaang Mongondow Utara"
+ ],
+ "klinik": [
+  "Puskesmas Bintauna",
+  "Puskesmas Boroko",
+  "Puskesmas Buko Bolaang Mongondow"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "Sekolah Dasar Neger 1 Bolangitang Induk",
+  "Sekolah Dasar Negeri 2 Bolangitang",
+  "Sekolah Menengah Atas 1 Bolangitang",
+  "Sekolah Mengenah Pertama Negeri 1 Bolangitang"
+ ],
+ "bank": [
+  "Bank Sulut Go Cabang Boroko",
+  "PT. Bank Prismadana",
+  "ATM Bank SULUTGO",
+  "ATM BRI",
+  "PT. Bank SulutGo Cabang Boroko"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Cafe Bintang",
+  "Warkop Basudara",
+  "Bunor Beach Resto",
+  "No Name Cafe",
+  "RM. OCHID II",
+  "RM. Tepi Laut",
+  "Rumah Makan Ma Oma",
+  "No Name",
+  "Restaurant puncak indah",
+  "Rumah Makan Mama Indri",
+  "Rumah Makan Pondok Ayam Resto",
+  "Warung Bakso Duta",
+  "Warung Pojok"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Baitul Rahman"
+ ]
 }

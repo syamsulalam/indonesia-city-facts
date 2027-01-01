@@ -389,6 +389,425 @@
     "url": "https://id.wikipedia.org/wiki/Kota_Sorong",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://www.nwpproperty.com/citimall-bontang/?lang=id",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Sorong",
+    "catatan": ""
+   },
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Sorong",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pertemuan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "perumahan Pertamina"
+ ],
+ "mall": [
+  "The Park Sorong",
+  "Ramayana Mall",
+  "Paragon Square Mall & Hotel Sorong",
+  "Mega Mall",
+  "Sorong Modern City Mall",
+  "Saga Shopping Center"
+ ],
+ "gedung_perkantoran": [
+  "Sorong Modern City Mall"
+ ],
+ "apartemen": [
+  "Penginapan Ibu Indah"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Swiss-Belhotel",
+  "Kyriad M Hotel",
+  "Fave Hotel",
+  "Hotel Amawa West Papua",
+  "Hotel Batanta",
+  "Hotel Belagri 1",
+  "Hotel Grand Pasifik",
+  "Hotel Membramo Marina",
+  "Hotel Tanjung",
+  "Hotel Tulip",
+  "Hotel Waigo",
+  "JE Meridien",
+  "Vega Prime Hotel & Convention",
+  "Aston Sorong Hotel & Conference Center",
+  "Guardian Family Hotel",
+  "Hotel Belagri",
+  "Hotel Cendrawasih",
+  "Hotel Rumberpon",
+  "Penginapan Srikandi",
+  "Hotel Lido 88",
+  "Hotel Luxio",
+  "Hotel Pilihan",
+  "Hotel Sahid",
+  "Hotel You and Me",
+  "Mamberamo",
+  "Hotel Edelweis (BC DCPTS)",
+  "35 inn",
+  "Cendrawasih",
+  "Citra",
+  "F:Two",
+  "Indah",
+  "Mariat",
+  "Marina Mamberamo",
+  "Tanjung"
+ ],
+ "gedung_pemerintah": [
+  "Kantor RW 1",
+  "Kantor RW 2",
+  "Kantor RW 4",
+  "Kantor RW 5",
+  "Kantor RW 6",
+  "Dinas Kebersihan Kota Sorong",
+  "Dinas Perdagangan dan Perindustrian Provinsi Papua Barat",
+  "Gedung Pertemuan/Paud St. Permadi",
+  "Gedung Serba Guna Al-Akbar",
+  "Kantor BPN Kota Sorong",
+  "Kantor RW 3",
+  "Aula Gereja Katolik",
+  "KUD Sejahtera",
+  "Pelni ferris office"
+ ],
+ "rumah_sakit": [
+  "RSUD Selebesolu",
+  "RS Dr. Aryoko",
+  "RS Dr. R. Oetojo",
+  "RS Mutiara Sorong",
+  "RS Pertamina Sorong",
+  "RS Umum Daerah Kabupaten Sorong Dr. J. P. Wanane",
+  "RUMAH SAKIT KABUPATEN SORONG",
+  "RS TNI AL",
+  "Rumah Sakit Sele Be Solu",
+  "Poliklinik Polresta Sorong Kota"
+ ],
+ "klinik": [
+  "Puskesmas Malaimsimsa",
+  "Puskesmas Remu",
+  "Puskesmas Pembantu",
+  "Puskesmas Pembantu Cenderawasih",
+  "Posyandu",
+  "Puskesmas Malawei",
+  "Pustu",
+  "Pustu Rufei",
+  "Klinik Pembantu",
+  "Klinik Talita Kumi",
+  "Polindes",
+  "Puskesmas Malanu",
+  "Puskesmas Pembantu Soop",
+  "Prima Medical Center",
+  "Puskesmas Klasaman",
+  "Puskesmas Tanpa Garam",
+  "Pustu Klasabi",
+  "Posyandu Jambu",
+  "Posyandu Kamboja",
+  "Posyandu Kelurahan Giwu",
+  "Puskemas Pembantu Kampung Salak",
+  "Puskesman Moyo",
+  "Puskesmas Doom",
+  "Puskesmas Pembantu Kelurahan Giwu",
+  "Puskesmas Pembantu kelurahan Kalasaman",
+  "Puskesmas Pembantu Klabim",
+  "Pustu Kelurahan Tanjung Kasuari",
+  "Pustu Klasaman 1",
+  "Pustu Klasaman 2",
+  "Pustu Remu Utra"
+ ],
+ "kampus": [
+  "Universitas Kristen Papua",
+  "Politeknik Kesehatan",
+  "STAIN Sorong",
+  "STIE Bukit Zaitun",
+  "STKIS"
+ ],
+ "sekolah": [
+  "SMA Negeri 1 Sorong",
+  "SMA Negeri 6 Kabupaten Sorong",
+  "SD Negeri 13 Kabupaten Sorong",
+  "SD Negeri 14 Kabupaten Sorong",
+  "SD Negeri 23 Kabupaten Sorong",
+  "SMA Negeri 8 Sorong",
+  "SD Al Maarif 1 Klabinain Kabupaten Sorong",
+  "SD Inpres 27 Kabupaten Sorong",
+  "SD Inpres 36 Kabupaten Sorong",
+  "SD Inpres 63 Kabupaten Sorong",
+  "SD Inpres 9 Kabupaten Sorong",
+  "SD Negeri 28 Kota Sorong",
+  "SD YPK Efata Soop",
+  "SD YPK Malagasi Kabupaten Sorong",
+  "SD YPK Seget Kabupaten Sorong",
+  "SMP Negeri 5 Kabupaten Sorong",
+  "SD YPK ELIM",
+  "SD N 113",
+  "SMP N 9 Kota Sorong",
+  "SMP SMA Siloam",
+  "SMP YPK Syialom",
+  "SMP/SMA PGRI Kota Sorong",
+  "TK SD SMP SMA Gupi",
+  "SD Impres 49",
+  "SD INPRES 25 KLASAMAN",
+  "SD Kausar",
+  "SD N 26 Kota Sorong",
+  "SD SMP YPK Klasaman 2",
+  "SD YPK Klasaman",
+  "Sekelah Perikanan SUPM",
+  "SMA AVEROS",
+  "SMA Negeri 1 Kabupaten Sorong",
+  "SMA Negeri 2 Kabupaten Sorong",
+  "SMA Negeri 2 Sorong",
+  "SMA Negeri 3 Sorong",
+  "SMA Negeri 4 Sorong",
+  "SMA Negeri 5 Kabupaten Sorong",
+  "SMA Negeri 7 Kabupaten Sorong",
+  "SMA Negeri 8 Kabupaten Sorong",
+  "SMA Negeri 9 Kabupaten Sorong",
+  "SD 28 Bambu Kuning/ SMP Bukit Zaitun",
+  "SD YPK 2 Immanuel",
+  "SDN 1 Klasuue",
+  "SDN 19 Klasuur",
+  "SDN 5 RAAM",
+  "SMA Agustinus",
+  "SMK N 1 Sorong",
+  "SMP NEGERI 5",
+  "SMP/ SMA ABT Sorong",
+  "SMP/ SMA Ampera",
+  "TK Lembaga Dakwa Islam",
+  "TK/ SD ANNUR YAPIS",
+  "TK/ SD/ SMP Gereja Kalam Kudus",
+  "SD N 27",
+  "Sekolah Cinta Kasih Sorong",
+  "SMA OIKOUMENE",
+  "Maladofo school",
+  "SMK Negeri 2",
+  "SMP NegerI 1"
+ ],
+ "bank": [
+  "Bank Mandiri",
+  "BRI",
+  "Bank Mega",
+  "Bank Papua",
+  "BNI",
+  "Bank Muamalat",
+  "Bank Arfindo",
+  "Bank Bukopin",
+  "Bank Central Asia",
+  "BMT AL HUJRAH",
+  "Maybank",
+  "PT. Bank Arfindo Cabang Aimas",
+  "Bank BRI",
+  "Bank Sinar Mas",
+  "Pundi",
+  "Panin"
+ ],
+ "showroom_kendaraan": [
+  "Toyota",
+  "Volvo",
+  "John Deere"
+ ],
+ "restoran_kafe": [
+  "Terrazza di Sorong",
+  "Niyatha Society",
+  "Bakso KOKO",
+  "Kitong Papua Resto",
+  "Mamberano Seafood",
+  "Solaria",
+  "Arvac Lounge & Cafe",
+  "De Koffie",
+  "Kopi Boleh",
+  "Kopi Joe",
+  "Kopi Manna",
+  "NoksKitchen",
+  "RM Pondok Durian",
+  "Rumah Makan Dofior",
+  "Jakarta",
+  "Lido Kuring",
+  "RM Sedaap",
+  "Warung Palopo",
+  "Andy Jaya",
+  "Bakso Pakde Bejo",
+  "BLOE PU RUMAH",
+  "BLOE SANTUY",
+  "BOCAH MURI",
+  "Conteiner Cafe",
+  "Indo Korean BBQ Resto",
+  "JIHAN RUMAH",
+  "KHAYALAN OPAL",
+  "Kopkit coffee&shisha",
+  "Market eating place, Sri cafe",
+  "MURI FLY",
+  "Pamor/Hansen",
+  "Ratu Sayang",
+  "Rocket Coffee",
+  "Rumah Kopi",
+  "Sahara Jetty",
+  "Seafood bbq",
+  "Several street eating places",
+  "Sunshine Beach",
+  "Toko Thio",
+  "YOGI TASUMBAT",
+  "Zahra"
+ ],
+ "supermarket": [
+  "Supermarket Yohan",
+  "Papua Supermarket",
+  "Swalayan Top Senyum",
+  "Multimart",
+  "Primkopad",
+  "Bogani",
+  "Robinson"
+ ],
+ "gedung_pertemuan": [
+  "Alun-alun Kota Baru Aimas"
+ ],
+ "hub_transportasi": [
+  "Bandar Udara Domine Eduard Osok",
+  "Pelabuhan Sorong",
+  "Pelabuhan Fery Kota Sorong",
+  "Usaha Mina (Sorong)",
+  "Pelabuhan Penyeberangan Antar Pulau",
+  "Terminal Remu",
+  "Terminal Sorong Selatan",
+  "BUS DAMRI",
+  "Pelabuhan Kapal",
+  "Pelabuhan Long Boat",
+  "Pelabuhan Membramo",
+  "Halte DOM"
+ ],
+ "pabrik": [
+  "Kopi Senang",
+  "Industri Perikanan",
+  "Pabrik Kayu Somel",
+  "Pabrik Pengolahan Ikan",
+  "Pabrik Roti",
+  "Pabrik Tahu",
+  "Pengolahan Ikan"
+ ],
+ "sarana_olahraga": [
+  "GOR",
+  "My Futsal Mega Mall"
+ ],
+ "tempat_ibadah_besar": [
+  "Katedral Kristus Raja",
+  "Gereja Katedral",
+  "Masjid Raya Al_Akbar"
+ ]
 }

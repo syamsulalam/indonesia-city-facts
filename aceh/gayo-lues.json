@@ -235,6 +235,144 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Gayo_Lues",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Gayo_Lues",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Polres Gayo Lues"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Ari Noval",
+  "Hotel Sarah Juli",
+  "Hotel Wahyu",
+  "Marmas Green Hotel",
+  "Mulia Hotel"
+ ],
+ "gedung_pemerintah": [
+  "Balai Pelatihan Dinas Pertanian",
+  "Bale Musara Gayo Lues",
+  "Kantor Pengulu"
+ ],
+ "rumah_sakit": [
+  "RS Umum Muhammad Ali Kasim",
+  "RS Tanoh Gayo",
+  "RSUD KAB. GAYOLUES"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "SD Negeri 4 Blangjerango",
+  "SMA Negeri 1 Blangjerango",
+  "SMP Negeri 1 Blang Jerango",
+  "SDN 1 Rikit Gaib",
+  "SMPN 1 BLANGPEGAYON",
+  "Pondok Pesantren Safinatussalamah",
+  "SMA Negeri Seribu Bukit",
+  "SMP Negeri 2 Putri Betung",
+  "SD Negeri 8 Putri Betung",
+  "SMA Negeri 1 Blangkejeren",
+  "SMA Negeri 1 Blangpegayon",
+  "SMA Negeri 1 Kutapanjang",
+  "SMA Negeri 1 Rikit Gaib",
+  "SMA Negeri 1 Terangun",
+  "SMA Negeri 2 Blangkejeren",
+  "Islamic Boarding School",
+  "SD N2 Blangkejeren",
+  "SD N3 Blangkejeren",
+  "SDIT Bunayya"
+ ],
+ "bank": [
+  "BANK ACEH BLANGKEJEREN",
+  "BRI BLANGKEJEREN",
+  "BRI PEMBANTU",
+  "BRI PEMBANTU ( Cabang Kuta Panjang)",
+  "BRI PEMBANTU (Raklunung)"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "BFC Blangkejeren",
+  "Leuser Citra Pratama",
+  "Food Court",
+  "Mr. Soleman's Cafe"
+ ],
+ "supermarket": [
+  "Makmur Swalayan"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Senubung"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "MESJID RAYA BLANGKEJEREN"
+ ]
 }

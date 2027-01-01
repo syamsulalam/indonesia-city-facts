@@ -427,6 +427,591 @@
     "url": "https://id.wikipedia.org/wiki/Kota_Tasikmalaya",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_pusat_perbelanjaan_di_Jakarta",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Tasikmalaya",
+    "catatan": ""
+   },
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Tasikmalaya",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pertemuan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Duta Karang Residence",
+  "Perumahan Rancapaku Indah"
+ ],
+ "mall": [
+  "Plaza Asia Tasikmalaya",
+  "Mayasari Plaza",
+  "Warcat",
+  "Asia Plaza. Largest Mall in Tasik"
+ ],
+ "gedung_perkantoran": [
+  "Warung Bu Lani"
+ ],
+ "apartemen": [
+  "Perumahan Duta Karang Residence"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Surya",
+  "Santika Tasikmalaya"
+ ],
+ "gedung_pemerintah": [
+  "Balai Kota Tasikmalaya",
+  "Kantor Desa Kamulyan",
+  "KANTOR DESA PUSPARAHAYU DAN GOR",
+  "KANTOR DESA CIANDUM",
+  "KANTOR DESA MUNCANG",
+  "KANTOR DESA CIKADU",
+  "Kantor Desa Gunajaya",
+  "KANTOR DESA LENGKONG BARANG",
+  "KANTOR DESA SUNDAWENANG",
+  "Balai Benih Pertanian dan Perkebunan Kabupaten Tasikmalaya",
+  "Balai Pertemuan Desa Raksajaya",
+  "Bulog Awipari",
+  "Gedung Dakwah Islamiyah",
+  "Gedung Dakwah Islamiyah Kec. Bojonggambir",
+  "Satuan Pelayanan Balai Benih Hortikultura (BBH) Salebu",
+  "Techno Park Tasikmalaya",
+  "Satuan Pelayanan Balai Benih Padi dan Palawija (BBPP) Kawalu",
+  "Satuan Pelayanan BPTPH Wilayah V Tasikmalaya",
+  "Kantor Desa Cipakat",
+  "KANTOR DESA KARYABAKTI",
+  "KANTOR DESA NEGLASARI",
+  "KANTOR DESA PARUNG",
+  "Kantor Desa Singasari",
+  "Balai Benih Ikan Jawa Barat",
+  "Gedung HNSI",
+  "Gedung Serbaguna Desa Tanjungsari",
+  "KANTOR BADAN PENYULUHAN PERTANIAN",
+  "Kantor Desa Dawagung",
+  "Kantor Kecamatan Manonjaya",
+  "KANTOR PUSKESWAN",
+  "KUD Girimukti Desa Jayapura",
+  "Kantor Desa Kelapagenep",
+  "Kantor Kecamatan Cigalontang"
+ ],
+ "rumah_sakit": [
+  "RSUD Dr. Soekardjo",
+  "RS Islam Tasikmalaya",
+  "RS Jasa Kartini",
+  "RS Permata Bunda Tasikmalaya",
+  "RS Prasetya Bunda",
+  "RS Syifa Medina",
+  "RS Tasik Medika Citratama",
+  "RSIA Bunda Aisyah",
+  "RSIA Dr. Hj. Karmini EH",
+  "RSIA Sayang Bunda",
+  "RSIA Ummi Tasikmalaya",
+  "RSIA Widaningsih",
+  "RS Jantung JHC Tasikmalaya",
+  "RS Ibu dan Anak Respati",
+  "RS Umum Daerah Singaparna Medika Citrautama",
+  "RS Tani Nelayan Tasikmalaya",
+  "drg. Hurria",
+  "Klinik Alifa Bantar",
+  "RSB Budi Kartini",
+  "Rumah Sakit Jasa Kartini",
+  "RS TMC",
+  "RSUD KHZ Musthafa",
+  "JHC RS Jantung Tasikmalaya",
+  "RSIA Respati Tasikmalaya"
+ ],
+ "klinik": [
+  "Puskesmas Cineam",
+  "Puskesmas Bojonggambir",
+  "POSYANDU CIKUPA",
+  "POSYANDU KELEUWIH",
+  "POLINDES",
+  "Posyandu Ciawi 1",
+  "Posyandu Melati 5",
+  "Posyandu Sinangsari",
+  "POSYANDU SUKAMAJU",
+  "Posyandu Wangunsari",
+  "Puskesmas Desa Sukarasa",
+  "Puskesmas Kecamatan Cikalong",
+  "Puskesmas Pembantu Desa Cipakat",
+  "Puskesmas Pembantu Desa Sindangjaya",
+  "PUST DESA MUNCANG",
+  "POLINDES CIKADU",
+  "Posyandu Cendrawasih 1",
+  "Posyandu Ciwastu",
+  "Posyandu Datar Jambu",
+  "Posyandu Datar Lega",
+  "Posyandu Dusun Cikareo",
+  "Posyandu Dusun Jahiang",
+  "Posyandu Dusun Mekar jaya",
+  "Posyandu Dusun Sindangpalai",
+  "Posyandu Dusun Wanasari",
+  "Posyandu Jayanti",
+  "Posyandu Melati 1 (balai dusun Cibantar)",
+  "Posyandu Melati 2 (Balai Dusun Tanjungsari)",
+  "Puskesmas Cipatujah",
+  "Posyandu kp.Cipangasih",
+  "Pustu Cimanuk",
+  "Pustu Desa Kelapagenep",
+  "Pustu Desa Mandalawangi",
+  "Puskesmas Pembantu Desa Cikawungading",
+  "Puskesmas Pembantu Taraju",
+  "PAUD NURUL HIDAYAH & POSYANDU KP. PENDIR",
+  "Polindes Banyurasa",
+  "Pos Yandu Cisaro 10",
+  "Posyandu Bojong Soban",
+  "Posyandu Cisaro RW 06",
+  "Posyandu Dahlia 4",
+  "Posyandu Desa Manggungsari",
+  "Posyandu Dusun Cikijing",
+  "Posyandu Dusun Cimindi",
+  "Posyandu Dusun Kujang",
+  "Posyandu Kampung Cikaret",
+  "Posyandu Melati",
+  "Posyandu Melati 1",
+  "Posyandu Melati 2",
+  "Posyandu Melati 3",
+  "Posyandu Melati 4",
+  "Posyandu Melati 6",
+  "Posyandu Melati 7",
+  "PUSKESMAS KARYABAKTI",
+  "Puskesmas Kecamatan Leuwiasri",
+  "Puskesmas Pembantu",
+  "Puskesmas Pembantu Desa Burujuljaya",
+  "Puskesmas Pembantu Desa Cidugaleun",
+  "Puskesmas Pembantu Desa Cisempur",
+  "Puskesmas Pembantu Desa Kujang",
+  "PUSTU DESA SUNDAWENANG",
+  "PUSTU LINGGASIRNA",
+  "PUSTU NEGLASARI",
+  "PUSTU PARUNG",
+  "Klinik Adisa",
+  "Klinik Dr. Agustiana",
+  "Posyandu Bobos",
+  "Posyandu Ciburial",
+  "Posyandu Cijulangadeg",
+  "Posyandu Mangkabaya",
+  "Posyandu Mekarwangi",
+  "Posyandu Pasirsireum",
+  "Posyandu Sukahaji",
+  "Pustu Ciheras",
+  "Pustu Sindangwangi",
+  "Puskesmas Kecamatan Cigalontang"
+ ],
+ "kampus": [
+  "IAILM Suryalaya Tasikmalaya;IAILM Suryalaya",
+  "Universitas Siliwangi",
+  "Kantor Rektorat IAILM Suryalaya",
+  "Kampus IAIC"
+ ],
+ "sekolah": [
+  "MTS AL Munawar",
+  "SDN 4 PUSPAHIANG",
+  "MADRASAH AL IKHLAS",
+  "MI YPI AL-ABROR",
+  "SDN MUSTIKASARI",
+  "MA AL MUKARRIM",
+  "MA AL MUNAWAR",
+  "MADRASAH AL MUHFASIR",
+  "MADRASAH AL MUSTOFA",
+  "MADRASAH HIDAYATUL FATA",
+  "MADRASAH MIFTAHUL HUDA",
+  "MADRASAH NURUL HUDA",
+  "MADRASAH NURUL IHSAN",
+  "MADRASAH PARAKANTILU",
+  "MADRASAH SUKAMENAK",
+  "MI BURUJUL",
+  "MI CIPENDE",
+  "MI SUKASARI",
+  "MIS GUNUNG GADUNG",
+  "MTS SATU ATAP AL MUKARRIM",
+  "MTS YAYASAN",
+  "SD MUNCANG I",
+  "SD SUKASIRNA",
+  "SDN 1 Kamulyan",
+  "SDN CIANDUM",
+  "SDN CIBUNTU",
+  "SDN CIKONDANG",
+  "SDN CILELE",
+  "SDN CILEUNGSIR",
+  "SDN CILILITAN",
+  "SDN DERAH",
+  "SDN GENTENG",
+  "SDN KADUAGUNG",
+  "SDN KARANGSARI",
+  "SDN LENGKONG BARANG",
+  "SDN MANDALAWANGI",
+  "SDN MEDANGHARUMAN",
+  "SDN MEKAR JAYA",
+  "SDN MEKARSARI",
+  "SDN MUNCANG 2",
+  "SDN NAGROG",
+  "SDN NEGLASARI",
+  "SDN PUSPASARI",
+  "SDN SUNDAWENANG",
+  "SMK AL MUKHTARA",
+  "SMP ISLAM SIFAUSSALAM",
+  "SMP SMK AL MADANIYAH",
+  "SMPN 2 CIKATOMAS",
+  "SMPN 4 PANCATENGAH",
+  "SMPN SATU ATAP",
+  "SD 2 Cibanteng",
+  "SMK IT Al Mukoamah",
+  "SMP N 3 Salawu",
+  "PPAT Hamalatul Qur'an Tasikmalaya",
+  "SDN 3 Cibeber",
+  "SMA Islam Cipasung",
+  "SMAN 1 Singaparna",
+  "SDN Pasirucing",
+  "STMIK Tasikmalaya",
+  "Kawasan SDN Kertajaya",
+  "Kawasan SDN Sukasari",
+  "Kawasan Sekolah, Yayasan Umulquro",
+  "Kawasan SMK Nurussalam",
+  "Kawasan SMPN 1 Salopa",
+  "Komplek Masjid dan Madrasah Al-Munawar",
+  "SD Negeri Mekarsari",
+  "SDN CIPADUNG",
+  "SDN MARGALAKSANA",
+  "SMP NEGERI 1 SINGAPARNA",
+  "SMP Terpadu Cahaya Anak Bangsa",
+  "Komplek Masjid dan Madrasah Al-Fattah",
+  "MA Al Munir",
+  "MADRASAH BAITUL HUDA",
+  "MAN Cipasung",
+  "MI Cicarulang",
+  "MI Cikaret",
+  "MI CIPINING",
+  "MTS AL BAROKAH",
+  "MTs Cipasung",
+  "MTS Darul Falah",
+  "MTS Kampung Borosole",
+  "MTS Negeri 10 Tasikmalaya",
+  "MTS, MA, STYIM DERAH KARYABAKTI",
+  "MTS. CIKONDANG",
+  "SD Belendang",
+  "SD Jahiang 1",
+  "SD Jahiang 2",
+  "SD Karya Mukti",
+  "SD Mohammad Toha",
+  "SD N Batulawang",
+  "SD N Borosole",
+  "SD N Cihideng",
+  "SD N Cintawana",
+  "SD N Cisolok",
+  "SD N Pasir Kanjere",
+  "SD N Sukasenang",
+  "SD Purwanajaya",
+  "SD Sindangsari",
+  "SD Sukarasa",
+  "SD Tanjung",
+  "SDN CIRAPIH",
+  "SDN NANGKASARI",
+  "SDN PONDOK GAROGOL",
+  "SDN SAMPALANLANDEUH",
+  "SMA Al Falaq",
+  "SMA Al Mukrom",
+  "SMA Yayasan Pesantren Cintawana",
+  "SMK As Sabiq",
+  "SMK Islam Cipasung",
+  "SMK Singaparna",
+  "SMK Yayasan Cintawana",
+  "SMP Islam Cipasung",
+  "SMP Yayasan Pesantren Cintawana",
+  "Kompleks Ahmadiah Singaparna",
+  "Madrasah",
+  "Madrasah Al Barkah",
+  "Madrasah Al Barokah",
+  "Madrasah Al Huda",
+  "Madrasah Nurul Iman",
+  "MAN 7 Tasikmalaya",
+  "MTS Daya Guna",
+  "MTS Negeri 4 Tasikmalaya",
+  "PAUD Al-Hidayah",
+  "PAUD dan TK PGRI, SD Negeri Sidangwangi",
+  "PAUD MDA MI Pesantren Da'arus Sa'adah",
+  "Pesantren Al Ikhsan",
+  "Pesantren Darul Huda",
+  "Pesantren Nurul huda",
+  "Pondok Pesantren Al Mukoamah",
+  "Pondok Pesantren Darusalam",
+  "Pondok Pesantren Manalu Irsyad",
+  "Pondok Pesantren Nazmul Huda",
+  "Pondok Pesantren Riyadul Aliyah",
+  "Pondok Pesantren Riyadul Ulum",
+  "Ponpes Mursydul Hikmah",
+  "Ponpes Zainul Fatta",
+  "SD Negeri 1 Sukamenak",
+  "SD Negeri 3 Sukamenak",
+  "SD Negeri Campaka",
+  "SD Negeri Dawagung 2",
+  "SD Negeri Jayaguna",
+  "SD Negeri Singajaya",
+  "SD Negeri Taruna Jaya",
+  "SD Sindangjaya",
+  "SDN 1 Salopa",
+  "SMK Negeri Rajapolah",
+  "SMP N 1 Cikalong",
+  "SMPN SODONGHILIR 2",
+  "Asrama Putra Al Mutmainnah",
+  "Lapangan",
+  "MA Legok Randu",
+  "MA Mathlaul Ulum",
+  "Madrasah Al Ikhsan",
+  "Madrasah Al Mubarok",
+  "Madrasah Miftahul Khoir",
+  "MI Negeri Sukamenak",
+  "MI Sukajadi",
+  "MTS dan MI Setiamulya",
+  "MTS Mathlaul Ulum",
+  "Pesantren Anwarul Ulum Wal Huda",
+  "Pesantren Cintawana",
+  "Pesantren Cipereng Kelapagenep",
+  "Pesantren Idrisiyah",
+  "Pesantren Nurul Iman",
+  "Pesantren Nurul Irfan dan MDT Matlaun Najah",
+  "Pesantren Riyadussalam",
+  "Pondok Pesantren Cipasung",
+  "Pondok Pesantren Nurul Huda",
+  "Pondok Pesantren Riyadus Solihin",
+  "PonPes Al Hidayah",
+  "SD Negeri Datar Ki Hiang",
+  "SD Negeri Dawagung 1",
+  "SD Negeri Dawagung 3",
+  "SD Negeri Desakolot",
+  "SD Negeri Gunungsari",
+  "SD Negeri Kelapagenep",
+  "SD Negeri Nagalintang",
+  "SD Negeri Nagarawangi 1, 2, 3",
+  "SD Negeri Pamoyanan",
+  "SD Negeri Pereng",
+  "SD Negeri Setiamulya",
+  "SD Negeri Sindangreret",
+  "SD Negeri Sukamenak",
+  "SD Negeri SUKASARI",
+  "SDN Cijulangadeg",
+  "SDN4 Karangsambung",
+  "Sekolah Tinggi Teknologi Cipasung",
+  "SMK Bina Bangsa",
+  "SMK Muhammadiyah Tasikmalaya",
+  "SMP 1 Atap Taraju",
+  "SMP Negeri 3 Cipatujah",
+  "SMPN 2 Cikalong",
+  "Yayasan Muta'ali",
+  "Asrama An Nisa",
+  "MAS Serba Bakti Suryalaya",
+  "Pesantren Sabilul Huda",
+  "Pondok Pesantren Nurul Hasanah",
+  "SD Al-Muttaqin",
+  "SDN CIAWI - TASIKMALAYA",
+  "SDN MEKAR RAHAYU",
+  "SDN SUKASUKUR",
+  "SMA 3 Tasikmalaya",
+  "SMK Bhakti Kencana",
+  "SMK NEGERI 2 TASIKMALAYA",
+  "SMPN 5 Tasikmalaya"
+ ],
+ "bank": [
+  "Bank Mandiri",
+  "BPR Artha Sukapura",
+  "BRI Unit Manonjaya",
+  "BJB Manonjaya",
+  "BRI Unit Cibeureum",
+  "BRI Unit Cisayong Kanca Tasikmalaya",
+  "BJB Cibeureum Tasikmalaya",
+  "PD. BPR Artha Sukapura",
+  "BPR Sukapura",
+  "Bank BPR",
+  "Bank BRI",
+  "Bank CIJ",
+  "UPK Cikalong",
+  "BANK BRI Unit Cigalontang",
+  "Bank Indonesia"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Notre Socielle",
+  "Sunday Culture & Co. 26",
+  "Kedai Seblak Hasna",
+  "Brown.licious",
+  "Rumah Makan Danau Lemonajl",
+  "Express",
+  "Mie Baso 55 Dokar",
+  "RM Bungo Sarai",
+  "Saung Ranggon",
+  "Kael co coffee",
+  "Maa Moet",
+  "Nasi Tutug Oncom Kalektoran"
+ ],
+ "supermarket": [
+  "Transmart"
+ ],
+ "gedung_pertemuan": [
+  "Gedung Ukhuwah Singaparna",
+  "PASAR BARU CIAWI - TASIKMALAYA"
+ ],
+ "hub_transportasi": [
+  "Ciawi",
+  "Cirahayu",
+  "Indihiang",
+  "Manonjaya",
+  "Tasikmalaya",
+  "Awipari",
+  "Rajapolah",
+  "Pangkalan Udara TNI AU Wiriadinata",
+  "Terminal Cineam",
+  "Pool Primajasa Tasikmalaya",
+  "Terminal Cibantar",
+  "Terminal Cikalong",
+  "Terminal Desa Ciheras",
+  "Terminal Bis Desa Kelapagenep",
+  "TERMINAL CIAWI - TASIKMALAYA",
+  "Terminal dan Psar Desa Cimanuk",
+  "Terminal Tipe A Tasikmalaya"
+ ],
+ "pabrik": [
+  "PT San-En"
+ ],
+ "sarana_olahraga": [
+  "Gedung Bulutangkis Desa Bojonggambir",
+  "GOR Desa Arjasari",
+  "GEDUNG FUTSAL",
+  "GOR Desa Cikunten",
+  "GOR PGRI Bojonggambir",
+  "GOR Panghegar",
+  "GOR Desa Puspajaya",
+  "GOR Bulutangkis",
+  "GOR Desa Cisempur",
+  "GEDUNG FUTSAL PINKY HOUSE",
+  "GOR Desa Banyurasa",
+  "GOR Desa Cipakat",
+  "GOR PGRI Cipatujah",
+  "GOR Tunas Mekar",
+  "GOR Cahaya Kenari",
+  "GOR Desa Kawitan",
+  "Lapanga Bola Cidadap",
+  "Lapangan Bola Desa Sukarasa",
+  "Lapangan Bola Sekawan Putra",
+  "GOR Jaksi",
+  "GOR Susi Susanti"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Manonjaya",
+  "Masjid Agung Al Huda",
+  "MASJID KADUAGUNG",
+  "Masjid Agung",
+  "MESJID AGUNG CIAWI - TASIKMALAYA"
+ ]
 }

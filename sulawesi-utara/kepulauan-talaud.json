@@ -235,6 +235,110 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Kepulauan_Talaud",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Kepulauan_Talaud",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Kecamatan Miangas"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "Dinas Kesehatan Kabupaten Kepulauan Talaud",
+  "Kantor Kecamatan Miangas",
+  "Kantor Bantu Bea Cukai",
+  "Kantor Unit Penyelenggara Pelabuhan Kelas III Lirung Wilayah Kerja Miangas"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Talaud",
+  "RS Bergerak Kabupaten Kepulauan Talaud",
+  "RSUD Pratama Damau Kabupaten Kepulauan Talaud",
+  "Puskesmas Melonguane",
+  "Puskesmas Miangas"
+ ],
+ "klinik": [
+  "Puskesmas Damau",
+  "Puskesmas Mangaran"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SDK Imanuel Batumbalango",
+  "SMA NEGERI 1 MELONGUANE",
+  "SD Kristen Efata Bambung",
+  "SDN Miangas",
+  "SMKN 2 Talaud",
+  "SMPN 2 Nanusa",
+  "TKK Wui Batu"
+ ],
+ "bank": [
+  "BRI"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "CFB"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Miangas",
+  "Bandar Udara Melongguane"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

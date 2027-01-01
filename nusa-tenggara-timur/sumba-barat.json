@@ -243,6 +243,327 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Sumba_Barat",
     "catatan": ""
    }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Sumba_Barat",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "Ramayana",
+  "Toko Merah Delima",
+  "Toko Piramida"
+ ],
+ "gedung_perkantoran": [
+  "Dinas Perhubungan",
+  "Kantor Dinas Pertanian",
+  "Kantor PU",
+  "Delsos",
+  "Kantor Dinas Peternakan",
+  "Kantor Dispendukcapil",
+  "Ramayana",
+  "SKB Waikabubak",
+  "BNI KLN Waikabubak",
+  "Kantor DPC PDIP"
+ ],
+ "apartemen": [
+  "Mes kantor camat Laboya Barat"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Rakuta",
+  "Hotel Wisma Mandaelu",
+  "NIHI Sumba - Edge of Wildness™",
+  "Hotel Artha",
+  "Kawasan Hotel Sumba Nautil",
+  "Hotel Ande Ate",
+  "Aloha",
+  "Haweri Estate",
+  "Hotel Karanu",
+  "Hotel Manandang",
+  "Hotel Monalisa",
+  "Hotel Pelita",
+  "Morika Inn",
+  "Rua Beach Resort",
+  "Sumba Beach house & Bar"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Desa",
+  "Dinas Perhubungan",
+  "Dinas SAMSAT",
+  "Gedung Dharma Wanita",
+  "Kantor Camat Lamboya Barat",
+  "Kantor Dinas Pertanian",
+  "Kantor PU",
+  "Ktr. BP 3 KP",
+  "Kantor Desa Anawolu",
+  "kantor desa harona kalla",
+  "Kantor Dinas Peternakan",
+  "Kantor Dispendukcapil",
+  "Kantor Lurah Kampung Sawah",
+  "Kantor Pegadaian Kab. Sumba Barat",
+  "Ktr.Pengadilan Negeri Waikabubak",
+  "SKB Waikabubak",
+  "Aula kec. Laboya Barat",
+  "Kantor Desa Kalebu Anakaka",
+  "Kantor Desa Laboya Bawa",
+  "Kantor Desa Pari Rara",
+  "Kantor Desa Rewa Rara",
+  "Kantor Desa Rua",
+  "Kantor Desa Sodana",
+  "Kantor Desa Taramanu",
+  "Kantor Desa Waimangoma"
+ ],
+ "rumah_sakit": [
+  "RS Umum Hobakalla",
+  "RS Umum Waikabubak",
+  "RS Kristen Lende Moripa",
+  "Pustu Weekarou",
+  "Posyandu Kadengara",
+  "Posyandu Mataji Ringu rara",
+  "Puskesmas Kabukarudi",
+  "Puskesmas Padediwatu",
+  "Klinik Malaria",
+  "Malaria Klinik Sumba Foundation",
+  "Posyandu Anakaka",
+  "Posyandu Gollu Watu",
+  "Posyandu Liling NICE Lamboya",
+  "Posyandu Warabara Mamodu",
+  "Posyandu Watu mbelar Mamodu",
+  "Pustu BTN Wee Karou",
+  "Klinik Malaria Rajaka",
+  "Poskesdes Watukarere",
+  "Posyandu Alang Watu Karere",
+  "Posyandu Anggrek",
+  "Posyandu Anggrek 2",
+  "Posyandu Lete Paduna",
+  "RSUD Waikabubak",
+  "Kompleks RSU Waikabubak",
+  "Posyandu 2 Kambar",
+  "Puskesdes Manukuku",
+  "Puskesmas Gaura",
+  "Puskesmas Puweri",
+  "RS Lende Moripa"
+ ],
+ "klinik": [
+  "Pustu Ubu Pede",
+  "Polindes",
+  "Klinik",
+  "Polides Weimareha",
+  "polindes h.kalla",
+  "Posyandu Baliloku",
+  "Posyandu Integrasi Puu Ndelo",
+  "Posyandu Toupopu",
+  "Puskemas Laihuruk",
+  "Puskesdes",
+  "Puskesdes Puu Ndelo",
+  "Puskesmas Tana Rara",
+  "Pustu",
+  "Pustu Hobajangi"
+ ],
+ "kampus": [
+  "AKADEMI KEPERAWATAN WAIKABUBAK"
+ ],
+ "sekolah": [
+  "SD Dedekadu",
+  "SDN Balikalebu",
+  "SMAN 1 Waikabubak",
+  "SMPN 2 Waikabubak",
+  "SD Anakaka",
+  "SD Inpres Praigaga II",
+  "SD Katholik",
+  "SDM Mamodu",
+  "SDM RUA Paelu Pari",
+  "SDM Waikarudi Lamboya",
+  "SDN Wee Karou",
+  "SMA Katholik",
+  "SMA Kristen Waikabubak",
+  "SMA Kristen Weekarou",
+  "SMKN Lamboya",
+  "SMP Katholik",
+  "SMP N 2 Wanukaka",
+  "SMP N 3 Lamboya",
+  "SMPN 1 Waikabubak",
+  "SMPN 3 Waikabubak",
+  "Madrasah Aliyah Waikabubak",
+  "Madrasah Tsanawiyah Waikabubak",
+  "SD Inpres Kabali Bedu",
+  "SD Inpres Pangadu Rade",
+  "SD Inpres Puuweri",
+  "SD Inpres Soba Rade",
+  "SD Islam Waikabubak",
+  "SD Kalimbu Kuni",
+  "SD MataNyira",
+  "SD Rajaka",
+  "SD Tunas Daud",
+  "SDM Waikabubak",
+  "SDN Lapale",
+  "SLB Sumba Barat",
+  "SMA Karanu",
+  "SMKN 1 Waikabubak",
+  "SMP Kristen Waikabubak",
+  "SMP N 1 Lamboya kabukarudi",
+  "SMPN 2 Loli",
+  "SMPN 4 Loli",
+  "SMPN 4 Waikabubak",
+  "SMTK Waikabubak",
+  "SPK Waikabubak",
+  "MIS Islamiyah Waikabubak",
+  "SD Inpres Ngadu Bonnu",
+  "SD Muhamadiyah Waikabubak",
+  "SD Palamoko",
+  "SD Pantai Rua",
+  "SMP Pantai Rua",
+  "SMKN 1 Wanukaka",
+  "SMPN GAURA",
+  "MES GURU",
+  "Mess Guru SMPN 3 Wanukaka",
+  "Pondok Pesantren Asrama Putra",
+  "Sanggar Kegiatan Belajar (SKB) Waikabubak",
+  "Satap SD/SMP Bogorawatu",
+  "SD Conga Tana",
+  "SD INPRES GAYI LIKU",
+  "SD Inpres Hobajangi",
+  "SD Pahangu Ladi",
+  "SDM Lahi Hagalang",
+  "SDM Waimadaka",
+  "sdm we luri kalla",
+  "SDN 1 Baliloku",
+  "SDN Bondo Ede",
+  "SDN KADOKU",
+  "SDN LAHI KANINU",
+  "SDN Pili",
+  "SDN Tabulodara Satap",
+  "SDN Tillumareda",
+  "SDN Weetena Sodana",
+  "SMP Conga Tana",
+  "SMP Kristen",
+  "SMPN 5 Wanukaka",
+  "SMPN 7 TANA RIGHU",
+  "SMPN1 Wanukaka"
+ ],
+ "bank": [
+  "BNI KLN Waikabubak",
+  "BANK BNI Cab. Waikabubak",
+  "BANK NTT",
+  "BPD Lamboya"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Bumdes Manuwolu",
+  "RM. Fany",
+  "Kafe Lahir Baru",
+  "Scenic Local Food Spot",
+  "Warung Barokah",
+  "Warung Makan",
+  "WM Masakan Padang"
+ ],
+ "supermarket": [
+  "Traditional market"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bus station"
+ ],
+ "pabrik": [
+  "kantor PDAM"
+ ],
+ "sarana_olahraga": [
+  "Manda Elu",
+  "Gelora Pada Eweta",
+  "Lapangan Voli PLN"
+ ],
+ "tempat_ibadah_besar": []
 }

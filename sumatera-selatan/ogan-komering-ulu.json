@@ -211,6 +211,197 @@
     "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=06&pemda=06",
     "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
    }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_pusat_perbelanjaan_di_Indonesia",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Ogan_Komering_Ulu",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Ogan_Komering_Ulu",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "Citimall Baturaja",
+  "City mall Baturaja",
+  "Ramayana baturaja"
+ ],
+ "gedung_perkantoran": [
+  "Kantor Camat Lengkiti",
+  "Kantor Desa Air Paoh",
+  "Kantor Kepala Desa Karang Endah",
+  "Kantor Kepala Desa Tanjung Agung",
+  "Kantor Kepala Desa Tanjung Lengkayap"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "Gedung DPRD Kabupaten Ogan Komering Ulu",
+  "Kantor Camat Lengkiti",
+  "Kantor Desa Air Paoh",
+  "Kantor Kepala Desa Karang Endah",
+  "Kantor Kepala Desa Tanjung Agung",
+  "Kantor Kepala Desa Tanjung Lengkayap",
+  "DPRD OKU",
+  "Kantor kejaksaan negeri Oku",
+  "Kantor Pol PP",
+  "LABKESMAS OKU",
+  "PEM KAB OKU",
+  "Rumah Kabupaten OKU"
+ ],
+ "rumah_sakit": [
+  "RS Ibu dan Anak Prima Qonita",
+  "RS Khusus Bedah Dokter Maulana AK",
+  "RS Ibu dan Anak Graha Kurnia",
+  "Rumah Sakit Tk. III 02.06.02 dr. Noesmir Baturaja",
+  "RS Umum Santo Antonio",
+  "RS Ibu dan Anak Amanna",
+  "RS Umum Daerah Dr. Ibnu Sutowo Baturaja",
+  "Rumah Sakit Santo Antonio",
+  "Puskesmas Desa Karang Lantang",
+  "RS. DKT Baturaja",
+  "RSUD Baturaja"
+ ],
+ "klinik": [
+  "Puskesmas Lengkiti"
+ ],
+ "kampus": [
+  "Universitas Baturaja"
+ ],
+ "sekolah": [
+  "SD Negeri 76 OKU",
+  "SD Negeri 88 OKU",
+  "SMA Negeri 10 Ogan Komering Ulu",
+  "SD Negeri 78 OKU",
+  "SMP Negeri 16 Ogan Komering Ulu",
+  "MAN",
+  "SD 116 Ogan Komering Ulu",
+  "SMA N 1",
+  "SMA N 6 Ogan Komering Ulu",
+  "SMA PGRI 3",
+  "SMKK",
+  "SMP KADER",
+  "SMP N 31 OKU",
+  "SPK"
+ ],
+ "bank": [
+  "Bank Central Asia (BCA)"
+ ],
+ "showroom_kendaraan": [
+  "Auto 2000 Baturaja"
+ ],
+ "restoran_kafe": [
+  "MIE AYAM & BAKSO IDOLA",
+  "Laguna Baturaja",
+  "Nasi Goreng Cakno",
+  "Paman Chicken",
+  "Pempek Berkat Yakin",
+  "RM. Moro seneng pakde poniran",
+  "RM. Siang Malam spancar",
+  "RM. Simpang Setia Kemelak",
+  "Rumah makan Megaria",
+  "Tahu Sumedang Mang Aceng",
+  "Warung Santai Eka Denan"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Belatung",
+  "Lubuk Rukam",
+  "Metur",
+  "Peninjawan",
+  "Sepancar",
+  "Tigagajah",
+  "Baturaja",
+  "Belimbing Airkaka",
+  "Durian",
+  "Kepayang",
+  "Lubuk Batang",
+  "Talang Baru",
+  "Kemelak"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "GOR Baturaja"
+ ],
+ "tempat_ibadah_besar": []
 }

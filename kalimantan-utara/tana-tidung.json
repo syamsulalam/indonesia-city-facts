@@ -211,6 +211,194 @@
     "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=34&pemda=05",
     "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kalimantan_Utara",
+    "catatan": ""
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan RSUD"
+ ],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "Kantor Bupati Tana Tidung",
+  "Kantor Desa Bebakung",
+  "Kantor Desa Belayan Ari",
+  "Kantor Desa Buong Baru",
+  "Kantor Desa Kujau",
+  "Kantor Desa Limbu Sedulun",
+  "Kantor Desa Maning",
+  "Kantor Desa Mendupo",
+  "Kantor Desa Seputuk",
+  "Kantor Desa Tideng Pale Timur",
+  "Kantor Kecamatan Betayau",
+  "Kantor Desa Bandan Bikis",
+  "Kantor Desa Bebatu",
+  "Kantor Desa Kapuak",
+  "Kantor Desa Menjelutung",
+  "Kantor Desa Rian",
+  "Kantor Desa Rian Rayo",
+  "Kantor Desa Sapari",
+  "Kantor Desa Sebawang",
+  "Kantor Desa Sebidai",
+  "Kantor Desa Sedulun",
+  "Kantor Desa Seludau",
+  "Kantor Desa Sengkong",
+  "Kantor Desa Sepala Dalung",
+  "Kantor Desa Sesayap",
+  "Kantor Desa Sesayap Selor",
+  "Kantor Desa Tideng Pale",
+  "Kantor DPRD Kabupaten Tana Tidung",
+  "Kantor Kecamatan Muruk Rian",
+  "Kantor Kecamatan Sesayap",
+  "Kantor Kecamatan Sesayap Hilir",
+  "Gedung Pertemuan Disdikbud",
+  "Inspektorat",
+  "Kantor Kementerian Agama",
+  "Kantor PMK",
+  "Pendopo Djafarudin",
+  "Ruang Pertemuan Umum Bepokot",
+  "Satpol PP",
+  "Bappeda",
+  "Bawaslu",
+  "BKPSDM",
+  "BPBD",
+  "BPKAD",
+  "Dekranasda",
+  "Dinas Lingkungan Hidup",
+  "Dinas Perpustakaan",
+  "Dinas PUPRPKP",
+  "Dinkes",
+  "DinsosPMD",
+  "Disdikbud",
+  "Disdukcapil",
+  "Diskominfo",
+  "Disparpora",
+  "Disperindagkop",
+  "DPMPTSP",
+  "Kantor Perwakilan Pajak",
+  "Kesbangpol",
+  "KPU",
+  "Ruang Pertemuan BPK",
+  "Rumah Dinas Bupati"
+ ],
+ "rumah_sakit": [
+  "RSUD Akhmad Berahim"
+ ],
+ "klinik": [
+  "Puskesmas Muruk Rian",
+  "Puskesmas Pembantu Gunawan",
+  "Puskesmas Sesayap Hilir",
+  "Puskesmas Kujau"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SD NEGERI 020 TANA TIDUNG",
+  "SD Negeri 016 Tana Tidung",
+  "SMP Negeri 5 Tana Tidung",
+  "SD Negeri 024 Tana Tidung",
+  "SMA Negeri 1 Tana Tidung",
+  "SD Negeri 006 Tana Tidung",
+  "SD Negeri 011 Tana Tidung",
+  "SD Negeri 012 Tana Tidung",
+  "SMP Negeri 6 Tana Tidung",
+  "PAUD & SD Al Amin Hidayatullah",
+  "Pondok Pesantren Alkhairaat",
+  "SD Negeri 017 Tana Tidung",
+  "Lingkungan SDN 001 - 002 Tana Tidung",
+  "Lingkungan SMP - SMA Terpadu",
+  "SD - SMP Terpadu Unggulan",
+  "SMA Terpadu Unggulan 1",
+  "SMP Terpadu Unggulan 1",
+  "SMPN 6",
+  "TK Negeri Pembina"
+ ],
+ "bank": [
+  "BNI",
+  "BRI",
+  "Bankaltimtara",
+  "Bankaltimtara KCP Sesayap Hilir",
+  "Bankaltimtara KK Betayau",
+  "Bank Kaltimtara"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Warung Makan Gunung",
+  "Warung Makan Menel"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Pelabuhan Speed/Keramat",
+  "Pelabuhan Tideng Pale Lama"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Sport Center"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung At-Taqwa"
+ ]
 }

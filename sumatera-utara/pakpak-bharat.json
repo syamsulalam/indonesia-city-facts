@@ -227,6 +227,75 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Pakpak_Bharat",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Pakpak_Bharat",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Pakpak_Bharat",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Camat Sitellu Tali Urang Julu"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "Kantor DPRD Kabupaten Pakpak Bharat",
+  "Badan Perencanaan Pembangunan, Penelitian dan Pengembangan Daerah Kabupaten Pakpak Bharat",
+  "BPS Kabupaten Pakpak Bharat",
+  "Kantor Camat Sitellu Tali Urang Julu"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Salak",
+  "RSUD Salak"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "SMA Negeri 1 STTU Julu",
+  "SD Negeri 030417 Ulu Merah",
+  "SDN 030425",
+  "SMA Negeri 1 Tinada",
+  "SMP Negeri 1 Salak"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

@@ -259,6 +259,167 @@
     "url": "https://id.wikipedia.org/wiki/Kota_Prabumulih",
     "catatan": ""
    }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_pusat_perbelanjaan_di_Indonesia",
+    "catatan": ""
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Prabumulih",
+    "catatan": ""
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "Citimall Prabumulih"
+ ],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "Kantor Kepala Desa Sukamerindu"
+ ],
+ "rumah_sakit": [
+  "RSUD Kota Prabumulih",
+  "RS Bunda Prabumulih",
+  "RS Fadhilah",
+  "RS Pertamina Prabumulih"
+ ],
+ "klinik": [
+  "Puskesmas Prabumulih Barat"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SMP Tunas Bakti",
+  "SMA Tunas Bakti",
+  "SMA Negeri 2 Prabumulih",
+  "SMK Negeri 2 Prabumulih"
+ ],
+ "bank": [
+  "BCA",
+  "BRI",
+  "KSU Bersama"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "MODEL BUK ENTIK",
+  "RM Aroma Segar",
+  "RM Singgalang",
+  "Warung Nasi Endah",
+  "Dennish Coffe 2",
+  "Angkringan Amira",
+  "Angkringan Nasi Kucing 78 \"Mas Surya\"",
+  "Bakso dan Mie Ayam",
+  "Bakso Kenanga Jaya",
+  "Bakso Padjajaran",
+  "Bakso Pak de",
+  "Bakso Raksasa",
+  "Bandrek Mas Bro",
+  "D'Raja N Kay",
+  "Depot Berkah Jaya",
+  "Dimitri Cake",
+  "E Teh Indonesia",
+  "Gado gado Bude Wati",
+  "Jajanan Jontor",
+  "Kantin Cicik Husna",
+  "Kantin Hj Toyib",
+  "Kedai Aneka Rasya",
+  "Kedai Ombay",
+  "Kedai Ruang Temu",
+  "Kulminasi cafe",
+  "Lily Bakery",
+  "Martabak Mesir",
+  "Mentari Drink",
+  "Mie Ayam Bakso",
+  "Mie Pangsit Ayam abadi",
+  "Mie Pangsit Pak Sidik",
+  "nasi duk Mini",
+  "Nasi Pecel Bude",
+  "Pempek Rehan",
+  "Pempek Shafa",
+  "Pempek Yessy",
+  "Pisang Krispy Noona",
+  "Point Cafe",
+  "RM Sederhana",
+  "RM Siang Malam",
+  "Rumah Makan Siang Malam",
+  "Salad Falen",
+  "Saung Kito",
+  "Seblak Abah",
+  "Siomay Dedo",
+  "Umi Katering",
+  "Wak Temu/Ana",
+  "Warkop teras Opa",
+  "Warung Bu Ani",
+  "Warung Bubur & Soto",
+  "Warung makan Anisah",
+  "Warung Mbak Tati",
+  "Warung Model",
+  "Warung Nyimas",
+  "Warung Pindang",
+  "warung Seblak",
+  "Warung Tia",
+  "Wr Bik Isna"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Penimur",
+  "Prabumulih",
+  "Sukamerindu",
+  "Tanjung Rambang"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Nur Arafah"
+ ]
 }

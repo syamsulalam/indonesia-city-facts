@@ -219,6 +219,172 @@
     "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=27&pemda=04",
     "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
    }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Halmahera_Timur",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "Bangun 2 Pasar Sailal",
+  "Bangun Pasar Sailal"
+ ],
+ "gedung_perkantoran": [
+  "KANTOR DESA WAYAFLY"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Istana Sailal",
+  "Hotel Buli Beach"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Desa Sailal",
+  "Badan Pusat Statistik Daerah Kab. Halmahera Timur",
+  "Balai Desa Waci",
+  "Dinas Keuangan Kab. Halmahhera Timurr",
+  "Dinas Parawisata Kab. Halmahera Timur",
+  "Dinas Pendidikan Pemuda dan Olahraga Kab. Halmahera Timur",
+  "Dinas Pertambangan dan Energi Kab. Halmahera Timur",
+  "Kantor Bapeda Kab.Halmaera Timur",
+  "Kantor Dinas Kelautan dan Perikanan Kab. Halmahera Timur",
+  "Kantor Dinas Kesehatan Kab. Halmahera Timur",
+  "Kantor Dinas Perhubungan Kab. Halmahera Timur",
+  "Kantor DPR Kab. Halmahera Timur",
+  "Kantor Inspektorat Kab. Halmahera Timur",
+  "Kantor Perpajakan Kab. Halmahera Timur",
+  "Badan pemberdayaan masyarakat desa",
+  "Balai Desa Loleolamo",
+  "Dinas Tenaga Kerja Kab. Halmahera Timur",
+  "Kantor Bupati Halmahera Timur",
+  "kantor camat maba selatan",
+  "Kantor urusan agama ab.halmahera timur",
+  "KANTOR DESA WAYAFLY",
+  "Kantor Camat Wasile Timur",
+  "Kantor KPU Kecamatan Wasile Timur",
+  "Pandopo"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Maba",
+  "Pusat Kesehatan Masyarakat Bicoli",
+  "PUSKESMAS",
+  "Rumah Sakit Daerah Kab. Halmahera Timur"
+ ],
+ "klinik": [
+  "puskesmas bicoli",
+  "puskesmas kota maba",
+  "Postu Desa Loleolamo",
+  "Puskesmas Gotowasi",
+  "Pustu Desa Wacu"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "MTS Negeri Gotowasi",
+  "SD Negeri Gotowasi",
+  "SMA Negeri 1 Halmahera Timur",
+  "SMP N 5 Peteley",
+  "SMP N 7 Maba",
+  "SMP Negri 3 Kab. Halmahera Timur",
+  "SD Inpres Peteley",
+  "SDN Desa Waci",
+  "SDN Waci",
+  "SMK Negri 1 Halmahera Timur",
+  "SD Negeri Maba",
+  "SMA Negeri 2 Halmahera Timur",
+  "SMA Negeri 3 Halmahera Timur",
+  "SMA Negeri 4 Halmahera Timur",
+  "SMA Negeri 5 Halmahera Timur",
+  "SMA Negeri 6 Halmahera Timur",
+  "SMA Negeri 7 Halmahera Timur",
+  "SMA Negeri 8 Halmahera Timur",
+  "SD INPRES LOLEOLAMO"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Kedai Kopi Garage",
+  "RM. Pak Sugi",
+  "RM. Talaga Sailal"
+ ],
+ "supermarket": [
+  "Supermarket",
+  "Toko Irliyanti"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Buli"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "mesjid raya desa kasuba"
+ ]
 }

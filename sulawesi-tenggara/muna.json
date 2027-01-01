@@ -227,6 +227,109 @@
     "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=21&pemda=04",
     "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Muna",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Camat Tongkuno",
+  "Kantor Lurah Danagoa",
+  "Kantor Lurah Tombula",
+  "Polsek Tongkuno"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Asri Mulia"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Camat Kabangka",
+  "Kantor Desa Sarimulyo",
+  "Kantor UPTD Peternakan Kab. Muna",
+  "KUA Kec. Kabangka",
+  "Kantor Camat Tongkuno",
+  "Kantor Lurah Danagoa",
+  "Kantor Lurah Tombula",
+  "Balai Pertemuan Kelurahan Kontumolepe",
+  "BALAI DESA MATAINDAHA"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah dr. L.M Baharuddin, M. Kes Kabupaten Muna",
+  "RS Ibu dan Anak Harapan Kita",
+  "Puskesmas Kabangka",
+  "Puskesmas Pembantu Ds. Mataindaha"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "SMP Negeri 1 Tongkuno",
+  "Pondok Pesantren Darus Salam",
+  "SDN 9 Kabangka",
+  "SD Negeri 5 Kontunaga",
+  "SDN 8 Kabangka",
+  "SMKN 1 Kabangka",
+  "SMPN 1 Kabangka",
+  "TK PGRI Sarimakmur",
+  "SD Negeri Bata"
+ ],
+ "bank": [
+  "BPD Sultra Cabang Raha"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "New Roxy Raha"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

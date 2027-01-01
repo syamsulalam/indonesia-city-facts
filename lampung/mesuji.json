@@ -211,6 +211,88 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Mesuji",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Mesuji",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Mesuji",
+    "catatan": ""
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Desa Jaya Sakti"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "Kantor Bupati Mesuji",
+  "Balai Dusun RK 02",
+  "Balai Desa Fajar Baru",
+  "Kantor Desa Jaya Sakti",
+  "Kantor Bupati Kabupaten Mesuji",
+  "Balai Dusun RK 05"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Ragab Begawe Caram",
+  "RS Mesuji Healthcare Center"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "SD 01 Fajar Baru",
+  "SD 02 Fajar Baru",
+  "SMPN 16 Mesuji",
+  "TK Dwi Kirana"
+ ],
+ "bank": [
+  "Bumdes BNI46 Fajar Baru Madani"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Quickly"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

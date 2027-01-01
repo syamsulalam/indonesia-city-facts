@@ -227,6 +227,250 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Barito_Utara",
     "catatan": ""
    }
+  ],
+  "menara_gedung_tinggi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kalimantan_Tengah",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [
+  "SDN 10 Melayu"
+ ],
+ "hotel": [
+  "Armani Hotel",
+  "JnB Hotel",
+  "Hotel Matahari"
+ ],
+ "gedung_pemerintah": [
+  "Dinas Pekerjaan Umum Barito Utara",
+  "Dinas Pertambangan dan Energi Barito Utara",
+  "Dinsosnakertrans Barito Utara",
+  "Dinas Pendapatan Daerah Barito Utara",
+  "Disbudparpora Barito Utara",
+  "Kantor Desa Kandui",
+  "Kantor Desa Lampeong II",
+  "Kemenag Barito Utara",
+  "Kantor Desa Baok",
+  "Kantor Desa Sikui",
+  "Kantor Desa Tambaba",
+  "Kantor Kecamatan Gunung Purei",
+  "Kantor Kecamatan Gunung Timang",
+  "Kantor Kecamatan Teweh Baru",
+  "Kantor Kecamatan Teweh Tengah",
+  "Kantor Kelurahan Lanjas",
+  "Kantor Kelurahan Melayu",
+  "BPJS Kesehatan",
+  "Dinas Pasar Barito Utara",
+  "Kantor Desa Benangin II",
+  "Kantor Desa Lampeong I",
+  "Kantor Desa Sabuh",
+  "Kantor Desa Siwau",
+  "Kantor Desa Trahean",
+  "Kantor Kecamatan Teweh Selatan",
+  "Kantor Kecamatan Teweh Timur",
+  "Kantor Lama Kecamatan Gunung Purei",
+  "Kantor Desa Baliti",
+  "Kantor Desa Hajak",
+  "Kantor Desa Hurung Enep",
+  "Kantor Desa Ipu",
+  "Kantor Desa Jaman",
+  "Kantor Desa Ketapang",
+  "Kantor Desa Majangkan",
+  "Kantor Desa Malungai",
+  "Kantor Desa Payang Ara",
+  "Kantor Desa Pelari",
+  "Kantor Desa Rarawa",
+  "Kantor Desa Sangkorang",
+  "Kantor Desa Tongka",
+  "Kantor Desa Trinsing",
+  "Kantor Desa Walur",
+  "Kantor Kecamatan Lahei",
+  "Kantor Kelurahan Jambu",
+  "Kantor Kelurahan Jingah",
+  "Kantor Kelurahan Lahei I",
+  "Kantor Kelurahan Lahei II",
+  "Kantor Pelayanan Perizinan Terpadu Barito Utara",
+  "Rumah Jabatan Bupati Barito Utara",
+  "Kantor Desa Liju",
+  "Stasiun Meteorologi Beringin",
+  "Kantor Kepala Desa Sabuh"
+ ],
+ "rumah_sakit": [
+  "RSUD Muara Teweh",
+  "Rumah Sakit Umum Daerah (RSUD) Muara Teweh"
+ ],
+ "klinik": [
+  "Puskesmas Pembantu Tambaba",
+  "Puskesmas Pembantu Wonorejo",
+  "Poliklinik Suaka Insan",
+  "Puskesmas Lanjas",
+  "Poskesdes Sikui",
+  "Puskesmas Kandui",
+  "Puskesmas Benangin",
+  "Puskesmas Lahei I",
+  "Puskesmas Pembantu Ipu",
+  "Puskesmas Pembantu Malungai",
+  "Puskesmas Pembantu Pelari",
+  "Puskesmas Pembantu Tongka",
+  "Klinik Bersalin Christina",
+  "Puskesmas Ketapang",
+  "Puskesmas Lahei II",
+  "Puskesmas Sikui",
+  "Puskesmas Trahean"
+ ],
+ "kampus": [
+  "STAI Siti Khadijah",
+  "Politeknik Muara Teweh"
+ ],
+ "sekolah": [
+  "SD Negeri 1 Baok",
+  "SD Negeri 1 Tambaba",
+  "SD Negeri 1 Ipu",
+  "SD Negeri 1 Lanjas",
+  "SD Negeri 1 Payang",
+  "SD Negeri 1 Sikui",
+  "SD Negeri 2 Sikui",
+  "SD Negeri 3 Kandui",
+  "SD Negeri 6 Melayu",
+  "SMA Negeri 1 Teweh Baru",
+  "SMK Negeri 1 Gunung Purei",
+  "SMK Negeri 1 Muara Teweh",
+  "SMP Negeri 1 Gunung Timang",
+  "SD Negeri 1 Lampeong II",
+  "SMA Negeri 1 Muara Teweh",
+  "SMK Negeri 2 Muara Teweh",
+  "SMP Bina Mulia",
+  "SMP Negeri 1 Muara Teweh",
+  "SMP Negeri 2 Muara Teweh",
+  "SD Negeri 2 Ipu",
+  "TK Kartika XVII-19",
+  "SD Negeri 2 Melayu",
+  "SD Negeri 4 Jambu",
+  "SD Negeri 4 Melayu",
+  "SD Negeri 5 Melayu",
+  "SD Negeri 7 Lanjas",
+  "TK Harapan Taka",
+  "TK Santa Maria Muara Teweh",
+  "MI Al-Amin",
+  "MTSN Barito Utara",
+  "SD Negeri 1 Ketapang",
+  "SD Negeri 1 Payang Ara",
+  "SD Negeri 1 Sabuh",
+  "SD Negeri 1 Sangkorang",
+  "SD Negeri 2 Lahei I",
+  "SD Negeri 3 Lahei II",
+  "SD Negeri 4 Lahei II",
+  "SD Negeri 4 Nihan Hilir",
+  "SMA Negeri 1 Lahei",
+  "SMK Negeri 2 Gunung Timang",
+  "SMP Negeri 1 Lahei",
+  "MIS Darul Ikhsan",
+  "SMP Negeri 1 Gunung Purei"
+ ],
+ "bank": [
+  "Bank Mandiri KCP Muara Teweh",
+  "Bank Muamalat KCP Muara Teweh",
+  "Bank Kalteng KCP Muara Teweh"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Warung Makan Baroqah",
+  "Bebek Kalijo",
+  "Warung Bakso Altazah",
+  "Warung Makan Mama Hamzah",
+  "Warung Makan Martha Jaya",
+  "Warung Makan Mba'e",
+  "Warung Makan Oktapadia"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Haji Muhammad Sidik",
+  "Bandar Udara Beringin",
+  "Terminal Bus Muara Teweh"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Area Terbuka Tiara Batara"
+ ],
+ "tempat_ibadah_besar": [
+  "Islamic Center Muara Teweh"
+ ]
 }

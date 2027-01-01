@@ -267,6 +267,198 @@
     "url": "https://id.wikipedia.org/wiki/Kota_Binjai",
     "catatan": ""
    }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Binjai_Mall",
+    "catatan": ""
+   },
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_pusat_perbelanjaan_di_Indonesia",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Binjai",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "Binjai Supermall",
+  "Binjai Mall",
+  "Matahari"
+ ],
+ "gedung_perkantoran": [
+  "Binjai Sports Club",
+  "Ruko Binjai Supermall"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Binjai",
+  "Hotel Mulia Tiza"
+ ],
+ "gedung_pemerintah": [
+  "BPS Binjai",
+  "Kantor Walikota Binjai",
+  "Kantor Camat Binjai Barat"
+ ],
+ "rumah_sakit": [
+  "RSUD Dr. R. M. Djoelham",
+  "OG Hospital",
+  "RS Al-Fuadi",
+  "RS Artha Medica",
+  "RS Bangkatan",
+  "RS Bidadari",
+  "RS Latersia",
+  "RS Ratu Mas",
+  "RS Sylvani",
+  "RS Tingkat IV Binjai",
+  "RSU Latersia",
+  "Rumah Sakit Umum Djulham",
+  "RS Alfuadi Binjai",
+  "RSU DR. Djulham"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "Perguruan Kristen Methodist Indonesia Binjai",
+  "SMP Negeri 1 Binjai",
+  "SD Negri 020261",
+  "SMP Negri 2 Binjai"
+ ],
+ "bank": [
+  "Bank Mandiri",
+  "Bank Central Asia KCP Binjai",
+  "Bank Rakyat Indonesia Cabang Binjai",
+  "BNI",
+  "Bank BRI",
+  "Bank Bukopin",
+  "Bank OCBC",
+  "Bank SUMUT",
+  "BRI",
+  "Koperasi Sada Nioga",
+  "Maybank Cabang binjai",
+  "Nobu Bank",
+  "PT Bank Mestika Darma"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Kemuning Cafe & Resto",
+  "PANDEGA COFFEE",
+  "Raspy Crab Binjai",
+  "Resto and Warung Kopi Simpang Pertanian",
+  "TRIP ON COFFEE",
+  "Centre Kuphi Ulee Kareng",
+  "CFC",
+  "Ayam Penyet Cindelaras",
+  "Etek Jaya",
+  "7stars cafe",
+  "Ananda Minang",
+  "Ayam Geprek Bensu Binjai",
+  "Bakso Mantap",
+  "Bakso Mataram",
+  "Bakso Mbak Lina Binjai",
+  "Bakso Surya",
+  "Barista Sultan",
+  "Cafe Sawah",
+  "Doorsmeer Grojokan",
+  "Kopi Kok Tong",
+  "Mie Sop Kampung",
+  "ORIGN.ID",
+  "RM QQ Chinesa Food",
+  "Starbucks Binjai",
+  "Warkop Awi",
+  "Warkop Mas Rio",
+  "Warung Ayam Penyet",
+  "Warung Mbak Rani",
+  "Warung Stasiun Binjai",
+  "Warung Tengkar",
+  "Warung TOS",
+  "Warung Wi"
+ ],
+ "supermarket": [
+  "Alfamidi",
+  "Hypermart Binjai",
+  "Suzuya Department Store"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Binjai",
+  "Minibus to Bukit Lawang",
+  "Sempati Star",
+  "Terminal Binjai"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Binjai",
+  "Masjid Raya Binjai"
+ ]
 }

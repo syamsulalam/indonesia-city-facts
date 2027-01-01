@@ -219,6 +219,165 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Pidie",
     "catatan": ""
    }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Pidie",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "JUFRI LAW"
+ ],
+ "gedung_perkantoran": [
+  "Perumdam Tirta Mon Krueng Baro",
+  "Kantor",
+  "Perusahaan"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "kantor camat pidie",
+  "lapas perempuan",
+  "Kantor Keuchiek",
+  "Balai Pengajian",
+  "Balai Penyuluhan Keluarga Berencana Kecamatan Simpang Tiga",
+  "dinas pendidikan pidie",
+  "Kantor Keuchik",
+  "Kantor Keuchik Gampong Mantak Raya",
+  "Meunasah Sukon",
+  "polres pidie",
+  "Gedung Tsunami Sukon",
+  "Kantor"
+ ],
+ "rumah_sakit": [
+  "RS Umum Harapan Ibu",
+  "RS Islam Ibnu Sina Sigli",
+  "RS Umum Daerah TGK Abdullah Syafii Beureuneun",
+  "RS Umum Citra Husada",
+  "RS Umum Daerah TGK Chik Ditiro Sigli",
+  "RS Umum Mufid",
+  "klinik mutiara",
+  "IGD RSUD Tgk Chik Di Tiro",
+  "RSUD Tgk Chik Di Tiro"
+ ],
+ "klinik": [
+  "Klinik",
+  "Klinik AA Medical",
+  "Puskesmas",
+  "Puskesmas | Simpang Tiga"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SMA",
+  "SMA Negeri 1 Delima",
+  "SMA Negeri 1 Geumpang",
+  "SMA Negeri 1 Glumpang Baro",
+  "SMA Negeri 1 Glumpang Tiga",
+  "SMA Negeri 1 Indrajaya",
+  "SMA Negeri 1 Kembang Tanjong",
+  "SMA Negeri 1 Keumala",
+  "SMA Negeri 1 Muara Tiga",
+  "SMA Negeri 1 Mutiara",
+  "SMA Negeri 1 Peukan Baro",
+  "SMA Negeri 1 Sigli",
+  "SMA Negeri 2 Delima",
+  "SMA Negeri 2 Mutiara",
+  "SMA Negeri 2 Sigli",
+  "SMA Negeri 3 Unggul Sigli",
+  "SMA Negeri Ulumul Quran",
+  "SMA Negeri Unggul Sigli",
+  "SMP"
+ ],
+ "bank": [
+  "Bank",
+  "bank BPD sigli",
+  "BRI",
+  "BSI KC Sigli 1"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "kupi aneuk ulekareng",
+  "88 caffe",
+  "galon kupi",
+  "Warkop Mutawally",
+  "Warkop Apa Li, Mane Cot",
+  "Mun Kupi",
+  "Warung Makan",
+  "cafe diruy",
+  "HJ Coffee",
+  "Nasi Goreng Ie Leubeue"
+ ],
+ "supermarket": [
+  "Supermarket"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Sigli Bus Terminal"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

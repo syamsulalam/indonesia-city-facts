@@ -219,6 +219,99 @@
     "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=27&pemda=06",
     "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
    }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Halmahera_Utara",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "JJ Guesthouse",
+  "Kupa Kupa Beach Resort"
+ ],
+ "gedung_pemerintah": [
+  "Palace?",
+  "Pronince Government"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Tobelo",
+  "RS Bethesda GMIH Tobelo",
+  "RS Bethesda",
+  "Hospital"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "SMA Negeri 1 Halmahera Utara",
+  "SMA Negeri 10 Halmahera Utara",
+  "SMA Negeri 11 Halmahera Utara",
+  "SMA Negeri 2 Halmahera Utara",
+  "SMA Negeri 4 Halmahera Utara",
+  "SMA Negeri 5 Halmahera Utara",
+  "SMA Negeri 6 Halmahera Utara",
+  "SMA Negeri 9 Halmahera Utara",
+  "Mts. Muhammadiyah Galela"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Dabiloha Rumah Makam",
+  "Hj Naya Rumah Makan"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Gamar Malamo",
+  "Bandar Udara Kuabang Kao",
+  "Bandar Udara Kobok",
+  "Damri Cabang Halmahera",
+  "Terminal Galela",
+  "Terminal Wosua",
+  "Terminal Penumpang Pelabuhan Tobelo"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

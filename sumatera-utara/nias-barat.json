@@ -227,6 +227,57 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Nias_Barat",
     "catatan": ""
    }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Nias_Barat",
+    "catatan": ""
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Nias_Barat",
+    "catatan": ""
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "Kantor Bupati Nias Barat"
+ ],
+ "rumah_sakit": [
+  "RS Pratama Lologolu Soguna Ba Zato",
+  "RS Pratama Kabupaten Nias Barat"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "SDN No. 075062 Doli-Doli",
+  "SMAS BNKP KARMEL DOLI-DOLI",
+  "SMPN 2 Mandrehe",
+  "SMA N 2 Lolofitu Moi",
+  "SMK Negeri 1 Lolofitu Moi",
+  "SMP Negeri 1 Lolofitu Moi"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

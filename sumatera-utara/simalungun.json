@@ -259,6 +259,163 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Simalungun",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Simalungun",
+    "catatan": ""
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Simalungun",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Camat Dolok Pardamean",
+  "BKKBN Office",
+  "UPTD Office"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Khas Parapat",
+  "Niagara Parapat",
+  "Hotel Danau Toba International",
+  "Wisma Pora-Pora",
+  "Atsari",
+  "Danau Toba Cottages",
+  "Grand Tamaro Hotel",
+  "Hotel 211",
+  "Patra Parapat",
+  "RedDoors",
+  "Toba",
+  "Wisata Bahari"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Bupati Simalungun",
+  "Kantor DPRD Kabupaten Simalungun"
+ ],
+ "rumah_sakit": [
+  "RS Umum Laras Kabupaten Simalungun",
+  "RS Umum Daerah Perdagangan",
+  "RS Umum Balimbingan PTP 4",
+  "RS Umum Daerah Parapat",
+  "RS Umum Daerah Tuan Rondahaim",
+  "RS Umum Karya Husada",
+  "PUSKESMAS HATONDUHAN",
+  "PUSKESMAS TANAH JAWA",
+  "RS. GKPS Bethesda Saribudolok",
+  "RSUD Parapat"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "MTS Nurul Hidayah Teluk Lapian",
+  "SD Bandar Jambu",
+  "SD Batu Nanggar",
+  "SMA Negeri 1 Sidamanik",
+  "SMA Negeri 1 Silimakuta",
+  "SMK Negeri 3 Pematangsiantar",
+  "SMP Batu Nanggar"
+ ],
+ "bank": [
+  "BRI"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Restoran Singgalang",
+  "Bagus Coffee Shop",
+  "Hong Kong",
+  "Siantar Restaurant",
+  "Bikers Parapat",
+  "Damasus",
+  "Java Taste",
+  "Local cafe near tea plantation. Good coffe.",
+  "RM Beringin Indah 2",
+  "Warung + Toilet"
+ ],
+ "supermarket": [
+  "Alfamidi Saribu Dolok"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Tinggi",
+  "Dolok Merangir",
+  "Bahlias",
+  "Perlanaan",
+  "Tiga Raja Harbor",
+  "Terminal Bus Parapat",
+  "Bus ke Medan Amplas"
+ ],
+ "pabrik": [
+  "Bridgestone Sumatera Rubber Estate"
+ ],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Raya Saribu Dolok"
+ ]
 }

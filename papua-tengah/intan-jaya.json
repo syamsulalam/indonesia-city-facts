@@ -203,6 +203,70 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Intan_Jaya",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Intan_Jaya",
+    "catatan": ""
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Bupati Intan Jaya"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "Kantor Bupati Intan Jaya"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Kabupaten Intan Jaya"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Bilorai",
+  "Bandar Udara Bilai",
+  "Mbugulo",
+  "Bugalaga",
+  "Hitadipa",
+  "Pogapa",
+  "Sefoidi",
+  "Daboto",
+  "Homeyo",
+  "Nabia",
+  "Pagamba",
+  "Siwa"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

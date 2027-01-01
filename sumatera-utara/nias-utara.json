@@ -227,6 +227,177 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Nias_Utara",
     "catatan": ""
    }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Nias_Utara",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Nias_Utara",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pertemuan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "Kantor Bupati Nias Utara",
+  "BPJS Kesehatan",
+  "Kantor Desa Sawo",
+  "Aula Pendopo Bupati",
+  "Badan Kesatuan Bangsa dan Politik",
+  "BPBD Nias Utara",
+  "BPS Nias Utara",
+  "Dinas Kependudukan dan Pencatatan Sipil Kabupaten Nias Utara",
+  "Dinas Kesehatan Nias Utara",
+  "Dinas Pendidikan Nias Utara",
+  "Dinas Perpustakaan dan Arsip Daerah Nias Utara",
+  "Dinas Sosial",
+  "Kantor Desa Hili Maziaya",
+  "Kantor Desa Sisarahili Teluk Siabang",
+  "Komisi Pemilihan Umum Nias Utara",
+  "Dekranasda",
+  "Dinas Pariwisata & Kebudayaan Nias Utara",
+  "DPRD Nias Utara",
+  "Gudang Farmasi",
+  "Inspektorat Nias Utara",
+  "Kementerian Agama Nias Utara",
+  "Badan Pengelolaan Keuangan dan Aset Daerah",
+  "BKPSDM Nias Utara",
+  "Kantor Camat Lotu",
+  "Kantor Camat Tuhemberua",
+  "Kantor Desa Afulu",
+  "KUA Lahewa Timur",
+  "Tribun Nias Utara",
+  "Pendopo Bupati Nias Utara"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Tafaeri",
+  "RSUD Tafaeri"
+ ],
+ "klinik": [
+  "Puskesmas Lotu",
+  "Poskesdes Hiligodu",
+  "Puskesmas Tuhemberua",
+  "Pustu Desa Sisobahili",
+  "Pustu Mazingo",
+  "Posyandu Turenamohesa"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SD Negeri 071032 LAKHA",
+  "SD Negeri 071035 Hiligeo Mazingo",
+  "SD Negeri 071038 Ombolata Sawo I",
+  "SD Negeri 075033 Sisarahili Ba'a",
+  "SD Negeri 076068 Botombawo",
+  "SD Negeri Hilinduria",
+  "SD Negeri No. 075089 Sisobahili",
+  "SDN 071033 Hiliduruwa",
+  "SMK 1 Lotu",
+  "SD Negeri 071034 Lotu",
+  "SD Negeri 078013 Turenamohesa",
+  "SD Negeri Lauru II",
+  "SMP",
+  "SMP Negeri 1 Afulu",
+  "SMP Negeri 1 Lahewa Timur",
+  "SMP Negeri 2 Lotu",
+  "SD Negeri No. 076679 Baho",
+  "SMA Negeri 1 Lotu",
+  "SD Negeri 071042 Tuhemberua",
+  "SMP Negeri 1 Tuhemberua",
+  "SMP SWASTA BNKP Luzamanu",
+  "TK Negeri Pembina Nias Utara"
+ ],
+ "bank": [
+  "BRI",
+  "Bank Sumut"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Warung Makan Kayla",
+  "Warung Muslim Luthfiah",
+  "JJD Cafe & Resto",
+  "Kedai Mie James",
+  "Turedowi Beach",
+  "BPK",
+  "BPK UD Tessya",
+  "Taraso",
+  "Dapoer Qta",
+  "RM Moms Daylon",
+  "Rumah Makan Gumbiha",
+  "Rumah Makan Muslim",
+  "Rumah Makan Nira",
+  "Rumah Makan Putra",
+  "Rumah Makan Tanjung",
+  "Taman Naya",
+  "UD Sondang",
+  "Warkop Sahabat",
+  "Warung Kopi Jabbar",
+  "Dapur Yummy Mama Stive Zega",
+  "Kantin",
+  "Rumah Makan Elvan"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [
+  "Gedung Serbaguna Yubileum Hilimaziaya",
+  "TC Osseda Faolala"
+ ],
+ "hub_transportasi": [],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "GOR Nias Utara"
+ ],
+ "tempat_ibadah_besar": []
 }

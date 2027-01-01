@@ -235,6 +235,144 @@
     "url": "https://id.wikipedia.org/wiki/Kota_Tidore_Kepulauan",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Tidore_Kepulauan",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Camat Oba Tengah"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "TVRI Stasiun Maluku Utara",
+  "BPKP Maluku Utara",
+  "Kanwil Kementerian Agama Provinsi Maluku Utara",
+  "Kantor Pertanahan Kota Tidore Kepualauan",
+  "PLN UP3 Sofifi",
+  "Balai Desa Akelamo",
+  "Kantor Gubernur Maluku Utara",
+  "BPS Tidore Kepulauan",
+  "DPRD Propinsi Maluku Utara"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Kota Tidore Kepulauan",
+  "RS Umum Sofifi",
+  "RS Jiwa Sofifi",
+  "RSUD Sofifi",
+  "Rumah Sakit Umum Tidore"
+ ],
+ "klinik": [
+  "Puskesmas Akelamo"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SMA Negeri 1 Tidore Kepulauan",
+  "SMPN 1 Tidore",
+  "SMA Negeri 10 Tidore Kepulauan",
+  "SMA Negeri 11 Tidore Kepulauan",
+  "SMA Negeri 12 Tidore Kepulauan",
+  "SMA Negeri 13 Tidore Kepulauan",
+  "SMA Negeri 14 Kota Tidore Kepulauan",
+  "SMA Negeri 2 Tidore Kepulauan",
+  "SMA Negeri 3 Tidore Kepulauan",
+  "SMA Negeri 4 Tidore Kepulauan",
+  "SMA Negeri 5 Tidore Kepulauan",
+  "SMA Negeri 6 Tidore Kepulauan",
+  "SMA Negeri 7 Tidore Kepulauan",
+  "SMA Negeri 8 Tidore Kepulauan",
+  "SMA Negeri 9 Tidore Kepulauan",
+  "SMA Negeri Khusus Olahraga Maluku Utara",
+  "SMK N 1 Tidore Kepulauan",
+  "SDN 1 Akelamo",
+  "SMA Muhammadiyah 1 Kota Tikep",
+  "SMP Negeri 8 Kota Tidore Kepulauan"
+ ],
+ "bank": [
+  "Bank BNI Sofifi",
+  "Bank Mandiri Sofifi"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Almulk Chicken"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Pelabuhan ferry Tidore (Rum)",
+  "Pelabuhan Rum"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Stadion Marimoi"
+ ],
+ "tempat_ibadah_besar": [
+  "MASJID RAYA"
+ ]
 }

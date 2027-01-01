@@ -267,6 +267,321 @@
     "url": "https://id.wikipedia.org/wiki/Kota_Batu",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_pusat_perbelanjaan_di_Indonesia",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Batu",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Apple 8 Residence",
+  "Aya Sophia Residence",
+  "Batu Panorama Garden",
+  "Green Beji Residence",
+  "Kayana Regency",
+  "Martabe Regency",
+  "Mutiara Residence",
+  "Nadia Residence",
+  "Royal Palm Residence",
+  "Sengkaling Residence",
+  "Villa Blueberry Residence"
+ ],
+ "mall": [
+  "Lippo Plaza Batu",
+  "Dino Mall",
+  "Batu Town Square",
+  "Plaza Batu"
+ ],
+ "gedung_perkantoran": [
+  "Indomaret"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Kartika Wijaya",
+  "Roemah YWI",
+  "Royal Orchid Garden Condominimum",
+  "Klub Bunga Butik Resort Batu",
+  "Hotel Victory",
+  "Aston Hotel Batu Malang",
+  "Batu Wonderland",
+  "Gatsu Resort",
+  "Hotel Mentari Batu",
+  "Hotel Sumber Manjing",
+  "Kampung Lumbung Boutique Hotel",
+  "Oyo",
+  "Asida",
+  "Batu Suki",
+  "De Wahyu",
+  "De'Lobby Suite Hotel",
+  "Hotel Filadelfia Gallery Resort",
+  "Hotel Horison Trunojoyo Batu",
+  "Hotel Pohon Inn",
+  "Hotel Surya Indah",
+  "Lembah Metro Resort",
+  "Pondok Jatim Park Hotel",
+  "Spencer Green Hotel Batu",
+  "Syahila Homestay",
+  "Urbanview Hotel Omah Anin Batu",
+  "Zalma Hotel"
+ ],
+ "gedung_pemerintah": [
+  "Balaikota Among Tani",
+  "DPR Kota Batu",
+  "Kantor Desa Tlekung",
+  "Kantor Kelurahan Junrejo",
+  "Balai Desa Bulukerto",
+  "Balai Desa Bumiaji",
+  "Balai Desa GIripurno",
+  "Balai Desa Gunungsari",
+  "Balai Desa Oro-Oro Ombo",
+  "Balai Desa Pandanrejo",
+  "Balai Desa Punten",
+  "BNN Kota Batu",
+  "Kantor Desa Beji",
+  "Kantor Desa dan Balai Desa Sidomulyo",
+  "Kantor Desa Mojorejo",
+  "Kantor Desa Sumberbrantas",
+  "Kantor Desa Sumberejo",
+  "Kantor Desa Sumbergondo",
+  "Kantor Desa Torongrejo",
+  "Kantor Desa Tulungrejo",
+  "Kantor Kelurahan Dadaprejo",
+  "Kantor Kelurahan Sisir",
+  "Kantor Kelurahan Temas",
+  "Kantor Kepala Desa Pendem",
+  "Kantor Kepala Desa Pesanggrahan",
+  "Kantor Lurah Ngaglik",
+  "Kantor Lurah Songgokerto",
+  "Kantor Pelayanan Desa Junrejo",
+  "PPPPTK PKN dan IPS Batu Malang"
+ ],
+ "rumah_sakit": [
+  "RSUD Karsa Husada",
+  "RS Baptis Batu",
+  "RS Bhayangkara Hasta Brata",
+  "RS Punten",
+  "RSIA Haji",
+  "RSU Dr. Etty Asharto Batu",
+  "Klinik Pusdik Arhanud",
+  "RSU Dr. Etty Asharto",
+  "Rumah Sakit Ibu & Anak HAJI"
+ ],
+ "klinik": [
+  "Polindes Tlekung",
+  "Puskesmas Batu",
+  "Puskesmas Pembantu Gunungsari",
+  "Puskesmas Pembantu Junrejo",
+  "Puskesmas Pembantu Temas",
+  "Polindes Mojorejo",
+  "Puskesmas Beji",
+  "Puskesmas Pembantu Bumiaji",
+  "Puskesmas Bumiaji",
+  "Puskesmas Junrejo",
+  "Puskesmas Sisir",
+  "Mega Health Clinic",
+  "Klinik Medis Trunojoyo",
+  "Klinik Pratama NU"
+ ],
+ "kampus": [
+  "Postulat Karmel Stella Matutina - Panjer Enjing",
+  "UIN Maulana Malik Ibrahim (Malang)",
+  "Sekolah Tinggi Agama Budha Kertajasa",
+  "Teaching Farm - Universitas Peternakan Universitas Brawijaya"
+ ],
+ "sekolah": [
+  "SD Negeri Tulungrejo 4",
+  "SMA Katolik Yos Sudarso",
+  "SMKN 3 Batu",
+  "SD Negeri Dadaprejo 1",
+  "SD Negeri Dadaprejo 2",
+  "SMA Negeri 2 Batu",
+  "SD Negeri Junrejo 1",
+  "SD Negeri Tlekung 2",
+  "SMK Islam Batu",
+  "SMP Negeri 3 Batu",
+  "Al-Izzah IIBS",
+  "MTs Negeri Batu",
+  "SD Immanuel",
+  "SD Katolik Sang Timur",
+  "SMA Immanuel",
+  "SMP Immanuel",
+  "SMP Negeri 7 Batu",
+  "SD Muhammadiyah 4 Batu",
+  "SMA Katolik Widyatama",
+  "SMP Islam 1 Batu",
+  "SD Islam Al-Falah",
+  "Sekolah Immanuel",
+  "Lembaga Pendidikan Islam Al-Falah",
+  "MI Iskandar Sulaiman",
+  "SD Negeri Tulungrejo 1",
+  "SMP Al Irsyad",
+  "SMPN 1 & SMAN 1 Batu",
+  "MAN 1 Batu",
+  "SDN Sumberejo",
+  "SMA Negeri 3",
+  "SMP Arjuno",
+  "SMP Negeri 4"
+ ],
+ "bank": [
+  "Bank BRI KC Batu",
+  "BRI Unit Punten",
+  "Bank CIMB Niaga",
+  "Bank Jatim",
+  "BCA",
+  "Mandiri Syariah",
+  "Bank BRI",
+  "Bank Bukopin"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Crazy Steak by Pabrik Kopi - Villa Spa Resort Glamping",
+  "Kopi Agsa",
+  "Rumah dan Warung",
+  "Warung Usaha",
+  "Warung Bethania Batu",
+  "Soto Kwali Mas Jo",
+  "Batok Coffee",
+  "Restoran Bahagia",
+  "Sang Surya",
+  "15 Celcius The Skylounge",
+  "Bakso Sritikah",
+  "Cafe wispet 1",
+  "Cafe wispet 2",
+  "Chocolate",
+  "De Bamboo Resto",
+  "De Kleine Batu",
+  "depot Brantas",
+  "Garten Koffie",
+  "Joglo Hotplate",
+  "Many Warungs",
+  "nasi pecel murah raden",
+  "omah kitir",
+  "Racel Risol",
+  "Sate Pak Jumari",
+  "Warung Lalapan Sumber Rejeki",
+  "Warung Mbok Sri",
+  "Warung Wareg",
+  "Warung Wareg Batu"
+ ],
+ "supermarket": [
+  "Hypermart",
+  "Matahari",
+  "Mahajaya T-shirt & Oleh-oleh",
+  "Wisata Oleh-oleh Brawijaya",
+  "Wisata Oleh-oleh De Duwa",
+  "Wispet Food 1",
+  "Wispet shop 2"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Terminal Kota Batu"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "GOR Gajah Mada",
+  "GOR Ganesha",
+  "Royal Orchid Garden Pool",
+  "Batu Panorama Golf",
+  "Kolam Renang Tirta Bhuana Cakti Pusdik Arhanud",
+  "Stadion Brantas"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung An-Nur'"
+ ]
 }

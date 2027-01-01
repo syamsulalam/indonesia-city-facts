@@ -431,6 +431,640 @@
     "url": "https://id.wikipedia.org/wiki/Kota_Kediri",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_pusat_perbelanjaan_di_Indonesia",
+    "catatan": ""
+   },
+   {
+    "url": "https://id.wikipedia.org/wiki/Kategori%3APusat_perbelanjaan_di_Kota_Kediri",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "menara_gedung_tinggi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Kediri",
+    "catatan": ""
+   },
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Kediri",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pertemuan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Argo Wilis Residence",
+  "Grand Bujel Estate",
+  "Grand Manyaran Estate",
+  "Grand Zamzam Regency",
+  "Perumahan Tosari Indah Persada 1",
+  "Pesona Puncak Permai Regency",
+  "Perumahan Persada Asri"
+ ],
+ "mall": [
+  "Kediri Mall",
+  "Kediri Town Square",
+  "Dhoho Plaza",
+  "Dhoho Plaza Kediri",
+  "Ramayana Mall Kediri",
+  "purwanto",
+  "Ramayana"
+ ],
+ "gedung_perkantoran": [
+  "Kantor Imigrasi Kelas II TPI Kediri",
+  "pede beef",
+  "Quick Chicken",
+  "SAMSAT Papar",
+  "Kantor Dinas Tenaga Kerja dan Transmigrasi Kab. Kediri",
+  "Kelurahan Badal Pandean",
+  "Aula Kelurahan Badal Pandean"
+ ],
+ "apartemen": [
+  "Camp Mr. Dee"
+ ],
+ "menara_gedung_tinggi": [
+  "Grans Surya Kediri"
+ ],
+ "hotel": [
+  "Hotel Raya",
+  "Hotel Merdeka",
+  "Pohsarang Hotel",
+  "Favehotel",
+  "Tristar Hotel",
+  "Bukit Daun Hotel & Resort",
+  "Hotel Banowati",
+  "Citihub Hotel @Kediri",
+  "Grand Surya Kediri",
+  "Homestay Rama",
+  "Lotus Garden Hotel Kediri by WH"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Imigrasi Kelas II TPI Kediri",
+  "Badan Pusat Statistik Kabupaten Kediri (BPS Kabupaten Kediri)",
+  "Kantor Desa Sepawon",
+  "Koramil 0809/05",
+  "Balai Desa Puhsarang",
+  "Bea Dan Cukai",
+  "Dinas Lingkungan Hidup Kebersihan dan Pertamanan Kota Kediri",
+  "Dinas P3AP2KB Kota Kediri",
+  "Kantor Camat Kandangan",
+  "Kantor Kecamatan Kepung",
+  "Kantor Kecamatan Pare",
+  "Kantor Kelurahan Pare",
+  "Kantor Kepala Desa Adan-Adan",
+  "Kantor Kepala Desa Brumbung",
+  "Kantor Kepala Desa Canggu",
+  "Kantor Kepala Desa Darungan",
+  "Kantor Kepala Desa Kandangan",
+  "Kantor Kepala Desa Keling",
+  "Kantor Kepala Desa Sambirejo",
+  "Kantor Kepala Desa Segaran",
+  "Balai Desa Bendo",
+  "Balai Pengembangan Kompetensi Aparatur Sipil Negara",
+  "BPJS Ketenagakerjaan",
+  "Dewan Perwakilan Rakyat Daerah Kabupaten Kediri",
+  "Dinas Pendidikan Kota Kediri",
+  "Kantor Bupati Kediri",
+  "Kantor Desa Toeloengredjo",
+  "Kantor Kecamatan Purwoasri",
+  "Kantor Kelurahan Semampir",
+  "Kantor Pertanahan Kota Kediri",
+  "Kantor Urusan Agama Purwoasri",
+  "Mall Pelayanan Publik Kabupaten Kediri",
+  "Pengadilan Agama Kabupaten Kediri",
+  "Samsat Katang",
+  "SAMSAT Papar",
+  "Sipenmaru Stikes RS Baptis Batu",
+  "Dewan Perwakilan Rakyat Daerah Kota Kediri",
+  "Dinas Kependudukan dan Pencatatan Sipil Kabupaten Kediri",
+  "Kantor Desa Krecek",
+  "Kantor Desa Purwoasri",
+  "Kantor Desa Wonotengah",
+  "Kantor Dinas Tenaga Kerja dan Transmigrasi Kab. Kediri",
+  "Kantor Diskominfo Kabupaten Kediri",
+  "Kantor Kecamatan Papar",
+  "Kantor Kepala Desa Blimbing",
+  "Kantor Notaris M. Ghazi Faradis, S.H.,M.Kn.",
+  "Kejaksaan Negeri Kabupaten Kediri",
+  "Kementerian Agama Kota Kediri",
+  "Pusat Administrasi",
+  "Balai Penyuluhan Pertanian Kecamatan Purwoasri",
+  "Bapenda Kabupaten Kediri",
+  "Dinas Kesehatan Kabupaten Kediri",
+  "Dinas Koperasi dan Usaha Mikro Kabupaten Kediri",
+  "Kantor Camat Plosoklaten",
+  "Kantor Desa Gayam",
+  "Kantor Desa Jantok",
+  "Kantor Kecamatan Pesantren",
+  "Kantor Kepala Desa Kapi",
+  "Kementerian Agama Kantor Kabupaten Kediri",
+  "KPU Kabupaten Kediri"
+ ],
+ "rumah_sakit": [
+  "RS Toeloengredjo",
+  "RS Umum Daerah Simpang Lima Gumul Kediri",
+  "RS Umum Arga Husada",
+  "RS Umum Wilujeng",
+  "RS Umum Aura Syifa",
+  "RS Muhammadiyah Siti Khodijah",
+  "RS Umum Daerah Kabupaten Kediri",
+  "RS Umum Muhammadiyah Surya Melati",
+  "RS Umum Amelia",
+  "RS Ibu dan Anak Permata Hati Pare Kediri",
+  "RS Ibu dan Anak Kasih Bunda",
+  "RSUD Gambiran",
+  "RS Baptis Kediri",
+  "RS Bhayangkara Kediri",
+  "RS Daha Husada",
+  "RS Lirboyo",
+  "RS Ratih",
+  "RSIA Citra Keluarga",
+  "RSIA Melinda Kediri",
+  "RSIA Muhammadiyah Kediri",
+  "RSIA Nirmala Kediri",
+  "Puskesmas Kras",
+  "Permata Hati Baby Spa, Kids & Mom Treatment",
+  "PUSKESMAS GROGOL",
+  "Rumah Sakit Muhammadiyah Ahmad Dahlan",
+  "Rumah Sakit Umum Daerah Kabupaten Kediri",
+  "Rumah Sakit Bhayangkara",
+  "Rumah Sakit HVA Tulungrejo",
+  "Rumah Sakit Ibu dan Anak Nirmala",
+  "Klinik Surya Prima",
+  "Puskesmas Badas",
+  "RSU Arga Husada",
+  "Rumah Sakit Aura Syifa",
+  "Rumah Sakit Baptis",
+  "Rumah Sakit DKT",
+  "Rumah Sakit Gigi dan Mulut IIK Bhakta",
+  "Rumah Sakit Ratih",
+  "Rumah Sakit Umum Lirboyo",
+  "Puskesmas Wates"
+ ],
+ "klinik": [
+  "Puskesmas Ngasem",
+  "Puskesmas Papar",
+  "Puskesmas Gampeng",
+  "Puskesmas Ngadiluwih",
+  "Puskesmas Purwoasri",
+  "Puskesmas Tanon",
+  "dr. Dwi Winarni",
+  "dr. Dyah Ayu Ratna Sari",
+  "dr. Nurul K.",
+  "Sangkal Putung Pak Slamet",
+  "Dr. H. Tri Handoyo",
+  "Klinik Kartika",
+  "Puskesmas Adan-Adan",
+  "Puskesmas Pembantu Banyakan",
+  "Puskesmas Tiron"
+ ],
+ "kampus": [
+  "Universitas Islam Kadiri",
+  "Universitas Dian Nuswantoro Kediri (Udinus Kediri)",
+  "Institut Ilmu Kesehatan Bhakti Wiyata",
+  "Universitas Brawijaya Kampus 3",
+  "Politeknik Negeri Malang Kediri",
+  "PSDKU Politeknik Negeri Malang Kota Kediri",
+  "Universitas Dian Nuswantoro",
+  "UNIVERSITAS PAWYATAN DAHA KEDIRI",
+  "Universitas Kadiri",
+  "Universitas Nusantara PGRI Kediri Kampus 4"
+ ],
+ "sekolah": [
+  "RUANG KELAS",
+  "SMA Katolik Santo Augustinus (SMAK Augustinus Kediri)",
+  "SMPN 1 Grogol",
+  "SMP Airlangga",
+  "SMAN 2 Kediri",
+  "KB & TK Aisyiyah Bustanul Athfal IV Sekoto-Badas",
+  "KB PKK Kelurahan Pare",
+  "MAN 2 Kota Kediri",
+  "MI Al-Huda Pandan",
+  "MTsN Pare 1 Gedung Selatan",
+  "Pondok Pesantren Al-Hikmah",
+  "Pondok Pesantren Ar-Risalah Lirboyo",
+  "Pondok Pesantren Lirboyo",
+  "Pondok Pesantren Salman Al-Farisi",
+  "SD Negeri II Papar",
+  "SD Negeri Krecek 02",
+  "SD Negeri Ngronggo 3 Kediri",
+  "SDN Ngronggo VIII",
+  "SMAN 3 Kota Kediri",
+  "SMKN 2 Kediri",
+  "SMKS Pawyatan Daha 2 Kediri",
+  "SMP Negeri 1 Papar",
+  "SMP Negeri 2 Kota Kediri",
+  "Madrasah Ibtidaiyah Miftahul Huda",
+  "MAN 4 Kediri",
+  "MI Mashlahiyah Krecek",
+  "MIN Doko",
+  "MTs Negeri 3 Kota Kediri",
+  "MTs. Mashlahiyah Krecek",
+  "PAUD Al-Abror Sembung",
+  "PAUD Nasrulloh",
+  "PAUD PKK Krecek",
+  "Pondok Pesantren Darul Muslimin Muhammadiyah",
+  "Pondok Pesantren Thoriqotus Salamah Krecek",
+  "RA Kusuma Mulia XII Mashlahiyah",
+  "SD Islam NU Badas",
+  "SD Negeri Canggu 1",
+  "SD Negeri Darungan 1",
+  "SD Negeri Setonopande",
+  "SD Negeri Siman 1",
+  "SDN 2 Sidowarek",
+  "SDN Ketawang 1",
+  "SDN Krecek 1",
+  "SDN Mojokerep",
+  "SDN Purwoasri 2",
+  "SLB PGRI Badas",
+  "SMA Dharma Wanita 1 Pare",
+  "SMAN 1 Kediri",
+  "SMAN 1 Purwoasri",
+  "SMAN 7 Kediri",
+  "SMK Bhakti Wiyata",
+  "SMK PGRI 1 Kediri",
+  "SMKN 1 Kediri",
+  "SMP Negeri 1 Badas",
+  "SMP Negeri 1 Pare",
+  "SMP Negeri 2 Pare",
+  "SMP Negeri 4 Kediri",
+  "SMPN 2 Semen",
+  "Taman Pendidikan Al-Qur'an Al-Muslim",
+  "Taman Pendidikan Al-Qur'an Hikmatul Quran",
+  "Bimbingan Belajar Handy's Group",
+  "Kompleks SDN Banjaran",
+  "Madrasah Tsanawiyah Miftahul Huda",
+  "MAN 2 Kediri",
+  "MTsN 3 Kediri",
+  "PAUD Lab School & SD Laboratorium - Universitas Nusantara PGRI Kediri",
+  "Play Group and TK Katolik",
+  "SD & TK Kristen Petra",
+  "SD Katolik Santa Maria",
+  "SD Laboratorium Universitas Nusantara PGRI Kediri",
+  "SD Negeri 1 Tiron",
+  "SD Negeri Banyakan 1",
+  "SD Negeri Banyakan 2",
+  "SD Negeri Bulusari 1",
+  "SD Negeri Cengkok",
+  "SD Negeri Gayam",
+  "SD Negeri Gayam 1",
+  "SD Negeri Gayam 2",
+  "SD Negeri Gayam 3",
+  "SD Negeri Grogol 2",
+  "SD Negeri Kunjang 1",
+  "SD Negeri Manyaran 1",
+  "SD Negeri Manyaran 2",
+  "SD Negeri Manyaran 3",
+  "SD Negeri Mrican 1 dan 2",
+  "SD Negeri Mrican 3 dan 4",
+  "SD Negeri Sumber Duren",
+  "SDN Ketawang 2",
+  "SDN Pagu 1",
+  "SDN Pandansari 2",
+  "SDN Pojok I-II",
+  "SDN Purwoasri 1",
+  "SDN Wonotengah",
+  "Sekolah Luar Biasa Putera Asih",
+  "SMA Kristen Petra",
+  "SMA Negeri 1 Grogol",
+  "SMA Negeri 1 Wates Kediri",
+  "SMA Negeri 8 Kediri",
+  "SMA Negeri I Papar",
+  "SMA Pawyatan Daha",
+  "SMAN 2 Pare",
+  "SMAN 5 Taruna Brawijaya",
+  "SMK Kertanegara",
+  "SMK Negeri Purwoasri",
+  "SMK Pemuda Papar",
+  "SMP Negeri 1 Banyakan",
+  "SMP Negeri 1 Kota Kediri",
+  "SMP Negeri 1 Kunjang",
+  "SMP Negeri 1 Purwoasri",
+  "SMP Negeri 2 Grogol",
+  "SMP Negeri 3 Grogol",
+  "SMP Negeri 3 Kota Kediri",
+  "SMP Negeri 6",
+  "SMP Negeri 9 Kota Kediri",
+  "SMP PGRI Papar",
+  "Surya Inspirasi Schools",
+  "Taman Kanak Kanak",
+  "TK dan SMP Katolik Santa Maria",
+  "TK Dharma Wanita Blimbing",
+  "TPQ Daarul Quran"
+ ],
+ "bank": [
+  "BNI",
+  "BRI",
+  "Bank Central Asia",
+  "Bank Danamon",
+  "Bank Mandiri",
+  "CIMB Niaga",
+  "Panin Bank",
+  "BCA",
+  "Bank Indonesia",
+  "ATM Center",
+  "Perusahaan Daerah Bank Perekonomian Rakyat",
+  "Bank BNI",
+  "BMT Syaria Pare",
+  "BPR Artha Nugraha",
+  "PT. Bank Perkreditan Rakyat Artha Pamenang",
+  "PT. Bank Perkreditan Rakyat Hasta Krida Jaya"
+ ],
+ "showroom_kendaraan": [
+  "TOYOTA KEDIRI KARTIKA SARI",
+  "Honda",
+  "CV. Sekoto Putro",
+  "Jager Mobil"
+ ],
+ "restoran_kafe": [
+  "Asturo",
+  "TAUTAN COFFEE",
+  "Temu",
+  "Kedai Kopi Moe Kediri",
+  "Mie Djoetek Ngronggo",
+  "Doyan Ayam Gurah",
+  "Janji Jiwa",
+  "TOMORO Coffee",
+  "Kantin Setia Rasa",
+  "Lumbung merah",
+  "Soto Ayam Lamongan \"Pak Suin\" Kediri",
+  "Es Teh Ratu",
+  "Kedai Recheeh",
+  "Mie Sableng",
+  "Nyoklat Klasik",
+  "O'Seafood",
+  "Pecel Mak Rah",
+  "Ratu Es Teh & Jeruk Peras Jumbo",
+  "Asmoro Sate Kambing & Gule Sate Ayam",
+  "Bakso Khas Malang",
+  "Bakso Kikil & Urat Pandan Kulon",
+  "Bakso P. Sahri Surowono",
+  "Bakso Pojok",
+  "Bakso Urat Simpang Empat",
+  "Bebek Goreng Cabang Purnama",
+  "Boss Geprek",
+  "CEKO",
+  "Es Degan",
+  "ES TEBU SEGO PECEL IMAM IB",
+  "Es Teh Jumbo 88",
+  "Es Teh Jumbo Dewa",
+  "Grand Panglima Resto",
+  "kafe",
+  "Kedai oioi",
+  "Ketan Susu",
+  "Mie Ayam Mangiran",
+  "Mie Ayam Solo Cak. Ipung",
+  "Nasi Goreng",
+  "Nasi Goreng Taker Warek Pandan",
+  "Pangsit Mbah NO",
+  "Pawon Mak Gembrot",
+  "Restoran Gong Wang Fu",
+  "Tea Break",
+  "Teman Coffee",
+  "WAKAPO",
+  "Warkop Ary",
+  "Warung 64",
+  "Warung Bu In",
+  "Warung Daduk",
+  "Warung Gemoy",
+  "Warung Kopi",
+  "Warung Makan",
+  "Warung Mbak Erna",
+  "Warung Oishi",
+  "Warung Paimo",
+  "Warung Reza Bu Nur",
+  "Warung Yolanda Soto Daging Lamongan",
+  "Ampok Goreng",
+  "Ayam Kentucky Pak Tar",
+  "Bakso Ayla",
+  "Bakso Bilqis",
+  "Bakso Daging Sapi",
+  "Bakso Jumbo",
+  "Bambu Town",
+  "Bebek Goreng H. Makrus",
+  "Cafe Water Torn",
+  "Caffe Prongos",
+  "Cha Time",
+  "Depot Titin",
+  "Harmoni",
+  "Isaku Ana Iki Mak Yung",
+  "Kantin Laa Tansa",
+  "Kedai Roti Canai Bu Endah",
+  "Krupuk Pecel Bu Tutik",
+  "Lesehan Apung",
+  "mata hati",
+  "Mie Ayam",
+  "Mie Ayam Solo Pak Slamet",
+  "Mpek Palembang\"Bu Lastri\"",
+  "Nasi Goreng Anglo Khas Kediri",
+  "Omah Pawon",
+  "Pare Corner",
+  "Pecel Pincuk Mbak Wiwin",
+  "Pecel Tumpang Pak Yo",
+  "Pentro & Bakso Boss",
+  "Rujak",
+  "Rujak Lontong Bu Amin",
+  "Rumah Makan Bu Eko",
+  "Sate & Gule Mejono",
+  "Sate Pak Doel",
+  "Soto & Sego Sambel Hj. Muslimah",
+  "Tahu Campur Purnama",
+  "Warung Adit",
+  "Warung Bali be Guling",
+  "Warung Barokah",
+  "Warung Bu Lanah",
+  "Warung Bu Lathifah",
+  "Warung Bu Rodiah",
+  "Warung E Mbok'e",
+  "Warung Kopi Mulyorejo",
+  "Warung Kopi Pojok",
+  "Warung Makan Nasi Pecel",
+  "Warung Mayar",
+  "Warung Nasi Pecel",
+  "Warung Pak Haki",
+  "Warung Pecel Tumpang Pojok 2",
+  "Warung Sate Kambing",
+  "Warung Sate Pak Sis",
+  "Yoshinoya Kediri Town Square"
+ ],
+ "supermarket": [
+  "Toko Sonifah",
+  "Pasar Kras",
+  "Super Indo",
+  "Golden Swalayan",
+  "Koperasi Gudang Garam",
+  "Super TOP Swalayan",
+  "Toko Wawa",
+  "Hypermart Kediri",
+  "Mekar Swalayan",
+  "Samudra Supermarket Kediri",
+  "Soso Group"
+ ],
+ "gedung_pertemuan": [
+  "Aula SMAN 2 Kediri",
+  "GOR Sanjaya",
+  "Gedung Serbaguna SLG"
+ ],
+ "hub_transportasi": [
+  "Kediri",
+  "Ngadiluwih",
+  "Purwoasri",
+  "Kras",
+  "Minggiran",
+  "Papar",
+  "Susuhan",
+  "Bandar Udara Internasional Dhoho",
+  "Terminal Tamanan",
+  "Terminal Tempurejo",
+  "Terminal Pare",
+  "Terminal SLG",
+  "Terminal Tipe B Pare",
+  "Terminal Lama Kediri"
+ ],
+ "pabrik": [
+  "PT Gudang Garam Tbk.",
+  "CV. Aura Seed Indonesia",
+  "Gudang Jagung",
+  "Gudang Tintin",
+  "Koperasi Gudang Garam",
+  "Penggilingan Padi Srandil",
+  "Selep Padi Krecek",
+  "Selep Padi Sumberagung Lor Pondok",
+  "JNT CARGO KDR99A",
+  "Pabrik Tahu",
+  "Pabrik Tahu Pak Bukhori"
+ ],
+ "sarana_olahraga": [
+  "Stadion Brawijaya",
+  "Stadion Gelora Daha Jayati",
+  "GOR Jayabaya",
+  "Stadion Candha Bhirawa",
+  "Dhoho Surya Golf Course",
+  "Gedung Serbaguna Papar",
+  "Master Bird Stadium"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung An Nur",
+  "Masjid Agung Kediri",
+  "Pura Penataran Agung Kilisuci",
+  "Pura Agung Setya Dharma"
+ ]
 }

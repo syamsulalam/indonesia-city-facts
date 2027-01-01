@@ -219,6 +219,295 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Kotabaru",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_hotel_di_Kalimantan_Selatan",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kalimantan_Selatan",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Sinarmas Tarjun",
+  "perumahan mandin"
+ ],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Arul Elektronik"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Grand Surya",
+  "Hotel Mandiri",
+  "Hotel Samudera 1",
+  "Hotel Samudera 2",
+  "Hotel Samudra 2",
+  "Hotel Gallery",
+  "Hotel Kartika",
+  "Hotel Libra"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Desa Tamiang",
+  "BPJS Kesehatan Kantor Cabang Kotabaru",
+  "Kantor Desa Baharu Utara",
+  "Kantor Desa Bakau",
+  "Kantor Desa Batang Kulur",
+  "Kantor Desa Bekambit",
+  "Kantor Desa Bekambit Asri",
+  "Kantor Desa Betung",
+  "Kantor Desa Kalian",
+  "Kantor Desa Manunggul Lama",
+  "Kantor Desa Pamukan Indah",
+  "Kantor Desa Rampa",
+  "Kantor Desa Rantau Buda",
+  "Kantor Desa Rantau Jaya",
+  "Kantor Desa Sebatung",
+  "Kantor Desa Sekayu Baru",
+  "Kantor Desa Sungup Kanan",
+  "Kantor Desa Terombong Sari",
+  "Kantor Kecamatan Kelumpang Utara",
+  "Kantor Kecamatan Pamukan Utara",
+  "Kantor Kecamatan Sungai Durian",
+  "Kantor Kelurahan Kotabaru Hulu",
+  "Kantor Kelurahan Kotabaru Tengah",
+  "Timbangan Logpond Selaru",
+  "Kantor Desa Bangkalaan Dayak",
+  "Kantor Desa Bangkalaan Melayu",
+  "Kantor Desa Batuah",
+  "Kantor Desa Buluh Kuning",
+  "Kantor Desa Gunung Ulin",
+  "Kantor Desa Karang Liwar",
+  "Kantor Desa Kulipak",
+  "Kantor Desa Laburan",
+  "Kantor Desa Langkang Baru",
+  "Kantor Desa Langkang Lama",
+  "Kantor Desa Margajaya",
+  "Kantor Desa Mayang Sari",
+  "Kantor Desa Semayap",
+  "Kantor Desa Sengayam",
+  "Kantor Kecamatan Hampang",
+  "Kantor Kecamatan Kelumpang Barat",
+  "Kantor Kecamatan Kelumpang Tengah",
+  "Kantor Kecamatan Pamukan Barat",
+  "Kantor Kecamatan Pamukan Selatan",
+  "Kantor Kecamatan Pulau Laut Sigam",
+  "Kantor Kelurahan Kotabaru Hilir",
+  "Kantor Bupati Kotabaru",
+  "Kantor Desa Banua Lawas",
+  "Kantor Desa Berangas",
+  "Kantor Desa Bungkukan",
+  "Kantor Desa Gedambaan",
+  "Kantor Desa Gendang Timburu",
+  "Kantor Desa Gunung Sari",
+  "Kantor Desa Hilir Muara",
+  "Kantor Desa Karang Payau",
+  "Kantor Desa Langadai",
+  "Kantor Desa Megasari",
+  "Kantor Desa Mekarpura",
+  "Kantor Desa Sebelimbingan",
+  "Kantor Desa Serongga",
+  "Kantor Desa Sigam",
+  "Kantor Desa Sungai Kupang",
+  "Kantor Desa Tarjun",
+  "Kantor Desa Tegal Rejo",
+  "Kantor Desa Teluk Gosong",
+  "Kantor Kecamatan Kelumpang Hilir",
+  "Kantor Kecamatan Kelumpang Hulu",
+  "Kantor Kecamatan Pulau Laut Barat",
+  "Kantor Kecamatan Pulau Laut Kepulauan",
+  "Kantor Kecamatan Pulau Laut Selatan",
+  "Kantor Kecamatan Pulau Laut Tanjung Selayar",
+  "Kantor Kecamatan Pulau Laut Timur",
+  "Kantor Kecamatan Pulau Sebuku",
+  "Kantor Desa Selaru",
+  "Kantor Desa Stagen",
+  "Kantor Desa Teluk Mesjid",
+  "Kantor Kecamatan Pulau Laut Tengah",
+  "Kantor Pertanahan Kabupaten Kotabaru",
+  "Camat PLT",
+  "Kepala Desa Sekayu Baru",
+  "Puskesmas kec sungai durian",
+  "Randi Estate",
+  "SD Negeri Betung"
+ ],
+ "rumah_sakit": [
+  "RSUD Kotabaru",
+  "RSUD Sengayam",
+  "Poskesdes Desa Tamiang"
+ ],
+ "klinik": [
+  "Puskesmas Pembantu Pamukan Indah",
+  "Puskesmas Pembantu Sekayu Baru",
+  "Puskesmas Bakau",
+  "Puskesmas Banian",
+  "Puskesmas Sungai Durian",
+  "Poskesdes Betung"
+ ],
+ "kampus": [
+  "STKIP Paris Barantai"
+ ],
+ "sekolah": [
+  "SMP Negeri 1 Pamukan Barat",
+  "SMPN 2 Pulau Laut Kepulauan",
+  "MTs Negeri 2 Kotabaru",
+  "SD Negeri 1 Rantau Buda",
+  "SD Negeri 2 Rantau Buda",
+  "SD Negeri 3 Rantau Buda",
+  "SD Negeri Bangkalaan Dayak",
+  "SD Negeri Manunggul Lama",
+  "SDN Karang Payau",
+  "SMA Negeri 1 Kelumpang Barat",
+  "SMA Negeri 1 Kelumpang Hilir",
+  "SMA Negeri 1 Kelumpang Hulu",
+  "SMA Negeri 1 Kelumpang Selatan",
+  "SMA Negeri 1 Kotabaru",
+  "SMA Negeri 1 Pamukan Barat",
+  "SMA Negeri 1 Pamukan Selatan",
+  "SMA Negeri 1 Pamukan Utara",
+  "SMA Negeri 1 Pulau Laut Barat",
+  "SMA Negeri 1 Pulau Laut Selatan",
+  "SMA Negeri 1 Pulau Laut Tengah",
+  "SMA Negeri 1 Pulau Laut Timur",
+  "SMA Negeri 1 Pulau Sebuku",
+  "SMA Negeri 1 Pulau Sembilan",
+  "SMA Negeri 2 Kotabaru",
+  "SMK Negeri 1 Sungai Durian",
+  "SMP Negeri 1 Pamukan Utara",
+  "SMP Negeri 1 Sungai Durian",
+  "SMP Negeri 2 Sungai Durian",
+  "SMP Negeri 3 Sungai Durian",
+  "SMP negeri 6 Kota Baru",
+  "SDN 1 Langkang Baru",
+  "SDN 1 Langkang Lama",
+  "SDN 1 Rampa",
+  "SDN 1 Sungai Kupang",
+  "SDN 1 Tegalrejo",
+  "SDN 2 Batuah",
+  "SDN 2 Dirgahayu",
+  "SDN 2 Kotabaru Hilir",
+  "SDN 2 Kotabaru Hulu",
+  "SDN 2 Stagen",
+  "SDN Gunung Ulin",
+  "SDN Pantai Baru",
+  "SDN Selaru",
+  "SDN Sungup Kanan",
+  "SMP Negeri 1 Kotabaru"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "The Qantin",
+  "RM Acil Banjar",
+  "RM Barokah",
+  "RM Kembali"
+ ],
+ "supermarket": [
+  "Toko Ayibagus"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Gusti Sjamsir Alam",
+  "Bandar Udara Mekar Putih",
+  "Bandar Udara Khusus Minamas Group Pamukan"
+ ],
+ "pabrik": [
+  "KB-50",
+  "KB-102",
+  "Pabrik Kelapa Sawit PT Borneo Sawit Persada"
+ ],
+ "sarana_olahraga": [
+  "GOR Bamega"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Husnul Khatimah",
+  "Islamic Center Kotabaru"
+ ]
 }

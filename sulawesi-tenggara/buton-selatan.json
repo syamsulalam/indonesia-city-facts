@@ -235,6 +235,99 @@
     "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=21&pemda=17",
     "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
    }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Buton_Selatan",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "Kantor Desa Hendea",
+  "Balai Pertemuan Desa Hendea"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Kabupaten Buton Selatan",
+  "Pustu",
+  "Puskesmas Batauga"
+ ],
+ "klinik": [
+  "Puskesmas Banabungi",
+  "Pustu"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SMPN Hendea",
+  "SDN 1 Wainda Wula",
+  "SMP Wainda Wula",
+  "SDN 1 Masiri",
+  "SD Negeri 1 Wambongi",
+  "SDN 1 Banabungi",
+  "SDN 1 Kaimbulawa",
+  "SDN 1 Kaofe",
+  "SDN 1 Karae",
+  "SDN 1 Uwemaasi",
+  "SDN Gunung Sejuk",
+  "SDN Kapoa",
+  "Sekolah Dasar",
+  "SMAN 1 Kadatua",
+  "SMPN 1 Kadatua",
+  "SMPN 3 Gunung Sejuk"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "SPPG Buton Selatan Siompu Tongali"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Lapangan",
+  "Lapangan Sepak Bola"
+ ],
+ "tempat_ibadah_besar": []
 }

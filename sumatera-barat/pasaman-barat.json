@@ -251,6 +251,135 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Pasaman_Barat",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Pasaman_Barat",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Dinas Pekerjaan Umum dan Penataan Ruang",
+  "Kantor Wali Nagari Air Bangis",
+  "Kantor Bupati Pasaman Barat",
+  "Kantor Polisi"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [],
+ "rumah_sakit": [
+  "RS Umum Daerah Ujung Gading",
+  "RS Umum Daerah Pasaman Barat",
+  "RS Ibu dan Anak AL-Ihsan",
+  "RS Umum Islam Ibnu Sina",
+  "Pusesmas Nagari Air Bangis",
+  "Rumah Sakit Ibnu Sina Simpang Empat",
+  "Rumah Sakit Silaping"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "SD Negeri 4 Pasaman",
+  "SD Negeri 10 Pasaman",
+  "SD Negeri 13 Pasaman",
+  "SD Negeri 16 Pasaman",
+  "SD Negeri 2 Pasaman",
+  "SD Negeri 20 Pasaman",
+  "SD Negeri 21 Pasaman",
+  "SD Negeri 22 Pasaman",
+  "SD Negeri 23 Pasaman",
+  "SD Negeri 24 Pasaman",
+  "SD Negeri 25 Pasaman",
+  "SD Negeri 5 Pasaman",
+  "SD Negeri 6 Pasaman",
+  "SD Negeri 8 Pasaman",
+  "SMA Negeri 1 Lembah Melintang",
+  "SMA Negeri 1 Pasaman",
+  "Komplek Perguruan Muhammadiyah",
+  "SMKN Sasak Ranah Pasisa",
+  "SMA Negeri 1 Gunung Tuleh",
+  "SMA Negeri 1 Kinali",
+  "SMA Negeri 1 Koto Balingka",
+  "SMA Negeri 1 Luhak Nan Duo",
+  "SMA Negeri 1 Ranah Batahan",
+  "SMA Negeri 1 Sungai Aur",
+  "SMA Negeri 1 Sungai Beremas",
+  "SMA Negeri 1 Talamau",
+  "SDN 01 Ranah Batahan",
+  "SDN 1 Sungai Beremas",
+  "SMK Negeri 1 Ranah Batahan"
+ ],
+ "bank": [
+  "BRI Silaping",
+  "Mini ATM Hendra Gunawan",
+  "Mini ATM Katio"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Ikan Bakar Saroha",
+  "Rumah Makan Dedek",
+  "Rumah Makan Puncak Silaping",
+  "Soto Medan",
+  "Warkop Silayang"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Pusako Anak Nagari"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "masjid raya al manaar paraman ampalu",
+  "Mesjid Raya Muara Mais",
+  "Masjid Agung",
+  "Mesjid Raya Desa Baru",
+  "Mesjid Raya Lubuk Gobing",
+  "Mesjid Raya Silaping"
+ ]
 }

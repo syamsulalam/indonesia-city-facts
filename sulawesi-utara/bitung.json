@@ -251,6 +251,299 @@
     "url": "https://id.wikipedia.org/wiki/Kota_Bitung",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Bitung",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Greenville Residence",
+  "Perum Rezky Wangurer Residence"
+ ],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Diofis Enterprise",
+  "Tangkoko Nature Reserve",
+  "Altrak 1978",
+  "Toko Bandung Girian",
+  "Toko Indah Shipping"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Birding Cottage Tangkoko",
+  "Two Fish Divers Resort",
+  "Bastianos Froggies Lembeh Dive Resort",
+  "C Brez Resort Bitung",
+  "Favehotel Bitung - North Sulawesi",
+  "Hotel Anugrah",
+  "Hotel Bahari Family",
+  "Hotel Bumi Nyiur",
+  "Hotel Fatamorgana",
+  "Hotel Nalendra",
+  "Hotel Phoenix",
+  "Hotel Rizky",
+  "Hotel Summer",
+  "Opa Ven Home",
+  "Pier Crossing Lembeh Resort",
+  "Plaza Hotel",
+  "Black Sand Dive Retreat",
+  "Divers Lodge Lembeh",
+  "Immanuel Divers Daniel's Resort",
+  "Kasawari Lembeh Resort",
+  "Kungkungan Bay Resort",
+  "Lembeh Hill Resort",
+  "Lembeh Resort (Critters)",
+  "Tangkoko Galery Guesthouse",
+  "Tangkoko Sanctuary Villa"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Kelurahan Duasudara",
+  "KPP Bea Cukai TMP C Bitung",
+  "Balai Karantina Pertanian Kelas I Wilker Pelabuhan Laut Bitung",
+  "Balai Nikah KUA Kecamatan Ranowulu",
+  "Dinas Ketahanan Pangan Dan Pertanian",
+  "Dinas Pekerjaan Umum Dan Penataan Umum Madidir Unet",
+  "Dinas Penanaman Modal Daerah Bitung",
+  "Dinas Perdagangan Kota Bitung",
+  "Dinas Perdagangan Unit Pelaksana Teknis Metrologi Legal Kota Bitung",
+  "Dinas Sosial Kota Bitung",
+  "DPRD Kota Bitung",
+  "Gedung Perempuan Dan Anak TP PKK Kota Bitung",
+  "Kantor BPS Bitung",
+  "Kantor Bumiputera Maesa",
+  "Kantor Camat Ranowulu",
+  "Kantor Imigrasi Kelas II Bitung",
+  "Kantor Kelurahan Wangurep Timur",
+  "Kantor Kesehatan Pelabuhan Bitung",
+  "Kantor Lurah Girian Indah",
+  "Kantor Lurah Madidir Unet",
+  "Kantor Lurah Madidir Weru",
+  "Kantor Lurah Pinokalan",
+  "Kantor Lurah Sagerat",
+  "Kantor Lurah Tewaan",
+  "Kantor Pelayanan Pajak Pratama Bitung",
+  "Kantor Pertanahan Kota Bitung",
+  "Kantor Satuan Polisi Pamong Praja Kota Bitung",
+  "Kantor Walikota Bitung",
+  "Kejaksaan Negeri Bitung",
+  "Kementerian Agama RI Kota Bitung",
+  "Komando Distrik Militer 1310",
+  "Pengadilan Agama Bitung",
+  "Pengadilan Negeri/Perikanan Bitung Kelas IB",
+  "PKK Kelurahan Wangurer Barat",
+  "Tangkoko Nature Reserve"
+ ],
+ "rumah_sakit": [
+  "RSUD Kota Bitung",
+  "RS Angkatan Laut Bitung",
+  "RS Budi Mulia Bitung",
+  "RS Budi Bitung Mulia",
+  "RS TNI AL DR Wahyu Slamet",
+  "RSUD Bitung"
+ ],
+ "klinik": [
+  "Puskesmas Danowudu",
+  "Puskesmas Pintukota",
+  "Klinik Kecantikan Dr. Caroline J. Mandry",
+  "Klinik Kesira",
+  "Poskesdes Girian Permai",
+  "Poskesdes Kelurahan Duasudara",
+  "Poskesdes Nusa Indah Kelurahan Sagerat",
+  "Klinik & Apotek Rilan"
+ ],
+ "kampus": [
+  "Politeknik Kelautan dan Perikanan Bitung",
+  "SMP Advent Bitung"
+ ],
+ "sekolah": [
+  "SMK Tamporok",
+  "SD Cokroaminoto Girian",
+  "MTsN 1 Bitung",
+  "John Lim Christian School Kadoodan",
+  "Madrasah Al Khairaat",
+  "Madrasah Al Mujahirin Bitung",
+  "Pondok Pesantren Arafah",
+  "SD GMIM Kasawari",
+  "SD GMIM Winenet Bitung",
+  "SD Inpres 12/79 Girian Bawah",
+  "SD Inpres 1279 Wangurer",
+  "SD Inpres 5/81 Apela",
+  "SD Inpres 581 Madidir",
+  "SD Inpres 6/84 Bitung",
+  "SD Inpres 684 Walehunian Sagerat",
+  "SD Inpres 8/42 Batu Putih",
+  "SD Katolik 1 Don Bosco Bitung",
+  "SD Katolik Santa Maria Manembo Nembo",
+  "SD Katolik Santo Yoseph Tewaan",
+  "SD Katolik ST Petrus Aertembaga",
+  "SD Katolik St Stephanus Aertembaga",
+  "SD Katolik Stella Maris Girian",
+  "SD Nasional Makawidey",
+  "SD Negeri 2 Bitung",
+  "SD Negeri Girian Indah",
+  "SD Negeri Inpres 675 Madidir",
+  "SD Negeri Inpres 7 / 83 Girian Weru Dua",
+  "SD Negeri Manembo Nembo Kota Bitung",
+  "SD Negeri Sagerat",
+  "SDN 1 Bitung",
+  "SDN Erpak Wangurer",
+  "SDN Inpres 3/77 Danowudu",
+  "SDN Inpres 5/81 Pinangunian",
+  "SDN Inpres 6/80 Wangurer Timur",
+  "SDN Inpres 6/84 Kakenturan",
+  "SDN Inpres 6/84 Madidir",
+  "SDN Pateten",
+  "SDN Sagerat",
+  "SMA Advent Bitung",
+  "SMA Donbosco",
+  "SMA Kristen Aertembaga",
+  "SMA Kristen Bitung Parigi Dolong",
+  "SMA Kristen Tumou Tou Girian",
+  "SMA Negeri 1 Bitung",
+  "SMA Negeri 2 Bitung",
+  "SMA Negeri 4 Bitung",
+  "SMK Dewi Laut Bitung",
+  "SMK Dharma Bakti Bitung",
+  "SMK Swasta Garuda 16 Bitung",
+  "SMK Widyamina Bitung",
+  "SMKN 5 Bitung",
+  "SMP Al Khairaat Bitung",
+  "SMP Dewi Laut Bitung",
+  "SMP Don Bosco",
+  "SMP Kristen Madidir",
+  "SMP Kristen Tumou Tou Girian",
+  "SMP Muhammadiyah Bitung",
+  "SMP Negeri 11 Bitung",
+  "SMP Negeri 12 Bitung",
+  "SMP Negeri 18 Satap Bitung",
+  "SMP Negeri 6 Bitung",
+  "SMP Negeri 7 Bitung",
+  "SMPN 1 Bitung",
+  "SMPN 14 SATAP Bitung",
+  "SMPN 2 Bitung",
+  "SMPN 8 Bitung"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [
+  "Daihatsu Astra Internasional",
+  "Suzuki Mobil Sinar Galesong Prima",
+  "Toyota Hasjrat Abadi Dealer"
+ ],
+ "restoran_kafe": [
+  "Renny's Tangkoko Beach",
+  "Sashimi House Resto and Cafe",
+  "Sunrise Cafe & Resto",
+  "Tarsius",
+  "Warung Usro"
+ ],
+ "supermarket": [
+  "Kios Nadia M",
+  "Babelii - Kiosk & PPOB",
+  "Citiemart Swalayan",
+  "Citiemart Girian",
+  "Permata Swalayan"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Terminal Tangkoko",
+  "Terminal Penumpang Pelabuhan Bitung",
+  "Mikrolet station",
+  "Pick up station batu putih",
+  "to go to Tangkoko with mikrolet"
+ ],
+ "pabrik": [
+  "Bimoli",
+  "Perikani Bitung"
+ ],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Nurul Huda"
+ ]
 }

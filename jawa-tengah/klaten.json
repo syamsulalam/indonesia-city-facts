@@ -259,6 +259,580 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Klaten",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_pusat_perbelanjaan_di_Indonesia",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Klaten",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pertemuan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Graha Cetan Sejahtera",
+  "Perumahan Sobayan",
+  "Perumahan Subsidi Citra Pedan Arsi",
+  "Perumahan Taman Melatih",
+  "Perumahan Griya Amanah 1 Kwarasan"
+ ],
+ "mall": [
+  "Klaten Town Square",
+  "Luwes",
+  "Matahari"
+ ],
+ "gedung_perkantoran": [
+  "Bank Sinarmas Kanca Klaten",
+  "Sami Laris Health-Beauty-Fashion",
+  "Sami Laris Swalayan Klaten",
+  "Toko Murah Jaya",
+  "Toko Plastik Berkah",
+  "Warung Burjo Panic",
+  "Warung Soto Mbak Eny",
+  "Waung Kopi the Beatles"
+ ],
+ "apartemen": [
+  "RUSUN BARENGLOR"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Palma Villa Homestay Klaten",
+  "Hotel Bima",
+  "Hotel Grand HD Klaten",
+  "Hotel Pratiwi",
+  "Hotel Rochmad",
+  "Hotel Srikandi",
+  "Pule Joglo",
+  "RedDoorz Syariah"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Kelurahan Sidowayah",
+  "Kantor Kelurahan Wangen",
+  "Kantor Kelurahan Keprabon",
+  "GEDUNG PEMDA 2 (BAPPEDA & DISOSNAKERTRANS)",
+  "MPP Klaten",
+  "BPCB Jateng",
+  "Kantor Desa Demangan",
+  "Kantor Desa Keden",
+  "Pos Lalu Lintas Ternak Jawa Tengah",
+  "Balai Desa Sukorini",
+  "Kompleks Kantor Desa Pacing",
+  "Balai Desa Karangtalun",
+  "Kantor Kepala Desa Dlanggu",
+  "Balai Desa Gombang",
+  "Balai Desa Kupang",
+  "Kantor Desa Delanggu",
+  "Kantor Desa Ngolodono",
+  "Kantor Kecamatan Delanggu",
+  "Kantor Kecamatan Karangdowo",
+  "Kantor Kepala Desa Bulan",
+  "Komplek Kantor Kecamatan Juwiring",
+  "KUA Karangdowo",
+  "Balai Desa Babadan",
+  "Balai Desa Kaligawe",
+  "Balai Desa Sidowayah",
+  "Gedung Serbaguna Balai Desa Gombang",
+  "Kantor Camat Bayat",
+  "Kantor Desa Butuhan",
+  "Kantor Desa Ceper",
+  "Kantor Desa Cetan",
+  "Kantor Desa Dlimas",
+  "Kantor Desa Kurung",
+  "Kantor Desa Senden",
+  "Kantor Kecamatan Pedan",
+  "Kantor Kelurahan Desa Semangkak",
+  "Kantor Kelurahan Juwiran",
+  "Kantor Kelurahan Kenaiban",
+  "Kantor Kelurahan Ketitang",
+  "Kantor Kelurahan Sawahan",
+  "Kantor Kelurahan Trasan",
+  "Kantor Kepala Desa Juwiran",
+  "Kantor Kepala Desa Ketitang",
+  "Kantor Kepala Desa Kwarasan",
+  "Pemda Klaten",
+  "Balai Desa",
+  "Balai Desa Jambu Kidul",
+  "BPBD",
+  "Kantor Desa",
+  "Kantor Desa Gatak",
+  "Kantor Desa Gemblegan",
+  "Kantor Desa Glodogan",
+  "Kantor Desa Joho",
+  "Kantor Desa Juwiring",
+  "Kantor Desa Melikan",
+  "Kantor Kecamatan Gantiwarno",
+  "Kantor Kecamatan Juwiring",
+  "Kantor Kecamatan Klaten Selatan",
+  "Kantor Kelurahan Bolopleret",
+  "Kantor kepada desa Karang"
+ ],
+ "rumah_sakit": [
+  "RS Umum Pusat Dr. Soeradji Tirtonegoro",
+  "RS Umum 'Aisyiyah Klaten",
+  "RS Umum PKU Muhammadiyah Delanggu",
+  "RS Umum Cakra Husada",
+  "RS Umum Mitra Pedan",
+  "RS PKU Muhammadiyah Prambanan",
+  "RS Jiwa Daerah Dr. RM. Soedjarwadi",
+  "RS Umum Daerah Bagas Waras",
+  "RS Umum Islam Klaten",
+  "RS Umum PKU Muhammadiyah Jatinom",
+  "RS Umum Diponegoro Dua Satu Klaten",
+  "RS Umum Islam Cawas Klaten",
+  "RS Umum PKU Muhammadiyah Pedan",
+  "RSUP Dr. Soeradji Tirtonegoro",
+  "Puskesmas Pedan",
+  "Puskesmas Karangdowo",
+  "RSU Islam Klaten",
+  "Klinik Bidan Kita (Birth clinic)",
+  "Poliklinik Desa",
+  "Pukesmas Juwiring",
+  "RSI Cawas",
+  "RSU PKU Muhamadiyah Delanggu",
+  "RSU PKU Muhammadiyah Pedan",
+  "PKU Muhammadiyah Cawas",
+  "Pukesmas Delanggu",
+  "RSUD Bagas Waras",
+  "Rumah Sakit Cakra Husada Klaten",
+  "Puskesmas Kalikotes",
+  "Puskesmas Pembantu Glodogan",
+  "RS Mitra Pedan",
+  "RSKB Diponegoro 21"
+ ],
+ "klinik": [
+  "Klinik Farida Health & Beauty",
+  "Naomi Medika",
+  "Pukesmas Pembantu Juwiring",
+  "Klinik Pratama dr.Khoiri",
+  "PKD Sidowayah",
+  "dr. Sulistyowati",
+  "Puskesmas Ceper",
+  "Nakamura Hollistic Theraphy",
+  "Poliklinik Desa",
+  "Puskesmas Gantiwarno & Rehabilitasi Disabilitas",
+  "Puskesmas Jambu Kulon",
+  "Puskesmas Jogonalan 1",
+  "Puskesmas Pembantu Melikan",
+  "Puskesmas Pembantu Pasung",
+  "Talang Village Clinic"
+ ],
+ "kampus": [
+  "Kampus II UIN Raden Mas Said Surakarta",
+  "Politeknik Manufaktur Ceper"
+ ],
+ "sekolah": [
+  "MTs Negeri 4 Klaten",
+  "SD Negeri 1 Juwiran",
+  "PKBM mentari",
+  "MI Ar Risalah Wonosari",
+  "SD Negeri 1 Keden",
+  "SD Negeri 2 Keden",
+  "SD Negeri 3 Keden",
+  "SMK Negeri Pedan",
+  "SMP Negeri 1 Pedan",
+  "RA Kartini 2",
+  "SMP Negeri 2 Juwiring",
+  "SMP Negeri 2 Wedi",
+  "MI Ma'arif Sukorini",
+  "SMP IT AMANAH",
+  "SMPIT Mutiara Insani",
+  "TPQ MD PONDOK (Madrasah Diniyah Pondok)",
+  "SD Negeri 1 Sukorini",
+  "SD Negeri 1 Tanjung",
+  "SD Negeri 2 Sukorini",
+  "SD Negeri Pacing",
+  "SDIT Amanah",
+  "Sekolah Dasar Kanisius Juwiring",
+  "SMA Negeri 1 Ceper",
+  "SMA Negeri 3 Klaten",
+  "Paud Dahlia",
+  "SD N 1 Babadan",
+  "SD Negeri 1 Butuhan",
+  "SD Negeri 1 Ceper",
+  "SD Negeri 1 Pogung",
+  "SD Negeri 2 Butuhan",
+  "SD Negeri 2 Pogung",
+  "SD Negeri 2 Sawahan",
+  "SD Negeri Krajan 1",
+  "SD Negeri Krajan 2",
+  "SMA Negeri 1 Wonosari",
+  "SMP Negeri 1 Kalikotes",
+  "SMP Negeri 3 Karangdowo",
+  "MIM Babadan",
+  "MIM Tegalampel",
+  "Pondok Pesantren Darul Falah Klaten Putri 2",
+  "PPTQ Griya Qur'an 1 Juwiring, Klaten",
+  "RA Pancasila",
+  "SD Karangtalun",
+  "SD Negeri 1 Munggung",
+  "SD Negeri 2 Banaran",
+  "SD Negeri 2 Ceper",
+  "SD Negeri 2 Kaligawe",
+  "SD negeri Juwiring",
+  "SDN Wangen",
+  "Sekolah Pinilih Estu",
+  "SMA Negeri 1 Karangdowo",
+  "SMK PGRI PEDAN",
+  "SMK Tekstil Pedan",
+  "SMP Negeri 1 Karangdowo",
+  "SMP Negeri 2 Karangdowo",
+  "SMPN 7 Klaten",
+  "MI Juwiran",
+  "MI Muhammadiyah Jetis",
+  "MTs Ceper",
+  "Nurul Musthofa",
+  "Pondok Pesantren Islam Al-Ittiba'",
+  "Ponpes Mambau'l Hikam",
+  "SD Islam Terpadu Cahaya Hati",
+  "SD N 1 Bakungan",
+  "SD N 1 Cetan",
+  "SD N 1 Dlimas",
+  "SD N 2 Dlimas",
+  "SD N 3 Ceper",
+  "SD Negeri 1 Jetis",
+  "SD Negeri 2 Juwiran",
+  "SD Negeri 3 Juwiran",
+  "SD Negeri 3 Sawahan",
+  "SD Ngandong",
+  "SDN 2 Jambukidul",
+  "SMA N 1 Klaten",
+  "SMK Batur Jaya 1 Ceper",
+  "SMP N 3 Pedan",
+  "SMP Negeri 1 Juwiring",
+  "SMP Negeri 2 Ceper",
+  "SMP Pancasila",
+  "TK Karangtalun",
+  "TK Pertiwi Jetis",
+  "TKIT /RAIT Amanah",
+  "BA Aisyah 1 Juwiran",
+  "Ganesha Operation",
+  "Lapangan SD Melikan 1",
+  "Lazuardi Al Falah GIS Klaten",
+  "MI Karangtalun",
+  "MI Muhammadiyah Sentono",
+  "SD N Malangan",
+  "SD N Tangkil",
+  "SD N Telogowatu",
+  "SD Negeri 03 Gombang",
+  "SD Negeri 1 Cawas",
+  "SD Negeri 1 Kwarasan",
+  "SD Negeri 1 Mranggen",
+  "SD Negeri 1 Ringinputih",
+  "SD Negeri 1 Sawahan",
+  "SD Negeri 2 Bulurejo",
+  "SD Negeri 2 Gayamprit",
+  "SD negeri 2 Ketitang",
+  "SD Negeri Boto 1",
+  "SDN 1 Jambukidul",
+  "SDN 1 Jemawan",
+  "Sekolah Putra Bangsa",
+  "SMA Gantiwarno",
+  "SMA N 1 Jogonalan",
+  "SMA N 2 Klaten",
+  "SMK Batur Jaya 2 Ceper",
+  "SMK Bina Patria Bangsa",
+  "SMK Muhammadiyah 1 Prambanan",
+  "SMK N 1 Jogonalan",
+  "SMK Negeri 3 Klaten",
+  "SMK Petrus Kanisius Klaten",
+  "SMP MBS Prambanan",
+  "SMP Muhammadiyah Daarul Arqom",
+  "SMP N 1 Prambanan",
+  "SMP Negeri 02 Cawas",
+  "SMP Negeri 2 Jatinom",
+  "SMP Negeri 4 Delanggu",
+  "SMP Putra Bangsa",
+  "STM Kristen 1 Klaten",
+  "TK-SD Kanisius Sidowayah Klaten"
+ ],
+ "bank": [
+  "BRI",
+  "Bank BNI Prambanan",
+  "BNI",
+  "BNI KK Pedan",
+  "BRI Unit Juwiring 1",
+  "Bank BRI",
+  "Bank Syariah Indonesia",
+  "BRI Karangdowo",
+  "BMT Amanah Klaten Utara",
+  "BPR Gunung Mas",
+  "BRI Tanjung",
+  "KOSPIN Sarana Aneka Jasa",
+  "Bank BRI Delanggu II",
+  "Bank Mandiri",
+  "BPD Jateng",
+  "BPR Danamas",
+  "BPR Klaten Sejahtera",
+  "BRI KCP Klaten Selatan"
+ ],
+ "showroom_kendaraan": [
+  "Toyota",
+  "Honda Perkasa Klaten",
+  "Daihatsu",
+  "Mitsubishi Motors"
+ ],
+ "restoran_kafe": [
+  "Kedai Mak Bul",
+  "Ayam Bakar Artomoro",
+  "Kebuli Musthofa",
+  "Soto Seger Hj. Fatimah",
+  "Thank You Susu & Kopi",
+  "Hot Ayam Penyet",
+  "Lubuk Hatimu",
+  "Plaosan Gallery Resto",
+  "Kedai Steak",
+  "Janji Jiwa",
+  "910 Cafe & Resto",
+  "bakmi jowo bu fery",
+  "Mie Gacoan",
+  "Rumah Makan dan Seafood 99 Tuman",
+  "Clear up",
+  "Mie Ayam & Bakso Greget tri Wibowo",
+  "Mie Ayam Pak Kumis",
+  "Mie Ayam Pak Yo",
+  "Rumah Makan Padang Asli",
+  "saif kebab",
+  "Sate Ayam Sidomoro",
+  "Soto Mbok Dele",
+  "Soto Sore",
+  "TOMORO COFFEE",
+  "Warung Bakso & Mie Ayam Pandawa",
+  "Cold 'N Brew Coffee Klaten",
+  "Kopi Kenangan",
+  "Rumah Makan BMW",
+  "Rumah Makan Djatayu",
+  "Soto Srger Mas Al",
+  "Waroeng SS",
+  "Warung Sweeke \"Pak Jenggot\"",
+  "Banyoe Oerip",
+  "Fasól",
+  "Omjo Takoyaki & Okonomiyaki",
+  "Soto Ayam Kampung Pak Haji",
+  "Soto Mbak Tari",
+  "Soto Seger Warung Pojok",
+  "Soto Vegan",
+  "Waroeng Special Sambal",
+  "Warung Mbok Yam",
+  "Warung Mepet Sawah",
+  "Warung Soto Gobyos",
+  "Ayam & Bebek Goreng Kemuning",
+  "Ayam Goreng & Bebek Goreng",
+  "Ayam Laos Srikandi",
+  "Bakmi Jawa",
+  "Bakmie Jawa",
+  "Bakso Tengkleng Mas Bambang",
+  "Bakso Urat Gajah",
+  "Bebek Goreng Bu Sri",
+  "BMX Kitchen",
+  "CoCoRuyuk",
+  "Dalem Linggaran Prambanan",
+  "Dzulfira Sea Food",
+  "Hara Chicken",
+  "Il-Hosting Hot Plate",
+  "Kakung Sableng",
+  "Lamongan",
+  "Markotang",
+  "Masakan Padang Dendeng Batokok",
+  "O'Lala Cafe",
+  "Pandawa",
+  "Pawon Sambal Mbroti",
+  "Pawon Simbok",
+  "Pempek Legenda",
+  "Penyetan Mbok Galak",
+  "Pizza Hut Klaten",
+  "Prambanan Garden Resto",
+  "Ria Kepoh",
+  "Rocket Chicken",
+  "Rumah Makan Ampera Minang",
+  "Rumah Makan Bu Sum Klaten",
+  "Rumah Makan Taman Sari",
+  "Rumah Makan Yu Sri",
+  "Sate Kambing Bangjo",
+  "Sate Kambing Miroso",
+  "Sate Tengkleng",
+  "Sop Ayam P. Widodo",
+  "Sop Ayam Pak Mim Klaten",
+  "Soto Ayam",
+  "Soto Ayam Pak Min Klaten",
+  "Soto Kota Lamongan Mbok Ni",
+  "Soto Segeer Mbok Giyem",
+  "Soto Seger Asli Boyolali",
+  "Soto Seger Boyolali",
+  "Soto Seger Hj. Wiwik",
+  "Star Steak",
+  "Steak House",
+  "warko coffe",
+  "Warmindo Marning 5758",
+  "Warung Es Degan Mas Ndargo",
+  "Warung Lamongan Indah",
+  "Warung Makan",
+  "Warung Makan Bu Marsih",
+  "Warung Makan Mas Gembong",
+  "Warung Makan Pak Haji Muh",
+  "Warunk Lonbok",
+  "Wawa"
+ ],
+ "supermarket": [
+  "Toko Sabar",
+  "Adimas Super Market",
+  "Indomaret Margomulyo",
+  "Pasar Gebyok",
+  "Pasar Sidowarno",
+  "Ani Mart",
+  "Sri Ayu Tanjung",
+  "Toserba Unggul Baru",
+  "Minimarket",
+  "Pandanaran Mart by Alfamart",
+  "Swalayan Luwes Delanggu",
+  "Zeva Merbabu",
+  "Zeva Sanggrahan",
+  "Zeva Trucuk",
+  "zeva wedi"
+ ],
+ "gedung_pertemuan": [
+  "IPH"
+ ],
+ "hub_transportasi": [
+  "Klaten",
+  "Delanggu",
+  "Brambanan",
+  "Ceper",
+  "Srowot",
+  "Terminal Bus Ir. Soekarno",
+  "Terminal Bendo",
+  "Terminal Bus Delanggu",
+  "Sub Terminal Penggung",
+  "Subterminal Cawas",
+  "Terminal Bendogantungan"
+ ],
+ "pabrik": [
+  "Alfamart",
+  "Bp Slamet",
+  "PT. Sari Husada"
+ ],
+ "sarana_olahraga": [
+  "GOR Gelarsena",
+  "Stadion Trikoyo Klaten"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Al-Aqsa Klaten",
+  "Masjid Raya Al-Muttaqun",
+  "Masjid Raya Klaten",
+  "Masjid Raya Ar-ridho"
+ ]
 }

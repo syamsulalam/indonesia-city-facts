@@ -219,6 +219,278 @@
     "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=18&pemda=07",
     "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
    }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Minahasa_Selatan",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Prince Amurang",
+  "Hotel Sutanraja Amurang"
+ ],
+ "gedung_pemerintah": [
+  "KANTOR DESA TUMPAAN SATU",
+  "Kantor Kecamatan Tumpaan",
+  "Kantor Kelurahan Rumoong Bawah",
+  "Balai Benih Tanaman Pangan Dan Hortikultura Matani",
+  "Balai Penyuluh KB Tatapaan",
+  "Dinas Pemberdayaan Masyarakat Desa Minahasa Selatan",
+  "Dinas Pendidikan Pemuda dan Olahraga Kabupaten Minahasa Selatan",
+  "DPRD Kabupaten Minahasa Selatan",
+  "Kantor Badan Pusat Statistik Minahasa Selatan",
+  "Kantor Bupati Minahasa Selatan",
+  "Kantor Camat Tareran",
+  "Kantor Desa Maliku",
+  "Kantor Hukum Tua Dan Balai Pertemuan Umum Lelema",
+  "Kantor Kecamatan Tatapaan",
+  "Kantor Pajak Amurang",
+  "Kantor Pertanahan Kabupaten Minahasa Selatan",
+  "Koramil 1302-16 Tumpaan",
+  "KPU Kabupaten Minahasa Selatan",
+  "Pekerjaan Umum Minahasa Selatan",
+  "Pengadilan Agama Amurang",
+  "Pengadilan Negeri Amurang",
+  "Sekretariat Panwaslu Minahasa Selatan"
+ ],
+ "rumah_sakit": [
+  "RS Cantia Tompaso Baru",
+  "RS Umum Daerah Amurang",
+  "RS Umum GMIM Kalooran Amurang",
+  "RSU GMIM Kalooran Amurang",
+  "RSUD Minahasa Selatan"
+ ],
+ "klinik": [
+  "Puskesmas Motoling",
+  "Puskesmas Tareran",
+  "Puskesmas Tumpaan",
+  "Posyandu Balita Pontak",
+  "POSYANDU Maesa Suluun Satu",
+  "Poliklinik Poigar Dua",
+  "Pos Pelayanan KB Desa Sinisir"
+ ],
+ "kampus": [
+  "Balai Pendidikan & Pelatihan Pelayaran"
+ ],
+ "sekolah": [
+  "SMA Negeri 1 Amurang",
+  "SMK Kartini Pinamorongan",
+  "SD Inpres Tambelang",
+  "SD Katolik Santo Paulus Tompaso Baru",
+  "SD Katolik St Theresia Tenga",
+  "SD Negeri Talaitad Utara",
+  "SMA Katolik Aquino Amurang",
+  "SD GMIM Bitung Amurang",
+  "SD GMIM Munte",
+  "SD GMIM Pinamorongan",
+  "SD GMIM Poigar Dua",
+  "SD GMIM Radey",
+  "SD GMIM Ranoiapo",
+  "SD GMIM Ritey",
+  "SD GMIM Sion Raanan Baru",
+  "SD GMIM Talaitad",
+  "SD GMIM Tawaang Timur",
+  "SD GMIM Temboan",
+  "SD GMIM Tenga",
+  "SD GMIM Tokin",
+  "SD GMIM Tondei",
+  "SD GMIM Tumani",
+  "SD GMIM Wiau Lapi",
+  "SD GP Pakuweru",
+  "SD GP Tokin",
+  "SD GPdI Raanan Baru",
+  "SD Inpres 1 Ongkaw",
+  "SD Inpres 2 Ongkaw",
+  "SD Inpres Amurang",
+  "SD Inpres Bajo",
+  "SD Inpres Blongko",
+  "SD Inpres Durian",
+  "SD Inpres Kakenturan",
+  "SD Inpres Kawangkoan Bawah",
+  "SD Inpres Linelean",
+  "SD Inpres Lompad",
+  "SD Inpres Lowian",
+  "SD Inpres Makaaroyen",
+  "SD Inpres Maliku",
+  "SD Inpres Matani",
+  "SD Inpres Palelon",
+  "SD Inpres Picuan Baru",
+  "SD Inpres Pondang",
+  "SD Inpres Pontak Satu",
+  "SD Inpres Powalutan",
+  "SD Inpres Pungkol",
+  "SD Inpres Ranoketang Tua",
+  "SD Inpres Ritey",
+  "SD Inpres Rumoong Bawah",
+  "SD Inpres Sapa",
+  "SD Inpres Sondaken",
+  "SD Inpres Tanamon",
+  "SD Inpres Tangkunei",
+  "SD Inpres Tawaang",
+  "SD Inpres Tenga",
+  "SD Inpres Tewasen",
+  "SD Inpres Tondei",
+  "SD Inpres Torout",
+  "SD Inpres Tumaluntung",
+  "SD Inpres Wanga",
+  "SD Inpres Wiau Lapi",
+  "SD Inpres Wulurmaatus",
+  "SD Katolik Poigar Dua",
+  "SD Katolik Raraatean",
+  "SD Katolik Rex Mundi Tambelang",
+  "SD Katolik Santa Maria Sinisir",
+  "SD Katolik Santo Petrus Keroit",
+  "SD Negeri 1 Motoling",
+  "SD Negeri 2 Amurang",
+  "SD Negeri 4 Amurang",
+  "SD Negeri 5 Amurang",
+  "SD Negeri Inpres Kaneyan",
+  "SD Negeri Inpres Lansot",
+  "SD Negeri Kinaweruan",
+  "SD Negeri Kumelembuai",
+  "SD Negeri Matani",
+  "SD Negeri Paslaten",
+  "SD Negeri Popareng",
+  "SD Negeri Popontolen",
+  "SD Negeri Rap-Rap",
+  "SD Negeri Rumoong Bawah",
+  "SD Negeri Sapa",
+  "SD Negeri Sulu",
+  "SD Negeri Teep",
+  "SD Negeri Tiniawangko",
+  "SD Negeri Wawontulap",
+  "SD SMP Advent Tumpaan",
+  "SDN Beringin",
+  "SDN Inpres Kilometer Tiga",
+  "SDN Inpres Pinaling",
+  "SDN Inpres Pinamorongan",
+  "SDN Inpres Pinapalangkow",
+  "SDN Inpres Suluun",
+  "SDN Karimbow",
+  "SDN Lowian",
+  "SDN Tompaso Baru",
+  "SMA 1 Modoinding",
+  "SMA Kristen Pontak",
+  "SMA Kristen Suluun",
+  "SMA N 1 Sinonsayang",
+  "SMA Negeri 1 Amurang Timur",
+  "SMA Negeri 1 Kumelembuai",
+  "SMA Negeri 1 Motoling",
+  "SMA Negeri 1 Motoling Timur",
+  "SMA Negeri 1 Tenga",
+  "SMA Negeri 2 Tareran",
+  "SMA PGRI 1 Poigar",
+  "SMK Negeri 1 Amurang",
+  "SMKN 1 Motoling Barat",
+  "SMP Katolik Hati Kudus Keroit",
+  "SMP Katolik Poigar",
+  "SMP Kristen Maliku",
+  "SMP Kristen Motoling",
+  "SMP Kristen Tawaang",
+  "SMP Kristen Tondei",
+  "SMP N 1 Maesaan",
+  "SMP N 1 Motoling Timur",
+  "SMP N 6 Ranoyapo",
+  "SMP Nasional Wuwuk",
+  "SMP Negeri 1 Amurang",
+  "SMP Negeri 1 Kumelembuai",
+  "SMP Negeri 1 Motoling",
+  "SMP Negeri 1 Motoling Barat",
+  "SMP Negeri 1 Ranoyapo",
+  "SMP Negeri 1 Sinonsayang",
+  "SMP Negeri 1 Suluun Tareran",
+  "SMP Negeri 1 Tareran",
+  "SMP Negeri 1 Tenga",
+  "SMP Negeri 1 Tompaso Baru Dua",
+  "SMP Negeri 1 Tumpaan",
+  "SMP Negeri 2 Ranoyapo",
+  "SMP Negeri 2 Tumpahan",
+  "SMP Negeri 3 Amurang",
+  "SMP Negeri 3 Kapoya",
+  "SMP Negeri 3 Maesaan",
+  "SMP Negeri 3 Sinonsayang",
+  "SMP Negeri 3 Tareran",
+  "SMP Negeri 3 Tenga",
+  "SMP Negeri 4 Maesaan",
+  "SMP Negeri 5 Tenga",
+  "SMP Negeri 3 Tatapaan"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [
+  "Hasjrat Abadi Toyota Amurang"
+ ],
+ "restoran_kafe": [
+  "Hidayah Ezizah",
+  "KOPI SINGGAH",
+  "Rumah Hijrah",
+  "Rumah Mototanoban"
+ ],
+ "supermarket": [
+  "Sakura Mart"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

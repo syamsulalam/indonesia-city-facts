@@ -251,6 +251,441 @@
     "url": "https://id.wikipedia.org/wiki/Kota_Ambon",
     "catatan": ""
    }
+  ],
+  "perumahan_elit": [
+   {
+    "url": "https://www.pinhome.id/dijual/rumah-baru/citraland-bay-view-city-ambon",
+    "catatan": ""
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Ambon",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pertemuan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [
+  "CitraLand Bay View City Ambon"
+ ],
+ "perumahan": [],
+ "mall": [
+  "Matahari",
+  "MCM Maluku City Mall",
+  "Ramayana"
+ ],
+ "gedung_perkantoran": [
+  "Balai Pelatihan Kesehatan",
+  "Kantor Kota Ambon",
+  "Kantor Percetakan Negara Provinsi Maluku",
+  "Kantor Otoritas Jasa Keuangan",
+  "PT Telkom",
+  "PT. Dok Wayame Permai",
+  "Asuransi Jasindo",
+  "CV. Gomako",
+  "Kantor Klasis P. Ambon",
+  "Kantor PT.ASABRI",
+  "PT Pelindo",
+  "PT. Tarawesi Artha Mega",
+  "Kantor Dinas PKP Maluku",
+  "Kantor KPPN Ambon",
+  "BUMDES",
+  "market",
+  "Perumdam Tirta Yapono",
+  "PT PLN (Persero) UIW Maluku & Maluku Utara"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Amaris Hotel",
+  "City Hotel",
+  "Grand Soabali Hotel",
+  "Swiss-belhotel Ambon",
+  "Hotel Abdulalie",
+  "Hotel Hero",
+  "Hotel Le Green",
+  "Hotel Nisma",
+  "Manise Hotel",
+  "Penginapan Silale",
+  "Collins Beach Hotel",
+  "Hotel Santika Premiere Ambon",
+  "Crecia GH",
+  "Hotel sea",
+  "LeGreen residence hotel",
+  "Victoria Guesthouse",
+  "Wisma Grace",
+  "Amans hotel",
+  "Biz Hotel Ambon",
+  "Hotel Abdullalih",
+  "Hotel Amboina",
+  "Hotel Beta Ambon",
+  "Hotel Cemerlang",
+  "Hotel Grand Avira",
+  "Hotel Mutiara",
+  "Hotel Ruma-ruma",
+  "Hotel Sahabat",
+  "Hotel Tirta Kencana",
+  "Hotel Wijaya",
+  "Imperial Inn",
+  "Kamari Hotel",
+  "Maluku Divers",
+  "Oyo984 Maleo Guesthouse",
+  "Penginapan Asri",
+  "Penginapan Rahmat",
+  "Penginapan Sumber Asia II",
+  "Santai Beach Hotel",
+  "Sumber Asia",
+  "The Orchid Hotel",
+  "The Royal",
+  "Wayame Bay Hotel"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Gubernur",
+  "Balai Kota Ambon",
+  "Islamic Centre",
+  "Kantor BPKP",
+  "Kantor Otoritas Jasa Keuangan",
+  "Kantor Perpustakaan Negara",
+  "Pos Kota",
+  "RRI",
+  "Kantor Bulog",
+  "Kantor Dispenda",
+  "Kantor Navigasi Laut",
+  "kantor Pengadilan Negeri",
+  "Kejati Maluku",
+  "Kantor KSOP Kelas I Ambon",
+  "Dinas Perpustakaan dan Kearsipan Provinsi Maluku",
+  "Dinas Kesehatan Provinsi Maluku",
+  "Balai Perikanan Budidaya Laut Ambon",
+  "Kantor KPPN Ambon",
+  "kantor Pelni",
+  "Stasiun Karantina Pertanian Kls I Ambon",
+  "BKKBN MALUKU",
+  "Dewan Perwakilan Daerah",
+  "Dinas Kesehatan Kota Ambon",
+  "Dinas Lingkungan Hidup",
+  "Dinas Parawisata",
+  "Dinas Sosial Kota Ambon",
+  "Disdukcapil",
+  "Kantor Bahasa Provinsi Maluku",
+  "Kantor Berita Antara",
+  "Kantor Camat",
+  "Kantor Desa Hunut",
+  "Kantor Desa Negeri Lama",
+  "Kantor Desa Soya",
+  "Kantor Desa Waiheru",
+  "Kantor Desa Wayame",
+  "Kantor Keagamaan Maluku",
+  "Kantor Kecamatan Baguala",
+  "Kantor Kelurahan Karpan",
+  "Kantor Kelurahan RIjali",
+  "Kantor Lurah Kudamati",
+  "Kantor Perhubungan Waiheru",
+  "Kantor Pertanian Provinsi Maluku",
+  "Kanwil Kementerian Agama Provinsi Maluku",
+  "Kejaksaan Negeri Ambon"
+ ],
+ "rumah_sakit": [
+  "RSUD dr. M. Haulussy",
+  "RSUD Provinsi Maluku",
+  "RS Al-Ambon",
+  "RS Al-Fatah",
+  "RS Bakti Rahayu",
+  "RS Bhayangkara Ambon",
+  "RS GPM Ambon",
+  "RS Hative",
+  "RS Siloam Ambon",
+  "RSPAD dr. Latumeten",
+  "Rumah Sakit Siloam",
+  "Rumah Sakit Al Fatah",
+  "RSUD Haulussy",
+  "RUMAH SAKIT TENTARA",
+  "RSUD Dr. Wem Tehupeiory",
+  "RSUP Dr Johannes Leimena",
+  "RS TNI AL dr. F.X. Soehardjo",
+  "Rumah Sakit Sumber Hidup (GPM",
+  "Puskermas Karang Panjang",
+  "Rumah Sakit Bhakti Rahayu",
+  "Rumah Sakit Khusus Daerah Maluku",
+  "Rumah Sakit Ottokwik Ambon"
+ ],
+ "klinik": [
+  "Posyandu Suflir",
+  "Puskesmas Pembantu Mangga Dua",
+  "Posyandu Bunga Lili",
+  "Posyandu Teratai",
+  "Puskesmas Rumah Tiga",
+  "Puskesmas Waihaong",
+  "Puskesmas Air Besar",
+  "Puskesmas Air Salobar",
+  "Puskesmas Benteng",
+  "Klinik Pratama PKU Muhammadiyah Abu Sofyan",
+  "Lab. PCR Test Universitas Pattimura",
+  "Puskesmas Belakang Soya"
+ ],
+ "kampus": [
+  "PGSD Universitas Pattimura",
+  "STIA Abdul Azis Kataloka",
+  "Universitas Islam Negeri A.M. Sangadji Ambon",
+  "Universitas Kristen Indonesia Maluku",
+  "Fakultas Kedokteran Universitas Pattimura",
+  "Universitas Pattimura"
+ ],
+ "sekolah": [
+  "SD Negeri Latihan",
+  "SD, SMP, SMA KRISTEN YAYASAN DR J'B' SITANALA",
+  "SD Inpres 21 dan SD Negeri 38",
+  "Sekolah Madrasah Ibtidaiyah",
+  "SD Negeri 5, 6, 12, 13",
+  "SMA Pertiwi",
+  "SD Impres 20, 37",
+  "SMK Negeri 4 Ambon",
+  "SMP Negeri 17 Ambon",
+  "SDN 91 WAIHERU",
+  "SD Negeri 8, 14, 82, 83",
+  "SMAN 1 Ambon",
+  "SMP Negeri 19 Ambon",
+  "SD Kristen Hutumuri",
+  "SD TOISAPU",
+  "SMA Muhammadiyah",
+  "SMA Negeri 8 Ambon",
+  "SMK Negeri 7 Ambon",
+  "SMP Negeri 8 Ambon",
+  "Skola SD, Kampong Masising, Hative Besar",
+  "SMP Muhamadiyah",
+  "Kantin SMK 1 Ambon",
+  "Ruang Kelas SMK 1 Ambon",
+  "Ruang Kelas SMK n 1 Ambon",
+  "Ruang Laboratorim SMK 1",
+  "SD Kristen Nania",
+  "SD Negeri 18 Ambon",
+  "SD Xaverius Ambon",
+  "Sdn 1&61 ambon",
+  "Sdn 2 Ambon",
+  "Sekolah",
+  "Sekolah Kristen Kalam Kudus",
+  "Sekolah Rajawali Bangsa (TK Glori)",
+  "Slb",
+  "SMA 6 Ambon",
+  "SMA Negeri 1 Ambon",
+  "SMA Negeri 2 Ambon",
+  "SMA PGRI Ambon",
+  "SMA Xaverius Ambon",
+  "SMEA 1 Ambon",
+  "SMK",
+  "SMK Kesehatan Ambon",
+  "SMK Negri 3 Ambon",
+  "SMP",
+  "SMP 13 Ambon",
+  "Smp N. 1 Ambon",
+  "SMP NEGERI 1 AMBON",
+  "Smpn 6 Ambon",
+  "SPN Maluku"
+ ],
+ "bank": [
+  "Bank BRI Cabang Ambon",
+  "Bank Mayapada",
+  "Bank BRI Unit Benteng",
+  "BRI KCP Waihaong",
+  "Bank BNI",
+  "Bank BRI Cabang",
+  "Bank BTPN",
+  "Bank Mega",
+  "Bank Money Gram",
+  "Bank Pundi",
+  "Bank Sinarmas",
+  "BCA bank",
+  "Bank Central Asia",
+  "Bank Mandiri",
+  "BNI",
+  "BANK INDONESIA",
+  "Mandiri",
+  "Bank BCA",
+  "Bank BTN",
+  "Bank Maluku",
+  "BNI 46"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Workshop Cafe",
+  "Depot Nisma",
+  "PEGASUS BILLIARD & CAFE",
+  "Doyan Ayam Sirimau, Ambon",
+  "Mixue",
+  "Pizza Hut",
+  "Solaria",
+  "RM.Ayah Trikora",
+  "Rumah Makan Pangsit Heidi",
+  "Cafe Cahaya",
+  "Carita Rumah Makan",
+  "Cinderella corner coffee",
+  "Imperial Resto",
+  "Local eatery",
+  "Ramen 1",
+  "RM. Nusantara",
+  "Sari Guri",
+  "Bakso Solo Hebring",
+  "Biz Cafe Ambon",
+  "Cafe Brick",
+  "Cafe Panorama",
+  "Coffee Ujung Jmp",
+  "Dapor Kole Kole",
+  "Imanuel",
+  "Joas",
+  "Kedai Pasir Putih",
+  "N.Five cafe",
+  "Om Joas",
+  "Panorama",
+  "Percaya Kopi",
+  "Ratu Gurih",
+  "Red Break",
+  "Restaurant Sea Food Lateri Beach",
+  "Restoran Sari Gurih",
+  "RM. Padang Ibu Ratna",
+  "RM. Simpang Raya 3",
+  "Rumab Makan Coto Anda",
+  "Rumah Makan Alfa",
+  "Rumah Makan Apong",
+  "Rumah Makan Sari Rasa Ikan Bakar",
+  "Seafood 88",
+  "Sibu Sibu",
+  "The Street",
+  "Wailela Café and Restaurant",
+  "Warung Bakso",
+  "Warung Makan Ayam",
+  "Warung Salsa"
+ ],
+ "supermarket": [
+  "Ambon Plaza - Matahari",
+  "Dian Pertiwi",
+  "Ambon Manise Square",
+  "Foodmart",
+  "Hypermart",
+  "Indojaya",
+  "Makro",
+  "Mata Hari",
+  "Pasar Buah Pantai Mardika",
+  "Planet 2000",
+  "Supermart"
+ ],
+ "gedung_pertemuan": [
+  "Auditorium Unpatti"
+ ],
+ "hub_transportasi": [
+  "Bandar Udara Pattimura",
+  "Galala (Ambon)",
+  "Ambon",
+  "Mardika",
+  "Terminal Mardika",
+  "Terminal Tantui",
+  "Ferry terminal?",
+  "Poka"
+ ],
+ "pabrik": [
+  "Pabrik Es"
+ ],
+ "sarana_olahraga": [
+  "Blue Motion Divers",
+  "Pattimura",
+  "Stadion Pattimura"
+ ],
+ "tempat_ibadah_besar": [
+  "Vihara Dharma Agung",
+  "Gereja Katedral Ambon",
+  "Masjid Agung An Nur"
+ ]
 }

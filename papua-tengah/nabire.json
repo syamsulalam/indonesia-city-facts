@@ -219,6 +219,135 @@
     "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=36&pemda=02",
     "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
    }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Nabire",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "SWIS HOMESTAY & RESTO",
+  "Hotel RIO",
+  "Homestay Irene",
+  "Hotel Anggrek"
+ ],
+ "gedung_pemerintah": [
+  "Gazebo",
+  "kantor distrik yaur",
+  "Kantor Kepala Kampung",
+  "Kantor kepala kampung Akodiomi",
+  "Kantor Polisi",
+  "kantor seksi pengelolaan taman nasionalkwatisore",
+  "Kantor TNI",
+  "Mesin Diesel 2",
+  "pos tni wami",
+  "Puskesmas Kwatisore",
+  "Ujung Kampung dan Lahan Ebt"
+ ],
+ "rumah_sakit": [
+  "RS Umum Nabire",
+  "RSUD Nabire",
+  "Puskesmas"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "SMA Negeri 1 Nabire",
+  "SMA Negeri 1 Napan",
+  "SMA Negeri 1 Plus KPG",
+  "SMA Negeri 2 Nabire",
+  "SMA Negeri 3 Nabire",
+  "SMA Negeri 6 Nabire",
+  "SD Kwatisore",
+  "SD Yaur",
+  "SMK N 1 Nabire",
+  "SMP N 02 Kwatisore"
+ ],
+ "bank": [
+  "BNI",
+  "Bank Papua",
+  "BRI (money change)"
+ ],
+ "showroom_kendaraan": [
+  "Daihatsu Nabire"
+ ],
+ "restoran_kafe": [
+  "CFC",
+  "Revisa",
+  "Idola, sea side restaurant"
+ ],
+ "supermarket": [
+  "Lucky Supermarket and departament store"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Nabire",
+  "Bandar Udara Douw Aturure Nabire",
+  "Siriwo",
+  "Dao",
+  "Minou Airstrip"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

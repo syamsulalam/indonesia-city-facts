@@ -259,6 +259,182 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Blora",
     "catatan": ""
    }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_pusat_perbelanjaan_di_Indonesia",
+    "catatan": ""
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Blora",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "MD Mall Blora"
+ ],
+ "gedung_perkantoran": [
+  "WIDYA PATRA I"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "abaca red dorz",
+  "ARUMDALU",
+  "Hotel Allium",
+  "HOTEL KENCANA",
+  "SUMBER REJEKI"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Kepala Desa Ngloram",
+  "Kantor Desa Genjahan",
+  "Pendopo Kabupaten Blora",
+  "KANTOR PAJAK",
+  "KANTOR PEMERINTAHAN",
+  "KANTOR PLN",
+  "KANTOR TELKOM BLORA",
+  "KOMPLEKS KANTOR PEMERINTAH DAERAH BLORA"
+ ],
+ "rumah_sakit": [
+  "RS Ibu dan Anak Annisa Blora",
+  "RS Umum Daerah Dr. R. Soeprapto Cepu",
+  "RS Umum PKU Muhammadiyah Cepu",
+  "RS Umum PKU Muhammadiyah Blora",
+  "RS Umum Daerah Dr. R. Soetijono Blora",
+  "RS Umum Permata Blora",
+  "RS Bhayangkara Blora",
+  "RS Umum Bantuan Blora",
+  "RS Umum Daerah Samin Surosentiko Randublatung",
+  "RS Ibu dan Anak NU Cakra Medika",
+  "RSUD dr R Soetijono Blora"
+ ],
+ "klinik": [
+  "Bidan Desa Genjahan",
+  "Puskesmas Medenrejo"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SD Tawangreji II",
+  "M I BALUN",
+  "AKAMIGAS",
+  "SDN 2 Bangkle",
+  "SDN Nginggil",
+  "SDN Nglandeyan 2",
+  "SMK N 1 JEPON"
+ ],
+ "bank": [
+  "BANK BRI",
+  "BANK JATENG",
+  "BANK MANDIRI",
+  "Money your way"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Bakaran Kang Sam",
+  "HIT CHIKEN",
+  "DEPOT MANTUL",
+  "GACOAN",
+  "GEPREK SIBOS",
+  "HIT CHIKEN A. YANI",
+  "HIT CHIKEN PEMUDA",
+  "JAVANA CAFE",
+  "KAWIN PEDAS",
+  "NGEHOT",
+  "NIK NOK",
+  "PODO ROSO",
+  "TERA CAFE",
+  "warung mbk juwita"
+ ],
+ "supermarket": [
+  "Toko Latansa",
+  "Luwes Blora",
+  "Bravo",
+  "LUWES MALL",
+  "MD MALL"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Cepu",
+  "Doplang",
+  "Kapuan",
+  "Randublatung",
+  "Wadu",
+  "Bandar Udara Ngloram",
+  "Terminal Cepu",
+  "Terminal Gagak Rimang"
+ ],
+ "pabrik": [
+  "SCM PERTAMINA ASET 4 CEPU"
+ ],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

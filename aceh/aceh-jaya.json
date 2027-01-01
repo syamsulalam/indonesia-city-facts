@@ -219,6 +219,110 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Aceh_Jaya",
     "catatan": ""
    }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Aceh_Jaya",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Pantai Barat"
+ ],
+ "gedung_pemerintah": [
+  "Dinas Perpustakaan dan Arsip Kabupaten Aceh Jaya",
+  "BPS Aceh Jaya",
+  "DPRK Aceh Jaya",
+  "Bappeda Aceh Jaya",
+  "Dinas Kesehatan Aceh Jaya",
+  "Dinas Lingkungan Hidup Aceh Jaya",
+  "Dinas Pertanahan Aceh Jaya",
+  "Dinas Pertanian Aceh Jaya",
+  "Dinas PUPR Aceh Jaya",
+  "Disdukcapil Aceh Jaya",
+  "DPMPKB Aceh Jaya",
+  "Inspektorat Kabupaten Aceh Jaya",
+  "Kantor Bupati Aceh Jaya",
+  "Diskominsa Aceh Jaya",
+  "Meuligoe Bupati Aceh Jaya",
+  "Pendopo Wakil Bupati Aceh Jaya"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Teuku Umar Kabupaten Aceh Jaya",
+  "RSUD Teuku Umar Aceh Jaya"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "SMA Negeri 1 Calang",
+  "SMA Negeri 1 Darul Hikmah",
+  "SMA Negeri 1 Indra Jaya",
+  "SMA Negeri 1 Jaya",
+  "SMA Negeri 1 Krueng Sabee",
+  "SMA Negeri 1 Panga",
+  "SMA Negeri 1 Sampoiniet",
+  "SMA Negeri 1 Setia Bakti",
+  "SMA Negeri 1 Teunom",
+  "SMA Negeri 2 Sampoiniet",
+  "SMA Negeri Keuluang",
+  "MTsN 3 Aceh Jaya",
+  "SMKN 1 Calang"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Terminal Tipe B Aceh Jaya",
+  "Terminal Calang"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Mesjid Agung Jabal Rahmah",
+  "Islamic Center Aceh Jaya",
+  "Masjid Agung Baitul Izzah"
+ ]
 }

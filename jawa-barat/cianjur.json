@@ -259,6 +259,543 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Cianjur",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_pusat_perbelanjaan_di_Jakarta",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Cianjur",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pertemuan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Bangau Vilage Resident",
+  "Perumahan Pegawai Istana Cipanas",
+  "Bukit Cianjur Residence",
+  "Bumi Arwinda Cluster",
+  "Citra Surya Residence",
+  "d'Orchid Park",
+  "Graha Pratama Estate",
+  "Orchid Garden",
+  "Palm Garden Estate",
+  "Perumahan Cipari Permai",
+  "Perumahan Dangdeur Regency",
+  "Perumahan Kota Baru"
+ ],
+ "mall": [
+  "Citimall Cianjur",
+  "Ramayana",
+  "Selamat Dept Store",
+  "Yogya Dept Store",
+  "Ananda",
+  "Selamat"
+ ],
+ "gedung_perkantoran": [
+  "Kampoeng Brasco Factory Outlet",
+  "BPPD Cianjur",
+  "Kantor Bersama Samsat Cianjur",
+  "Sanggar Budi Harti"
+ ],
+ "apartemen": [
+  "Rusun Batalyon B Brimob Jabar"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Eton Asia Kota Bunga Villas",
+  "Arra Lembah Pinus Hotel",
+  "Casa Monte Rosa",
+  "Cianjur Adventures Homestay",
+  "Villa Jidah",
+  "Villa Muria Wilis",
+  "Villa Refi",
+  "Villa RHS",
+  "Wisma Berkat",
+  "Le Eminence",
+  "Vila Jendral Palasari",
+  "Villa Malini 10",
+  "Villa Puncak Murah",
+  "Wisma Aset Cimacan",
+  "Wisma Putra Bahagia",
+  "Yasmin Hotel Puncak",
+  "Camp David Resort - Puncak",
+  "Delamar Palasari Indah",
+  "Villa Damai",
+  "Hotel Tirta Dahlia",
+  "Prima",
+  "Zuri Resort Cipanas",
+  "Club Bali Kota Bunga",
+  "Cordela Suites",
+  "Green Costel Hotel",
+  "Hotel Indo Alam",
+  "Novus Hotel",
+  "ParabonHaus Kopitiam",
+  "Villa Abah Yudi",
+  "Villa Lotus",
+  "Wisma Sinar Kasih"
+ ],
+ "gedung_pemerintah": [
+  "Istana Cipanas",
+  "KANTOR DESA SINDANGSARI",
+  "Balai Besar Taman Nasional Gunung Gede Pangrango",
+  "Kantor Desa Palasari",
+  "BBPK Kemenkes Ciloto",
+  "Gedung Serbaguna Graha WIjaya Palasari",
+  "Kantor Desa Karangharja",
+  "Kelas Dahlia BBPK Kemenkes Ciloto",
+  "BPPK Kemenkes Ciloto",
+  "KANTOR DESA CIBODAS",
+  "Dinas Kesehatan",
+  "Dinas Pekerjaan Umum dan Tata Ruang",
+  "Kantor Desa Cikondang",
+  "Kantor Kepala Desa Jamali",
+  "Bulog Cianjur",
+  "Dinas Pertanian Tanaman Pangan Dan Holtikultura Kabupaten Cianjur",
+  "Kantor Bersama Samsat Cianjur",
+  "Kantor Desa Naringgul",
+  "Kantor Kelurahan Muka",
+  "Kantor Kelurahan Solokpandan",
+  "Kantor Kepala Desa Lembahsari",
+  "Kantor Pertanahan Kabupaten Cianjur",
+  "Kecamatan Cianjur",
+  "KPP Pratama Cianjur",
+  "Pengadilan Negeri kelas 1B Cianjur",
+  "Balai Penyuluhan Pertanian",
+  "Dinas Perhubungan Kabupaten Cianjur",
+  "Kantor BPBD Cianjur",
+  "Kantor Camat Cibinong",
+  "Kantor Camat Pagelaran",
+  "Kantor Desa Balegede",
+  "Kantor Desa Bojongpetir",
+  "Kantor Desa Muaracikadu",
+  "Kantor Desa Sindangjaya",
+  "Kantor Desa Sirnagalih",
+  "Kantor Desa Sukamekar",
+  "Kantor Desa Wangunjaya",
+  "Kantor Kecamatan Agrabinta",
+  "Kantor Kecamatan Campaka",
+  "Kantor Kepala Desa Cipetir",
+  "Kantor Kepala Desa Cisalak",
+  "Kantor Kepala Desa Sukasari",
+  "Kantor Urusan Agama Cibeber",
+  "Kejaksaan Negeri Cianjur",
+  "PUPR DPU & Penataan Ruang",
+  "UPTD Pelayanan Infrastruktur Irigasi",
+  "UPTD Pendidikan & Kebudayaan",
+  "Balai Kota Cianjur",
+  "Balai Proteksi Tanaman Perkebunan",
+  "Kantor Kepala Desa Cibadak Kecamatan Cibeber",
+  "Kantor Kepala Desa Cimenteng",
+  "Lapas kelas 2B Cianjur",
+  "Satpol-PP"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Pagelaran",
+  "Edelweiss Hospital Bentang Salapan",
+  "RS Bhayangkara Cianjur",
+  "RS Umum Daerah Sayang",
+  "RS Umum Daerah Cimacan",
+  "Bidan Nia Kurnia Amd.Keb",
+  "RS Dr. Hafiz",
+  "UPTD Puskesmas Rawat Inap",
+  "RSUD Cianjur",
+  "Balai Kesehatan Paru Masyaraka",
+  "RSUD Sayang Cianjur",
+  "UGD",
+  "Rumah Sakit Umum Daerah Pagelaran",
+  "UPTD Puskesmas Agrabinta"
+ ],
+ "klinik": [
+  "Posyandu ILP Cempaka",
+  "Posyandu",
+  "POSKESDES Desa Sukajaya",
+  "Klinik Bersalin",
+  "PMB Hanjawar Bidan Sumiati H., Amd. Keb.",
+  "Klinik Ananda Medika",
+  "Puskesmas Muka",
+  "Puskesmas Sukanagara",
+  "Puskesmas DTP Sindangbarang",
+  "Puskesmas DTP Mande",
+  "Puskesmas Sindangkerta",
+  "UPTD Puskesmas Cilaku",
+  "Klink Harapan Sehat",
+  "Puskesmas DTP Cidaun",
+  "Cimaya Medika Center",
+  "Erha Skin Hair And Laser Clinic Mekarsari",
+  "Ibnu Sina Medika",
+  "Keisha Skin Care",
+  "Klinik Bersalin Permata Ibu",
+  "Klinik Promedika",
+  "Naavagreen Cianjur",
+  "Raihana",
+  "Rumah Bersalin Bunda",
+  "Bakti Ibunda Ai’sya",
+  "Hanif",
+  "Klinik Ananda",
+  "Klinik Graha Medika",
+  "Klinik Pratama Asri",
+  "Pelayanan Obstetri Neonatal Emergency Dasar",
+  "PMI Unit Donor Darah",
+  "Puskesmas Cibeber",
+  "Spesialis Luka Diabetes"
+ ],
+ "kampus": [
+  "Abdi Bangsa Institute",
+  "Fakultas Hukum Universitas Suryakancana Cianjur",
+  "Universitas Putra Indonesia"
+ ],
+ "sekolah": [
+  "SMA Negeri 1 Warungkondang",
+  "SDN Cimahpar",
+  "SDN Merkajaya",
+  "SDN SUKAMAJU",
+  "SD Negri Nusa Indah",
+  "Madrasah Aliyah Negeri (MAN) Cianjur",
+  "Pesantren Persatuan Islam 04 Cianj",
+  "SD Islam Al - Azhar 18",
+  "SD Mardi Yuana Cianjur",
+  "SDN Ibu Dewi 1",
+  "SDN Ibu Dewi 4",
+  "SDN Ibu Dewi 5",
+  "SDN IPK Ciranjang 01",
+  "SMA GRI CIANJUR",
+  "Smk Ar Rahmah Cianjur",
+  "SMK Kesehatan Cianjur",
+  "SMK PGRI 2 Cianjur",
+  "SMK PGRI 3 CIANJUR",
+  "SMK Progresia Cianjur",
+  "SMKN 1 Cianjur",
+  "SMP Islam Al Azhar 20 Cianjur",
+  "SMP Negeri 2 Cianjur",
+  "Perguruan Islam Kreatif Muhammadiyah Cianjur",
+  "PTIM UT",
+  "SDN Baros",
+  "SDN GADOG",
+  "SDN Sindangjaya 1",
+  "SDN Sukamanah 1 Cugenang Cianjur",
+  "SDN Sukasari",
+  "SLB Bina Asih",
+  "SMK Dharma Kusuma",
+  "Smk Perhotelan Pht",
+  "SMK Perhotelan PHT Cianjur",
+  "SMK YASPI AL-FALAH CIBEBER-CIANJUR",
+  "SMKN 1 Cianjur Kampus 2",
+  "SMP N 4 Cianjur",
+  "SMP Negeri 3 Karangtengah",
+  "SMPN 2 Karang Tengah",
+  "Stai Al - Azhary",
+  "SD Negeri Baros",
+  "SD Negeri Panorama",
+  "SD Negeri Sindanglaka",
+  "SDN Cipadang",
+  "SDN Ibu Dewi 6",
+  "SDN Sindangasih",
+  "SDN Sukataris",
+  "Sekolah Dasar Negeri Sindangjaya",
+  "SMA Negeri 2 Cianjur",
+  "SMAN 1 Cianjur",
+  "SMK Negeri 1 Agrabinta",
+  "SMK Tunas Harapan Bangsa",
+  "SMKN PP",
+  "SMP 1 Islamiyah Kopo Karang Tengah",
+  "SMP 1 Karang Tengah",
+  "SMP Negeri 5 Cidaun",
+  "SMPN 3 Takokak",
+  "Islamic Boarding School",
+  "Islamic Centre Aisyiyah Cianjur",
+  "Madrasah Ibtidaiyah Cimanggu",
+  "Madrasah Tsanawiyah Negeri 2 Cianjur",
+  "MAN Tanggeung",
+  "MTS Al Holiliyah Cidaun",
+  "MTS Islamiyah Sayang",
+  "Padepokan Bela Diri Sanggar Kramat",
+  "PAUD IBNUL QOYYIM",
+  "Pondok Pesantren Bani Muqoddas Al Islami",
+  "Pondok Pesantren Daarul Qur'an Assatinem",
+  "SD BPPI, SMP Cokroaminoto.",
+  "SD Negeri Agrabinta",
+  "SD Negeri Bojongkoneng",
+  "SD Negeri Budi Karya",
+  "SD Negeri Ciseureuh",
+  "SD Negeri Dangdeur",
+  "SD Negeri Jamali",
+  "SD Negeri Mitrabakti",
+  "SD Negeri Pasirnagara",
+  "SD Negeri Simpang 1",
+  "SD Negeri Simpang 2",
+  "SD Negeri Sirnagalih",
+  "SD Negeri Sukadami",
+  "SD Negeri Sukanagara I",
+  "SD Negeri Sukawening",
+  "SD Negeri Tegallega",
+  "SDN 1 Selakopi",
+  "SDN Bantar Panjang",
+  "SDN Bojong Herang",
+  "SDN Cibedog",
+  "SDN CIBODAS",
+  "SDN Cimanggu 2",
+  "SDN Gayam",
+  "SDN IPK Ibu Jenab 1",
+  "SDN Kertajadi",
+  "SDN Lembur Tengah 1, 2, 3, 4",
+  "SDN Mayak 1 & 2",
+  "SDN Mayak 4",
+  "SDN Panembong 1",
+  "SDN Panembong 2",
+  "SDN Sindangjaya 04",
+  "SDN Sindangjaya 3",
+  "SDN Solokpandan",
+  "Sekolah Dasar Negeri Gelar 1",
+  "Sekolah Dasar Negeri Karangsetra",
+  "SMA Negeri 1 Cibinong",
+  "SMA Negeri 1 Cilaku",
+  "SMA Negeri 1 Sindangbarang",
+  "SMA Negeri Pagelaran",
+  "SMA Negeri Sukanagara",
+  "SMAN 1 Pacet",
+  "SMK An-Nahl",
+  "SMK Negeri 1 Campaka",
+  "SMK Negeri 1 Cidaun",
+  "SMK Negeri 1 Cilaku",
+  "SMK Negeri 2 Cilaku",
+  "SMK PAB 1",
+  "SMK Plus Ashabulyamin",
+  "SMK Plus Saripudin Cibinong",
+  "SMK Siliwangi AMS",
+  "SMK Sulthan Baruna",
+  "SMK Terpadu AL-Yumni",
+  "SMP IT RA DTA Al-Husein Mansuriyah",
+  "SMP Negeri 1 Agrabinta",
+  "SMP Negeri 1 Cianjur",
+  "SMP Negeri 1 Cidaun",
+  "SMP Negeri 1 Pagelaran",
+  "SMP Negeri 1 Sukanagara",
+  "SMP Negeri 2 Agrabinta",
+  "SMP Negeri 2 Cibinong",
+  "SMP Negeri 3 Mande",
+  "SMP Negeri 4 Sindangbarang",
+  "SMP Negeri 4 Tanggeung",
+  "SMP Negeri Naringgul",
+  "SMP Pasundan Cianjur",
+  "SMPN 4 Campaka",
+  "SMPN 4 Cibeber",
+  "Yayasan Pesantren Islam Al Azhar Cianjur"
+ ],
+ "bank": [
+  "ATM BRI Syariah RSUD Cimacan",
+  "Bank BRI Cianjur",
+  "Bank Danamon",
+  "Bank Mega",
+  "BRI",
+  "Bank Mandiri",
+  "Bank BTN",
+  "BNI",
+  "SMBC",
+  "Bank BCA Cabang Pembantu",
+  "Bank bjb syariah",
+  "Bank BNI",
+  "Bank BPR Supra",
+  "Bank BRI unit Pamoyanan",
+  "Bank CIMB Niaga",
+  "Bank Mandiri Syariah",
+  "Bank Muamalat",
+  "Bank OCBC NISP",
+  "Bank Permata",
+  "Bank Sinarmas",
+  "BCA",
+  "BCA Kantor Cabang Utama",
+  "BJB",
+  "BPR Arta Gandhita",
+  "BPR Cianjur",
+  "BPR Kencana",
+  "BPR Supra",
+  "BRI Syariah",
+  "BTPN",
+  "Bukopin",
+  "KB Bank",
+  "Mandiri",
+  "Permata Bank"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Ponyo",
+  "Bambung Hideung Cafe",
+  "Kuliner Rahayu",
+  "SELA KOPI HQ",
+  "Dapur Mamazee",
+  "DAPOER SAMARA",
+  "Nicole's Kitchen & Lounge",
+  "Saung Barokah",
+  "Warung Bakso",
+  "Warung Nasi Standar",
+  "Baden Kenari Coffee (BKC)",
+  "Jongjohn's Coffee House",
+  "Waroeng Botram",
+  "Warung Nasi Ibu Mas",
+  "Holland Bakery",
+  "Warung Mie Dok Dok",
+  "Good cheap restaurant",
+  "Pizza Hut",
+  "Rumah Mantan",
+  "Bebek Tepi Sawah",
+  "Alam Sunda",
+  "Ayam Bakar POP",
+  "Bacil Harima",
+  "Cibodas Guesthouse",
+  "Dapur 10.000",
+  "Mamifokobo Cafe & Kitchen - Ciloto",
+  "Rumah Makan Ponyo Rasa 2",
+  "Saung Panyawah",
+  "Ayam Goreng Kremes Sari Sunda",
+  "Bakoel Karasa",
+  "KFC Citimall Cianjur",
+  "Kuliner Mahoni",
+  "Rumah Abu Waung",
+  "Rumah Makan Kalimantan",
+  "Warung Nasi Alam Sunda",
+  "Warung Nasi Barokah Cianjur"
+ ],
+ "supermarket": [
+  "UPTD Pasar Rakyat Ciranjang",
+  "Hemat Ciranjang",
+  "Cianjur Supermall",
+  "Pasar Tradisional",
+  "Mitra Gosir Toserba",
+  "Ramayana",
+  "Toserba Selamat",
+  "Yogya Ciranjang"
+ ],
+ "gedung_pertemuan": [
+  "Gedung PGRI Limbangansari Cianjur"
+ ],
+ "hub_transportasi": [
+  "Cianjur",
+  "Cibeber",
+  "Cipeuyeum",
+  "Ciranjang",
+  "Lampegan",
+  "Terminal Pasir Hayam",
+  "Terminal Rawabango"
+ ],
+ "pabrik": [
+  "Pabrik Shaolin Beh",
+  "Pabrik Tahu Palasari"
+ ],
+ "sarana_olahraga": [
+  "BCNY",
+  "Badak Putih",
+  "Gedung Olahraga Panembong"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Cianjur"
+ ]
 }

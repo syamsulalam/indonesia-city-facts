@@ -251,6 +251,108 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Lingga",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Lingga",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Camat Singkep",
+  "Kantor Camat Singkep Barat"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "One Hotel",
+  "Hotel Gapura",
+  "Prima Inn"
+ ],
+ "gedung_pemerintah": [
+  "Badan Kesatuan Bangsa dan Politik Kabupaten Lingga",
+  "Kantor Bupati Lingga",
+  "Dinas Perhubungan Kabupaten Lingga",
+  "Kantor Camat Singkep",
+  "Kantor Camat Singkep Barat",
+  "Kantor Bea Cukai Dabo",
+  "KP2KP Dabo Singkep",
+  "Kantor Desa Mepar"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Encik Mariyam",
+  "RS Umum Daerah Dabo Kabupaten Lingga",
+  "RSUD Dabo"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "SMA Negeri 4 Senayang",
+  "SMA Negeri 2 Singkep",
+  "SD 006 Senayang",
+  "SDN 026 Senayang",
+  "SDN 036 Senayang",
+  "SMA 2 Senayang",
+  "SMA Negeri 1 Lingga",
+  "SMA Negeri 1 Singkep",
+  "SMAN 2 Lingga",
+  "SMPN 6 Senayang"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Kedai Makan Olex"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Dabo"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

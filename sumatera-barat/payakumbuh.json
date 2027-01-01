@@ -259,6 +259,209 @@
     "url": "https://id.wikipedia.org/wiki/Kota_Payakumbuh",
     "catatan": ""
    }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_pusat_perbelanjaan_di_Indonesia",
+    "catatan": ""
+   },
+   {
+    "url": "https://id.wikipedia.org/wiki/Plaza_Payakumbuh",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Kota_Payakumbuh",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Payakumbuh",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "Rocky Plaza Payakumbuh",
+  "Plaza Payakumbuh",
+  "MULIA dept store"
+ ],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Kolivera 3",
+  "Hotel Faradisa",
+  "Hotel Mangkuto",
+  "Hotel Mangkuto this hotel is in the wrong location"
+ ],
+ "gedung_pemerintah": [
+  "Kantor DPRD Kota Payakumbuh",
+  "BAPPEDA kota Payakumbuh",
+  "Kantor Walikota Payakumbuh",
+  "KPU Kota Payakumbuh",
+  "DPRD Kota Payakumbuh",
+  "Kantor Lurah Napar",
+  "camat latinacc",
+  "Dinas Sosial",
+  "Kantor Lurah Parambahan"
+ ],
+ "rumah_sakit": [
+  "RSUD Dr. Adnaan WD",
+  "RS Ibnu Sina Payakumbuh",
+  "RSIA Annisa Payakumbuh",
+  "RSIA Sukma Bunda",
+  "Rumah Sakit Islam Ibnu Sina (YARSI)",
+  "RSKIA Sukma Bunda"
+ ],
+ "klinik": [
+  "toko defi"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "dar el ilmi",
+  "My English Club",
+  "Sekolah Luar Biasa Tunanetra Sumatera Barat",
+  "SD Negeri 02 Payakumbuh",
+  "SD Negeri 34 Payakumbuh - Napar",
+  "SDN 11 Payakumbuh",
+  "SDN 14 Payakumbuh",
+  "SMP Fidelis Payakumbuh",
+  "al huffazh mart",
+  "madani",
+  "MTsN kota Payakumbuh",
+  "sd12 paritrantang",
+  "SMAN 4 PAYAKUMBUH",
+  "SMPN 1 Payakumbuh"
+ ],
+ "bank": [
+  "BTPN",
+  "BRI",
+  "Bank Bukopin",
+  "Bank Mandiri",
+  "BRI SYARIAH",
+  "BCA",
+  "BMT Al Fataya"
+ ],
+ "showroom_kendaraan": [
+  "PT. Suka Fajar",
+  "Toyota",
+  "Toyota Intercom",
+  "Central Mobil",
+  "Denny Motor"
+ ],
+ "restoran_kafe": [
+  "Pizza Hut",
+  "d'SRUPUT",
+  "Kalinambah",
+  "Rumah Makan Goreng Baluik",
+  "Sarapan Pagi Family",
+  "Ampera \"Haya\"",
+  "Ampera Ajo.",
+  "Bakso Ateng",
+  "Bofet Sate Man",
+  "D'Stasiun CAFE.",
+  "Kobeng",
+  "Martabak Mesir H. Wan",
+  "Mie Aceh & Kopi Aceh Cita Rasa",
+  "Minang asli",
+  "Pecel Lele Roso Joyo",
+  "Pondok Makan Da Enk",
+  "Pondok Nasi Goreng Raffa",
+  "Pondok Sate Mak Tando",
+  "RM Ampera Yul",
+  "RM Pergaulan",
+  "RM.Asia Baru.",
+  "Rumah Makan & Restoran Nasi Kapau Asli",
+  "Rumah Makan / Restoran Sari Rasa",
+  "Rumah Makan Ampera Fikri.",
+  "Rumah Makan Pancoran",
+  "Rumah Makan Saraso",
+  "Sarapan Pagi \"Bunda\"",
+  "Sate Mak Bahar",
+  "Sederhana",
+  "Tempat Makan Pergaulan",
+  "Uda Espresso",
+  "Warung Kopmil BG Kevin."
+ ],
+ "supermarket": [
+  "Plaza Payahkumbuh",
+  "Niagara Swalayan",
+  "Bintang Kembar",
+  "Budiman",
+  "Pasar Ibuah",
+  "Ramayana Payahkumbuh"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "GOR M Yamin",
+  "Arena Pacuan Kuda Kubu Gadang"
+ ],
+ "tempat_ibadah_besar": []
 }

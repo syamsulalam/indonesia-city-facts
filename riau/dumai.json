@@ -259,6 +259,256 @@
     "url": "https://id.wikipedia.org/wiki/Kota_Dumai",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_pusat_perbelanjaan_di_Indonesia",
+    "catatan": ""
+   },
+   {
+    "url": "https://id.wikipedia.org/wiki/Mall_Ramayana_Dumai",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Dumai",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Komplek Perumahan Koperasi Putri Tujuh",
+  "Perumahan Pertamina Dumai",
+  "Perumahan",
+  "Perumahan Panorama",
+  "perumahan pns....",
+  "btn altaf regency",
+  "perumahan as sakinah",
+  "perumahan bukit timah",
+  "Perumahan Dumai Baru",
+  "Perumahan Fajar Indah"
+ ],
+ "mall": [
+  "Citimall Dumai",
+  "Mall Ramayana Dumai",
+  "Citimall"
+ ],
+ "gedung_perkantoran": [
+  "Kantor Camat Dumai Timur",
+  "Citimall",
+  "Kantor Dinas Kependudukan dan Pencatatan Sipil Kota Dumai",
+  "Kinta Swalayan",
+  "Kantor Imigrasi",
+  "Tk Bhayangkara",
+  "AKRI",
+  "Ampera basamo",
+  "door smeer bening",
+  "kedai",
+  "kedai 5 petak",
+  "komplek wisma mini",
+  "lapangan futsal",
+  "pasar jayamukti"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Patra Dumai",
+  "Grand Zuri",
+  "Hotel Sri Kembar",
+  "Comfort Hotel",
+  "HOTEL GAJAH MADA",
+  "Palapa Hotel",
+  "Hotel Gadjah Mada",
+  "Mollya hotel",
+  "Superstar hotel"
+ ],
+ "gedung_pemerintah": [
+  "Badan Kepegawaian, Pendidikan dan Pelatihaan",
+  "Kantor Walikota Dumai",
+  "Mess RSUD",
+  "Dinas Ketahanan Pangan dan Pertanian Kota Dumai",
+  "DPRD Kota Dumai",
+  "Kantor Camat Dumai Timur",
+  "Kompleks Polres Dumai",
+  "Dinas Pekerjaan Umum Kota DUmai",
+  "Dinas Penanaman Modal dan Pelayanan Terpadu Satu Pintu",
+  "Kantor Dinas Kependudukan dan Pencatatan Sipil Kota Dumai",
+  "Kantor Perpustakaan dan Arsip Data Elektronik Kota Dumai",
+  "Dinas Kebudayaan, Pariwisata Pemuda & Olahraga",
+  "Dinas Pariwisata",
+  "Dinas Perikanan Kota Dumai",
+  "DPMPTSP",
+  "Kantor Camat Dumai Kota",
+  "Kantor Imigrasi",
+  "Kantor Lurah Bagan Besar"
+ ],
+ "rumah_sakit": [
+  "RSUD Kota Dumai",
+  "RS Bhayangkara Dumai",
+  "RS Graha Yasmine",
+  "RS Pertamina Dumai",
+  "eks Puskesmas Jaya Mukti",
+  "Rumah Sakit Pertamina Dumai",
+  "Apotek Fifa medika",
+  "RS Awal Bros"
+ ],
+ "klinik": [],
+ "kampus": [
+  "kompleks unri",
+  "Politeknik Kelautan dan Perikanan Dumai"
+ ],
+ "sekolah": [
+  "SMA Negeri Binsus Kota Dumai",
+  "Grand English Course Dumai - Homestay (Free)",
+  "SD Negeri 03 Pangkalan Sesai",
+  "SDN 022",
+  "SMA Negeri 1 Dumai",
+  "SMA Negeri 2 Dumai",
+  "SMA Negeri 3 Dumai",
+  "SDIT Plus Bazma Briliant",
+  "SDS 1 YKPP",
+  "SDS 3 YKPP",
+  "SMA YKPP",
+  "SMA-IT Plus Bazma Briliant",
+  "SMP Negeri 4 Dumai",
+  "SMP YKPP",
+  "SMP-IT Plus Bazma Briliant",
+  "yayasan smp dan sma budi dharma",
+  "kalam kudus elementary school",
+  "MTSN Dumai",
+  "ruang kelas",
+  "SMK Negeri Purnama",
+  "kompleks masjid muslimin dan sekolah",
+  "LTQ Al-Muhajirin",
+  "MAN Negeri 1 Damai",
+  "sdn 006 dan 007",
+  "SDN flamboyan",
+  "SLTP YARTAB",
+  "SMK Negeri 1 Dumai"
+ ],
+ "bank": [
+  "Bank Mandiri",
+  "Bank Riau Kepri",
+  "BRI Cabang Dumai"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Bofet Legendaris H. Minah",
+  "Miroso",
+  "Pak Datuk",
+  "Papa Ibam Pizza",
+  "RM PAK DATUK",
+  "sate sinar pagi",
+  "Bungawan Resto",
+  "Cafe",
+  "Excellent vegetarian food!",
+  "kedai lontong",
+  "miso sam",
+  "pondok makan baselo"
+ ],
+ "supermarket": [
+  "Kinta Swalayan",
+  "Ramayana"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Pinang Kampai",
+  "Terminal Kelakap Tujuh",
+  "Dumai Ferry Terminal",
+  "Indomal Express Ticket Office",
+  "Pelabuhan ferry Dumai",
+  "Roro Purnama - Rupat",
+  "Dumai",
+  "Terminal AKAP Dumai",
+  "Ticket Office"
+ ],
+ "pabrik": [
+  "gudang perabot monalisa"
+ ],
+ "sarana_olahraga": [
+  "Putri Tujuh Golf Club"
+ ],
+ "tempat_ibadah_besar": []
 }

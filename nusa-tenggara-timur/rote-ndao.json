@@ -267,6 +267,111 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Rote_Ndao",
     "catatan": ""
    }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Rote_Ndao",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Narrow",
+  "Mulia Bungalows",
+  "The Serai Inar",
+  "Anugerah Hotel",
+  "Hotel Nemberala Beach",
+  "Ricky Hotel",
+  "Tiberias Hotel"
+ ],
+ "gedung_pemerintah": [
+  "Balai Kemasyarakatan Desa Lekunik",
+  "KANTOR KECAMATAN",
+  "Kantor Bupati Rote Ndao"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Rote Ndao Ba'a",
+  "RSUD Rote Ndao Ba'a",
+  "PUSKESMAS SONIMANU",
+  "PUSKESMAS OELE BARU",
+  "PUSKESMAS SOTIMORI"
+ ],
+ "klinik": [
+  "Puskesmas",
+  "Nemberala Health Clinic"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SMA Negeri 1 Rote Barat Daya",
+  "SD Inpres Tudameda",
+  "SMA",
+  "SMK Rote Barat",
+  "SMP Negeri 3 Nemberala"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Shipwreck Bar",
+  "Narrow",
+  "Indika healthy care",
+  "Warung Mia",
+  "Mira café"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara David Constantijn Saudale",
+  "Terminal Penumpang Pelabuhan Ba'a",
+  "Terminal Penumpang Pelabuhan Ndao",
+  "Terminal Penumpang Pelabuhan Pantai Baru"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

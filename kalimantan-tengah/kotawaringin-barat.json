@@ -243,6 +243,236 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Kotawaringin_Barat",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://www.nwpproperty.com/citimall-bontang/?lang=id",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kalimantan_Tengah",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Palem Hijau Residence"
+ ],
+ "mall": [
+  "Citimall Pangkalan Bun",
+  "Ciptaland Pangkalan Bun"
+ ],
+ "gedung_perkantoran": [
+  "Kantor Camat Arut Utara",
+  "Abdul Rasyid Tower"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Arsela Hotel Pangkalan Bun",
+  "Brits Hotel",
+  "Mercure Pangkalan Bun",
+  "Hotel Avilla",
+  "Hotel Bahagia",
+  "Hotel Grand Kecubung",
+  "Hotel Mahkota",
+  "Hotel Novada",
+  "Hotel Quisaz",
+  "Rimba Orangutan Ecolodge",
+  "Alibaba Hotel",
+  "Hotel Garuda",
+  "Hotel Melati",
+  "Hotel Tiara",
+  "Losmen Permata Hijau"
+ ],
+ "gedung_pemerintah": [
+  "Badan Perencanaan Pembangunan Daerah",
+  "BPBD KOBAR",
+  "KANTOR BEA DAN CUKAI",
+  "Kantor Dinas Kesehatan Kobar",
+  "Kantor Kelurahan Raja",
+  "kANTOR SYAHBANDAR",
+  "PT. PELINDO III",
+  "RT 7",
+  "Kantor Desa Natai Raya",
+  "Pos Polis",
+  "RT 01",
+  "RT 04",
+  "RT 05",
+  "RT 06",
+  "RT 08",
+  "RT 10",
+  "RT 11",
+  "AULA DESA",
+  "KANTOR DBD TJ.PUTRI",
+  "Kantor Desa",
+  "Kantor Desa Sungai Bakau",
+  "Pondok Ambung Research Center",
+  "Ranger station"
+ ],
+ "rumah_sakit": [
+  "RSUD Sultan Imanuddin",
+  "Rumah Sakit Pratama Kutaringin",
+  "RS Citra Husada Pangkalan Bun",
+  "RSUD Sultan Imanudin Pangkalanbun",
+  "PUSKESMAS KUMPAI BATU ATAS",
+  "Puskesmas Natai Palingkau",
+  "Puskesmas Pangkut",
+  "RS Kesuma"
+ ],
+ "klinik": [
+  "Posyandu",
+  "Puskesmas Madurejo",
+  "Klinic"
+ ],
+ "kampus": [
+  "Untama"
+ ],
+ "sekolah": [
+  "SMP Negeri 2 Arut Selatan",
+  "SDN 3 Baru",
+  "SMK Negeri 1 Pangkalan Bun",
+  "SMP Negeri 1 Pangkalan Bun",
+  "Yayasan Al-Manar",
+  "Madrasah Tarmili",
+  "SD Negeri 1 Natai Raya",
+  "SD1",
+  "SDN 1 Raja",
+  "SDN 3 Pasir Panjang",
+  "SDN SATU ATAP",
+  "SMPN 11ARUT SELATAN",
+  "SMPN SATAP",
+  "TK/PAUD"
+ ],
+ "bank": [
+  "Bank Bni",
+  "Bank Mandiri",
+  "Bank Mandiri Syariah",
+  "BNI",
+  "BPR Lingga Sejahtera",
+  "Bank BRI"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Pontisuri Cafe",
+  "KFC Pangkalan Bun",
+  "Warung makan Mbah Jan",
+  "Iduna cafe",
+  "Rumah Bakar Semangat 41",
+  "Warung"
+ ],
+ "supermarket": [
+  "Hypermart",
+  "Borneo Supermarket",
+  "Indomaret Fresh",
+  "Pelangi Swalayan"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Iskandar",
+  "Pelabuhan Panglima Utar Kumai",
+  "Pelabuhan Penyeberangan Kumai Hilir",
+  "Bus station",
+  "Dermaga Indera Sari",
+  "Pondok Tanggui pier",
+  "Yessoe"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Stadion Sampuraga",
+  "GEDUNG BULU TANGKIS",
+  "Lapangan Golf Marunting Batu Aji"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Riyadlus Salihin"
+ ]
 }

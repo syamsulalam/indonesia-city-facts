@@ -251,6 +251,320 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Pangandaran",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Pangandaran",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Hongkong Billiard",
+  "Kantor Bupati Pangandaran",
+  "Alfamart"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Sinar Rahayu 2",
+  "Bulak Laut Hotel and Resort",
+  "Hotel Tirta Bahari",
+  "Nyiur Resort Hotel",
+  "Batukaras Sunrise Resort",
+  "Nyiur Resort Pangandaran",
+  "Bale Karang",
+  "Bamboo House",
+  "Hotel Pondok Putri",
+  "Java Cove Hotel",
+  "OYO 816 The SO",
+  "River Side Hotel",
+  "Teratai Beach Hotel",
+  "Villa Angela",
+  "Allamanda Beach Hotel & Bungalow",
+  "De' Ibeel",
+  "Grand Pacific",
+  "Jesfa Homestay",
+  "Malabar Hotel",
+  "Rose Inn",
+  "Salt Café homestay"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Kecamatan Langkaplancar",
+  "Kantor Bupati Pangandaran",
+  "Kantor Desa Bagolo",
+  "Kantor Kepala Desa Cimanggu",
+  "Kantor Desa Bunisari",
+  "Kantor Desa Karangbenda",
+  "Kantor Desa Pananjung",
+  "GOR Desa Wonoharjo",
+  "Kanto Desa Ciparanti",
+  "Lapangan Sepak Bola Desa Kertaharja",
+  "Balai Pendayagunaan Sumber Daya Air Wilayah Sungai Ciwulan Cilaki",
+  "Kantor Kepala Desa Cimerak",
+  "Kepala Desa Kalipucang",
+  "Desa Bunisari",
+  "Dinas Sosial dan Pemberdayaan Masyarakat Desa Kab. Pangandaran",
+  "Kantor Desa Kondang Jajar",
+  "Kantor Kecamatan Cimerak"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Pandega Pangandaran",
+  "RSUD Pandega Pangandaran"
+ ],
+ "klinik": [
+  "Puskesmas Legok Jawa",
+  "Posyandu Karangondang",
+  "Posyandu Pangandegan",
+  "Puskesmas Desa Kertamukti",
+  "Posyandu Gagak",
+  "Posyandu Gelatik 1",
+  "Posyandu Gelatik 2",
+  "Posyandu Merpati 1",
+  "Posyandu Merpati 2",
+  "Posyandu Cirateun",
+  "Posyandu Titiran",
+  "Puskesmas Cijulang",
+  "Puskesmas Pangandaran",
+  "Puskesmas Pembantu Desa Jayasari",
+  "Puskesmas Jadikarya",
+  "Kantor Kesehatan Pelabuhan",
+  "Klinik Mekar Media",
+  "Posyandu Karangsari",
+  "Puskesmas Bangunjaya",
+  "PUSKESMAS KALIPUCANG",
+  "Puskesmas Pembantu Desa Putrapingan",
+  "Pustu Bojong",
+  "Pustu Desa Cikalong",
+  "Mitra Sehat",
+  "Posyandu Cempaka",
+  "POSYANDU MELATI",
+  "PUSKESMAS DESA CIKEMBULAN",
+  "PUSTU DESA BAGOLO",
+  "Pustu Desa Batukaras",
+  "PUSTU DESA SUKARESIK",
+  "Pustu Pangkalan"
+ ],
+ "kampus": [
+  "Pangandaran",
+  "Kantor MIN 2 PANGANDARAN"
+ ],
+ "sekolah": [
+  "SMP Negeri 5 Langkaplancar",
+  "SD Negeri 2 Jadikarya",
+  "SMA Negeri 1 Langkaplancar",
+  "SMP Negeri 2 Parigi",
+  "SD Negeri 3 Karangkamiri",
+  "SMP Negeri 4 Langkaplancar",
+  "SD Negeri 1 Karangkamiri",
+  "SD N 2 Kertamukti",
+  "SMA N 1 Parigi",
+  "SMK Negeri 1 Pangandaran",
+  "MI. Legok Jawa",
+  "MTsN 1 Pangandaran",
+  "SD N 2 Legok Jawa",
+  "SD N 1 Babakan",
+  "SD N 1 Kertamukti",
+  "SD N 2 Babakan",
+  "SD N 2 Karangjaladri",
+  "SD N 3 Kertamukti dan SMP N Satu Atap I Cimerak",
+  "SD N 4 Karangjaladri",
+  "SD N 4 Kertamukti",
+  "SMA N 1 Pangandaran",
+  "SMP AL MUSRI PANGANDARAN",
+  "SMP N 2 Cimerak",
+  "Madrasah Ibtidaiyah Ciganjeng",
+  "SD Negeri 1 Karangbenda",
+  "SMK Putra Pangandaran",
+  "SMP IT Ponpes Babakan Jamanis",
+  "MAN 2 Pangandaran",
+  "MIN 4 Pangandaran",
+  "Pagandaran surf school",
+  "SD N 3 Legok Jawa",
+  "SD Negeri 05 Cibenda",
+  "SD Negeri 2 Batukaras",
+  "SD Negeri 3 Batukaras",
+  "SD Negeri 6 Pangandaran",
+  "SDN 2 Kondangjajar",
+  "SMP Negeri 2 Sidamulih",
+  "MA Al Furqon",
+  "MTS N Cimerak",
+  "SD 5 Padaherang",
+  "SD N 1 Cimerak",
+  "SD N 1 KERTAHARJA",
+  "SDN 1 Kondangjajar",
+  "SDN 1 Masawah",
+  "SMKN 1 Cijulang",
+  "SMP Negeri 1 Parigi",
+  "YPK Kalangsari"
+ ],
+ "bank": [
+  "Bank BRI Unit Parigi",
+  "BRI",
+  "Bank Mandiri",
+  "Bank BRI Unit Pangandaran",
+  "BKPD Legok Jawa Kecamatan Cimerak",
+  "Bank BJB",
+  "Bank BPR Parigi",
+  "Bank BTPN",
+  "Bank BRI",
+  "Bank Jabar Banten (BJB)",
+  "Bank Perkreditan Rakyat",
+  "BNI",
+  "Bank Saudara",
+  "BRI Kalipucang"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "RM 64 Berkah",
+  "Sisi Kopi Citumang",
+  "Rumah Makan Tirta Bahari",
+  "Seangkonan Warung Nasi",
+  "Doyan Ayam Pangandaran, Pangandaran",
+  "Warung Ceu Kokom",
+  "Brillo Pizza",
+  "Sunrise Restaurant",
+  "Chez Mama Cilacap",
+  "Desi Catering",
+  "L-Pari",
+  "Lusen Coffee",
+  "Sederhana Restaurant",
+  "Bayview seafood restaurant",
+  "Beach break Bar",
+  "bukit maruno",
+  "Butakaras Point",
+  "Dozens of restaurants",
+  "Green Garden Cafe",
+  "In out",
+  "Jacko",
+  "Jesfa",
+  "Kedai Mini Resto Rice Field",
+  "Ocean Kitchen",
+  "Pondok Mely",
+  "Relax",
+  "RM Kang Ayi",
+  "RM Sederhana",
+  "Salt Café",
+  "Serba Sambal",
+  "Warung Comeng",
+  "Warung Mekar Sari"
+ ],
+ "supermarket": [
+  "KUD Minasari Mart",
+  "Pasar Baru Burak Laut"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Nusawiru",
+  "Terminal Bus Cijulang",
+  "Lapangan Udara Parigi",
+  "PELABUHAN KALIPUCANG",
+  "Bus to Jakarta",
+  "TERMINAL BUS KALIPUCANG",
+  "Terminal Bus Pangandaran",
+  "Terminal Parigi"
+ ],
+ "pabrik": [
+  "Pabrik Es Budidarma",
+  "Pabrik Minyak Kelapa"
+ ],
+ "sarana_olahraga": [
+  "GOR Desa Babakan",
+  "GOR AL",
+  "GOR Tugu",
+  "Lapangan Sepak Bola Desa",
+  "Lapangan Sepak bola Gunung Tumpeng",
+  "Lapangan Sepakbola Desa Parakanmanggu",
+  "Lapangan Volly Sekolah"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Pangandaran",
+  "Masjid Agung Al Hidayah",
+  "Masjid Agung Cimerak"
+ ]
 }

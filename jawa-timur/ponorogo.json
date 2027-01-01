@@ -267,6 +267,217 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Ponorogo",
     "catatan": ""
    }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_pusat_perbelanjaan_di_Indonesia",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Ponorogo",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "Ponorogo City Center",
+  "Kraton",
+  "Toko Abadi Ponorogo",
+  "Toko Irian Ponorogo",
+  "Pasar Ngrayun",
+  "Toko Saerah Ponorogo"
+ ],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Universitas Darussalam Gontor",
+  "Maesa Hotel Ponorogo"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Kecamatan Jetis",
+  "Kantor Kecamatan Sambit",
+  "Kantor Kepala Desa Tranjang",
+  "Balai Desa Sendang",
+  "Gedung Pegawa Negeri Sipiil Kabupaten Ponorogo",
+  "Kantor Desa Gandu",
+  "DPRD Kabupaten Ponorogo",
+  "Kantor Balai Desa Ngrayun",
+  "Kantor Bupati Ponorogo",
+  "Kantor Desa Glinggang",
+  "Kantor Kepala Desa Temon",
+  "Kantor Kecamatan Kauman",
+  "Kantor Kecamatan Ngebel"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Dr. Harjono S. Kabupaten Ponorogo",
+  "RS Umum Muslimat Ponorogo",
+  "RS Umum Darmayu Ponorogo",
+  "RS Yasyfin Darussalam Gontor",
+  "RS Griya Waluya",
+  "RS Umum Aisyiyah Ponorogo",
+  "RS Umum Muhammadiyah Ponorogo",
+  "RS Umum Daerah Bantarangin",
+  "Dokter Gigi Ponorogo - Prima Dentaris Harimurti",
+  "Griya Waluya",
+  "Rumah Sakit Umum Muslimat Ponorogo",
+  "RSUD Dr. Harjono Ponorogo",
+  "Rumah Sakit Yasyfin Darussalam Gontor",
+  "Puskesmas Sukorejo",
+  "Rumah Sakit Umum 'Aisyiyah",
+  "IGD RSU Aisyiyah",
+  "Puskesmas Setono"
+ ],
+ "klinik": [
+  "Puskesmas Ngrayun",
+  "Puskesmas Selur"
+ ],
+ "kampus": [
+  "Universitas Darussalam Gontor"
+ ],
+ "sekolah": [
+  "SMA Negeri 1 Ponorogo",
+  "Madrasah Ibtidaiyah Ma'arif Gandu",
+  "Sekolah Al-Qosim",
+  "Sekolah Menengah Pertama (SMP) Ma'arif 6",
+  "MI Negeri 1 Kephurubuh",
+  "Raudlatul Athfal Muslimat NU 007 Gandu 1",
+  "SDN 1 Kepuhrubuh",
+  "sdn gontor",
+  "Sekolah Dasar Negeri Gandu",
+  "SMAN 1 Ngrayun",
+  "SDN Selur 3 Selur",
+  "MTs PGRI SELUR",
+  "SD Negeri 3 Cepoko",
+  "SDN 01 Bangunrejo",
+  "SDN 1 Baosan Lor",
+  "SDN 1 Josari",
+  "SDN 1 PELEM",
+  "SDN 1 Selur",
+  "SDN 1 TEMON",
+  "SDN 2 SELUR",
+  "SMK Negeri 1 Jenangan",
+  "SMK PGRI 2 Ponorogo",
+  "SMP Negeri 5 Ponorogo"
+ ],
+ "bank": [
+  "BRI",
+  "BCA Ponorogo"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Dapur Umum Universitas Darussalam",
+  "Super Warung",
+  "Angkringan Dermaga",
+  "Ayam Geprek Babadan",
+  "DSultan Resto",
+  "Goeboek Coffee",
+  "Joglo Manis",
+  "Warung Nasi Pecel Bu Yuliana",
+  "Warung Pak Toha",
+  "Warung Soto Mak Nah"
+ ],
+ "supermarket": [
+  "pasar balong"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Sub Terminal Slahung",
+  "Terminal Seloaji"
+ ],
+ "pabrik": [
+  "Hasby Garment",
+  "Gedung Percetakan Trimurti PMDG",
+  "Pabrik Minum Air Latansa PMDG"
+ ],
+ "sarana_olahraga": [
+  "Stadion Batoro Katong"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung"
+ ]
 }

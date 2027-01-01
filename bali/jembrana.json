@@ -251,6 +251,240 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Jembrana",
     "catatan": ""
    }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Jembrana",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pertemuan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "Mall Rahayu"
+ ],
+ "gedung_perkantoran": [
+  "Sekretariat Daerah Kabuapten Jembrana"
+ ],
+ "apartemen": [
+  "Waterloo"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Puri Dajuma Beach Eco-Resort & Spa",
+  "Medewi Bay Retreat",
+  "Pink Barrel Bali",
+  "Cahaya Samutra Bali",
+  "Haman Resort",
+  "Hotel Arda Bali",
+  "Jembrana Bali Homestay",
+  "Jimbarwana Hotel",
+  "Putri Kori Villa and Resort",
+  "Segara urip Homestay",
+  "Umadewi"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Desa Damngintukadaya",
+  "Kantor Bupati Jembrana",
+  "Kantor Dewan Perwakilan Rakyat Daerah Kabupaten Jembrana",
+  "Kantor Pertanahan Kabupaten Jembrana",
+  "Kantor Kementerian Agama Kabupaten Jembrana",
+  "UPPKB Cekik Gilimanuk",
+  "Kantor BPJS Kesehatan Kabupaten Jembrana",
+  "Kantor Perbekel Desa Tuwed",
+  "Dinas Kependudukan dan Pencatatan Sipil Kabupaten Jembrana",
+  "Dinas Komunikasi dan Informatika Kabupaten Jembrana",
+  "Inspektorat & Badan Perencanaan Pembangunan Daerah Penelitian dan Pengembangan Kabupaten Jembrana",
+  "Pusat Pemerintahan Kabupaten Jembrana",
+  "Badan Kepegawaian Daerah Kabupaten Jembrana",
+  "Badan Penanggulangan Bencana Daerah Kabupaten Jembrana",
+  "Badan Pengelolaan Aset dan Keuangan Daerah Kabupaten Jembrana",
+  "Badan Pusat Statistik Kabupaten Jembrana",
+  "Dinas Kesehatan Kabupaten Jembrana",
+  "DInas Pariwisata dan Kebudayaan Kabupaten Jembrana",
+  "Dinas Pekerjaan Umum & Perumahan Rakyat Kabupaten Jembrana",
+  "Dinas Pendidikan, Pemuda, dan Olahraga Kabupaten Jembrana",
+  "Dinas Perhubungan, Kelautan, dan Perikanan Kabupaten Jembrana",
+  "Dinas Peternakan Kabupaten Jembrana",
+  "Kantor Camat Negara",
+  "Kantor Pelayanan, Penyuluhan, dan Konsultasi Perpajakan Negara",
+  "Pengadilan Negeri Negara Kelas II",
+  "Rumah Jabatan Bupati Jembrana",
+  "Satuan Polisi Pamong Praja Kabupaten Jembrana",
+  "Wantilan Kota Negara"
+ ],
+ "rumah_sakit": [
+  "RS Umum Balimed Negara",
+  "RS Umum Daerah Negara",
+  "RS Umum Bunda",
+  "RS Umum Kertayasa",
+  "Rumah Sakit Umum Negara"
+ ],
+ "klinik": [
+  "Puskesmas 1 Jembrana"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SD Negeri 1 Gilimanuk",
+  "SD Negeri 3 Gilimanuk",
+  "SD Negeri 2 Gilimanuk",
+  "SD Negeri 4 Gilimanuk",
+  "SMAS Gilimandala",
+  "SD N 2 Gumbrih",
+  "SMP N 2 Pekutatan",
+  "SMP Negeri 4 Melaya",
+  "Politeknik Kelautan dan Perikanan Jembrana",
+  "SD Bungbungan",
+  "SDN 1 Melaya",
+  "SMA Negeri 2 Negara"
+ ],
+ "bank": [
+  "BNI",
+  "Bank Syariah Indonesia",
+  "BRI"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Champs Warung",
+  "Mie Gacoan",
+  "The Palms Restaurant and Bar",
+  "Warung Seafood 99",
+  "Rest Area Luv1",
+  "Warung Puspa Sari",
+  "The Holy Tree Kitchen, Coffee & Surfshop",
+  "Warung Nasi Hj. Hayati",
+  "Bamboo Beach Bar & Restaurant",
+  "Nal's Kitchen",
+  "Pak Ulul Home",
+  "Rasta café",
+  "RM muslim bidadari",
+  "Rumah Makan Banyuwangi",
+  "Rumah makan “Pulukan”",
+  "Samanthas Cafe",
+  "Waroeng Ten Pandan",
+  "Warung Bagus",
+  "Warung Makan Artomoro Tegak Gede",
+  "Arema Barokah 2",
+  "Arnies Kitchen",
+  "Bombolonis Bali",
+  "Gede",
+  "Ikan bakay Bu Peni",
+  "Kedai Jukung",
+  "Ramen Hill",
+  "Rumah Makan Tegal Dadong",
+  "Sari Asih",
+  "Segara Madu",
+  "Tides Restaurant and Bar",
+  "Very good food",
+  "Warung gilí bahari muslim",
+  "Warung Jawa Murni"
+ ],
+ "supermarket": [
+  "Toko Swadesi",
+  "Clandy's Jembrana",
+  "Toko saraswati 108"
+ ],
+ "gedung_pertemuan": [
+  "Bale Wantilan",
+  "Gedung Auditorium Pemerintah Kabupaten Jembrana"
+ ],
+ "hub_transportasi": [
+  "Terminal Gilimanuk"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Stadion Pecangakan Negara"
+ ],
+ "tempat_ibadah_besar": [
+  "Pura Agung Pecangakan"
+ ]
 }

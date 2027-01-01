@@ -243,6 +243,157 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Sintang",
     "catatan": ""
    }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Sintang",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [
+  "BTN Intan Permai"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "New Setia Hotel"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Arsip dan Perpustakaan Kabupaten Sintang",
+  "Kantor Desa Ampar Bedang",
+  "Kantor Desa Empaka Kebiau Raya",
+  "Kantor Desa Kebiau Baru",
+  "Kantor Kecamatan Binjai Hulu",
+  "Kantor Pertanahan Kabupaten Sintang",
+  "Kantor Desa Suka Jaya",
+  "Kantor Kecamatan Ambalau",
+  "Kantor Kecamatan Ketungau Hilir",
+  "Badan Pertanahan Nasional Sintang",
+  "Dinas Kompreswil/Subdin Sintang",
+  "Gedung PGRI",
+  "Kantor Bappeda Sintang",
+  "Kantor Kesatuan Dan Perlindungan Masyarakat Sintang",
+  "Kantor Pengelola Keuangan Dan Kekayaan Daerah Sintang",
+  "KPP Pratama Sintang",
+  "PDAM Sintang",
+  "PLN Persero Sintang"
+ ],
+ "rumah_sakit": [
+  "RSUD Ade Muhammad Djoen Sintang",
+  "RS Tk. IV 12.07.02 Sintang",
+  "RSU Assyifa Sintang",
+  "RSIA Bujang Dara Sintang",
+  "Rumah sakit umum daerah, ADE MOEHAMAD DJOEN"
+ ],
+ "klinik": [],
+ "kampus": [
+  "Universitas Kapuas Sintang"
+ ],
+ "sekolah": [
+  "SD Negeri 20 Mambok",
+  "SMU Negeri No 1 Sintang",
+  "Sd Negeri 06 Sintang",
+  "Sd Negeri 21 Sintang",
+  "Sma Mujahiddin",
+  "SMA Negeri 2 Sintang",
+  "Smk Budi Luhur",
+  "SMK Negeri 1 Sintang",
+  "SMP Negeri 2 Sintang",
+  "SMP Negeri 7 Sepauk",
+  "TK Kartika XVII-17 Sintang"
+ ],
+ "bank": [
+  "BANK Kalbar Cabang Sintang",
+  "Bank kalbar syariah capem sintang"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Koke House",
+  "Rumahku",
+  "Arul Cafe",
+  "JJ Coffee Shop",
+  "Warung Eres"
+ ],
+ "supermarket": [
+  "CV Arli"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandara Tebelian Sintang",
+  "Bandara Susilo",
+  "Bus terminal"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Gereja Santo Basilius Agung"
+ ]
 }

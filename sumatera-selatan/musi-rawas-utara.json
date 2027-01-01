@@ -211,6 +211,127 @@
     "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=06&pemda=17",
     "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Musi_Rawas_Utara",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Musi_Rawas_Utara",
+    "catatan": ""
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Balai Desa Bumi Mamkmur",
+  "Kantor Camat Karang Jaya",
+  "Kantor Camat Rawas Ilir",
+  "Kantor Camat Rawas Ulu",
+  "Kantor Desa Sungai Jauh",
+  "Kantor Desa Sungai Jernih",
+  "Kantor Kepala Desa Lawang Agung",
+  "Kantor Kepala Desa Lesung Batu Muda",
+  "Kantor Kepala Desa Lubuk Kemang",
+  "Kantor Kepala Desa Lubuk Rumbai",
+  "Kantor Kepala Desa Sungai Baung",
+  "Kantor Lurah Muara Rupit",
+  "Kantor Lurah Pasar Surulangun"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "Gedung DPRD Kabupaten Musi Rawas Utara",
+  "Balai Desa Bumi Mamkmur",
+  "Kantor Camat Karang Jaya",
+  "Kantor Camat Rawas Ilir",
+  "Kantor Camat Rawas Ulu",
+  "Kantor Desa Sungai Jauh",
+  "Kantor Desa Sungai Jernih",
+  "Kantor Kepala Desa Lawang Agung",
+  "Kantor Kepala Desa Lesung Batu Muda",
+  "Kantor Kepala Desa Lubuk Kemang",
+  "Kantor Kepala Desa Lubuk Rumbai",
+  "Kantor Kepala Desa Sungai Baung",
+  "Kantor Lurah Muara Rupit",
+  "Kantor Lurah Pasar Surulangun",
+  "Kantor Bupati Musi Rawas Utara",
+  "Kantor Camat Rupit",
+  "Kantor Lurah Karang Jaya"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Rupit Kabupaten Musi Rawas Utara"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "SD Negeri Bina Karya",
+  "SMP Negeri Bina Karya",
+  "MAS Al-Istiqomah",
+  "MTs Al-Istiqomah",
+  "SD Negeri 2 Embacang Baru",
+  "SD Negeri Pantai",
+  "SD Negeri Sungai Jauh",
+  "SDN Bumi Makmur",
+  "SMP Negeri Bumi Makmur",
+  "SMP Negeri Sungai Jauh",
+  "SD Negeri Lubuk Rumbai",
+  "MI Al-Istiqomah"
+ ],
+ "bank": [
+  "BRI"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Tempat Makan",
+  "Warung Makan khasanah"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "masjid agung"
+ ]
 }

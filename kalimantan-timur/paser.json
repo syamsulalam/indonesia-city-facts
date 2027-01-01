@@ -243,6 +243,464 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Paser",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Paser",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kalimantan_Timur",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "PERUMAHAN JOKOWI",
+  "PERUMAHAN PESONA INDAH"
+ ],
+ "mall": [
+  "Kandilo Plaza",
+  "Molding Berkt Daha (Somel)",
+  "MR DIY - Ruko RA Kartini"
+ ],
+ "gedung_perkantoran": [
+  "Rumah Walet",
+  "PLN Long Ikis"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Tiara Hotel",
+  "Hotel Aulia",
+  "Grand Sadurengas Hotel",
+  "Hotel Bumi Paser",
+  "Hotel Grogot Indah",
+  "Hotel Iman",
+  "Hotel Lorus",
+  "Hotel Mama Rina"
+ ],
+ "gedung_pemerintah": [
+  "Pengadilan Negeri Tanah Grogot",
+  "Kantor Desa Pasir Belengkong",
+  "Kantor Desa Semuntai",
+  "Kantor Desa Mendik",
+  "Kantor Desa Muara Kuaro",
+  "Kantor Desa Uko",
+  "Kantor Kecamatan Muara Samu",
+  "Kantor Kelurahan Long Kali",
+  "posyandu",
+  "Kantor Desa Batu Botuk",
+  "Kantor Desa Batu Kajang",
+  "Kantor Desa Busui",
+  "Kantor Desa Kerta Bhakti",
+  "Kantor Desa Lombok",
+  "Kantor Desa Mengkudu",
+  "Kantor Desa Modang",
+  "Kantor Desa Muara Telake",
+  "Kantor Desa Pasir Mayang",
+  "Kantor Desa Putang",
+  "Kantor Desa Sandeley",
+  "Kantor Desa Sekurou Jaya",
+  "Kantor Desa Tapis",
+  "Kantor Desa Tempakan",
+  "Kantor Kecamatan Tanjung Harapan",
+  "Kantor Kelurahan Long Ikis",
+  "Gedung Serbaguna",
+  "Kantor Desa Atang Pait",
+  "Kantor Desa Bekoso",
+  "Kantor Desa Damit",
+  "Kantor Desa Janju",
+  "Kantor Desa Kasungai",
+  "Kantor Desa Kayungo",
+  "Kantor Desa Kayungo Sari",
+  "Kantor Desa Krayan Bahagia",
+  "Kantor Desa Lempesu",
+  "Kantor Desa Makmur Jaya",
+  "Kantor Desa Maruat",
+  "Kantor Desa Mendik Bhakti",
+  "Kantor Desa Mendik Karya",
+  "Kantor Desa Mendik Makmur",
+  "Kantor Desa Muara Langon",
+  "Kantor Desa Muara Pias",
+  "Kantor Desa Munggu",
+  "Kantor Desa Olong Pinang",
+  "Kantor Desa Olung",
+  "Kantor Desa Padang Pengrapat",
+  "Kantor Desa Pait",
+  "Kantor Desa Pepara",
+  "Kantor Desa Petiku",
+  "Kantor Desa Pondong Baru",
+  "Kantor Desa Prayon",
+  "Kantor Desa Rangan",
+  "Kantor Desa Rantau Panjang",
+  "Kantor Desa Saing Prupuk",
+  "Kantor Desa Sangkuriman",
+  "Kantor Desa Sawit Jaya",
+  "Kantor Desa Sebakung",
+  "Kantor Desa Sebakung Makmur",
+  "Kantor Desa Sebakung Taka",
+  "Kantor Desa Selerong",
+  "Kantor Desa Senaken",
+  "Kantor Desa Suatang Keteban",
+  "Kantor Desa Sungai Tuak",
+  "Kantor Desa Tanah Periuk",
+  "Kantor Desa Tebru Paser Damai",
+  "Kantor Desa Tepian Batang",
+  "Kantor Kecamatan Kuaro",
+  "Kantor Kecamatan Long Ikis",
+  "Kantor Kecamatan Muara Komam",
+  "Kantor Kecamatan Paser Belengkong",
+  "Kantor Kelurahan Kuaro",
+  "Kantor Kelurahan Muara Komam",
+  "Kantor Pertanahan Kabupaten Paser",
+  "SAMSAT Tana Paser",
+  "Bawaslu Kabupaten Paser",
+  "Disdikbud Provinsi Kaltim Cabang Disdik Wilayah V",
+  "Kantor Desa Adang Jaya",
+  "Kantor Desa Bente Tualan",
+  "Kantor Desa Bukit Seloka",
+  "Kantor Desa Kendarom",
+  "Kantor Desa Keresik Bura",
+  "Kantor Desa Kerta Bumi",
+  "Kantor Desa Klempang Sari",
+  "Kantor Desa Krayan Jaya",
+  "Kantor Desa Krayan Makmur",
+  "Kantor Desa Krayan Sentosa",
+  "Kantor Desa Laburan",
+  "Kantor Desa Laburan Baru",
+  "Kantor Desa Legai",
+  "Kantor Desa Lolo",
+  "Kantor Desa Muara Adang",
+  "Kantor Desa Padang Jaya",
+  "Kantor Desa Petangis",
+  "Kantor Desa Samurangau",
+  "Kantor Desa Seniung Jaya",
+  "Kantor Desa Songka",
+  "Kantor Desa Suliliran",
+  "Kantor Desa Suliliran Baru",
+  "Kantor Desa Sungai Terik",
+  "Kantor Desa Tajer Mulya",
+  "Kantor Desa Tajur",
+  "Kantor Desa Teluk Waru",
+  "Kantor Kecamatan Tanah Grogot",
+  "Kantor Kelurahan Tanah Grogot",
+  "Kantor Kementerian Agama Kabupaten Paser",
+  "Kejaksaan Negeri",
+  "Puskesmas Tanah Grogot",
+  "KANTOR BUPATI PASER=",
+  "Kantor Desa Jone",
+  "Kantor Desa Keluang Paser Jaya",
+  "Kantor Desa Kerang",
+  "Kantor Desa Kerang Dayo",
+  "Kantor Desa Suatang",
+  "Kantor Kecamatan Batu Engau",
+  "Kantor Kecamatan Batu Sopang",
+  "Kantor Kecamatan Long Kali",
+  "Work Shop (PU)",
+  "Desa Keladen",
+  "Kantor Afd 3",
+  "Kantor BPD Tiwei",
+  "Kantor THE2 PT MJA",
+  "PT MJA THE2",
+  "Rumah Dinas Wakil Bupati Paser"
+ ],
+ "rumah_sakit": [
+  "RSUD Panglima Sebaya",
+  "RSUD Kerang",
+  "RS Muhammadiyah Paser",
+  "Puskesmas Pembantu",
+  "Clinic Batu Kajang",
+  "Hospital Building",
+  "Eks RS Muhammadiyah Tana Paser"
+ ],
+ "klinik": [
+  "PUSBAN Desa",
+  "Klinik EKMS Batu Kajang",
+  "Tirta Medical Centre Batu Sopang",
+  "Apotek Kusuma Farms",
+  "Kandilo Jaya clinic",
+  "Puskesmas Mendik",
+  "Puskesmas Krayan",
+  "Puskesmas Pembantu Bekoso",
+  "Puskesmas Pembantu Krayan Jaya",
+  "Puskesmas Pembantu Krayan Makmur",
+  "Puskesmas Pembantu Laburan",
+  "Puskesmas Pembantu Legai",
+  "Puskesmas Pembantu Muara Adang I",
+  "Puskesmas Pembantu Samurangau",
+  "Puskesmas Pembantu Sekurou Jaya",
+  "Puskesmas Pembantu Senaken",
+  "Puskesmas Pembantu Seniung Jaya",
+  "Puskesmas Pembantu Sungai Tuak",
+  "Puskesmas Pembantu Teluk Waru",
+  "Puskesmas Tanah Grogot",
+  "Polindes Klempang Sari",
+  "Poskesdes Mendik Karya",
+  "Puskesdes Kasungai",
+  "Puskesmas Batu Engau",
+  "Puskesmas Pembantu Maruat",
+  "Puskesmas Pembantu Mendik",
+  "Puskesmas Pembantu Suliliran",
+  "Klinik Rizkia Medika",
+  "Main Clinic Permata Bunda",
+  "Puskesmas Pasir Belengkong",
+  "Puskesmas Sebakung Taka",
+  "Puskesmas Suatang Baru",
+  "Puskesmas Suliliran Baru"
+ ],
+ "kampus": [
+  "Politeknik Negeri Paser",
+  "STIT Ibnu Rusyd",
+  "TK Negeri 02 Tanah Grogot"
+ ],
+ "sekolah": [
+  "SMA Negeri 1 Tanah Grogot",
+  "SD Negeri 001 Long Kali",
+  "SD Negeri 001 Tanah Grogot",
+  "SD Negeri 002 Long Kali",
+  "SD Negeri 002 Tanah Grogot",
+  "SD Negeri 003 Tanah Grogot",
+  "SD Negeri 004 Tanah Grogot",
+  "SD Negeri 009 Muara Komam",
+  "SD Negeri 011 Tanah Grogot",
+  "SD Negeri 012 Pasir Belengkong",
+  "SD Negeri 012 Tanah Grogot",
+  "SD Negeri 017 Tanah Grogot",
+  "SD Negeri 019 Long Kali",
+  "SD Negeri 020 Tanah Grogot",
+  "SD Negeri 022 Long Kali",
+  "SD Negeri 024 Tanah Grogot",
+  "SD Negeri 025 Pasir Belengkong",
+  "SD Negeri 027 Long Kali",
+  "SD Negeri 028 Long Kali",
+  "SD Negeri 031 Tanah Grogot",
+  "SMK Negeri 1 Tanah Grogot",
+  "SMK PGRI Muara Komam",
+  "SMP Negeri 1 Pasir Belengkong",
+  "SMP Negeri 2 Tanah Grogot",
+  "SMP Negeri 5 Tanah Grogot",
+  "SD Negeri 001 Muara Komam",
+  "SD Negeri 003 Long Kali",
+  "SD Negeri 004 Kuaro",
+  "SD Negeri 005 Long Kali",
+  "SD Negeri 007 Long Kali",
+  "SD Negeri 007 Muara Komam",
+  "SD Negeri 011 Muara Komam",
+  "SD Negeri 018 Tanah Grogot",
+  "SD Negeri 020 Long Kali",
+  "SDN 008 Muara Samu",
+  "SMA Negeri 1 Long Kali",
+  "SMK PGRI 2 Tanah Grogot",
+  "SMP Negeri 1 Long Kali",
+  "SMP Negeri 1 Muara Komam",
+  "SMP Negeri 2 Long Kali",
+  "SMP Negeri 3 Long Kali",
+  "SMP Negeri 4 Pasir Belengkong",
+  "SMP Negeri 6 Long Kali",
+  "SMP Negeri 9 Tanah Grogot",
+  "SD Negeri 010 Muara Komam",
+  "SDN 001 Kuaro",
+  "SDN 009 Batu Sopang",
+  "SDN 009 Kuaro",
+  "SDN 011 Batu Sopang",
+  "SDN 012 Batu Sopang",
+  "STIE Widya Praja Tanah Grogot",
+  "TK Karya Taka",
+  "MAN Tanah Grogot",
+  "SD Negeri 013 Kuaro",
+  "SD Negeri 029 Long Ikis",
+  "TK Melati 2",
+  "MTs Negeri 2 Paser",
+  "SD Negeri 007 Long Ikis",
+  "SD Negeri 008 Paser Belengkong",
+  "SD Negeri 013 Paser Belengkong",
+  "SD Negeri 014 Long Kali",
+  "SD Negeri 019 Paser Belengkong",
+  "SD Negeri 022 Paser Belengkong",
+  "SD Negeri 023 Long Ikis",
+  "SD Negeri 025 Long Kali",
+  "SD Negeri 026 Long Ikis",
+  "SDN 004 Batu Sopang",
+  "SDN 015 Pasir Belengkong",
+  "SDN 016 Pasir Belengkong",
+  "SLB Negeri Tanah Grogot",
+  "SMA Negeri 1 Long Ikis",
+  "SMA Negeri 2 Long Ikis",
+  "SMP NEGERI 1 BATU SOPANG",
+  "SMP Negeri 2 Pasir Belengkong",
+  "SMP Negeri 3 Long Ikis",
+  "SMP Negeri 7 Long Ikis",
+  "SMPN 4 TANAH GROGOT",
+  "MA Subulussalam Kuaro",
+  "MI Negeri Muara Komam",
+  "Pondok Pesantren Al Mukarram",
+  "Pondok Pesantren Datu Ismail",
+  "SD Negeri 013 Batu Sopang",
+  "SD Negeri 021 Paser Belengkong",
+  "SDN 003 Batu Sopang",
+  "SDN 004 Long Kali",
+  "SDN 006 Batu Engau",
+  "SDN 019 Tanah Grogot",
+  "SMA Negeri 1 Batu Sopang",
+  "SMA Negeri 1 Pasir Belengkong",
+  "SMP Negeri 1 Batu Engau",
+  "SMP Negeri 11 Tanah Grogot",
+  "SMP Negeri 2 Batu Sopang",
+  "SMP Negeri 3 Kuaro",
+  "SMP Negeri 3 Paser Belengkong",
+  "SMP Negeri 6 Paser Belengkong",
+  "SMP Negeri 8 Tanah Grogot",
+  "STIE WP Tanah Grogot"
+ ],
+ "bank": [
+  "Bank Mandiri",
+  "BNI - PASER",
+  "Bank Mandiri KCP Tana Paser",
+  "Bankaltimtara KCP Batu Kajang",
+  "BNI KCP Batu Kajang",
+  "BRI UNIT NOTO SUNARDI",
+  "Bankaltim KCP Paser",
+  "Taman kideco"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Knuffa | Coffe, Resto, Bakery",
+  "Bu Asrori",
+  "MY LOCATE",
+  "Rumah Makan SA.5 Khas Banjar",
+  "Bakso Mang Udin",
+  "Depot Mie Gili",
+  "Rumah Makan Royan",
+  "Warung Sukim",
+  "Coto Makassar 99",
+  "RM Ar-Rozzaaq",
+  "Sate Gambut Bang Maji",
+  "Warung Makan Berkah Panghirupan",
+  "Warung Makan Mama Ufik",
+  "Warung Pelampitan"
+ ],
+ "supermarket": [
+  "D & S Mart (Diana)",
+  "Indomaret Gajahmada",
+  "Shoprite",
+  "Pasar Batu Kajang",
+  "Indomaret Fresh Tanah Grogot",
+  "Indomaret Tanah Periuk",
+  "Toko Fadillah Taper"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Tanah Grogot Airstrip",
+  "Mess Batu Putih - PT Bima Nusa Internasional",
+  "Terminal Kuaro"
+ ],
+ "pabrik": [
+  "Knuffa | Coffe, Resto, Bakery",
+  "Pabrik AMDK",
+  "PT BWS",
+  "PT Cahaya Bintang Sawit Sejati 1",
+  "PT. Harapan Sawit Sejahtera"
+ ],
+ "sarana_olahraga": [
+  "Stadion Sadurengas"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Nurul Falah"
+ ]
 }

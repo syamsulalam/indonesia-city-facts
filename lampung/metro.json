@@ -243,6 +243,256 @@
     "url": "https://id.wikipedia.org/wiki/Kota_Metro",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Metro",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan",
+  "Perumahan Cluster Metro Regency"
+ ],
+ "mall": [
+  "Kawasan Niaga BES Square Metro",
+  "Chandra Departement Store Mall"
+ ],
+ "gedung_perkantoran": [
+  "Apotek Surya Medika",
+  "Toko Aziz"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Grand Venetian Hotel",
+  "Hotel Nuban"
+ ],
+ "gedung_pemerintah": [
+  "UPT KB-PP Metro Pusat",
+  "Dinas Pendapatan Metro",
+  "Kantor Kelurahan Tejosari",
+  "Kantor SAMSAT Metro",
+  "Badan Narkotika Nasional Metro",
+  "Dinas KOMINFO Metro",
+  "Dinas Pekerjaan Umum dan Tata Ruang Metro",
+  "Inspektorat Metro",
+  "Kantor ATR/BPN Kota Metro",
+  "Kantor Kecamatan Metro Pusat",
+  "KPPN METRO",
+  "MAL PELAYANAN PUBLIK METRO",
+  "Dinas Perdagangan Metro",
+  "BAPPEDA METRO",
+  "DPTSP METRO",
+  "Kantor Pelayanan Pajak Pratama Metro",
+  "Kantor Walikota Metro",
+  "Kemenag Kota Metro",
+  "PLN ULP METRO",
+  "SATPOL PP METRO",
+  "Badan Pusat Statistik Kota Metro"
+ ],
+ "rumah_sakit": [
+  "RSUD Jend. Ahmad Yani",
+  "RS Islam Metro",
+  "RS Mardi Waluyo",
+  "RS Muhammadiyah Metro",
+  "RSIA AMC Metro",
+  "RSIA Asih Metro",
+  "RSIA Permata Hati",
+  "RS Azizah Metro",
+  "RSUD Sumbersari Bantul",
+  "RSUD Ahmad Yani Metro",
+  "Rumah Sakit Anugerah Medical Centre (AMC)",
+  "Rumah Sakit Permata Hati",
+  "Puskesmas Metro",
+  "RSU Muhammadiyah Metro",
+  "IGD RSUD A YANI METRO"
+ ],
+ "klinik": [
+  "Dinas Kesehatan Kota Metro",
+  "POSKESKEL Hadimulyo Timur",
+  "Faskes Dokter Umum (DR. Easy Orient Dewantari)",
+  "PMB Sulistio Rahayu"
+ ],
+ "kampus": [
+  "iTech Course",
+  "Kampus III Universitas Muhammadiyah Metro"
+ ],
+ "sekolah": [
+  "Komplek Perguruan Muhammadiyah Ahmad Dahlan",
+  "SMP SMA YOS SUDARSO METRO",
+  "Madrasah Tsanawiyah Ma'arif Roudlotut Tholibin",
+  "TK An Nawawi",
+  "TK Pertiwi Teladan metro",
+  "Universitas Muhammadiyah Metro",
+  "SDIT Annawawi",
+  "SMP Negeri 1 Metro",
+  "PAUD/SD Xaverius Metro",
+  "Poltekkes Kemenkes Prodi Kebidanan Metro",
+  "SMP Kristen 1 Metro",
+  "SMP Negeri 3 Metro"
+ ],
+ "bank": [
+  "Bank Syariah Indonesia",
+  "Bank Mandiri",
+  "Panin Bank",
+  "Bank Muamalat",
+  "BMT Fajar Bina Sejahtera",
+  "Mandiri Taspen",
+  "Bank Lampung",
+  "BNI",
+  "Bank BTN",
+  "Kantor Pusat Bank Eka Metro"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Starbucks",
+  "Chatime",
+  "Kopi Kenangan",
+  "Mixue Metro",
+  "Sentral Kuliner Siap Saji Nuwo Intan",
+  "Joffi Ramen",
+  "Mie Goyang",
+  "Pizza Hut",
+  "Richesee Factory",
+  "Bakso Bibit 28",
+  "Coffee Paragraf",
+  "Jiwa Toast & Janji Jiwa Coffee",
+  "Kopi Ketje",
+  "Mie Ayam Bakso Mas Gareng 28",
+  "Bakoel Mbok Jum",
+  "Bubur Ayam Phedo",
+  "Campanela",
+  "Coffee Soe Metro",
+  "Dhapu Aceh",
+  "FASTE",
+  "Kopi Kapan",
+  "Lacosta Coffee & Eatery",
+  "Mie Gacoan",
+  "Mie Tektek Gogon",
+  "Ohana Kafe & Sosial Space",
+  "Pance Coffee",
+  "Papabean Cafe",
+  "Rumah Makan Padang Ampera",
+  "Sentra Kuliner Sumur Bandung",
+  "Timeless Coffee",
+  "Bakso Klenger",
+  "Bakso Mie Ayam Gangsar",
+  "Bebek Prakoso",
+  "BubuR Manja",
+  "Dapur Abinda",
+  "Dapur Ziza",
+  "Martabak Bangka 333",
+  "Mie Tekk M. karto",
+  "Pelangi Rumah Manis",
+  "Pempek Cik Yeyen",
+  "Sate Mbah Darmo",
+  "Saung Bang Ocit 3",
+  "Tongkrongan Burgerbar"
+ ],
+ "supermarket": [
+  "PB Departement Store Metro",
+  "Superindo Metro"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Terminal Kota Metro"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Stadion"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Taqwa Metro"
+ ]
 }

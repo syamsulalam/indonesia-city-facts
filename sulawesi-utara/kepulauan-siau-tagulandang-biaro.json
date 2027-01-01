@@ -227,6 +227,82 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Kepulauan_Siau_Tagulandang_Biaro",
     "catatan": ""
    }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Kepulauan_Siau_Tagulandang_Biaro",
+    "catatan": ""
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Kalea Beach resort",
+  "Hotel Jakarta",
+  "Penginapan Karatu"
+ ],
+ "gedung_pemerintah": [
+  "Pos Gunung Api Karangetang"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Tagulandang",
+  "RS Umum Daerah Lapangan Sawang Kabupaten Sitaro"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "SMPN 1 Tagulandang Utara"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Aiko's kitchen",
+  "Rumah Makan",
+  "Starbucks",
+  "Beach Cafe",
+  "Ocean view cafe"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Taman Bung Karno"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

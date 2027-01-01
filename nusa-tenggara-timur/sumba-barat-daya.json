@@ -235,6 +235,318 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Sumba_Barat_Daya",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Sumba_Barat_Daya",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan BTN"
+ ],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Desa",
+  "Kantor Desa Kori",
+  "Pasar Waiha"
+ ],
+ "apartemen": [
+  "Kantor Bupati Sumba Barat Daya",
+  "Perumahan BTN",
+  "Kantor DPRD Sumba Barat Daya"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Mario Hotel And Cafe",
+  "Oro Beach Houses",
+  "Hotel Ella",
+  "HOTEL SINAR TAMBOLAKA"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Kecamatan Loura",
+  "Kantor Kecamatan Wewewa Utara",
+  "Kantor Camat Kodi",
+  "Kantor Desa Bondo Kodi",
+  "KANTOR DESA KALINGARA",
+  "Kantor Desa Karuni",
+  "KANTOR DESA RADA MATA",
+  "KANTOR DESA TOTOK",
+  "KANTOR DESA WEE LONDA",
+  "Areal Kantor Desa Wee Londa",
+  "Kantor Desa",
+  "Kantor Desa Billa Cenghe",
+  "Kantor Desa Bondo Boghila",
+  "Kantor Desa Homba Karipit",
+  "Kantor Desa Kawango hari",
+  "KANTOR DESA MALIMADA",
+  "Kantor Desa Pero Batang",
+  "Kantor Desa Rada Loko",
+  "KANTOR DESA RAMA DANA",
+  "Kantor Desa Wai Ha",
+  "Kantor Desa Waikadada",
+  "Kantor Desa Wainyapu",
+  "Kantor Desa Wee Manada",
+  "Kantor Desa Umbu Ngedo",
+  "Puskesmas Panenggo Ede",
+  "Rumah Dinas Camat Kodi"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Reda Bolo",
+  "RS Karitas Weetabula",
+  "Posyandu",
+  "Puskesmas Bondokodi",
+  "Pustu",
+  "Pustu Kori",
+  "Pustu Manganipi",
+  "Pustu Panggeode",
+  "Pustu Waiha",
+  "pustu malimada",
+  "Rumah Sakit Karitas",
+  "Rumah Sakit Karitas Homba Karipit"
+ ],
+ "klinik": [
+  "Polindes Karuni",
+  "POSKESDES KALENA WANNO",
+  "Puskesmas Pembantu",
+  "PUSKESMAS PEMBANTU TOTOK",
+  "PKM Radamata",
+  "PKM Walla Ndimu",
+  "Polindes",
+  "Polindes Dita Panna",
+  "Polindes Kenduwela",
+  "Polindes Nangga Mutu",
+  "Polindes Pero Batang",
+  "Polindes Waikadada",
+  "Polindes Wee Manada",
+  "Pustu Ate Dalo",
+  "PUSTU BONDO BOGHILA",
+  "Pustu Kawango Hari",
+  "Pustu Waikadada",
+  "Puskesmas Bondo Kodi"
+ ],
+ "kampus": [
+  "Universitas Stella Maris"
+ ],
+ "sekolah": [
+  "SD Negeri Baling",
+  "Sekolah Perhotelan Sumba",
+  "SMPN 1 Kodi Bangedo",
+  "SD Inpres Kalembu Danga",
+  "SD Katolik Waipanda",
+  "SD Kristen Dimo Kalide",
+  "SD Kristen Pemuda",
+  "SD Kristen Wikucu Kawango",
+  "SD Masehi Bondo Kamodo",
+  "SD Masehi Bondokodi",
+  "SD Masehi Bukambera",
+  "SD Masehi Hamonggo Lele",
+  "SD Masehi Kori",
+  "SD Masehi Waiha",
+  "SD Masehi Walandimu",
+  "SD Negeri Wikicirongo",
+  "SMP Negeri 2 Kodi Bangedo",
+  "SMPK Wona Kaka",
+  "PKBM TOTOK",
+  "SD Paralel Kaghona",
+  "SD Paralel Langat",
+  "SMP SATAP GOKAT",
+  "SMP SWASTA RANGGA RAME",
+  "PERPUSTAKAAN SDK BALI LOURA",
+  "Perpustakaan Sekolah",
+  "RUANG KELAS",
+  "RUANG KELAS DAN KANTOR SEKOLAH SDK BALI LOURA",
+  "Rumah Belajar Anak SLTP dan SLTA",
+  "SD Inpres Bondo Kawango",
+  "SD Inpres Lendo Ngara",
+  "SD ISLAM PERO",
+  "SD Kahale",
+  "SD Kaleka Kambe",
+  "SD Kalembu Leten",
+  "SD Kristen Kodi Utara",
+  "SD Mananga Aba",
+  "SD Paralel",
+  "SD Paralel Bungga",
+  "SD PARALEL DENDO NGARA",
+  "SD Paralel Pemuda Kadekab",
+  "SDI Kenduwela",
+  "SDK Bondo Boghila",
+  "SDK Gallu Wawi",
+  "SDK KABONU TANA",
+  "SDK KALENA WANNO",
+  "SDK WEE PEWA",
+  "sdkhhhh",
+  "SDM Kalembu Komi",
+  "SDM PUU UPO",
+  "SDM PUU UPO (RUANG KELAS)",
+  "SDN Kere Pamba",
+  "SDN Ndaha Walu",
+  "SDN Wee Manada",
+  "SEKOLAH KETRAMPILAN BUDI DAYA DONBOSKO",
+  "SMA Negeri Bondo Kodi",
+  "SMP PARALEL",
+  "SMP SATAP LOKOLAMATA",
+  "SMP Satap Wee Manada",
+  "SMP Swasta Marapati",
+  "SMPK KASIMO",
+  "Kompleks SMPN 6 Wewewa Timur",
+  "MESS GURU",
+  "Mess Guru SDK Bondo Boghila",
+  "PAUD",
+  "SD Inp. Homba Tana",
+  "SD INPRES Gollu Mareda",
+  "SD Inpres Kapunge Tana",
+  "SD INPRES LETE GARONA",
+  "SD INPRES LOKOLAMATA",
+  "SD Masehi Ringgita",
+  "SD Pararel Kenduwela",
+  "SD Wano Loura",
+  "SDK Homba Karipit",
+  "SDK TOTOK",
+  "SDM Tanakombuka",
+  "SDN Padede Weri",
+  "SMA MANDA ELU",
+  "SMA NEGERI 1 LOURA",
+  "SMK Pancasila Tambolaka",
+  "SMP Kristen Palla",
+  "SMP LINGU LANGO",
+  "SMP Negeri 3 Kodi Utara",
+  "SMP Negeri 4 Kodi",
+  "SMP PANCASILA",
+  "SMP Swasta Bukambero",
+  "SMP Taman Siswa Bila Cenge",
+  "SMPN. 1 Wewewa Utara",
+  "SMU NEGERI 1 WEWEWA UTARA"
+ ],
+ "bank": [
+  "BNI",
+  "Bank Mandiri"
+ ],
+ "showroom_kendaraan": [
+  "Suzuki Mobil Waitabula"
+ ],
+ "restoran_kafe": [
+  "Warung Gula Garam",
+  "Depot Surabaya",
+  "Sirkey Cafe & Resto",
+  "Green Warung (great cheap eats)",
+  "Kedai Sejak Kapan",
+  "Mata Rammu Cafe",
+  "Richard’s Cafe",
+  "RM. Richard Tambolaka",
+  "Sinar Tambolaka Restaurant"
+ ],
+ "supermarket": [
+  "Pasar Dimu Kaka"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandara Udara Lede Kalumbang",
+  "Terminal Penumpang Pelabuhan Waikelo"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Lapangan Pasola Maliti Bondo Ati",
+  "LAPANGAN VOLLY SMP SWASTA RANGGA RAME",
+  "Alun-alun Kota Tambolaka"
+ ],
+ "tempat_ibadah_besar": [
+  "Katedral Roh Kudus Weetebula"
+ ]
 }

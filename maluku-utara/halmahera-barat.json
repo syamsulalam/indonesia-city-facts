@@ -219,6 +219,120 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Halmahera_Barat",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Halmahera_Barat",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Camat Jailolo Selatan",
+  "Kantor Polisi",
+  "Kantor Desa Sidangoli Gam",
+  "Kantor PLN",
+  "Kantor POS"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel d'Hoek"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Camat Jailolo Selatan",
+  "Kantor Desa Sidangoli Gam",
+  "Balai Desa",
+  "KANTOR BUPATI HALMAHERA BARAT",
+  "Kantor Camat Ibu",
+  "Kantor Desa"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Jailolo",
+  "RSUD JAILOLO",
+  "PUSKESMAS KOTA JAILOLO",
+  "Puskesmas Sahu",
+  "PUSKESMAS AKELAMO",
+  "PUSKESMAS GOLAGO KUSUMA",
+  "PUSKESMAS JAILOLO",
+  "PUSKESMAS TALAGA"
+ ],
+ "klinik": [
+  "Puskesmas Sidangoli"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SMA Negeri 1 Halmahera Barat",
+  "SMA Negeri 2 Halmahera Barat",
+  "SMA Negeri 3 Halmahera Barat",
+  "SMA Negeri 4 Halmahera Barat",
+  "SMA Negeri 5 Halmahera Barat",
+  "SMA Negeri 7 Halmahera Barat",
+  "SMA Negeri 8 Halmahera Barat",
+  "Madrasah",
+  "SD Idamdehe",
+  "SD Negeri 31 Halmahera Barat"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [],
+ "supermarket": [
+  "IMANUEL MINIMARKET"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Jailolo/Kuripasai Airport"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

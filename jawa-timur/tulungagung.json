@@ -259,6 +259,301 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Tulungagung",
     "catatan": ""
    }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_pusat_perbelanjaan_di_Indonesia",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Tulungagung",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pertemuan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "Apollo Supermall",
+  "Golden Swalayan",
+  "Bravo Swalayan"
+ ],
+ "gedung_perkantoran": [
+  "Balai Desa Pulosari",
+  "Direktorat Jenderal Pajak Tulungagung",
+  "Kantor Balai Desa Sidomulyo",
+  "Perpustakaan Tulungagung",
+  "KORAMIL"
+ ],
+ "apartemen": [
+  "Bumi Mas"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Lojikka Hotel",
+  "Hotel Gajah Mas",
+  "Hotel Panorama",
+  "Azana Hotel",
+  "Crown Victoria",
+  "Front One Hotel",
+  "Hotel Vijaya",
+  "Urbanview Hotels Trisna Tulungagung",
+  "Hotel Puspita",
+  "Hotel Surakarta",
+  "My Place",
+  "Narita",
+  "Palapa Hotel"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Kepala Desa Domasan",
+  "Kantor Pemerintahan Desa Winong - Kedungwaru",
+  "Balai Rakyat Tulungagung",
+  "Pendopo Kongas Arum Kusumaning Bangsa",
+  "Direktorat Jenderal Pajak Tulungagung",
+  "Kantor Kecamatan Boyolangu",
+  "Kantor Dinas Pariwisata Kabupaten Tulungagung",
+  "Kantor Dinas Perhubungan Kabupaten Tulungagung",
+  "Kantor Pemerintah Kabupaten Tulungagung",
+  "Balai Desa Kalibatur",
+  "Dinas Kependudukan dan Pencapatan Sipil - Kabupaten Tulungagung",
+  "Kantor Balai Desa Sidomulyo",
+  "Kantor Desa Pucung Kidul",
+  "Keluharan Kutuoanyar",
+  "balai desa ngepeh",
+  "balai desa soko"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Campurdarat dr. Karnaeni Tulungagung",
+  "RS Umum Daerah Dr. Iskak Tulungagung",
+  "RS Ibu dan Anak Fauziah",
+  "RS Umum Bhayangkara Tulungagung",
+  "RS Putra Waspada Tulungagung",
+  "RS Umum Muhammadiyah Bandung Tulungagung",
+  "RS Ibu dan Anak Trisna Medika",
+  "RS Umum Islam Madinah",
+  "RS Umum Era Medika",
+  "RS Umum Islam Orpeha",
+  "RS Umum Satiti Prima Husada",
+  "RS Ibu dan Anak Amanda",
+  "RS Umum Prima Medika",
+  "RSUD Dr. Iskak Tulungagung",
+  "RS. Bhayangkara",
+  "RS. Putra Waspada",
+  "RSUD Campurdarat Tulungagung",
+  "UGD Puskesmas Rejotangan",
+  "Rumah Sakit Prima Medika"
+ ],
+ "klinik": [
+  "Puskesmas Desa Domasan",
+  "PUSKESMAS BENDILWUNGU",
+  "Puskesmas Kalidawir"
+ ],
+ "kampus": [
+  "Joglo Segara Gumelar Pesantren Ma'dinul 'Ulum (MU)",
+  "UIN SATU Tulungagung",
+  "Universitas Tulungagung",
+  "UNITA"
+ ],
+ "sekolah": [
+  "Santri Putra Pesantren Ma'dinul 'Ulum",
+  "Santri Putri Pesantren Ma'dinul 'Ulum",
+  "TPQ MA'DINUL 'ULUM CAMPURDARAT (LPQ-MU)",
+  "MTs Ma'dinul 'Ulum \"Al-Ibrahimiy\"",
+  "MI MA'DINUL 'ULUM (MU) CAMPURDARAT TULUNGAGUNG",
+  "PAUD-RA MA'DINUL 'ULUM (MU) CAMPURDARAT",
+  "PONDOK PESANTREN MA'DINUL 'ULUM (MU) CAMPURDARAT TULUNGAGUNG",
+  "SD Negeri 2 Geger",
+  "SMK Negeri 3 Boyolangu Tulungagung",
+  "SMP Negeri Satu Atap Sendang",
+  "SDIQu Al Bahjah 03 Tulungagung",
+  "SDN 1 Pucungkidul",
+  "AL BAHJAH TULUNGAGUNG PINKA 2",
+  "LPI AL AZHAAR",
+  "SMK Negeri 2 Boyolangu Tulungagung",
+  "Mi Aisyiyah Ngunut",
+  "SD Negeri 2 Kalibatur",
+  "SDI Tahfidz Al-Mubarokah",
+  "SMA Negeri 1 Ngunut",
+  "SMPN 2 Sumbergempol",
+  "SD Negeri 1 Sendang Tulungagung",
+  "SDN 1 Podorejo",
+  "SDN 3 Junjung",
+  "SMP 3 Tulungagung",
+  "SD Negeri Boyolangu 2",
+  "SDN 1 Boyolangu",
+  "SDN 1 Rejotangan (Elementary School of Rejotangan)",
+  "SMP 5 Tulungagung",
+  "SD Negri Pucung Kidul 2",
+  "SDN 1 Karangrejo",
+  "SDN 5 Kalibatur",
+  "SMP Negeri 1 Tulungagung",
+  "MI Miftahul Ulum",
+  "Mts Sunan Kalijogo",
+  "MTSN Karangrejo",
+  "SD Negeri 2 Banyuurip",
+  "SD Negeri 3 Kalidawir",
+  "SD Negeri 4 Kalibatur",
+  "SD Negeri Rejosari 1",
+  "SD SIDEM",
+  "SDI Tahfidz Al-Mubarokah Boro",
+  "SDN 6 Jengglungharjo",
+  "SDN Karangtalun 3",
+  "SMA Negeri 1 Kalidawir",
+  "SMA Negeri 1 Rejotangan",
+  "SMK Negeri 1 Boyolangu Tulungagung",
+  "SMP Negeri 1 Kalidawir",
+  "SMP Negeri 1 Pucanglaban",
+  "TK Kartika",
+  "TPA"
+ ],
+ "bank": [
+  "BCA",
+  "BRI",
+  "BNI",
+  "Bank Mandiri",
+  "Bank Mega",
+  "BANK CIMB NIAGA",
+  "Bank Jatim"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Soto Penyetan Pak Sunartos x Ayam Geprek Gepreken",
+  "Aquatic Cafe, Resto & Pool",
+  "Warkop Pelem (WP)",
+  "Soto Ayam Barokah",
+  "The DOME's Cafe & Resto",
+  "7 Bintang",
+  "Cactus Cafe Space",
+  "Chilla By Smoothievibe",
+  "Kopi Kenangan",
+  "Lodho Apung Jawi",
+  "PS Cafe & Eatery",
+  "Tomoro Coffee",
+  "belikopi.",
+  "Caramelans Artisan",
+  "Three Sisters Cafe",
+  "Lesehan Nirwana Bambu",
+  "Ropix Cafe",
+  "Vega Cell",
+  "warkop24hour",
+  "Waroeng Jadoel Winna Joglo"
+ ],
+ "supermarket": [
+  "Galeri Sherly",
+  "BUMDesa Mulia Mandiri",
+  "Toko Mbah Kalim",
+  "Pasar Sapi Ngunut"
+ ],
+ "gedung_pertemuan": [
+  "Gor Desa Domasan"
+ ],
+ "hub_transportasi": [
+  "Tulungagung",
+  "Ngujang",
+  "Ngunut",
+  "Rejotangan",
+  "Sumbergempol",
+  "Terminal Gayatri"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "GOR Lembu Peteng"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Tulungagung"
+ ]
 }

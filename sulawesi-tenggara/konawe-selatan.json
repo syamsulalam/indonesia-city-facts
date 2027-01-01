@@ -243,6 +243,201 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Konawe_Selatan",
     "catatan": ""
    }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Konawe_Selatan",
+    "catatan": ""
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "MERTUA"
+ ],
+ "gedung_pemerintah": [
+  "Balai Desa Awunio",
+  "balai desa",
+  "kantor bumdes",
+  "Kantor Desa Awunio",
+  "Kantor Desa Ngapawali",
+  "Kantor BPM dan Pemdes Kab. Konawe Selatan",
+  "Kantor Camat Laeya",
+  "Kantor DPRD Konawe Selatan",
+  "Kantor Kepala Desa Lamong Jaya",
+  "Balai Desa Ambololi",
+  "Balai Desa Ngapawali",
+  "Kantor Camat Tinanggea",
+  "Kantor Desa Ambaipua",
+  "Kantor Desa Talumbinga",
+  "Kantor Desa Wadonggo",
+  "Kantor Dinas PU Irigasi Tinanggea",
+  "Kantor Kecamatan Ranomeeto",
+  "Koramil Tinanggea",
+  "Stasiun Karantina Ikan Pengendalian Mutu dan Keamanan Hasil Perikanan Konawe",
+  "Balai Desa Lambusa",
+  "Balai Desa Lamomea",
+  "Balai Desa Lebo Jaya",
+  "bLk",
+  "Dinas Pendidikan Pemuda Dan Olahraga Konawe Selatan",
+  "Gedung Serba Guna Tinanggea",
+  "Kantor Desa Amoito",
+  "Kantor Desa Arongo",
+  "Kantor Desa Laikaaha",
+  "Kantor Desa Lamokula",
+  "Kantor Desa Langgea",
+  "Kantor Desa Onewila",
+  "Kantor Desa Ranooha",
+  "Kantor Kecamatan Moramo Utara",
+  "Kantor Kelurahan Ranomeeto",
+  "Kantor Lurah Lalowaru"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Konawe Selatan"
+ ],
+ "klinik": [
+  "Puskesmas Ranomeeto",
+  "Puskesmas Landono",
+  "polindes",
+  "pustu",
+  "Puskesmas Kecamatan Kolono Timur",
+  "Gedung Polindes",
+  "Postu"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "sdn 12 kolono",
+  "SD Negeri 1 Wolasi",
+  "SMA Roraya",
+  "SMKN 10 Kolono Timur",
+  "SMPN 25 Konawe Selatan",
+  "SDN Lamong Jaya",
+  "MAN 1 Konsel",
+  "Pondok Modern Darussalam Gontor Putri Kampus 4",
+  "Pondok Pesantren Darul Falah",
+  "sd LAMO",
+  "SD Negeri 03 Konda",
+  "SD Negeri 07 Konda",
+  "SD Negeri 1 Ranomeeto",
+  "SD Negeri 13 Konda",
+  "SD Negeri 3 Moramo Utara",
+  "SD Negeri 4 Ranomeeto",
+  "SD Negeri 5 Moramo Utara",
+  "SDN 016 Kolono Timur",
+  "SDN 09 Moramo Utara",
+  "SDN 11 Laeya",
+  "SDN 5 Ranomeeto",
+  "SLB Negeri Konda",
+  "SMA 8 Konsel",
+  "SMA Negeri Keberbakatan Olahraga",
+  "SMAN 2 Konawe Selatan",
+  "SMAN LAEYA",
+  "SMP Negeri 1 Konawe Selatan",
+  "SMP Negeri 12 Konawe Selatan",
+  "SMPN 8 Konawe Selatan",
+  "MAN Insan Cendikia",
+  "MI Ar Rahman Sindangkasih",
+  "MI Negeri 3 Konawe Selatan",
+  "Pesantren Al Jannah Konda",
+  "Pondok Pesantren Darul Quran Al Ikhlas",
+  "SD Negeri 2 Tinanggea",
+  "SD Negeri 4 Moramo",
+  "SD Negeri 5 Tinanggea",
+  "SD Negeri 6 Tinanggea",
+  "SD Negeri 7 Tinanggea",
+  "SD Negeri 8 Tinanggea",
+  "SD Negeri 9 Tinanggea",
+  "SD Negeri Tinanggea",
+  "SDN 01 TINANGGEA",
+  "SDN 6 Moramo Utara",
+  "SDN Onembute",
+  "SMA 11 Landono",
+  "SMA Kurnia Kolono Timur",
+  "SMA Negeri 1 Konawe Selatan",
+  "SMA Negeri 19 Konawe Selatan",
+  "SMA Negeri 2 Konawe Selatan",
+  "SMP Negeri 21 Konawe Selatan",
+  "SMP Negeri 3 Konawe Selatan",
+  "SMP Negeri 31 Konawe Selatan",
+  "SMP Negeri 51 Konawe Selatan",
+  "SMP Negeri 56 Konawe Selatan",
+  "SMP Swasta Wahdah Islamiyah",
+  "TK Kuncup Harapan"
+ ],
+ "bank": [
+  "Bank BNI KCP Konawe Selatan",
+  "Bank BRI Unit Tinanggea",
+  "Agen BRI Link Ranomeeto",
+  "Bank BPD",
+  "Bank Sultra Konda",
+  "Pasaranggata"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Raja Bandeng"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Haluoleo"
+ ],
+ "pabrik": [
+  "kraser batu",
+  "SPBU Pertamina Patrick (Konda) 7493301"
+ ],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

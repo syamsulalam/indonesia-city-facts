@@ -441,6 +441,357 @@
     "url": "https://id.wikipedia.org/wiki/Kota_Pekalongan",
     "catatan": ""
    }
+  ],
+  "perumahan_elit": [
+   {
+    "url": "https://ciputradevelopment.com/properties/residential/",
+    "catatan": ""
+   }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_pusat_perbelanjaan_di_Indonesia",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "menara_gedung_tinggi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_gedung_tertinggi_di_Jawa_Tengah",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_gedung_tertinggi_di_Jawa_Tengah",
+    "catatan": ""
+   },
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Pekalongan",
+    "catatan": ""
+   },
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Pekalongan",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [
+  "CitraGarden Pekalongan"
+ ],
+ "perumahan": [
+  "Perumahan Kwayangan",
+  "Perumahan Pisma Griya Permai",
+  "Perumahan Puri"
+ ],
+ "mall": [
+  "Lippo Plaza Pekalongan",
+  "Plaza Pekalongan",
+  "Pekalongan Square",
+  "Pekalongan Square - Ramayana",
+  "Transmart Pekalongan",
+  "Pasar Banjarsari"
+ ],
+ "gedung_perkantoran": [
+  "Astra Daihatsu Pekalongan",
+  "BNI",
+  "Bank Jateng",
+  "AZKO Informa Pekalongan",
+  "Pasar Wiradesa"
+ ],
+ "apartemen": [
+  "Hotel Marlin"
+ ],
+ "menara_gedung_tinggi": [
+  "Hotel Dafam Pekalongan",
+  "PT. Perhutani Cab Pekalongan"
+ ],
+ "hotel": [
+  "Hotel Amandaru",
+  "Hotel Horison",
+  "Hotel Dafam",
+  "Hotel Aston City Pekalongan",
+  "Hotel The Sidji Pekalongan",
+  "Hotel Namira Syariah",
+  "Hotel KHAS Pekalongan",
+  "ASTON Pekalongan Syariah Hotel & Conference Center",
+  "Hotel Dafam Pekalongan",
+  "Hotel Horison Pekalongan",
+  "Hotel Damai",
+  "Hotel Nirwana Pekalongan",
+  "Hotel Santika Pekalongan"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Wali Kota Pekalongan",
+  "Badan Kepegawaian, Pendidikan dan Pelatihan Daerah Kota Pekalongan",
+  "BPN Kota Pekalongan",
+  "Dinas Kependudukan dan Pencatatan Sipil Kota Pekalongan",
+  "Dinas Komunikasi dan Informatika Kota Pekalongan",
+  "Dinas Sosial P2KB (DINSOSP2KB) Kota Pekalongan",
+  "Dinperinaker Kota Pekalongan",
+  "Inspektorat Kota Pekalongan",
+  "Kantor Kepala Desa Wonorejo",
+  "Kementerian Agama Kota Pekalongan",
+  "Satpol P3KP Kota Pekalongan",
+  "Badan Pendapatan Keuangan dan Aset Daerah Kota Pekalongan",
+  "Bappeda Kota Pekalongan",
+  "Kantor DPRD Kota Pekalongan",
+  "Kejaksaan Negeri Kota Pekalongan",
+  "Dinas Perumahan Rakyat Dan Kawasan Permukiman",
+  "Dinas Perdagangan, Koperasi dan UKM Kota Pekalongan",
+  "Gedung Sekretariat Daerah Kota Pekalongan",
+  "Kantor Kesbangpol Kota Pekalongan",
+  "Kantor Komisi Pemilihan Umum Kota Pekalongan",
+  "KPKNL Pekalongan",
+  "Kantor Kecamatan Pekalongan Barat",
+  "Kantor Kecamatan Pekalongan Selatan",
+  "Kantor Kecamatan Pekalongan Timur",
+  "Kantor Kecamatan Pekalongan Utara"
+ ],
+ "rumah_sakit": [
+  "RS Islam PKU Muhammadiyah Pekajangan",
+  "RS Prima Sehat Pekalongan",
+  "RS Umum Daerah Kesesi Pekalongan",
+  "RS Umum Daerah Kajen Kabupaten Pekalongan",
+  "RS Ibu dan Anak Aisyiyah Pekajangan Pekalongan",
+  "RSUD Bendan",
+  "RS Aro Pekalongan",
+  "RS Budi Rahayu",
+  "RS H.A Zaky Djunaid",
+  "RS Karomah Holistic",
+  "RS Hermina Pekalongan",
+  "RS Siti Khodijah Pekalongan",
+  "RSIA Anugerah Pekalongan",
+  "RS Khodijah",
+  "RSUD Bendan Kota Pekalongan",
+  "RSUD Kraton Kab. Pekalongan",
+  "RSIA AISYIYAH PEKAJANGAN",
+  "Rumah Sakit Hermina Pekalongan",
+  "RSI Pekajangan",
+  "Rumah Sakit Bedah ARO"
+ ],
+ "klinik": [
+  "Puskesmas Tirto",
+  "Klinik Kecantikan Naavagreen Pekalongan"
+ ],
+ "kampus": [
+  "Universitas Pekalongan",
+  "STMIK Widya Pratama",
+  "Universitas Islam Negeri K.H. Abdurrahman Wahid - Kampus I",
+  "Universitas Islam Negeri K.H. Abdurrahman Wahid - Kampus II"
+ ],
+ "sekolah": [
+  "MAN Insan Cendekia Pekalongan",
+  "SMP Negeri 13 Pekalongan",
+  "SMK Muhammadiyah Pekalongan",
+  "Thibbil Qulub Assimbani",
+  "SD Islam Nusantara Pekalongan",
+  "SD Masehi",
+  "MAN 1 Pekalongan",
+  "SDIT Plus Mutiara Umat",
+  "SMA Negeri 1 Petungkriyono",
+  "SMA Negeri 1 Sragi",
+  "MTS Muhammadiyah Kajen",
+  "SD Negeri 01 Kepatihan",
+  "SD Negeri Kandang Panjang 01",
+  "SD Negeri Kandang Panjang 02",
+  "SD Negeri Keputran 06",
+  "SD Negeri Keputran 06 - Kampus 2",
+  "SD Negeri Tirto 03",
+  "SMA 2 Kesesi",
+  "SMA 2 Peninggaran",
+  "SMA Negeri 1 Bojong",
+  "SMA Negeri 1 Doro",
+  "SMA Negeri 1 Kajen",
+  "SMA Negeri 1 Kandangserang",
+  "SMA Negeri 1 Pekalongan",
+  "SMA Negeri 2 Pekalongan",
+  "SMA Negeri 3 Pekalongan",
+  "SMA Negeri 4 Pekalongan",
+  "SMA Santo Bernadus",
+  "SMK Medika",
+  "SMK Negeri 1 Pekalongan",
+  "SMK Negeri 2 Pekalongan",
+  "SMK Negeri 3 Pekalongan",
+  "SMK Negeri 4 Pekalongan",
+  "SMP Negeri 1 Pekalongan",
+  "SMP Negeri 10 Pekalongan",
+  "SMP Negeri 11 Pekalongan",
+  "SMP Negeri 12 Pekalongan",
+  "SMP Negeri 14 Pekalongan",
+  "SMP Negeri 15 Pekalongan",
+  "SMP Negeri 16 Pekalongan",
+  "SMP Negeri 17 Pekalongan",
+  "SMP Negeri 2 Pekalongan",
+  "SMP Negeri 3 Pekalongan",
+  "SMP Negeri 4 Pekalongan",
+  "SMP Negeri 5 Pekalongan",
+  "SMP Negeri 6 Pekalongan",
+  "SMP Negeri 7 Pekalongan",
+  "SMP Negeri 8 Pekalongan",
+  "SMP Negeri 9 Pekalongan",
+  "SMP Pius Pekalongan",
+  "SD Muhammadiyah kajen",
+  "SMA Negeri 1 Wiradesa",
+  "SMP N 1 Wiradesa"
+ ],
+ "bank": [
+  "PT. Taspen (Persero) Pekalongan",
+  "BNI",
+  "KSPPS SM NU Pekalongan",
+  "PermataBank",
+  "Bank Jateng",
+  "BTM Kajen"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Kiyo Gelato & Coffee",
+  "Kopi Kenangan - Pekalongan",
+  "The Fresh Raja Ampat Restaurant",
+  "Warmindo 86",
+  "House of Blues",
+  "Janji Jiwa - Pekalongan",
+  "Janji Jiwa - Wiradesa",
+  "RM Selaras",
+  "TOMORO Coffee - Pekalongan",
+  "Mie Gacoan - Pekalongan",
+  "Mie Gacoan - Pekalongan 2",
+  "Pizza Hut - Pekalongan",
+  "Cafe & Beyond",
+  "Nasi Kuning Bang Ali",
+  "Bakso dan Soto Sampurna \"Pak Rohani\"",
+  "Garang Asem H. Masduki",
+  "Sop Buntut - Bu Leman",
+  "Spesial Soto Boyolali (SSB) Hj. Hesti - Pekalongan"
+ ],
+ "supermarket": [
+  "Super Indo Dokter Wahidin",
+  "Super Indo Gajah Mada"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Pekalongan",
+  "Sragi",
+  "Terminal Kota Pekalongan"
+ ],
+ "pabrik": [
+  "Pabrik Batik Bugisan",
+  "Pabrik Kapas PT. Lodji Textile Industry",
+  "Pabrik Limun Oriental",
+  "Futsal Wiradesa",
+  "Pasar Hewan Wiradesa",
+  "PT. Kesmatex",
+  "Rice Mill",
+  "SPPBE"
+ ],
+ "sarana_olahraga": [
+  "GOR Jetayu Pekalongan",
+  "Stadion Hoegeng",
+  "Stadion Mandala Krida"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Islamic Center",
+  "Masjid Agung Kauman Pekalongan"
+ ]
 }

@@ -243,6 +243,228 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Tanjung_Jabung_Barat",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Tanjung_Jabung_Barat",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Imigrasi Kuala Tungkal",
+  "Kantor Kepala Desa Lubuk Lawas",
+  "Bank Jambi Cabang Kuala Tungkal",
+  "BRI Cabang Kuala Tungkal",
+  "Kantor BUMDes Bina Karya Bersama",
+  "Kantor Bupati Tanjung Jabung Barat",
+  "Kantor Camat Kuala Betara",
+  "Kantor Camat Tungkal Ulu",
+  "Kantor Lurah Pelabuhan Dagang",
+  "Kantor Camat Batang Asam",
+  "Kantor Camat Betara",
+  "Kantor Camat Bram Itam",
+  "Kantor Camat Merlung",
+  "Kantor Camat Muara Papalik",
+  "Kantor Camat Pengabuan",
+  "Kantor Camat Renah Mendaluh",
+  "Kantor Camat Seberang Kota",
+  "Kantor Camat Senyerang",
+  "Kantor Camat Tebing Tinggi",
+  "Kantor Camat Tungkal Ilir",
+  "Kantor Desa Pematang Lumut",
+  "Kantor Desa Pematang Tembesu",
+  "Kantor Desa Pembengis",
+  "Kantor Desa Sungai Badar",
+  "Kantor Desa Sungai Baung",
+  "Kantor Desa Taman Raja",
+  "Kantor Desa Tanjung Bojo",
+  "Kantor Desa Teluk Kulbi",
+  "Kantor Kelurahan Merlung",
+  "Kantor Kepala Desa Kampung Baru",
+  "Kantor Kepala Desa Tanjung Paku",
+  "Kantor Lurah Patunas",
+  "Kantor Lurah Tungkal 2",
+  "Kantor Kelurahan Kampung Nelayan",
+  "Kantor Lurah Tungkal IV",
+  "Pasar Buah",
+  "Sekretariat BPD Lubuk Lawas",
+  "Kantor Asosiasi Petani Berkah Mandah Lestari",
+  "Kantor Kepala Desa Dusun Mudo",
+  "Kantor Lurah"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Masa Kini",
+  "Hotel Arriyadh"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Imigrasi Kuala Tungkal",
+  "Kantor Kepala Desa Lubuk Lawas",
+  "Kantor BUMDes Bina Karya Bersama",
+  "Kantor Bupati Tanjung Jabung Barat",
+  "Kantor Camat Kuala Betara",
+  "Kantor Camat Tungkal Ulu",
+  "Kantor Lurah Pelabuhan Dagang",
+  "Aula Desa Lubuk Lawas",
+  "Kantor Camat Batang Asam",
+  "Kantor Camat Betara",
+  "Kantor Camat Bram Itam",
+  "Kantor Camat Merlung",
+  "Kantor Camat Muara Papalik",
+  "Kantor Camat Pengabuan",
+  "Kantor Camat Renah Mendaluh",
+  "Kantor Camat Seberang Kota",
+  "Kantor Camat Senyerang",
+  "Kantor Camat Tebing Tinggi",
+  "Kantor Camat Tungkal Ilir",
+  "Kantor Desa Pematang Lumut",
+  "Kantor Desa Pematang Tembesu",
+  "Kantor Desa Pembengis",
+  "Kantor Desa Sungai Badar",
+  "Kantor Desa Sungai Baung",
+  "Kantor Desa Taman Raja",
+  "Kantor Desa Tanjung Bojo",
+  "Kantor Desa Teluk Kulbi",
+  "Kantor Kelurahan Merlung",
+  "Kantor Kepala Desa Kampung Baru",
+  "Kantor Kepala Desa Tanjung Paku",
+  "Kantor Lurah Patunas",
+  "Kantor Lurah Tungkal 2",
+  "Perkantoran Pemda Tanjung Jabung Barat",
+  "Aula Desa Taman Raja",
+  "DPRD Tanjung Jabung Barat",
+  "Kantor Kelurahan Kampung Nelayan",
+  "Kantor Lurah Tungkal IV"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah KH. Daud Arif",
+  "RS Umum Daerah Suryah Khairuddin",
+  "RSUD KH Daud Arif",
+  "Praktek Dokter Spesialis Mata Dr. Ika Setyaningrum, Sp.M",
+  "RSUD Suryah Khairuddin"
+ ],
+ "klinik": [
+  "Puskesmas I",
+  "Puskesmas Pembantu Taman Raja"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "MTs Al-Baqiyatus Shalihat",
+  "SD Negeri 187 Brasau",
+  "SD Negeri 53 Tanjung Paku",
+  "SD Negeri 139 Taman Raja",
+  "SD Negeri 156 Lubuk Lawas",
+  "SD Negeri 167 Badang",
+  "SD Negeri 23 Tebing Tinggi",
+  "SD Negeri 43 Tanjung Senjulang",
+  "SD Negeri 90 Kuala Dasal",
+  "SMA Negeri 3 Tanjung Jabung Barat",
+  "Al Baqiyatus Shalihat",
+  "SMP Negeri 1 Betara",
+  "Sekolah MDTA Haqqul Mubin",
+  "SMK Negeri Merlung",
+  "Madrasah Diniyah Takmiliyah Awwaliyah Nurul Falah"
+ ],
+ "bank": [
+  "BCA Kuala Tungkal",
+  "Maybank Tungkal",
+  "Bank Jambi Cabang Kuala Tungkal",
+  "BNI Kuala Tungkal",
+  "BRI Cabang Kuala Tungkal"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Seblak Rissa",
+  "Warung"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Pelabuhan Ferry Kuala Tungkal"
+ ],
+ "pabrik": [
+  "PT. Palma Abadi"
+ ],
+ "sarana_olahraga": [
+  "Stadion Karya Bhakti Kuala Tungkal"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Raya At-Taqwa",
+  "Masjid Agung"
+ ]
 }

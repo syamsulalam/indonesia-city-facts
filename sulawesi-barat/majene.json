@@ -243,6 +243,114 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Majene",
     "catatan": ""
    }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Majene",
+    "catatan": ""
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "Kantor Bupati Majene"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Kabupaten Majene",
+  "RS Pratama Salutambung"
+ ],
+ "klinik": [
+  "POSTU"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "GEDUNG SMPN 02 MAJENE",
+  "GEDUNG SMPN 03 MAJENE",
+  "MTSN",
+  "SMK 2 MAJENE",
+  "SMPN 02 MAJENE",
+  "SMPN 03 MAJENE",
+  "SDN 2 Kampung Baru, Majene",
+  "SDN 24 SALEPPA MAJENE",
+  "SDN 04 TANJUNG BATU",
+  "Sekolah Luar Biasa ABCD Aisyiyah",
+  "SMK Maritim Al-Qadri Majene",
+  "SMK Negeri 5 Majene"
+ ],
+ "bank": [
+  "BANK BRI CABANG MAJENE"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Minum traditional Sara'ba",
+  "Traditional Indonesian sa\"ba"
+ ],
+ "supermarket": [
+  "Amazone Rangas"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Tribun Stadion Prasyamya Majene",
+  "GEDUNG OLAHRAGA MAJENE"
+ ],
+ "tempat_ibadah_besar": [
+  "MASJID RAYA RAIDATUL ABIDIN",
+  "Masjid Agung Raudhatul Abidin"
+ ]
 }

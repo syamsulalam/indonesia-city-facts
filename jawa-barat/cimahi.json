@@ -251,6 +251,352 @@
     "url": "https://id.wikipedia.org/wiki/Kota_Cimahi",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Cimahi",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pertemuan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Duta Regency",
+  "Alam Asri Residence",
+  "Arcadia Regency",
+  "Bukit Indah Residence",
+  "Bukit Permana Residence",
+  "Casa Blanca Residence",
+  "Citose de Residence",
+  "Citra Alam Townhouse",
+  "Cluster Budi Asri Blok D",
+  "Cluster Budi Indah 22",
+  "Green Aqila",
+  "Kiara Green Residence",
+  "Kolmas Regency",
+  "Mutiara Regency",
+  "Nuansa Asri Residence",
+  "Perumahan Budi Indah",
+  "Perumahan Kota Mas Cimahi",
+  "Perumahan Lumbung Padi Merah",
+  "Pesona Asih Village Cipageran",
+  "Setramas Residence",
+  "The Residence @ Gunung Batu"
+ ],
+ "mall": [
+  "Cimahi Mall"
+ ],
+ "gedung_perkantoran": [
+  "O!Save",
+  "Gedung Graha Vidya Chandra",
+  "Kantor Kecamatan Cimahi Utara",
+  "Ruko Duta Regensy",
+  "Pimpinan Daerah Muhammadiyah Kota Cimahi",
+  "Ruko Duta Regency"
+ ],
+ "apartemen": [
+  "Apartemen The Edge"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Simply Valore Hotel"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Kecamatan Cimahi Utara",
+  "Pemkot Kota Cimahi Gedung C",
+  "Dinas Sosial Provinsi Jawa Barat",
+  "Gedung Sasana Krida",
+  "Kantor Kelurahan Cibeber",
+  "Kantor Kelurahan Cigugur Tengah",
+  "Kantor Pajak",
+  "Aula BMTI",
+  "Kantor Kelurahan Cibeureum",
+  "Kantor Kelurahan Melong",
+  "Pemkot Kota Cimahi gedung A",
+  "Pemkot Kota Cimahi Gedung B",
+  "PPPPTK Bidang Mesin dan Teknik Industri"
+ ],
+ "rumah_sakit": [
+  "RSUD Cibabat",
+  "RS Avisena Cimahi",
+  "RS Dustira",
+  "RS Kasih Bunda",
+  "RS Mitra Anugrah Lestari",
+  "RS Mitra Kasih",
+  "RS Unjani Cimahi",
+  "RS Baros Cimahi",
+  "Rumah Sakit Dustira",
+  "Puskesmas Cipageran",
+  "Rumah Sakit Mitra Kasih",
+  "RSU Avisena",
+  "Rumah Sakit Umum Daerah Cibabat",
+  "Puskesmas Cimahi Tengah",
+  "RS Mitra Anugrah Lestari Cimahi",
+  "Rumah Sakit Baros",
+  "Rumah Sakit Gigi dan Mulut Pendidikan Unjani",
+  "KSR"
+ ],
+ "klinik": [
+  "Puskesmas Cigugur Tengah",
+  "FKTP Klinik Siliwangi",
+  "Puskesmas Cimahi Utara",
+  "Klinik Cimahi Sehat",
+  "Laboratorium Klinik Pramita Cimahi",
+  "Laboratorium Klinik Prodia Cimahi",
+  "Puskesmas Cibeureum",
+  "Puskesmas Padasuka",
+  "Klinik Dr Nur",
+  "Klinik Kasih Bunda Cimahi",
+  "Klinik Luhur Medika",
+  "Klinik Yudisman Cimahi",
+  "Puskesmas Melong Asih"
+ ],
+ "kampus": [
+  "Universitas Jenderal Achmad Yani",
+  "STIKES Achmad Yani",
+  "Stikes budi luhur",
+  "STAI Siliwangi Bandung",
+  "Akademi Fisioterapi Rumah Sakit Dustira",
+  "Poltekkes Kemenkes Jurusan Analis Kesehatan",
+  "Politeknik TEDC Bandung"
+ ],
+ "sekolah": [
+  "Sekolah Menengah Atas Negeri 2 Cimahi",
+  "SMAN 2 Cimahi",
+  "SMP Negeri 1 Cimahi",
+  "SMPN 3 Cimahi",
+  "Mts Asih Putera",
+  "SD Negeri Cipager Mandiri 2",
+  "SDN Baros Mandiri 7",
+  "Sekolah Menengah Atas Taruna Nusantara Kampus Cimahi",
+  "SMA Negeri 6 Cimahi",
+  "SMP Negeri 4 Cimahi",
+  "SMP PGRI 4 Cimahi",
+  "Madrasah Aliyah Multiteknik Asih Putera",
+  "MAN Cimahi",
+  "MI Asih Putera",
+  "SD Baros Mandiri 1",
+  "SD Negeri Setiawarga",
+  "SD Negeri Sukanampa",
+  "SD Plus Nurul Aulia",
+  "SDN Cibabat Mandiri 2",
+  "SDN Cibabat Mandiri 3",
+  "SDN MELONG MANDIRI 1",
+  "SDN Melong Mandiri 3",
+  "SDN Melong Mandiri 7",
+  "Sekolah Dasar Negeri Cibeber 3",
+  "Sekolah Dasar Negeri Linggabudi",
+  "Sekolah Menengah Atas Negeri 4 Cimahi",
+  "Sekolah Menengah Pertama Negeri 2 Cimahi",
+  "Sekolah Menengah Pertama Negeri 3 Cimahi",
+  "Sekolah Menengah Pertama Negeri 8 Cimahi",
+  "Sekolah Menengah Pertama Wiyata Bakti",
+  "Sekolahh Dasar Negeri Cihapit",
+  "SMA N 3 Cimahi",
+  "SMAN 5 Cimahi",
+  "SMK Negeri 3 Cimahi",
+  "SMK PGRI 1 Cimahi",
+  "SMP Budi Luhur",
+  "SMP Negeri 6 Cimahi",
+  "SMP Negeri 7 Cimahi",
+  "SMP Pasundan 1 Cimahi",
+  "SMPN 10 Cimahi",
+  "TK Aisyiah 4",
+  "Madrasah Tsanawiyah Asih Putera Cimahi",
+  "MI - MTs - MA Nurul Falah Kota Cimahi",
+  "SD Juara Cimahi",
+  "SD Langensari Cimahi",
+  "SD Negeri Melong Asih 4,5,7,8",
+  "SDK-SMPK BPK Penabur Cimahi",
+  "SDN Baros Mandiri 2",
+  "SDN Melong Mandiri 2",
+  "SMAN 1 Cimahi",
+  "SMK Negeri 1 Cimahi",
+  "SMK Sangkuriang 1 Cimahi",
+  "SMK Sangkuriang 2 Cimahi",
+  "SMK TI Garuda Nusantara Cimahi",
+  "SMK TI Pembangunan Kota Cimahi",
+  "SMP Muslimin Cibeureum",
+  "SMP PGRI Cibeureum",
+  "SMP Santo Mikael",
+  "STM PUSDIKHUBAD",
+  "TK Kristen - SD Swasta Makedonia Cibeureum",
+  "Yayasan Tarbiyatul Islam Ar Riyadl Cibeureum"
+ ],
+ "bank": [
+  "BRI",
+  "Bank Central Asia",
+  "BNI",
+  "Bank BJB",
+  "BCA"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "fajarphoria",
+  "TOMORO Coffee",
+  "Ruang Jumpa co.",
+  "Waroeng Titik Kumpul",
+  "KEDAI KULINER PATUNG DUA MACAN",
+  "TEMU KITA COFFEE TERRACE",
+  "Truss Cofee",
+  "Kopi Kenangan",
+  "Point Coffee",
+  "Starbucks",
+  "Chatime",
+  "Mie Gacoan",
+  "Ngopi Doeloe",
+  "Pizza Hut",
+  "Wizzmie",
+  "Katsunyaka",
+  "Mie Setan Cijerah",
+  "Alam Sunda",
+  "Bebek dan Ayam Kampung Mas Budi",
+  "Kopi Insight",
+  "Sunda Nikmat",
+  "Yoshinoya"
+ ],
+ "supermarket": [
+  "Borma",
+  "Super Indo",
+  "Yogya",
+  "Cimahi Square",
+  "TOKO ABI",
+  "Transmart",
+  "Ananda Cimahi",
+  "Kedai Pramuka"
+ ],
+ "gedung_pertemuan": [
+  "Gedung Graha Vidya Chandra"
+ ],
+ "hub_transportasi": [
+  "Cimahi",
+  "Pasar Antri",
+  "Terminal Cimindi",
+  "Terminal Pasar Atas Cimahi",
+  "Terminal Citeureup"
+ ],
+ "pabrik": [
+  "Cihanjuang Inti Teknik",
+  "SND Racing",
+  "PT Dewasutratex II Cimahi"
+ ],
+ "sarana_olahraga": [
+  "Sangkuriang",
+  "Velodrome Cimahi",
+  "Cibeureum Futsal 227",
+  "GOR Januar Sports",
+  "Stadion Sangkuriang",
+  "Lapang Basket",
+  "Lapang Voli"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Cimahi",
+  "Pura Agung Wira Loka Natha"
+ ]
 }

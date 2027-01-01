@@ -235,6 +235,294 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Sidenreng_Rappang",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Sidenreng_Rappang",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "BTN Chayra Residence",
+  "komplex perumahan pepabri",
+  "perumahan rezki ayu resident",
+  "perumahan seribu"
+ ],
+ "mall": [],
+ "gedung_perkantoran": [
+  "PERUMDA TIRTA SAROMASE",
+  "Kantor Kelurahan Arawa Bojoe",
+  "SDN 1 AMPARITA"
+ ],
+ "apartemen": [
+  "Rumah Susun Sederhana Sidrap"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "\"J\" a r a t e n g",
+  "Hotel grand Sidny"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Desa Lainungan",
+  "Kantor Kepala Desa Ciro-ciroe",
+  "Kantor Bupati Sidenreng Rappang",
+  "KANTOR DESA LISE",
+  "Kantor Camat Panca Lautang",
+  "Kantor Kelurahan Arawa Bojoe",
+  "Kantor Desa Cenran",
+  "kantor dprd sidenreng rappang",
+  "Kantor Kecamatan Watang Sidenreng",
+  "Kantor Kelurahan Empagae",
+  "kantor lurah",
+  "PT.MALINDO BLLK",
+  "Kantor Kecamatan Panca Rijang",
+  "Kantor Kelurahan Rappang",
+  "Kantor PU"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Arifin Nu'mang",
+  "RS Umum Daerah Nene Mallomo",
+  "RS Umum Anugrah Pangkajene",
+  "RS Adinda Medical Centre",
+  "Puskesmas Amparita",
+  "Puskesmas Baranti",
+  "Puskesmas Barukku",
+  "Puskesmas Belawae",
+  "Puskesmas Bilokka",
+  "Puskesmas Dongi",
+  "Puskesmas Empagae",
+  "Puskesmas Lancirang",
+  "Puskesmas Manisa",
+  "Puskesmas Pangkajene",
+  "Puskesmas Rappang",
+  "Puskesmas Tanru Tedong",
+  "RS. Nene Mallomo",
+  "Puskesdes Lalebata",
+  "Puskesmas Kulo",
+  "RS. Arifin Nu'mang"
+ ],
+ "klinik": [
+  "Puskesmas Pembantu Ciro-ciroe",
+  "Puskesmas Bilokka",
+  "Puskesmas Lawawoi",
+  "POSKESDES DESA TEPPO",
+  "Poskesdes"
+ ],
+ "kampus": [
+  "Universitas Ichsan Sidenreng Rappang",
+  "STISIP Muhammadiah Sidrap",
+  "STKIP Muhammadiah Sidrap"
+ ],
+ "sekolah": [
+  "SD Negeri 2 Rappang",
+  "SD Nergeri 3 Rappang;SD Negeri 3 Rappang",
+  "SMA Negeri 1 Panca Rijang",
+  "SD Negeri 1 Bilokka",
+  "SD Negeri 2 Lainungan",
+  "SMA Negeri 1 Duapitue",
+  "SMA Negeri 1 Panca Lautang",
+  "SMA Negeri 1 Pituriawa",
+  "SMA Negeri 1 Tellulimpoe",
+  "SMA Negeri 1 Watangpulu",
+  "SMA Negeri 10 Sidrap",
+  "SMA Negeri 2 Sidrap",
+  "SMA Negeri 8 Sidrap",
+  "SMA Negeri 9 Sidrap",
+  "SMP Negeri 1 Panca Lautang",
+  "Perumahan Guru SDN 5 Bilokka",
+  "SD N 1 Tangsid",
+  "SD Negeri 1 Carawali",
+  "SD Negeri 4 Bilokka",
+  "SD Negeri 4 Carawali",
+  "SDN 5 Bilokka ( Gedung )",
+  "SMP Neg. 2 Pangsid",
+  "smp neg.6 unggulan pangsid",
+  "SMP SATAP 5 Bilokka",
+  "Kelas Unggulan Rappang",
+  "Madrasah Aliah Rappang",
+  "MTs YMPI Rappang",
+  "Perpustakaan Sekolah",
+  "SD 4",
+  "SD 4 ARAWA BOJOE",
+  "SD 6",
+  "SD Negeri 1 Rappang",
+  "SD Negeri 10 Rappang",
+  "SD Negeri 12 Rappang",
+  "SD Negeri 4 Rappang",
+  "SD Negeri 6 Rappang",
+  "SD Negeri 7 Rappang",
+  "SD Negeri 8 Rappang",
+  "SD Negeri 9 Rappang",
+  "SD NO",
+  "SD NO. AMPARITA",
+  "SD. NEG. 9",
+  "SDN 11 Rappang",
+  "SLTP NEG. 3 PANGSID",
+  "SMA Muhammadiah Panca Rijang",
+  "SMA Negeri 2 Panca Rijang",
+  "SMK neg. 1 Sidenreng",
+  "SMK Negeri 1 Panca Rijang",
+  "SMP Muhammadiah Panca Rijang",
+  "SMP Negeri 1 Panca Rijang",
+  "SMP Negeri 2 Kulo",
+  "SMP Negeri 2 Rappang",
+  "TK Dharma Wanita",
+  "TK Idhata",
+  "TK. Pertiwi"
+ ],
+ "bank": [
+  "BRI",
+  "BNI",
+  "BANK",
+  "Bank BRI Pangkajene",
+  "Bank Sulsel",
+  "BRI Unit Pangkajeje",
+  "Bank BRI Rappang",
+  "Bank BRI Unit",
+  "Bank Sul-SelBar"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "RM. CELLIE",
+  "Cafe Tenda",
+  "WARKOP DG SIJA",
+  "warung",
+  "Art Coffee",
+  "Bakso Mas Slamet",
+  "Bakso Primadona",
+  "Bonaparte Coffee House",
+  "Coto Makassar",
+  "Mang Asep",
+  "Palekko Sumber",
+  "TOngkrongan Kopi Uyeee",
+  "Warkop 77",
+  "Warkop Bang Ali",
+  "Warung Citra"
+ ],
+ "supermarket": [
+  "Misi Pasar Raya",
+  "Alfa Midi",
+  "Galapuang"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Terminal Pangkajene"
+ ],
+ "pabrik": [
+  "H. Anwar",
+  "penggiliing padi",
+  "penggiling padi",
+  "usaha mebel",
+  "gudang semen tiga roda",
+  "Sanggar Industri Kecil \"Nene Mallomo\""
+ ],
+ "sarana_olahraga": [
+  "Lapangan Sepak Bola Lainungan",
+  "LAPANGAN KAPITANG BOLONG",
+  "Sirkuit Puncak Mario",
+  "Stadion Ganggawa"
+ ],
+ "tempat_ibadah_besar": [
+  "Mesjid Raya Rappang",
+  "Masjid Raya Pangkajene",
+  "Masjid Agung",
+  "Masjid Raya Empagae",
+  "Masjid Raya Rappang"
+ ]
 }

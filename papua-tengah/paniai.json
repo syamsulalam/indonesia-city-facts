@@ -219,6 +219,108 @@
     "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=36&pemda=03",
     "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Paniai",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "KOMINFO"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "Kantor Distrik Paniai Timur"
+ ],
+ "rumah_sakit": [
+  "RS Umum Nabire",
+  "Puskesmas Komopa",
+  "RSUD Paniai",
+  "Puskesmas Enarotali"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "SMA YPPGI Enarotali",
+  "SD INPRES KOMOPA",
+  "SD YPPGI Enarotali",
+  "SD Negeri Enarotali",
+  "SMA Negeri 1 Paniai",
+  "SMA Negeri 2 Paniai",
+  "SMA Negeri 3 Paniai",
+  "SMP Negeri 1 Paniai Timur",
+  "SD YPPK St. Michael Enarotali",
+  "SMP Negeri 1 Aradide",
+  "SMK YAMEWA Enarotali",
+  "SD YPPGI Kebo I",
+  "SD YPPGI Kebo II",
+  "SD YPPK Biamoma",
+  "SD YPPK Komopa",
+  "SMK Karel Gobai, Paniai",
+  "SMP Negeri 1 Kebo",
+  "SMP YPPGI Enarotali",
+  "STP Einer Mickelson Manataidagi"
+ ],
+ "bank": [
+  "Bank Papua Cabang Enarotali"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Enarotali",
+  "Bandar Udara Kebo",
+  "Homeyo",
+  "Eaopoto",
+  "Bandar Udara Obano",
+  "Bogobaida",
+  "Dadou",
+  "Komopa",
+  "Duma"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

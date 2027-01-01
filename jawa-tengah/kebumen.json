@@ -267,6 +267,506 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Kebumen",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_pusat_perbelanjaan_di_Indonesia",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Kebumen",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Griya Prajamukti"
+ ],
+ "mall": [
+  "Trio Mall Kebumen",
+  "Pasar Wonokriyo",
+  "Toserba Jadi Baru",
+  "Affa Supermarket",
+  "Toko Putra Baru",
+  "Jadi Baru Kebumen",
+  "RITA Pasaraya"
+ ],
+ "gedung_perkantoran": [
+  "Distributor Susu Kidcamile dan Gomilk Jateng",
+  "Herona Express",
+  "KALOG Ekspress",
+  "Lintas Nusantara Perdana",
+  "Kampoeng ETNIK Kebumen",
+  "Pasar Kabekelan Prembun",
+  "Pasar Karanganyar Kebumen",
+  "Pasar Kutowinangun Kebumen",
+  "Pasar Prembun Kebumen"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Trio Azana Style Hotel Kebumen",
+  "Mexolie Hotel",
+  "Meotel Kebumen",
+  "Permata Hotel",
+  "Hotel Sinar",
+  "Hotel Candisari",
+  "Istana Hotel, Restaurant & Bakery"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Desa Mrentul",
+  "Kantor Desa Tambakrejo",
+  "Kantor Kelurahan Merden",
+  "KPP Pratama Kebumen",
+  "Puskesmas Kecamatan Ayah 1",
+  "Kantor Desa Banyuroto",
+  "Kantor Desa Tlogosari",
+  "Kantor Kecamatan Ayah",
+  "Kantor Kecamatan Buluspesantren",
+  "Kantor Kelurahan Candirenggo",
+  "Kantor Kelurahan Demangsari",
+  "Kantor Kelurahan Kalisari",
+  "Jatijajar",
+  "Kantor Kelurahan Jatijajar",
+  "Kantor Kelurahan Mangunweni",
+  "KUA Kecamatan Ayah",
+  "Balai Desa",
+  "Balai Desa Ambalresmi",
+  "Balai Desa Benerwetan",
+  "Balai Desa Bonjok Kidul",
+  "Balai Desa Kertodeso",
+  "BALAI DESA MANGUNRANAN",
+  "Balai Desa Mirit",
+  "Balai Desa Patuk Rejomulyo",
+  "Balai Desa Pekutan",
+  "Balai Desa Pujodadi",
+  "Balai Desa Rowo",
+  "Balai Desa Sidoluhur",
+  "Balai Desa Sinungrejo",
+  "Balai Desa Sirnoboyo",
+  "Balai Desa Sitibentar",
+  "Balai Desa Tlogorejo",
+  "Balai Desa Wergonayan",
+  "Balai Desa Wirogaten",
+  "BPP Bonorowo",
+  "BPP Kecamatan Ambal",
+  "Dinas Pendidikan UPT Kec. Kemiri",
+  "Kantor Balai Desa Ambalkliwonan",
+  "Kantor Balai Desa BENER KULON",
+  "KANTOR BALAI DESA BONJOKLOR",
+  "Kantor Balai Desa PENEKET",
+  "Kantor Balai Desa Pucangan",
+  "Kantor Camat Bonorowo",
+  "Kantor Desa Ambalkebrek",
+  "Kantor desa patukgawemulyo",
+  "Kantor Desa Rantewringin",
+  "Kantor Desa Selotumpeng",
+  "Kantor Desa Singosari",
+  "Kantor Desa Tunggalroso",
+  "Kantor Kecamatan Ambal",
+  "Kantor Kelurahan Gemeksekti",
+  "KBIH NU Kab Kebumen",
+  "Koramil Bonorowo",
+  "KUA Kecamatan Mirit",
+  "Pendopo Bupati Kebumen",
+  "Pendopo Rumah Dinas Bupati",
+  "Sekretariat Kampung Jawa Kebumen",
+  "UPT Dinas Pendidikan Bonorowo",
+  "UPT Dinas Pendidikan Kecamatan Buluspesantren",
+  "UPT Pendidikan Kec. Ambal",
+  "Balaidesa Purwodeso",
+  "BPS Kabupaten Kebumen",
+  "Dinas Perhubungan Kebumen",
+  "Gedung Pertemuan Setda",
+  "Kantor DPRD Kebumen",
+  "Kantor Kecamatan Petanahan",
+  "Kantor Sekda Kebumen dan Dinas",
+  "Rumah Dinas Wakil Bupati"
+ ],
+ "rumah_sakit": [
+  "RS Umum PKU Muhammadiyah Sruweng",
+  "RS Umum PKU Muhammadiyah Petanahan Kebumen",
+  "RS Umum Daerah dr. Soedirman Kabupaten Kebumen",
+  "RS Umum Purwogondo",
+  "RS Umum PKU Muhamadiyah Gombong",
+  "RS Umum Permata Medika Kebumen",
+  "RS Umum Purbowangi",
+  "RS Umum Daerah Prembun",
+  "RS Umum PKU Muhammadiyah Kutowinangun",
+  "RS Umum Palang Biru Gombong",
+  "RS Umum Wijayakusuma",
+  "Rumah Sakit Dr. Soedirman Kebumen",
+  "Balai Penyuluhan KB Kec. Sruweng",
+  "Ascendia Disabilitas Center",
+  "Rumah Sakit khusus anak wijaya kusuma",
+  "Rumah Sakit Permata Medika",
+  "PKU Muhammadiyah Gombong",
+  "PUSKESMAS SRUWENG",
+  "RSUD Prembun Kebumen",
+  "Poliklinik Desa Pasarsenen",
+  "Polindes Desa Purwodeso",
+  "Puskesmas Karanganyar",
+  "Puskesmas Petanahan",
+  "RS PKU Muhammadiyah Petanahan",
+  "Hospital",
+  "RS Palang Biru"
+ ],
+ "klinik": [
+  "Puskesmas Kecamatan Ayah 1",
+  "Poskesdes Mrentul",
+  "Puskesmas Ambal 1",
+  "Puskesmas Bonorowo",
+  "Puskesmas Pembantu Ambarwinangun"
+ ],
+ "kampus": [
+  "Universitas Putra Bangsa Kebumen",
+  "AMIK PGRI Kebumen",
+  "Politeknik Piksi Ganesha Indonesia",
+  "STIKES Muhammadiyah Gombong",
+  "STT Muhammadiyah Kebumen",
+  "Universitas Muhammadiyah Gombong",
+  "Institut Agama Islam Nahdlatul Ulama",
+  "Universitas Sebelas Maret Kampus VI PGSD Kebumen",
+  "Islamic Center Kebumen",
+  "Islamic Center"
+ ],
+ "sekolah": [
+  "SMK Ma'arif Nadhatul Ulama Kebumen",
+  "SMK TKM Teknik Kebumen",
+  "MTs Buluspesantren",
+  "SMP Muhammadiyah 2 Kebumen",
+  "SMK Ma'arif 4 Kebumen",
+  "SD Negeri 2 Karanggedang",
+  "SMP Negeri 1 Buluspesantren",
+  "SD Negeri Rantewringin",
+  "SD Negeri Tambakrejo",
+  "SD NEGERI 1 BANYUROTO",
+  "SMP Negeri 1 Kebumen",
+  "Kompleks SMP 1, SMP 2, SMK Bina Karya 1 Karanganyar",
+  "MAN 1 Kebumen",
+  "MI Muhammadiyah Redisari",
+  "SD Negeri 1 Bocor",
+  "SD Negeri 1 Petanahan",
+  "SD Negeri 2 Bocor",
+  "SD Negeri Tanjungrejo",
+  "SDN 1 Jatijajar",
+  "SDN 1 Patukgawemul",
+  "SDN Kewangunan I",
+  "SDN Kewangunan II",
+  "SMA Negeri 1 Gombong",
+  "SMA Negeri 1 Karanganyar",
+  "SMA Negeri 1 Kebumen",
+  "SMA Negeri 1 Kutowinangun",
+  "SMA Negeri 2 Kebumen",
+  "SMK Batik Sakti 2 Kebumen",
+  "smk maarif 6 kebumen",
+  "SMK Negeri 1 Gombong",
+  "SMK Negeri 1 Kebumen",
+  "SMK Negeri 2 Kebumen",
+  "SMP N 2 Kebumen",
+  "SMP Negeri 1 Prembun",
+  "SMP Negeri 3 Kebumen",
+  "SMP Negeri 5 Kebumen",
+  "SMP Negeri 7 Kebumen",
+  "SMP PGRI Buluspesantren",
+  "Kantor kepala Desa Karanggede",
+  "Kompleks SD N 1,2,4,7 Kutosari",
+  "Madrasah Ibtidaiyah Al Jufri",
+  "Mamba'ul Hisan Islamic Boarding School",
+  "MI dan RA Assakinah",
+  "MI Jatijajar",
+  "MI Ma'arif Mangunranan",
+  "MI Ma'arif Sirnoboyo",
+  "MI Mangunweni",
+  "MI Nurul Iman Kertodeso",
+  "MI Sultan Agung Tlogosari",
+  "MTs Al-GL-Ghazali Mirit",
+  "MTs Al-Islamiyah Balorejo",
+  "MTs GUPPI Ambal",
+  "MTs Ma'arif Pekutan",
+  "MTs Miftahul Huda Mangunranan",
+  "MTs Negeri 1 Kebumen",
+  "Mts Negeri 4 Kebumen",
+  "MTS Sultan Agung Tlogosari",
+  "PAUD Harapan Muya",
+  "Pondok Pesantren Nurul Hikmah",
+  "Pos Paud Perintis Bangsa",
+  "Pos Puad Kasih Bunda",
+  "Sd Bener Wetan",
+  "SD N 1 MANGUNRANAN",
+  "SD Negeri 1 Pekutan",
+  "SD Negeri 1 Singosari",
+  "SD Negeri 2 Pekutan",
+  "SD Negeri 2 Sidoluhur",
+  "SD Negeri 3 Mrentul",
+  "SD Negeri Bulurejo",
+  "SD Negeri Mirit",
+  "SD Negeri Peneket",
+  "SD Negeri Petangkuran",
+  "SD Negeri Rowosari",
+  "SD Negeri Selotumpeng",
+  "SD Negeri Wiromartan",
+  "SD Negri Benerwetan",
+  "SDN 1 Bonjokkidul",
+  "SDN 1 Demangsari",
+  "SDN 1 Kertodeso",
+  "SDN 1 Ngasinan",
+  "SDN 1 patukrejo",
+  "SDN 1 Tlogorejo",
+  "SDN 1 Tunggalroso",
+  "SDN 1 Wirogaten",
+  "SDN 2 Bonjikkidul",
+  "SDN 2 Candirenggo",
+  "SDN 2 Kabekelan",
+  "SDN 2 Kertodeso",
+  "SDN 2 Mrentul",
+  "SDN 2 Pujodadi, Bonorowo",
+  "SDN 2 Tunggalroso",
+  "SDN 3 Patukrejo",
+  "SDN 4 Bonjoklor",
+  "SDN Ambal 1",
+  "SDN Ambal 2",
+  "SDN Ambalkebrek",
+  "SDN Benerkulon",
+  "SDN Blengorkulon",
+  "SDN Bonorowo",
+  "SDN Candirenggo 1",
+  "SDN karanggede",
+  "SDN Patukrejomulyo",
+  "SDN Pucangan",
+  "SDN Rowo",
+  "SDN Sirnoboyo",
+  "SDN Tlogopragoto",
+  "SDN Wergonayan",
+  "SDNegeri Singoyudan",
+  "SMA Negeri 1 Buluspesantren",
+  "SMA Negeri 1 Mirit",
+  "SMA Negeri Ayah 1",
+  "SMK Al-Ghazali Mirit",
+  "SMK Batik Sakti Dua",
+  "SMK DAARUL MAKSUM KEBUMEN",
+  "SMK Negeri 1 Ambal",
+  "SMN 1 Ambal",
+  "Smp Muhammadiyah 1 Ayah",
+  "SMP Negeri 1 Mirit",
+  "SMP Negeri 1 Petanahan",
+  "SMP Negeri 2 Mirit",
+  "SMP PGRI 1 Ambal",
+  "SMP PGRI 2 Bonorowo",
+  "SMP PGRI Ayah",
+  "SMP Pius Bakti Utama Kebumen",
+  "SMPN 1 Ayah",
+  "SMPN 1 BONOROWO",
+  "TK Mekar Mulya",
+  "TK Mulimat NU",
+  "TK Nurul Iman",
+  "TK Pertiwi",
+  "TK PGRI Indah Puspita",
+  "TK PGRI MARDISIWI",
+  "TK PGRI Mawar",
+  "TK PGRI Mustika Budi",
+  "TK PGRI Nusa Bangsa",
+  "TK PGRI Sri Agung",
+  "TK PGRI Sri Gading",
+  "TK PGRI Widya Loka",
+  "TPQ An-Nur Sidoluhur Ambal",
+  "MI Maarif Purwodeso (1)",
+  "MI Maarif Purwodeso (2)",
+  "MTs At-Tauhid Jogomeran",
+  "Mts N 1 Kebumen",
+  "MTs Negeri 5 Kebumen",
+  "SD N 2 Tlogosari",
+  "SD Negeri 1 Jogomertan",
+  "SD Negeri 1 Kutosari",
+  "SD Negeri 1 Munggu",
+  "SD Negeri 2",
+  "SD Negeri 2 Kutosari",
+  "SD Negeri 3 Petanahan",
+  "SD Negeri 4 Kutosari",
+  "SD Negeri 7 Kutosari",
+  "SD Negeri Bonjoklor",
+  "SD Negeri Waluyo",
+  "SDN 1 Jerukagung",
+  "SDN 1 Mangunweni",
+  "SDN 1 Tlogosari",
+  "SDN 2 Patukgawemulyo",
+  "SDN 3 Demangsari",
+  "SDN 3 Mangunweni",
+  "SDN Purwodeso",
+  "SMA Negeri 1 Prembun",
+  "SMK Bina Karya 1 Karanganyar",
+  "SMK Farmasi",
+  "SMK Muhammadiyah 1 Ayah",
+  "SMK Tamtama, Karanganyar",
+  "SMP Muhammadiyah 1 Kebumen",
+  "SMP Negeri 1 Karanganyar",
+  "SMP Negeri 1 Klirong",
+  "SMP Negeri 2 Karanganyar",
+  "SMP Negeri 3 Karanganyar, Kebumen",
+  "SMP Taman Dewasa Kebumen",
+  "SMP Taman Dewasa. Karanganyar",
+  "SMPN 3 Ayah"
+ ],
+ "bank": [
+  "BRI",
+  "BNI",
+  "Bank BTN Kebumen",
+  "Bank BCA Kebumen",
+  "Bank BNI Kebumen",
+  "Bank BRI Ayah",
+  "Bank BRI Cabang Kebumen",
+  "Bank BNI",
+  "Bank BRI",
+  "Bank Jateng"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Mie Kiro Kebumen",
+  "RM Yunani 19",
+  "Roti'O",
+  "BIKOPI.en",
+  "Sate Ayam dan Kambing Pak Eko",
+  "Beso le cafe",
+  "Bu Sisum",
+  "Canteen",
+  "Warteg",
+  "Angkringan Ndeso",
+  "Bakso dan Mie Ayam Mahardika",
+  "Bakso dan Mie Ayam Pak Man",
+  "Bakso dan Mie Ayam Pak Rudin",
+  "Bakso Pak Slamet",
+  "Ekuivalen Coffe Demangsari",
+  "Kedai Kuliner Dorowati",
+  "Mixue",
+  "Resto Candisari",
+  "Soto Semar",
+  "Warung Japawira",
+  "Warung Makan Dahayu",
+  "Warung Sepur"
+ ],
+ "supermarket": [
+  "Depo Samijaya",
+  "Tradha Mart",
+  "Trio Mall",
+  "Kharisma Swalayan",
+  "Ratu Swalayan",
+  "Toko Baru"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Kebumen",
+  "Ijo",
+  "Kutowinangun",
+  "Prembun",
+  "Wonosari",
+  "Gombong",
+  "Karanganyar",
+  "Sruweng",
+  "Terminal Bus Kebumen",
+  "Terminal Bus Gombong",
+  "Terminal Bus Prembun",
+  "Terminal Mini Bus Kebumen"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Stadion Candradimuka",
+  "Gedung Pertemuan Juang 45 Kebumen",
+  "GOR Gembira Kebumen",
+  "Gedung Serbaguna Desa Mrentul",
+  "Lapangan Sudimoro",
+  "Bintang Sport Centre",
+  "Lapangan Pacuan Kuda Krido Turonggo"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Kebumen"
+ ]
 }

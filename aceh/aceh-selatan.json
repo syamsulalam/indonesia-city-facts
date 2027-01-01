@@ -227,6 +227,96 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Aceh_Selatan",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Aceh_Selatan",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "SPBU Bakongan"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [],
+ "rumah_sakit": [
+  "RS Umum Daerah Dr. H. Yulidin Away",
+  "RS Cahaya Sehat",
+  "RSUD Yawaluddin Away",
+  "RSUD Yulidin Away"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "SMA Negeri 1 Bakongan",
+  "SMA Negeri 1 Bakongan Timur",
+  "SMA Negeri 1 Kluet Selatan",
+  "SMA Negeri 1 Kluet Tengah",
+  "SMA Negeri 1 Kluet Timur",
+  "SMA Negeri 1 Kluet Utara",
+  "SMA Negeri 1 Meukek",
+  "SMA Negeri 1 Samadua",
+  "SMA Negeri 1 Sawang",
+  "SMA Negeri 1 Tapaktuan",
+  "SMA Negeri 1 Trumon Timur",
+  "SMA Negeri 2 Kluet Utara",
+  "SMA Negeri 2 Meukek",
+  "SMA Negeri 2 Tapaktuan",
+  "SMA Negeri 3 Kluet Utara",
+  "SMA Unggul Hidayatul Ilmi",
+  "MIS Panton Pawoh",
+  "MTsS Panton Pawoh",
+  "Pesantren Terpadu Darul Aitami",
+  "SDN 2 Panton Pawoh",
+  "SDN Teupin Gajah",
+  "SMKN 1 Pasie Raja",
+  "SMPN 2 Pasie Raja"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Rumah Makan Selatan Jaya"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Teuku Cut Ali"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

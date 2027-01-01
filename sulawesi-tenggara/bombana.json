@@ -227,6 +227,177 @@
     "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=21&pemda=08",
     "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Bombana",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Camat Kabaena",
+  "Kantor Camat Kabaena Selatan"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Grand Lampusui",
+  "Hotel Citra",
+  "Hotel Fadillah",
+  "Hotel Ikra",
+  "Hotel Oasis",
+  "Hotel Rahmat",
+  "Penginapan Kawanua"
+ ],
+ "gedung_pemerintah": [
+  "Badan Keuangan Daerah",
+  "Gedung Serba Guna",
+  "Dinas Kesehatan & KB",
+  "DPRD Kab. Bombana",
+  "Kantor Camat Kabaena",
+  "Kantor Camat Kabaena Selatan",
+  "Kantor Depag",
+  "Kantor Desa Tangkeno",
+  "Polsek Rumbia",
+  "Balai Desa Tampabulu",
+  "Kantor Camat Kabaena Tengah",
+  "Kantor Desa Enano",
+  "Kantor Desa Lamonggi",
+  "Kantor Desa Lengora",
+  "Kantor Desa Lengora Pantai",
+  "Kantor Desa Ulungkura",
+  "Kantor Desa Wambuburo",
+  "Kantor UPT Lengora Pantai",
+  "Balai Banjar",
+  "Kantor Lurah Lambale"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Kabupaten Bombana",
+  "RSUD Bombana",
+  "Rumah Sakit Umum Daerah Bombana"
+ ],
+ "klinik": [
+  "Posyandu Gunung Sejuk I",
+  "Posyandu Gunung Sejuk II",
+  "Pustu Tangkeno",
+  "Polindes",
+  "Polindes Lamonggi",
+  "Polindes Lengora",
+  "Poskesdes Lengora Pantai",
+  "Puskesmas Lengora Selatan",
+  "Pustu",
+  "Pustu Enano",
+  "Pustu Lengora Selatan",
+  "Pustu UPT Lengora Pantai",
+  "Posyandu",
+  "Posyandu Enano"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SD Negeri 44 Langkema",
+  "Madrasah Aliyah Kabaena Timur",
+  "MTsN Kabaena Timur",
+  "PAUD Naya Bakti",
+  "SD 1 Balo",
+  "SD 1 Tangkeno",
+  "SD Baipapa",
+  "SD Dongkala",
+  "SD Lambale",
+  "SD Lamonggi",
+  "SD Lantimoasi",
+  "SD Lantinea",
+  "SD Tangkeno",
+  "SD Tirongkotua",
+  "SD UPT",
+  "SDN Wambuburo",
+  "SMA Kabaena Timur",
+  "SMA Negeri 1 Rumbia",
+  "SMA Negeri Kabaena Tengah",
+  "SMA Satu Atap Ulungkura",
+  "SMK Swasta Desa Pongkalaero",
+  "SMP 1 Kabaena Timur",
+  "SMP 2 Kabaena Timur",
+  "SMPN 5 Kabaena"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Warung Makan Coto dan Konro"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [],
+ "pabrik": [
+  "Pabrik Padi",
+  "Penggilingan Padi"
+ ],
+ "sarana_olahraga": [
+  "Lapangan A.A. Rifai Kasipute",
+  "Lapangan Olah Raga"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Raya Bombana"
+ ]
 }

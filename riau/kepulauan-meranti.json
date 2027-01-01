@@ -235,6 +235,141 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Kepulauan_Meranti",
     "catatan": ""
    }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Kepulauan_Meranti",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Grand Meranti Hotel"
+ ],
+ "gedung_pemerintah": [
+  "Dinas Kelautan dan Perikanan Kab. Meranti",
+  "Kantor Bupati Kep. Meranti",
+  "Dinas PU Selatpanjang",
+  "Kantor Lurah Selatpanjang Timur"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Kabupaten Kepulauan Meranti",
+  "RSUD Kab. Meranti"
+ ],
+ "klinik": [],
+ "kampus": [
+  "AMIK Selatpanjang"
+ ],
+ "sekolah": [
+  "Sekolah Kasih Maitreya",
+  "MAN 1 Kep. Meranti",
+  "MI.Mu'allimin Selatpanjang",
+  "MTs N 1 Kep. Meranti",
+  "SD 6,7,8 Selatpanjang",
+  "SD Negeri 18 Alahaair",
+  "Sekolah Kristen Kalam Kudus",
+  "SMA Negeri 1 Rangsang Pesisir",
+  "SMA Negeri 1 Tebing Tinggi",
+  "SMA Negeri 2 Rangsang",
+  "SMA Negeri 2 Tebing Tinggi Timur",
+  "SMP N 2 Selatpanjang",
+  "SD Negeri 002 Permai",
+  "SD Negeri 012 Segomeng",
+  "SD Negeri 1 Bantar",
+  "SMA Negeri 1 Rangsang Barat",
+  "SMP Negeri 002 Rangsang Barat",
+  "MTsN 1 Selatpanjang",
+  "SDN 004 Meranti Bunting",
+  "SMA N 1 Selatpanjang",
+  "SMPN 02 Merbau"
+ ],
+ "bank": [
+  "BRI"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Pujasera Jumbo",
+  "Sate Alahair",
+  "Horizon"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Pelabuhan Ferry Pecah Buyung",
+  "Pelabuhan ferry Alai Insit",
+  "Selat Panjang",
+  "Pelabuhan Baru Tanjung Gadai",
+  "Pelabuhan Tanjung Harapan",
+  "Pelabuhan Bantar",
+  "Pelabuhan Desa Semukut",
+  "Pelabuhan Lemang",
+  "Pelabuhan Peranggas",
+  "Pelabuhan Sialang Pasung",
+  "Pelabuhan Tanjung Samak",
+  "Pelabuhan Topang"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Mesjid Raya Selatpanjang",
+  "Masjid Raya Sabilal Muhtadin"
+ ]
 }

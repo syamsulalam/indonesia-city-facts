@@ -283,6 +283,319 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Kendal",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_gedung_tertinggi_di_Jawa_Tengah",
+    "catatan": ""
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_gedung_tertinggi_di_Jawa_Tengah",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_gedung_tertinggi_di_Jawa_Tengah",
+    "catatan": ""
+   },
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Kendal",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Graha Raya",
+  "Perumahan Nindya Asri 3",
+  "Perumahan Sumberejo Graha Indah",
+  "Perumahan Yudistira Regency 2"
+ ],
+ "mall": [
+  "Aice Es Krim Toko Masruroh",
+  "Aice Es Krim Toko Umi"
+ ],
+ "gedung_perkantoran": [
+  "Rumah Pizza",
+  "apotik",
+  "toko bangunan HM putra",
+  "Balai Desa Pucuksari",
+  "BANK BRI Syariah KCP Weleri",
+  "salon"
+ ],
+ "apartemen": [
+  "Unity Tower Apartment"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Sae Inn",
+  "Hotel Pringgading",
+  "Hotel Bukitsari",
+  "Hotel Mega",
+  "Mushalla Al-Huda Ngebum"
+ ],
+ "gedung_pemerintah": [
+  "BALAI DESA",
+  "Komplek Pendopo Pemerintah Kabupaten Kendal",
+  "Kantor Desa Gentinggunung",
+  "Balai Desa Curugsewu",
+  "BALAI DESA KEBUMEN",
+  "Kantor Balai Desa Bebengan",
+  "Kantor DLLAJ Kendal Wilayah Boja",
+  "Kantor Kecamatan Boja",
+  "Kantor Kecamatan Patean",
+  "Kantor Kecamatan Singorojo",
+  "Kantor Kelurahan Trayu",
+  "Kantor Kepala Desa Karangmanggis",
+  "Kantor KUA Kecamatan Boja"
+ ],
+ "rumah_sakit": [
+  "RS Umum Muhammadiyah Darul Istiqomah Kendal",
+  "RS Umum Daerah Dr. H. Soewondo Kendal",
+  "RS PKU Aisyiyah Kendal",
+  "RS Umum Charlie Hospital",
+  "RS Umum Baitul Hikmah",
+  "RS Umum Islam Kendal",
+  "RS PKU Muhammadiyah Boja",
+  "RS Islam Weleri",
+  "RS Islam Kendal",
+  "Klinik Baiturrohim",
+  "RSU Dr. H. Soewondo",
+  "Charlie Hospital",
+  "Puskesmas Boja 1",
+  "Puskesnmas Pembantu Gemuh 2"
+ ],
+ "klinik": [
+  "RS Baitul Hikmah"
+ ],
+ "kampus": [
+  "Stekom Kaliwungu"
+ ],
+ "sekolah": [
+  "SMP Negeri 3 Boja",
+  "LKP Daewon",
+  "MTS NU 9 Gemuh",
+  "Kompleks Pawiyatan Taman Siswa",
+  "Kompleks Pendidikan LP Maarif NU",
+  "SD Negeri 1 Tampingan",
+  "SMA Negeri 1 Weler",
+  "SMK Muhammadiyah 3 Weleri",
+  "SMK N 3 Kendal",
+  "SMK YPPM Boja",
+  "SMU Muhammadiyah Boja",
+  "Pondok Pesantren Putra-Putri Manba'ul Hikmah",
+  "SD Negeri 1 Kliris",
+  "SD Negeri 2 Kliris",
+  "SD Negeri 3 Weleri",
+  "SD Negeri Karangmanggis",
+  "SD Negeri Puguh",
+  "SDN Pucuksari",
+  "TK Kuncup Mekar",
+  "SD Negeri 3 Kertosari",
+  "SD Negeri 4 Kertosari",
+  "SDN 1 KEBUMEN",
+  "SDN 1 Ngabean",
+  "SDN 2 KEBUMEN",
+  "SDN 2 Ngabean",
+  "SDN 3 Ngabean",
+  "SMA N 1 Boja",
+  "SMA Negeri 1 Kaliwungu",
+  "SMK MUHAMMADIYAH 4",
+  "SMP Muhammadiyah Boja",
+  "SMPN 1 Patebon"
+ ],
+ "bank": [
+  "BRI"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Walet Koffie",
+  "Angkringan Kulon Masjid",
+  "BaksoDay",
+  "Dulunya Mie Ayam JM",
+  "Tempat Tongkrong Marbot",
+  "Griya Dahar Mbok Yam Reborn",
+  "Waroeng Tanjong",
+  "Rumah Pizza",
+  "Siomay Ngularan",
+  "Warung Bu Lisma Dpn Pos 2",
+  "RM. Sari Rasa",
+  "H. Ismun 5",
+  "Mie Ayam",
+  "Java Resto",
+  "Lestari",
+  "Mie Ayam & Bakso",
+  "RM. Padang",
+  "ShopMie",
+  "Siomay Maknyuss",
+  "Soto ayam",
+  "Sumber Rasa",
+  "Tiga Putri",
+  "Warmindo",
+  "Warung Dahar",
+  "Warung Makan",
+  "Mie Ayam & Bakso \"Pak Mulyono\"",
+  "Mie Joku",
+  "Pondok La Persil Nglimut",
+  "Warkop Barokah",
+  "Warung",
+  "Warung Kopi",
+  "Warung Kopi Gubug",
+  "warung sate kambing muda limarasa",
+  "WM. Mbak Miyah"
+ ],
+ "supermarket": [
+  "Toko Sembako Barokah"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Kalibodri",
+  "Kaliwungu",
+  "Weleri",
+  "Pelabuhan Kendal",
+  "Terminal Bahurekso",
+  "Terminal Sukorejo"
+ ],
+ "pabrik": [
+  "Alfamart",
+  "PT GOLDEN TEXTILE INDONESIA",
+  "AMP PT. Mohandas Oeloeng kendal",
+  "ISTANA BETON PERKASA",
+  "Jordan Scaffindo Utama",
+  "MAS Arya boja",
+  "PT Evergen Resources",
+  "PT Goldensnack Mas Sejahtera",
+  "PT KARYA BETON SUDHIRA KENDAL",
+  "PT LAMERTA BANGUN PRIMA & CV TIGA SAMPOERNA",
+  "PT Maju Bersama Gemilang",
+  "PT Museca Enjinering Industri",
+  "PT Pangestu",
+  "PT. Auri Steel Metalindo",
+  "PT. Borine Technology Indonesia",
+  "PT. Charoen Pokphand Jaya Farm - Animal Health Diagnostic Laboratory",
+  "PT. Hutan Makmur Indonesia",
+  "PT. KARISMA JATI UTAMA",
+  "PT. Koronka Karoseri Nusantara",
+  "PT. MASTER KIDZ INDONESIA",
+  "PT. Rumah Masa Depan",
+  "PT. Young Indonesia Pratama",
+  "SEZ Office",
+  "smokey factory",
+  "Gudang Pupuk",
+  "Gudang TPS Grup",
+  "Indoclub Air Minum",
+  "Jagung",
+  "Kantor PDAM Tirto Panguripan",
+  "PT Solunova Alami Indonesia",
+  "PT. Boga Makmur Garcia",
+  "PT. BSN TECHNOLOGIES INDONESIA",
+  "PT. Centralpertiwi Bahari",
+  "PT. CHINA WEST DEVELOPMENT INDONESIA",
+  "PT. Kembang Arum Indah Perkasa",
+  "PT. Nusantara Laju Bersama",
+  "PT. Rimba Partikel Indonesia",
+  "PT.Almindo Jaya Abadi",
+  "Tembakau"
+ ],
+ "sarana_olahraga": [
+  "Stadion Utama Kebondalem"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Kendal"
+ ]
 }

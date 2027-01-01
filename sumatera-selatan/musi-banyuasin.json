@@ -211,6 +211,322 @@
     "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=06&pemda=02",
     "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Musi_Banyuasin",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "PERUMAHAN"
+ ],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Camat Bayung Lencir",
+  "Kantor Camat Tungkal Jaya",
+  "Kantor Kepala Desa Jud II",
+  "Kantor Kepala Desa Lais",
+  "Kantor Kepala Desa Muara Teladan",
+  "Kantor Kepala Desa Tampang Baru",
+  "DPRD Musi Banyuasin",
+  "Kantor Bupati Musi Banyuasin",
+  "Kantor Camat Babat Supat",
+  "Kantor Camat Keluang",
+  "Kantor Camat Lais",
+  "Kantor Camat Sekayu",
+  "Kantor Camat Sungai Lilin",
+  "Kantor Desa Beji Mulyo",
+  "Kantor Desa Mendis Jaya",
+  "Kantor Desa Pinang Banjar",
+  "Kantor Desa Simpang Tungkal",
+  "Kantor Desa Sindang Marga",
+  "Kantor Desa Suka Jaya",
+  "Kantor Desa Sukamaju",
+  "Kantor Desa Teluk",
+  "Kantor Kelurahan Sungai Lilin",
+  "Kantor Kelurahan Sungai Lilin Jaya",
+  "Kantor Kepala Desa",
+  "Kantor Kepala Desa Bailangu",
+  "Kantor Kepala Desa Bailangu Timur",
+  "Kantor Kepala Desa Berlian Makmur",
+  "Kantor Kepala Desa Beruge",
+  "Kantor Kepala Desa Bukit Jaya",
+  "Kantor Kepala Desa Kali Berau",
+  "Kantor Kepala Desa Karang Anyar",
+  "Kantor Kepala Desa Karya Maju",
+  "Kantor Kepala Desa Kasmaran",
+  "Kantor Kepala Desa Keban II",
+  "Kantor Kepala Desa Kemang",
+  "Kantor Kepala Desa Lubuk Harjo",
+  "Kantor Kepala Desa Mekar Jadi",
+  "Kantor Kepala Desa Mekar Jaya",
+  "Kantor Kepala Desa Nganti",
+  "Kantor Kepala Desa Ngunang",
+  "Kantor Kepala Desa Pangkalan Jaya",
+  "Kantor Kepala Desa Penggage",
+  "Kantor Kepala Desa Peninggalan",
+  "Kantor Kepala Desa Rantau Kasih",
+  "Kantor Kepala Desa Rantau Panjang",
+  "Kantor Kepala Desa Rimba Ukur",
+  "Kantor Kepala Desa Sereka",
+  "Kantor Kepala Desa Sukarami",
+  "Kantor Kepala Desa Sumber Agung",
+  "Kantor Kepala Desa Sumber Rezeki",
+  "Kantor Kepala Desa Sungai Angit",
+  "Kantor Kepala Desa Sungai Medak",
+  "Kantor Kepala Desa Tanah Abang",
+  "Kantor Kepala Desa Tanjung Raya",
+  "Kantor Kepala Desa Telang",
+  "Kantor Kepala Desa Tenggaro",
+  "Kantor Kepala Desa Terusan",
+  "Kantor Kepala Desa Ulak Paceh",
+  "Kantor Kepala Desa Ulak Teberau",
+  "Kantor Lurah Balai Agung",
+  "Kantor Lurah Bayung Lencir",
+  "Kantor Lurah Bayung Lencir Indah",
+  "Kantor Lurah Kayuara",
+  "Kantor Lurah Mangun Jaya",
+  "Kantor Lurah Ngulak",
+  "Kantor Lurah Ngulak I",
+  "Kantor Lurah Serasan Jaya",
+  "Kantor Camat Sanga Desa",
+  "RM Pagi Sore",
+  "Kantor Kepala Desa Toman"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Pelangi"
+ ],
+ "gedung_pemerintah": [
+  "Balai Desa Bukit Sejahtera",
+  "Kantor Camat Bayung Lencir",
+  "Kantor Camat Tungkal Jaya",
+  "Kantor Kepala Desa Jud II",
+  "Kantor Kepala Desa Lais",
+  "Kantor Kepala Desa Muara Teladan",
+  "Kantor Kepala Desa Tampang Baru",
+  "DPRD Musi Banyuasin",
+  "Kantah Musi Banyuasin",
+  "Kantor Bupati Musi Banyuasin",
+  "Kantor Camat Babat Supat",
+  "Kantor Camat Keluang",
+  "Kantor Camat Lais",
+  "Kantor Camat Sekayu",
+  "Kantor Camat Sungai Lilin",
+  "Kantor Desa Beji Mulyo",
+  "Kantor Desa Mendis Jaya",
+  "Kantor Desa Pinang Banjar",
+  "Kantor Desa Simpang Tungkal",
+  "Kantor Desa Sindang Marga",
+  "Kantor Desa Suka Jaya",
+  "Kantor Desa Sukamaju",
+  "Kantor Desa Teluk",
+  "Kantor Kelurahan Sungai Lilin",
+  "Kantor Kelurahan Sungai Lilin Jaya",
+  "Kantor Kepala Desa",
+  "Kantor Kepala Desa Bailangu",
+  "Kantor Kepala Desa Bailangu Timur",
+  "Kantor Kepala Desa Berlian Makmur",
+  "Kantor Kepala Desa Beruge",
+  "Kantor Kepala Desa Bukit Jaya",
+  "Kantor Kepala Desa Kali Berau",
+  "Kantor Kepala Desa Karang Anyar",
+  "Kantor Kepala Desa Karya Maju",
+  "Kantor Kepala Desa Kasmaran",
+  "Kantor Kepala Desa Keban II",
+  "Kantor Kepala Desa Kemang",
+  "Kantor Kepala Desa Lubuk Harjo",
+  "Kantor Kepala Desa Mekar Jadi",
+  "Kantor Kepala Desa Mekar Jaya",
+  "Kantor Kepala Desa Nganti",
+  "Kantor Kepala Desa Ngunang",
+  "Kantor Kepala Desa Pangkalan Jaya",
+  "Kantor Kepala Desa Penggage",
+  "Kantor Kepala Desa Peninggalan",
+  "Kantor Kepala Desa Rantau Kasih",
+  "Kantor Kepala Desa Rantau Panjang",
+  "Kantor Kepala Desa Rimba Ukur",
+  "Kantor Kepala Desa Sereka",
+  "Kantor Kepala Desa Sukarami",
+  "Kantor Kepala Desa Sumber Agung",
+  "Kantor Kepala Desa Sumber Rezeki",
+  "Kantor Kepala Desa Sungai Angit",
+  "Kantor Kepala Desa Sungai Medak",
+  "Kantor Kepala Desa Tanah Abang",
+  "Kantor Kepala Desa Tanjung Raya",
+  "Kantor Kepala Desa Telang",
+  "Kantor Kepala Desa Tenggaro",
+  "Kantor Kepala Desa Terusan",
+  "Kantor Kepala Desa Ulak Paceh",
+  "Kantor Kepala Desa Ulak Teberau",
+  "Kantor Lurah Balai Agung",
+  "Kantor Lurah Bayung Lencir",
+  "Kantor Lurah Bayung Lencir Indah",
+  "Kantor Lurah Kayuara",
+  "Kantor Lurah Mangun Jaya",
+  "Kantor Lurah Ngulak",
+  "Kantor Lurah Ngulak I",
+  "Kantor Lurah Serasan Jaya",
+  "Kantor Kepala Desa Senawar Jaya",
+  "Kantor Lurah Soak Baru",
+  "Kantor Kepala Desa Sri Gunung"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Sungai Lilin",
+  "RS Umum Daerah Sekayu",
+  "RS Umum Daerah Bayung Lencir",
+  "Puskesmas",
+  "RSUD Bayung Lencir",
+  "RSUD Sekayu"
+ ],
+ "klinik": [
+  "Puskesmas Pembantu Desa Sereka",
+  "Puskesmas Sumber Harum"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SD Negeri Karang Ringin I",
+  "SD Negeri Lubuk Harjo",
+  "SMP Negeri 6 Sekayu",
+  "MTs Negeri 3 Musi Banyuasin",
+  "SD Negeri 1 Babat",
+  "SD Negeri 1 Bumi Ayu",
+  "SD Negeri 1 Ulak Teberau",
+  "SD Negeri 2 Babat",
+  "SD Negeri 3 Sukarami",
+  "SD Negeri Berlian Jaya",
+  "SD Negeri Kampung Sekate",
+  "SD Negeri Karang Ringin II",
+  "SD Negeri Mendis",
+  "SD Negeri Napal",
+  "SD Negeri Rantau Kasih",
+  "SD Negeri Sugi Raya",
+  "SD Negeri Tanjung Raya",
+  "SD Negeri Tenggaro",
+  "SMA Negeri 1 Babat Toman",
+  "SMA Negeri 1 Lais",
+  "SMA Negeri 2 Babat Toman",
+  "SMA Negeri 2 Sekayu",
+  "SMK Negeri 1 Lawang Wetan",
+  "SMP Negeri 1 Babat Toman",
+  "SMP Negeri 1 Lawang Wetan",
+  "SMP Negeri 1 Tungkal Jaya",
+  "SMP Negeri 2 Lawang Wetan",
+  "SMP Negeri 3 Babat Toman",
+  "SMP Negeri 3 Lawang Wetan",
+  "SMP Negeri 7 Sekayu",
+  "MAS Ash Shiddiqiyah",
+  "MTs Assidiqiyah",
+  "SD Negeri 1 Muara Teladan",
+  "SMP Negeri 1 Lais",
+  "Taman Kanak-kanak Bukit Sejahtera",
+  "SDN Bukit Sejahtera",
+  "MTs Ak-Ikhlas Keban II",
+  "SD Negeri 1 Keban II",
+  "SD Negeri 2 Bukit Indah",
+  "SD Negeri 1 Sungai Lilin",
+  "SMA Negeri 1 Sungai Lilin",
+  "SMK Negeri 1 Sungai Lilin"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Restoran Pelangi",
+  "Warung Makan Mbak Tati",
+  "555 Thai Tea",
+  "Bakso Sidodadi Sudirman",
+  "RM Pagi Sore",
+  "RM Simpang Raya"
+ ],
+ "supermarket": [
+  "Toko Endang"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Mangunjaya Airport",
+  "Keluang Airport",
+  "Terminal Randik",
+  "Bandar Udara Pangeran Abdul Hamid"
+ ],
+ "pabrik": [
+  "Kilang Minyak"
+ ],
+ "sarana_olahraga": [
+  "Sirkuit Skyland"
+ ],
+ "tempat_ibadah_besar": []
 }

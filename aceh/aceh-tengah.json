@@ -243,6 +243,143 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Aceh_Tengah",
     "catatan": ""
    }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Aceh_Tengah",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Kubu ujung taris",
+  "Hotel Renggali",
+  "Panemas"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Bupati Aceh Tengah",
+  "Dinas Perpustakaan dan Kearsipan",
+  "Kantor DPRK Aceh Tengah",
+  "Ruang staf Ahli"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Datu Beru Takengon",
+  "RS Gayo Medical Centre",
+  "RS Umum Fandika",
+  "Rumah Sakit Datu Beru"
+ ],
+ "klinik": [],
+ "kampus": [
+  "Universitas Gajah Putih"
+ ],
+ "sekolah": [
+  "SMAN 1 Aceh Tengah",
+  "SMKN 1 Takengon",
+  "Pesantren Mi'yarul Ulum Aziziyah",
+  "SMPN 1 Takengon",
+  "Kantor Kepala Sekolah",
+  "Perpustakaan SMA N 1 Aceh Tengah",
+  "Ruang Guru",
+  "SMA Negeri 1 Aceh Tengah",
+  "SMA Negeri 10 Takengon",
+  "SMA Negeri 12 Takengon",
+  "SMA Negeri 13 Takengon",
+  "SMA Negeri 15 Takengon Binaan Neggeri Antara",
+  "SMA Negeri 16 Takengon",
+  "SMA Negeri 17 Takengon",
+  "SMA Negeri 18 Takengon",
+  "SMA Negeri 19 Takengon",
+  "SMA Negeri 2 Takengon",
+  "SMA Negeri 3 Takengon",
+  "SMA Negeri 4 Takengon",
+  "SMA Negeri 5 Takengon",
+  "SMA Negeri 6 Takengon",
+  "SMA Negeri 7 Takengon",
+  "SMA Negeri 8 Takengon Unggul",
+  "SMA Negeri 9 Takengon",
+  "SMP Negeri 1 Takengon"
+ ],
+ "bank": [
+  "Bank BRI"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Nusantara Cafe & Resto Takengon",
+  "Kala Temu",
+  "Andika Baru - Delicious noodle soup",
+  "Nacara Elite Coffee",
+  "OZ Cafe",
+  "Bur Telege coffee shop",
+  "Datu café",
+  "Wonderful a view and cafe"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Terminal Bus"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Mesjid Raya",
+  "Masjid Agung Ruhama Kota Takengon"
+ ]
 }

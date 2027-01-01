@@ -243,6 +243,427 @@
     "url": "https://id.wikipedia.org/wiki/Kota_Palu",
     "catatan": ""
    }
+  ],
+  "mall": [
+   {
+    "url": "https://www.nwpproperty.com/citimall-bontang/?lang=id",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Palu",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "Palu Grand Mall",
+  "Allegra dept store",
+  "Bursa Computer"
+ ],
+ "gedung_perkantoran": [
+  "Gedung Cyber",
+  "PT Jaringan Bersama Kawanan Teknologi",
+  "Stasiun Geofisika Palu",
+  "Palu Grand Mall"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Pavilion",
+  "Rama Garden Hotel",
+  "Sutan Raja Hotel & Convention",
+  "Swiss Belhotel Silae Palu",
+  "Hotel Palu Golden",
+  "Swiss Belvilla Palu",
+  "Andalas Hotel",
+  "Buana Graha Hotel",
+  "Buana Hotel",
+  "Hotel Astoria Palu",
+  "Hotel Delly",
+  "Hotel Kanado",
+  "Hotel Wisata",
+  "Jazz Hotel",
+  "Kartini Hotel",
+  "Misfa Hotel",
+  "Pasifik Hotel",
+  "Pondok Indah Hotel",
+  "Ujung Pandang Hotel",
+  "Coco Best Western Hotel",
+  "Ex. Mercure Hotel, Down at Sept 28,2018 Earthquake",
+  "Hotel Alam Raya",
+  "Mercure Palu Hotel",
+  "Merry Glow Hotel",
+  "Mutiara Hotel",
+  "Santika Hotel",
+  "Swiss-Bel Hotel",
+  "Palu Golden Hotel",
+  "Hotel Gajah Mada",
+  "Hotel Sentral",
+  "Hotel Zamrud",
+  "Palu Plaza Hotel",
+  "Purple Hotel",
+  "Rajawali Inn",
+  "The S House"
+ ],
+ "gedung_pemerintah": [
+  "Kementerian Hukum dan HAM Sulteng",
+  "SPNF SKB Kasintuvu",
+  "Dinas Kesehaan Palu",
+  "KPID Sulawesi Tengah",
+  "Kantor Kelurahan Buluri",
+  "Balitbangda Prov. Sulteng",
+  "Kantor Walikota Palu",
+  "KPPG BGN Sulteng Sulbar Palu",
+  "Making kue marga silalhi",
+  "DPRD Provinsi Sulawesi Tengah",
+  "Kantor Desa Panau",
+  "Kantor DPRD Provinsi Sulawesi Tengah",
+  "Kantor Kelurahan Tipo",
+  "SAMSAT WIL. I PALU",
+  "Bappeda SULTENG",
+  "BMKG Stasiun Pemantau Atmosfer Global Lore Lindu Bariri Palu",
+  "Dinas Kesehatan Kota Palu",
+  "Dinas Pendapatan Daerah (BAPEDA) Kota Palu",
+  "Dinas Pertanian, Kehutanan dan Kelautan Kota Palu",
+  "Kantor Imigrasi Kelas I",
+  "Kantor Lurah Donggala Kodi",
+  "LPMP Sulawesi Tengah",
+  "Badan Narkotika Nasional Kota Palu",
+  "Balai Bahasa Provinsi Sulawesi Tengah",
+  "BPS Palu",
+  "Dinas Energi dan Sumber Daya Mineral Prov. Sulawesi Tengah",
+  "Dinas Kebudayaan dan Pariwisata Kota Palu",
+  "Dinas Kesehatan Provinsi Sulawesi Tengah",
+  "Dinas Pemuda dan Olahraga Kota Palu",
+  "Dinas Perhubungan, Komunikasi dan Informatika Kota Palu",
+  "Dinas Perpustakaan, Arsip, dan Dokumentasi Kota Palu",
+  "Dinas Perundustrian Perdagangan dan UKM Kota Palu",
+  "Dinas Sosial Provinsi Sulawesi Tengah",
+  "DPRD Kota Palu",
+  "Kantor Balai Konservasi Sumber Daya Alam (BKSDA)",
+  "Kantor DPRD Propinsi Sulawesi Tengah",
+  "Kantor Gubernur Provinsi Sulawesi Tengah",
+  "Kantor Gubernur Sulawesi Tengah",
+  "Kantor PIP2B",
+  "Stasiun Geofisika Palu",
+  "Stasiun Meteorologi Mutiara Sis Aljufri Palu",
+  "Dinas Pemuda dan Olahraga Provinsi Sulawesi Tengah",
+  "Kanwil Bpn Sulteng",
+  "Kejaksaan Tinggi Propinsi Sulawesi Tengah"
+ ],
+ "rumah_sakit": [
+  "RSUD Madani",
+  "RSUD Undata",
+  "RSUD Anutapura",
+  "RS Bhayangkara Palu",
+  "RS Budi Agung",
+  "RS Samaritan",
+  "RS Sis Al-Jufri",
+  "RS Tadulako",
+  "RS Wirabuana Palu",
+  "RS Woodward",
+  "RSIA Care She",
+  "RSIA Nasana Pura",
+  "RSIA Sitti Masyithah",
+  "RSIA Tinatapura",
+  "RS Woodward Palu",
+  "Rumah Sakit Anutapura",
+  "Ex. RSU. Undata",
+  "Rumah Sakit Al-khairaat",
+  "Rumah Sakit Bhayangkara",
+  "Puskesmas Birobuli",
+  "RSU Tadulako",
+  "Rumah Sakit Annisa",
+  "Rumah Sakit Korem 132"
+ ],
+ "klinik": [
+  "Posyandu BTN Banteng",
+  "Klinik Tawaeli Medika",
+  "Poskesdes Salena",
+  "Poskesdes",
+  "Posyandu Teratai III",
+  "Puskesdes/Polindes",
+  "Klinik Varsya",
+  "Posyandu",
+  "Puskesmas Talise",
+  "Puskesmas Lere",
+  "Puskesmas Tawaeli",
+  "Puskesmas Tipo"
+ ],
+ "kampus": [
+  "UIN Datokarama Palu",
+  "Sekolah Tinggi Ilmu Ekonomi (STIE)",
+  "STMIK Adhiguna",
+  "STMIK Binamulia",
+  "Universitas Alkhaiarat",
+  "Universitas Tadulako",
+  "Akademik Kebidanan Palu",
+  "Akademik Keperawatan Kawatuna",
+  "AMIK Tri Dharma Palu",
+  "Pendidikan Guru Setara Dosen",
+  "Sekolah Tinggi Ilmu Kesehatan Palu",
+  "Sekolah Tinggi Perikanan",
+  "STIFA",
+  "Universitas Muhammadiyah Palu",
+  "Universitas Terbuka",
+  "Fakultas Ekonomi Universitas Tadulako",
+  "SMK Yadika Palu"
+ ],
+ "sekolah": [
+  "MTSN Darurat Palu Selatan",
+  "SDN Inpres Salena",
+  "SD Inpres 2 Lere Palu",
+  "SDN 2 Panau",
+  "SDN Inpres Buluri",
+  "SMP Negeri 19 Palu",
+  "SMP-SMA Madani",
+  "SD Inpres 10",
+  "SD Inpres 9 Bamba",
+  "SDN 04 Bamba",
+  "SMKN 5 Palu",
+  "SD Inpres Lasoani 1 & 2",
+  "SDN Tondo",
+  "SMAN Olahraga Tadulako",
+  "SMPN 10 Palu",
+  "An Nur Buuts",
+  "MAN 2 Model Palu",
+  "MTs Negeri Palu Selatan",
+  "SD BK Lekatu",
+  "SD Inpres Kamonji 2",
+  "SD Inpres Tipo",
+  "SDN Buluri",
+  "SDN Inti Donggala Kodi",
+  "Sekolah GKST",
+  "Sekolah Katolik Palu",
+  "Sekolah Kristen Bala Kesalamatan Palu",
+  "SMA Karuna Dipa",
+  "SMA Negeri 1 Palu",
+  "SMA Negeri 2 Palu",
+  "SMA Negeri 3 Palu",
+  "SMA Negeri 5 Palu",
+  "SMA Negeri 8 Tipo",
+  "SMA Swadaya",
+  "SMAN 6 Palu",
+  "SMK Al - Khairat",
+  "SMK Bina Potensi",
+  "SMKN 1 PALU",
+  "SMKN 2 Palu",
+  "SMKN 3 Palu",
+  "SMKN 4 Palu",
+  "SMP Al-azhar",
+  "SMP Negeri 8 Palu",
+  "SMPN 1 Palu",
+  "SMPN 12 Palu",
+  "SMPN 13 Palu",
+  "SMPN 2 Palu",
+  "SMPN 21 Palu",
+  "SMPN 4 Palu",
+  "SMPN 6 Palu",
+  "SMPN 7 Palu",
+  "SMPN 9 Palu",
+  "TK-SD Terpadu Madani",
+  "SD Inpres Birobuli",
+  "SMA Negeri 7 Palu",
+  "SMAN 4 Palu",
+  "SMAN 8 Palu",
+  "SMP Negeri 3 Palu"
+ ],
+ "bank": [
+  "BRI",
+  "Bank BRI",
+  "Bank BRI Unit Kartini",
+  "Bank BRI Unit Tatura",
+  "Bank BTN Palu",
+  "Bank Mandiri",
+  "Bank Mega KC Palu",
+  "Bank Panin",
+  "Bank BCA KC Palu",
+  "Bank BNI KC Palu",
+  "Bank BRI Unit Gajah Mada",
+  "Bank BRI Unit Masomba",
+  "Bank Mayapada",
+  "Bank Sinarmas KC Palu",
+  "Bank BCA",
+  "Bank BNI KCP Palu",
+  "Bank BRI KC Palu",
+  "Bank Danamon KCP Gadjah Mada",
+  "Bank Mandiri KCP Hasanuddin",
+  "Bank Pundi KC Palu",
+  "Bank SULTENG KP Palu",
+  "Bank Syariah Mandiri KC Palu",
+  "BCA",
+  "ATM Bank SULTENG",
+  "Bank BII Palu",
+  "Bank BPR KP Palu Anugerah",
+  "Bank Danamon KCP Palu",
+  "Bank Danamon Unit Masomba",
+  "Bank Muamalat",
+  "Bank Syariah Mandiri KCP Palu Barat",
+  "Bank Syariah Muamalat KC Palu",
+  "Agen BRI Link Ranita",
+  "Bank BPR KP Nustria Mitra Abadi",
+  "Bank Indonesia Propinsi Sulawesi Tengah",
+  "Bank Perkreditan Rakyat (BPR) KP Palu",
+  "Bank Sulteng"
+ ],
+ "showroom_kendaraan": [
+  "TRISON Variasi Jok Mobil",
+  "Honda Balindo",
+  "Bosowa Tiga Berlian",
+  "Hadji Kalla"
+ ],
+ "restoran_kafe": [
+  "Kedai Melaju",
+  "Kedai Tampa Bakudapa",
+  "Cafe Orange",
+  "Bors Cafe",
+  "Pasar Kopi",
+  "Tiafarm",
+  "Empat Belas",
+  "Kafe Bintang",
+  "Kafe Internet Cyber Palu",
+  "Kafe Internet Dolpin",
+  "Restoran Kembang Joyo",
+  "Restoran Merry Glow",
+  "Rumah Makan Beringin",
+  "Rumah Makan Coto Makasar",
+  "Rumah Makan Padang Kerinci",
+  "Rumah Makan Riski Jaya",
+  "Soto Kaledo Stereo",
+  "WARKOP ZEBRA IV",
+  "Depot 33 Chinese Food",
+  "Depot Darisa",
+  "Kafe Double Dipps",
+  "Kafe Internet Blassbluss",
+  "Kafe Papper Book",
+  "Kafe Pizza",
+  "Kafe SMS Karoke",
+  "Kafe Toffe",
+  "My Kopi'O",
+  "Restoran Dunia Baru",
+  "Restoran Marrannu",
+  "Rumah Makan Brobudur Permai",
+  "Rumah Makan Darisa",
+  "Rumah Makan Huda Syamsu",
+  "Warkop Aweng Sis Aljufri",
+  "Cafe Bazcamp",
+  "ROW Coffee"
+ ],
+ "supermarket": [
+  "Swaayan Fitra",
+  "Mylulaa.id",
+  "Transmart",
+  "BNS Pusat Palu",
+  "BNSmart Towua",
+  "Swalayan Al-Khairaat"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Mutiara SIS Al-Jufrie",
+  "Terminal Manonda",
+  "Terminal Petobo",
+  "Terminal Tipe C Tipo",
+  "Bus Terminal",
+  "Yovanstrans - Bus"
+ ],
+ "pabrik": [
+  "Warehouse for Heavy Equipment"
+ ],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Mesjid Penginapan Alam Raya",
+  "Mesjid Raya Baiturrahim Palu",
+  "Pura Agung Wana Kerta Jagatnatha",
+  "Mesjid Agung Darussalam Palu"
+ ]
 }

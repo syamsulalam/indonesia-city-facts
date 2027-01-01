@@ -227,6 +227,255 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Wajo",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Wajo",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Idi"
+ ],
+ "mall": [
+  "Kios Reyza",
+  "Sallo Mall"
+ ],
+ "gedung_perkantoran": [
+  "Pustu Malakke"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Cantika",
+  "Hotel Sawerigading",
+  "Hotel Sermani",
+  "Sallo Hotel",
+  "Alsalam II",
+  "Hotel BBC"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Gabungan Dinas",
+  "Kantor Camat Belawa",
+  "Kantor Lurah Malakke",
+  "Kantor Bupati Wajo",
+  "Pengadilan Negeri sengkang",
+  "SDN 3 Lamaddukkelleng",
+  "UPPKB Sajoanging",
+  "kantor Badan Lingkungan Hidup",
+  "Kantor BKKBN",
+  "Kantor Camat Pitumpanua",
+  "Kantor Desa Salobulo",
+  "Kantor DPRD Kab. Wajo",
+  "Kantor Kecamatan Tempe",
+  "Kantor Kelurahan Tobarakka",
+  "BKDD Kabupaten Wajo",
+  "Dinas Perikanan Kab. Wajo",
+  "Dinas Perindustrian",
+  "Inspektorat Daerah Kab. Wajo",
+  "Inspektorat Kabupaten Wajo",
+  "Kantor BPP Kecamatan Tempe",
+  "Kantor BULOG",
+  "Kantor Dinas Koperasi",
+  "Kantor Dinas Sosial",
+  "Kantor Kejaksaan Tinggi Negeri Sengkang",
+  "KANTOR KEL. BULUPABBULU",
+  "Kantor Pelayanan Pajak",
+  "kodim sengkang",
+  "Koramil Belawa",
+  "Terminal Dinas Perhubungan",
+  "aula pertemuan kantor kelurahan salomenraleng",
+  "Dinas Pemuda dan Olahraga Kab. Wajo",
+  "kantor kelurahan salomenraleng",
+  "Sekretariat KONI Kab. Wajo"
+ ],
+ "rumah_sakit": [
+  "Rumah Sakit Umum Daerah Lamaddukkelleng Kabupaten Wajo",
+  "RS Hikmah Citra Medika Sengkang",
+  "RS Prima Husada Sengkang",
+  "RS Umum Daerah Siwa",
+  "RSUD Siwa",
+  "Rumah Sakit Hikmah Citra Medika",
+  "Rumah Sakit Lamaddukkelleng Sengkang",
+  "Klinik Prima Husada"
+ ],
+ "klinik": [
+  "Puskesmas Salobulo",
+  "Poskesdes Batu"
+ ],
+ "kampus": [
+  "Kampus Prima"
+ ],
+ "sekolah": [
+  "Pusat Pendidikan Muhammadiyah Cab. Tempe",
+  "SDN 3 Lamaddukkelleng",
+  "SMA Negeri 1 Bola",
+  "SMA Negeri 1 Pammana",
+  "SMA Negeri 1 Sabbangparu",
+  "SMA Negeri 1 Sajoanging",
+  "SMA Negeri 1 Sengkang",
+  "SMA Negeri 1 Takkalala",
+  "SMA Negeri 12 Wajo",
+  "SMA Negeri 2 Pitumpanua",
+  "SMA Negeri 2 Wajo",
+  "SMA Negeri 3 Sengkang",
+  "SMA Negeri 4 Maniang Pajo",
+  "SMA Negeri 5 Wajo",
+  "SMA Negeri 6 Wajo",
+  "SD Negeri 332 Mattirotappareng",
+  "SEKOLAH KAMPUNG",
+  "SLTP Negeri 2 Sengkang",
+  "SMP NEGERI 6 UNGGULAN SENGKANG",
+  "SD Negeri 181 & 182 Bulete",
+  "SD Negeri 209 Salobulo",
+  "SEKOLAH DASAR",
+  "SMA Negeri 15 Wajo",
+  "SMK Negeri 1 Pitumpanua",
+  "SMP Negeri 2 Sajoanging",
+  "Gedung PRamuka",
+  "Lapangan SD 375 Malakke",
+  "MI Muhammadiyah",
+  "Mts Muhammadiyah",
+  "MTs Negeri Pitumpanua",
+  "SDN 1",
+  "SDN 2 Sengkang",
+  "SDN 20 Salomenraleng",
+  "SDN 21 Salomenraleng",
+  "SDN 4 Sengkang",
+  "SMA Muhammadiyah",
+  "SMP 1 Sengkang",
+  "SMP 3 Sengkang"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [
+  "Kalla Toyota Sengkang",
+  "Nanda Motor"
+ ],
+ "restoran_kafe": [
+  "lesehan glory",
+  "Lesehan Jetpur",
+  "RM Yusuf Jaya Duta Makassar 69",
+  "Rumah Makan Abadi",
+  "rumah makan padang",
+  "Rumah Makan Segeri",
+  "rumah tua cafe",
+  "Warkop Sunrise",
+  "warung mas cambang"
+ ],
+ "supermarket": [
+  "Mini Market",
+  "Toko Hikmah",
+  "Alfa Midi"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "terminal sengkang"
+ ],
+ "pabrik": [
+  "Pabrik Gula Aren",
+  "penyimpanan beras (swasta)",
+  "Tower"
+ ],
+ "sarana_olahraga": [
+  "SKB Kab. Wajo"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Ummul Qura Sengkang"
+ ]
 }

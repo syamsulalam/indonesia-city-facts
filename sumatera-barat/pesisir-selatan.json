@@ -251,6 +251,385 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Pesisir_Selatan",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Pesisir_Selatan",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Camat IV Nagari Bayang Utara",
+  "Kantor Wali Nagari Lunang",
+  "Tjahaja Baru",
+  "Kantor Wali Nagari Air Haji",
+  "Kantor Wali Nagari Naggalo",
+  "Kantor Wali Nagari Muara Gadang Air Haji",
+  "Kantor Camat Batang Kapas",
+  "Kantor Camat Lunang",
+  "Kantor Wali Nagari Ampang Pulai",
+  "Kantor Wali Nagari Kapuh",
+  "Kantor Wali Nagari Pelangai",
+  "Kantor Bupati Pesisir Selatan",
+  "Kantor Camat Airpura",
+  "Kantor Camat Basa Ampek Balai Tapan",
+  "Kantor Camat Koto XI Tarusan",
+  "Kantor Camat Pancung Soal",
+  "Kantor Camat Ranah Ampek Hulu Tapan",
+  "Kantor Camat Ranah Pesisir",
+  "Kantor Camat Sutera",
+  "Kantor Nagari Lunang Barat",
+  "Kantor Nagari Lunang Selatan",
+  "Kantor Nagari Lunang Tiga",
+  "Kantor Wali Nagari Air Haji Barat",
+  "Kantor Wali Nagari Air Haji Tenggara",
+  "Kantor Wali Nagari Batang Arah Tapan",
+  "Kantor Wali Nagari Binjai Tapan",
+  "Kantor Wali Nagari Cerocok Anau Ampang Pulai",
+  "Kantor Wali Nagari Damar Lapan Batang Inderapura",
+  "Kantor Wali Nagari Inderapura",
+  "Kantor Wali Nagari Inderapura Barat",
+  "Kantor Wali Nagari Jinang - Kampung Pansur",
+  "Kantor Wali Nagari Koto Enau Tapan",
+  "Kantor Wali Nagari Kudo-Kudo Inderapura",
+  "Kantor Wali Nagari Lubuk Betung Inderapura",
+  "Kantor Wali Nagari Muaro Sakai Inderapura",
+  "Kantor Wali Nagari Padang XI Punggasan",
+  "Kantor Wali Nagari Palokan Inderapura",
+  "Kantor Wali Nagari Punggasan",
+  "Kantor Wali Nagari Siguntur",
+  "Kantor Wali Nagari Simpang Gunung Tapan",
+  "Kantor Wali Nagari Simpang Lama Inderapura",
+  "Kantor Wali Nagari Sungai Gambir Sako Tapan",
+  "Kantor Wali Nagari Sungai Liku Pelangai",
+  "Kantor Wali Nagari Sungai Sirah Air Haji",
+  "Kantor Wali Nagari Sungai Tunu",
+  "Kantor Wali Nagari Sungai Tunu Barat",
+  "Kantor Wali Nagari Talang Balarik Tapan",
+  "Kantor Wali Nagari Talang Koto Pulai Tapan",
+  "Kantor Wali Nagari Tanah Bakali Inderapura",
+  "Kantor Wali Nagari Tanjung Pondok Tapan",
+  "Kantor Wali Nagari Tapan",
+  "Kantor Wali Nagari Tiga Sepakat Inderapura",
+  "Kantor Wali Nagari Tluk Amplu Inderapura",
+  "Kantor Wali Sungai Pulai",
+  "KUD Pelangai",
+  "Polsek Ranah Pesisir",
+  "Toko Ladira",
+  "Kantor Wali Nagai Puluik-Puluik",
+  "UKL Dukcapil"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Azizah"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Wali Nagari Painan Selatan Painan",
+  "Kantor Wali Nagari Lunang",
+  "Kantor Wali Nagari Air Haji",
+  "Kantor Wali Nagari KBKA",
+  "Kantor Wali Nagari Naggalo",
+  "Kantor Camat Linggo Sari Baganti",
+  "Kantor Wali Nagari Muara Gadang Air Haji",
+  "Kantor Wali Nagari Pasar Bukit Air Haji",
+  "Kantor Wali Nagari Pasar Lama Muara Air Haji",
+  "Kantor BPK Pertanian",
+  "Kantor Camat Batang Kapas",
+  "Kantor Camat Lunang",
+  "Kantor KUA Linggo Sari Baganti",
+  "Kantor UPTD Peternakan",
+  "Kantor Wali Nagari Air Haji Tengah",
+  "Kantor Wali Nagari Ampang Pulai",
+  "Kantor Wali Nagari Kapuh",
+  "Kantor Wali Nagari Pelangai",
+  "Jembatan Timbang Air Haji",
+  "Kantor Bupati Pesisir Selatan",
+  "Kantor Camat Airpura",
+  "Kantor Camat Basa Ampek Balai Tapan",
+  "Kantor Camat Koto XI Tarusan",
+  "Kantor Camat Pancung Soal",
+  "Kantor Camat Ranah Ampek Hulu Tapan",
+  "Kantor Camat Ranah Pesisir",
+  "Kantor Camat Sutera",
+  "Kantor Nagari Lunang Barat",
+  "Kantor Nagari Lunang Selatan",
+  "Kantor Nagari Lunang Tiga",
+  "Kantor Wali Nagari Air Haji Barat",
+  "Kantor Wali Nagari Air Haji Tenggara",
+  "Kantor Wali Nagari Batang Arah Tapan",
+  "Kantor Wali Nagari Binjai Tapan",
+  "Kantor Wali Nagari Cerocok Anau Ampang Pulai",
+  "Kantor Wali Nagari Damar Lapan Batang Inderapura",
+  "Kantor Wali Nagari Inderapura",
+  "Kantor Wali Nagari Inderapura Barat",
+  "Kantor Wali Nagari Jinang - Kampung Pansur",
+  "Kantor Wali Nagari Koto Enau Tapan",
+  "Kantor Wali Nagari Kudo-Kudo Inderapura",
+  "Kantor Wali Nagari Lubuk Betung Inderapura",
+  "Kantor Wali Nagari Muaro Sakai Inderapura",
+  "Kantor Wali Nagari Padang XI Punggasan",
+  "Kantor Wali Nagari Palokan Inderapura",
+  "Kantor Wali Nagari Punggasan",
+  "Kantor Wali Nagari Siguntur",
+  "Kantor Wali Nagari Simpang Gunung Tapan",
+  "Kantor Wali Nagari Simpang Lama Inderapura",
+  "Kantor Wali Nagari Sungai Gambir Sako Tapan",
+  "Kantor Wali Nagari Sungai Liku Pelangai",
+  "Kantor Wali Nagari Sungai Sirah Air Haji",
+  "Kantor Wali Nagari Sungai Tunu",
+  "Kantor Wali Nagari Sungai Tunu Barat",
+  "Kantor Wali Nagari Talang Balarik Tapan",
+  "Kantor Wali Nagari Talang Koto Pulai Tapan",
+  "Kantor Wali Nagari Tanah Bakali Inderapura",
+  "Kantor Wali Nagari Tanjung Pondok Tapan",
+  "Kantor Wali Nagari Tapan",
+  "Kantor Wali Nagari Tiga Sepakat Inderapura",
+  "Kantor Wali Nagari Tluk Amplu Inderapura",
+  "Kantor Wali Sungai Pulai",
+  "Kactor Camat Silaut",
+  "Kantor Camat Silaut Lama",
+  "Kantor Wali Lubuk Bunta",
+  "Kantor Wali Nagari Lunang Barat",
+  "Kantor Wali Silaut"
+ ],
+ "rumah_sakit": [
+  "RS Umum BKM",
+  "RS Umum Daerah Tapan",
+  "RS Umum Daerah Dr. Muhammad Zein Painan",
+  "RS Khusus Ibu dan Anak Permata Hati",
+  "Puskesmas Air Haji",
+  "PUSTU Muaro Gadang",
+  "RSUD Dr Muhammad Zein"
+ ],
+ "klinik": [
+  "Puskesmas Kambang",
+  "Puskesmas",
+  "Puskesmas Air Pura",
+  "Puskesmas Ranah Ampek Hulu Tapan"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SD Negeri 3 Air Pura",
+  "SMK Negeri 1 Painan",
+  "SMP Negeri 4 Painan",
+  "SD Negeri 40 Pasar Baru Lakitan",
+  "SD Negeri 6 Pancung Soal",
+  "SD Negeri 6 Talang",
+  "SD Negeri 8 Binjai",
+  "MTsN 9 Pesisir Selatan",
+  "SD Negeri 1 Sungai Gambir",
+  "SD Negeri 15 Lansano",
+  "SD Negeri 16 Koto Langang",
+  "SD Negeri 2 Padang Kejai",
+  "SD Negeri 4 Muaro Sako",
+  "SD Negeri 5 Talang Kubu",
+  "SD Negeri 7 Padang Laban",
+  "SD Negeri 7 Tanjung Pondok",
+  "SD Negeri 9 Sungai Gambir",
+  "SMA Negeri 1 Basa Ampek Balai",
+  "SMA Negeri 1 Linggo Sari Baganti",
+  "SMA Negeri 1 Pancung Soal",
+  "SMA Negeri 1 Ranah Pesisir",
+  "SMA Negeri 2 Ranah Pesisir",
+  "SMP Negeri 2 Airpura",
+  "MAN 4 Pesisir Selatan",
+  "SD Negeri 10 Pancung Soal",
+  "SD Negeri 10 Pasar Melintang",
+  "SD Negeri 13 Pancung Soal",
+  "SD Negeri 3 Koto Pulai",
+  "SD Negeri 6 Malepang",
+  "SMK Negeri 1 Ranah Ampek Hulu Tapan",
+  "SMP Negeri 1 Basa IV Balai Tapan",
+  "SMP Negeri 1 Painan",
+  "SMP Negeri 1 Ranah Ampek Hulu Tapan",
+  "SMP Negeri 1 Sutera",
+  "SMP Negeri 2 Ranah Ampek Hulu Tapan",
+  "SMP Negeri 3 Ranah Ampek Hulu Tapan",
+  "SMP Negeri 4 Sutera",
+  "SMA Negeri 1 Air Pura",
+  "SMA Negeri 1 Bayang",
+  "SMA Negeri 1 Painan",
+  "SMA Negeri 2 Batang Kapas",
+  "SMA Negeri 2 Lengayang",
+  "SMA Negeri 2 Painan",
+  "SMA Negeri 3 Lengayang",
+  "SMA Negeri 3 Painan",
+  "SDN 12 Air Sikambing",
+  "SDN 17 Alang Sungkai",
+  "SDN 21 Rantau Simalenang",
+  "SLB Linggo Sari Baganti",
+  "SMA N 1 Lunang",
+  "SMP N 1 Lunang",
+  "BASCA ENGLISH SCHOOL",
+  "MDA Koto Merapak",
+  "MDA Seroja Koto Panai",
+  "SDN 10 Lubuk Buaya",
+  "SDN 15 Koto Merapak",
+  "SDN 30 Tanjung Mudik",
+  "SDN 32 Muara Air Haji",
+  "TK Aisyiyah 4 Koto Panai",
+  "SD Negri No. 10 Lunan",
+  "TK Negeri Pembina 01",
+  "SMA Negeri 1 Nagari IV Bayang Utara",
+  "SMA Negeri 2 Bayang",
+  "MAS Talang Sari",
+  "MI Negri Talang Sari",
+  "MtS Silaut 3",
+  "Mts Talang Sari",
+  "SD N",
+  "SD N 02 Silaut",
+  "SD N 07 Silaut",
+  "SD N 09 Silaut",
+  "SD N 18 Silaut 3",
+  "SD Negri Sambungo",
+  "SDN 01 Silaut",
+  "SDN 03 PADANG MARAPALAM",
+  "SDN 05 Pasar Kambang",
+  "SDN 07 Koto Panai",
+  "SDN 08 Tanjung Medan",
+  "SDN 09 Labuhan Tanjak",
+  "SDN 11 Tanjung Medan",
+  "SDN 13 Pasar Kambang",
+  "SDN 27 Pasar Kambang",
+  "SDN 31 Kumpulan Banang",
+  "SDN 35 Labuhan Tanjak",
+  "SDN 36 Labuhan Tanjak",
+  "SMA N 1 Silaut",
+  "SMAN 1 Lengayang",
+  "SMK",
+  "SMK TEKNOLOGI LENGAYANG",
+  "SMK-E Adi Karya",
+  "SMP N 1 Silaut",
+  "SMP N 2 Silaut",
+  "SMP N 3 Silaut",
+  "SMPN 1 Lengayang",
+  "SMPN 1 Linggo Sari Baganti",
+  "SMPN 3 Linggo Sari Baganti",
+  "TK Pembina Air Haji"
+ ],
+ "bank": [
+  "BRI",
+  "BRI Unit Air Haji",
+  "BPR Gema Pesisir",
+  "Bank Nagari",
+  "Bank Nagari Capem Air Haji"
+ ],
+ "showroom_kendaraan": [
+  "Suzuki Elang Perkasa Motor"
+ ],
+ "restoran_kafe": [
+  "kopi 91",
+  "Ampera Linggo",
+  "Kedai Nasi Ganti Salero",
+  "Rumah Makan Siang Malam",
+  "Pondok Flamboyan",
+  "Ro-K Cafe",
+  "Cafe Anak Salido",
+  "Cubadak Restaurant",
+  "RM Bukit Punai",
+  "RM Surya Sosial",
+  "RM Syakila",
+  "Rumah Makan Goyang Lidah",
+  "Ales Cafe",
+  "Lotek",
+  "RM. Ala Landai",
+  "Rumah Makan Pondok Bambu",
+  "Silta"
+ ],
+ "supermarket": [
+  "Pasar Silaut 2",
+  "toko chesya",
+  "toko meza"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Lapangan Bola Blok C",
+  "Lapangan Bola Silaut"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Raya Istiqomah",
+  "Mesjid Raya Darul Ijtihad",
+  "Masjid Raya Da'watul Iman",
+  "Masjid Raya Taqwa",
+  "Masjid Raya Ath-thayyibah",
+  "Masjid Raya Baitul Ihsan",
+  "Masjid Agung Inderapura"
+ ]
 }

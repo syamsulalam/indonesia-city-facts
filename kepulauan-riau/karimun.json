@@ -219,6 +219,191 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Karimun",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_hotel_di_Kepulauan_Riau",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Karimun",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Karimun",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Taman Anggrek Indah"
+ ],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kanwil Bea Cukai Kepri"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Aston Karimun City Hotel",
+  "Taman Bunga",
+  "Holiday Karimun",
+  "Telunas Private Island - Ridge Villas",
+  "Aston Karimun City",
+  "Hotel Paragon",
+  "Paradise"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Bupati Karimun",
+  "Kantor KPU Kabupaten Karimun",
+  "Kanwil Bea Cukai Kepri",
+  "Immigration Office"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Tanjung Batu Kundur",
+  "RS Umum Bhakti Timah",
+  "RS Umum Daerah Muhammad Sani Kabupaten Karimun",
+  "RSUD Muhammad Sani Kabupaten Karimun"
+ ],
+ "klinik": [
+  "Puskesmas",
+  "Posyandu"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SMA Negeri 1 Durai",
+  "SMA Negeri 1 Karimun",
+  "SD Santo Yusup",
+  "SD. Cahaya",
+  "SD. Cahaya building 2",
+  "SD. Cahaya building 3",
+  "SMA Negeri 1 Buru",
+  "SMA Negeri 1 Kundur",
+  "SMA Negeri 1 Moro",
+  "SMA Negeri 2 Karimun",
+  "SMA Negeri 2 Kundur",
+  "SMA Negeri 2 Moro",
+  "SMA Negeri 3 Karimun",
+  "SMA Negeri 4 Karimun",
+  "SMA Negeri 4 Kundur",
+  "SMA Negeri 5 Kundur",
+  "SMA Negeri 6 Kundur",
+  "SMA Santo Yusup",
+  "SMP Santo Yusup",
+  "mtsn karimun",
+  "smkn kundur"
+ ],
+ "bank": [
+  "BPR Karimun Sejahtera",
+  "Bank BTN"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Minang Jaya",
+  "Pujasera Padimas",
+  "Small Eating Place",
+  "Warung Masakan sunda",
+  "seafood restaurant"
+ ],
+ "supermarket": [
+  "Indo A. Yani Swalayan & Dept. Store",
+  "Padimas Department Store"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Raja Haji Abdullah",
+  "Pelabuhan Tanjung Balai"
+ ],
+ "pabrik": [
+  "IDG"
+ ],
+ "sarana_olahraga": [
+  "Badminton Hall"
+ ],
+ "tempat_ibadah_besar": [
+  "Mesjid Agung Tanjung Balai Karimun"
+ ]
 }

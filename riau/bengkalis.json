@@ -251,6 +251,467 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Bengkalis",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_pusat_perbelanjaan_di_Indonesia",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Bengkalis",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Bengkalis",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pertemuan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Kejari",
+  "Perumahan Dinas Polres",
+  "Perumahan Pertamina Hulu Rokan",
+  "Perumahan Bea Cukai",
+  "Perumahan Dinas Lapas Bengkalis",
+  "Perumahan Muspida"
+ ],
+ "mall": [
+  "Mandau City Mall",
+  "Matahari",
+  "Ramayana Department Store",
+  "Mal Mandau City",
+  "Mall Bengkalis"
+ ],
+ "gedung_perkantoran": [
+  "Rock'an Cafe",
+  "WebDragon",
+  "Samsat",
+  "Bank Mandiri"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Grand Zuri Duri",
+  "Hotel Wisata",
+  "Horizon Hotel",
+  "Hotel Twin",
+  "Panorama Hotel",
+  "Pantai Marina Hotel",
+  "Ridho Ilaahi Homestay Duri",
+  "Hotel Malahayati",
+  "Hotel Az-Zura",
+  "Hotel Fajar",
+  "Hotel Hersya",
+  "Hotel Sultan Emas",
+  "Wisma eyeis"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Bupati Bengkalis",
+  "Kantor Kelurahan Babussalam",
+  "Kantor Kecamatan Mandau",
+  "Samsat",
+  "UPT Dinas Kependudukan dan Pencatatan Sipil Kecamatan Mandau",
+  "Balai Desa Wonosari",
+  "Bea Cukai",
+  "Dinas Kesehatan",
+  "Dinas Koperasi & UKM",
+  "Dinas Lingkungan Hidup",
+  "Dinas P&K",
+  "Dinas Pemberdayaan Perempuan",
+  "Dinas Perindag",
+  "Dinas Pertanian",
+  "Gudang BULOG",
+  "Kajari Bengkalis",
+  "Kantor Pajak",
+  "Kantor PU",
+  "KPU Bengkalis",
+  "Samsat Bengkalis",
+  "Satpol PP",
+  "ULP Bengkalis",
+  "Balai Desa Kelapapati",
+  "Balai Desa Senggoro",
+  "Dekranasda Bengkalis",
+  "Dinas Catatan Sipil",
+  "Dinas P&K Bengkalis",
+  "Dinas Perhubungan",
+  "Dispenda Bengkalis",
+  "Gedung DPRD Bengkalis",
+  "Gedung LAM Bengkalis",
+  "Kantor BPJS",
+  "Kantor BULOG Bengkalis",
+  "Kantor Imigrasi Bengkalis",
+  "Kantor KUA",
+  "Kantor Rupbasan Bengkalis",
+  "Kantor Satpol PP",
+  "Kantor Camat Bengkalis",
+  "Balai Diklat Pemda",
+  "Kantor Desa Simp.Ayam",
+  "Kantor Desa Sungai Cingam",
+  "Kantor Desa Tanjung Belit",
+  "Kantor Kelurahan Air Jamban",
+  "Kementerian Agama Bengkalis",
+  "Kantor Camat",
+  "Kantor Desa Kebumen",
+  "Kantor Desa Muntai",
+  "Kantor Desa Palkun",
+  "Kantor desa sri tanjung",
+  "Kantor Desa Sukoharjo Mesim",
+  "Kantor Desa Tanjung Punak",
+  "Kantor Desa Teluk Latak",
+  "Kantor Pelayanan Terpadu",
+  "Plasa Telkom"
+ ],
+ "rumah_sakit": [
+  "RS Pertamina Hulu Rokan",
+  "RS Umum Mutia Sari",
+  "RS Umum Daerah Bengkalis",
+  "RS Umum Thursina",
+  "RS Umum Daerah Kecamatan Mandau",
+  "RS Umum Permata Hati",
+  "Rumah Sakit Umum Daerah Kecamatan Mandau",
+  "Rumah Sakit Umum Mutiasari",
+  "Rumah Sakit Thursina",
+  "Rumah Sakit Permata Hati",
+  "Rumah Sakit Umum Daerah Bengkalis",
+  "Chevron Duri Hospital",
+  "Dokter deni",
+  "klinik A'AD",
+  "Puskesmas",
+  "Puskesmas Muntai",
+  "Puskesmas Pakning",
+  "Puskesmas Selat Baru",
+  "Puskesmas Tasik"
+ ],
+ "klinik": [
+  "Puskesmas Duri",
+  "Klinik dr. Muhammad Agung"
+ ],
+ "kampus": [
+  "Institut Teknologi Mitra Gama",
+  "Politeknik Negeri Bengkalis",
+  "STAIN Bengkalis",
+  "POLITEKNIK NEGRI BENGKALIS",
+  "SMU 3",
+  "SMUN 1 Bengkalis",
+  "SMUN 3 Bengkalis",
+  "MAN Negri Bengkalis"
+ ],
+ "sekolah": [
+  "SMP Negeri 3 Mandau",
+  "SMP Cendana",
+  "SMA Negeri 2 Bengkalis",
+  "MTSN Bengkalis",
+  "SD Cendana",
+  "SD IT",
+  "SD Negeri 11 Mandau",
+  "SDN 005 Bengkalis",
+  "SMPN 1 Bengkalis",
+  "MTSN Hasanah",
+  "Rumah Cerdas Al'Qur-an",
+  "SD Komplek",
+  "SD Maitrya",
+  "SDN 001",
+  "SDN 006 Bengkalis",
+  "SDN 012 Bengkalis",
+  "SDN 041",
+  "SDN 054 Bengkalis",
+  "SDN 50 Bengkalis",
+  "SMA Cendana",
+  "SMAS Santo Yosef Duri",
+  "SMP Negri 3 Bengkalis",
+  "SMPN 2 Bengkalis",
+  "SMPN 3 Bengkalis",
+  "SMUN 1 Bengkalis",
+  "STM Bengkalis",
+  "TK Bayangkari Bengkalis",
+  "YPIT Al-Kautsar Duri",
+  "Pesantren",
+  "SDN",
+  "SDN 021 Bantan",
+  "SDN 21 Bantan",
+  "SMA Negeri 1 Bantan",
+  "SMA Negeri 1 Pinggir",
+  "SMA Negeri 1 Rupat",
+  "SMA Negeri 1 Rupat Utara",
+  "SMA Negeri 1 Siak Kecil",
+  "SMA Negeri 2 Bantan",
+  "SMA Negeri 2 Bukit Batu",
+  "SMA Negeri 2 Mandau",
+  "SMA Negeri 2 Pinggir",
+  "SMA Negeri 2 Rupat",
+  "SMA Negeri 3 Bantan",
+  "SMA Negeri 3 Mandau",
+  "SMA Negeri 3 Rupat",
+  "SMA Negeri 5 Mandau",
+  "SMA Negeri 6 Pinggir",
+  "SMA Negeri 7 Mandau",
+  "SMA Negeri 8 Mandau",
+  "SMA Negeri 9 Mandau",
+  "MDA Shiratul Jannah",
+  "SD Negeri 21 Mandau",
+  "SD Negeri 40 Mandau",
+  "SD Negeri 7 Mandau",
+  "SDN 015 Siak Kecil",
+  "SDN 02 Pakning",
+  "SMP Negeri 1 Mandau",
+  "SMP Negeri 4 Mandau",
+  "SMPN 8 Muntai",
+  "Duri Schoool of Universe (SARI)",
+  "Madrasah",
+  "MDA Al-Kautsar",
+  "MTS",
+  "SDN 10 Bandar Laksamana",
+  "SDN 8 Bandar Laksamana",
+  "SMAN 5 Pinggir",
+  "SMK Negeri 2",
+  "SMP Negeri 12 Bengkalis",
+  "SMUN 1 Selat Baru"
+ ],
+ "bank": [
+  "Bank Mandiri",
+  "CIMB Niaga",
+  "BNI",
+  "BRI Kanca Bengkalis",
+  "Bank Riau",
+  "BNI'46",
+  "BRI Simpedes",
+  "Mandiri Syariah",
+  "Bank MEGA",
+  "Bank Muamalat",
+  "BCA",
+  "Panin Bank",
+  "Pagadaian",
+  "ATM",
+  "Bank Mandiri Syariah",
+  "Bank Pundi KCP"
+ ],
+ "showroom_kendaraan": [
+  "Honda Arista Duri",
+  "PT. Agung Toyota"
+ ],
+ "restoran_kafe": [
+  "Ichiban Sushi Express",
+  "Pizza Hut",
+  "SécKopi Coffee Shop",
+  "Kedai Kopi Putra Vico",
+  "Bunda Afifah",
+  "Maka Coffee & Space",
+  "Stories Coffee & Eatery",
+  "SIPOEKAT",
+  "Batagor Bu Ade",
+  "Cabe Merah",
+  "Patimura Kopitiam",
+  "Rasa Coffee & Pizza",
+  "Street Boba",
+  "Warung Miso Lili",
+  "Filosofi Sambal",
+  "Kedai Kopi Yogyakarta",
+  "Langet Caffe",
+  "Larisa Cafe",
+  "Rumah Makan Simpang Raya",
+  "Kedai Kopi Arabika",
+  "Kopi Kahwa",
+  "Rock'an Cafe",
+  "Bakso",
+  "Dex Café",
+  "Kedai Kopi Alam",
+  "Kedai Kopi Harapan Raya",
+  "Pondok UMI",
+  "Restoran Srikandi",
+  "Soto Sarinah",
+  "XI BO BA",
+  "Brother",
+  "Dapur Api",
+  "Dapur Salwa",
+  "Djaya",
+  "Kedai Kopi Tri Rasa",
+  "Nirwana",
+  "Restoran ABC",
+  "Rumah Makan Yuneti",
+  "Varancha Cafe & Coffee",
+  "Pagaruyung",
+  "Tomyam",
+  "Tosoto",
+  "Jasmine Cafe & Resto",
+  "Walfee Cafe",
+  "Black Coffe",
+  "Cafe Bakwah",
+  "Goreng",
+  "Kantin Kasuarina",
+  "Kedai Kopi Harum Manis",
+  "Selera Melayu",
+  "Ampera Siti",
+  "Cafe saung susu",
+  "Kafe Dua Putri",
+  "Kopitiam",
+  "Mister Baso",
+  "RM Bareh Solok",
+  "RM Mak Adang",
+  "RM Sendok Ku",
+  "Ropisbak Gifari",
+  "Rumah Makan Melayu",
+  "Rumah Makan Pongek Situjuah",
+  "Warung Kun Anta",
+  "Warung Nasi Bunga"
+ ],
+ "supermarket": [
+  "Hypermart",
+  "Sariguna",
+  "Mandiri Swalayan",
+  "Kedai Toni",
+  "Center Mart",
+  "Pesona",
+  "Sun Garden",
+  "Warung MAU",
+  "Minimarket Dartok",
+  "Minimarket Tiga Bersaudara",
+  "Pujasera Mandau",
+  "Supermarket Galaxy",
+  "Supermarket Naga Mas",
+  "Swalayan PHR",
+  "Toko Konci Mas"
+ ],
+ "gedung_pertemuan": [
+  "Auditorium MAU"
+ ],
+ "hub_transportasi": [
+  "Bandar Udara Sungai Selari",
+  "Chevron Logistic People Transport",
+  "Pelabuhan ferry Air Putih (Bengkalis)",
+  "Terminal Duri Bestari",
+  "Pelabuhan ferry Sei Selari (Pakning)",
+  "Pelabuhan ferry Tanjung Kapal (Rupat)",
+  "Bengkalis",
+  "Terminal Roro Pakning"
+ ],
+ "pabrik": [
+  "Units Fuel Tanks Bulk Depot Duri",
+  "KULIN FIELD",
+  "Sakti Field"
+ ],
+ "sarana_olahraga": [
+  "GOR",
+  "Lap. Tennis",
+  "Duri Golf Course",
+  "Gelora",
+  "Chevron Duri Swimming Pool",
+  "Lapangan Golf",
+  "Stadion",
+  "Stadion Muhammad Ali Bengkalis",
+  "Stadium Surya Muda"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Bengkalis",
+  "Masjid Raya",
+  "Masjid Agung Ushuluddin",
+  "Masjid Raya Arafah",
+  "Masjid Raya Pakning"
+ ]
 }

@@ -211,6 +211,194 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Aceh_Barat",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Aceh_Barat",
+    "catatan": ""
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan ADB 1",
+  "Perumahan Caritas BB 1",
+  "Perumahan Caritas BB 2",
+  "Perumahan Catholic Relief Services",
+  "Perumahan Cinta Kasih Tzu Chi",
+  "Perumahan Islamic Relief",
+  "Perumahan Salvation Army"
+ ],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "BIN DAOD HOTEL SYARIAH",
+  "Hotel Meuligou",
+  "RedDoorz Syariah @ Jalan Gajah Mada Meulaboh"
+ ],
+ "gedung_pemerintah": [
+  "Dinas Perpustakaan dan Kearsipan Aceh Barat",
+  "Dinas Lingkungan Hidup",
+  "Pos SAR Meulaboh",
+  "BULOG",
+  "Kantor Camat Kecamatan Samatiga"
+ ],
+ "rumah_sakit": [
+  "RSUD Cut Nyak Dhien",
+  "RS Harapan Sehat",
+  "RS Montella Meulaboh",
+  "RS Tingkat IV Meulaboh"
+ ],
+ "klinik": [
+  "Klinik Bersama dokter Spexialis Apotek",
+  "Klinik Cempaka Lima"
+ ],
+ "kampus": [
+  "STAIN Teungku Dirundeng Meulaboh",
+  "Universitas Teuku Umar",
+  "Politeknik Kesehatan Aceh Meulaboh",
+  "STIMI Meulabo"
+ ],
+ "sekolah": [
+  "SMA Negeri 1 Meulaboh",
+  "SDN Baro Paya",
+  "MTs Negeri 1 Aceh Barat",
+  "SMA Negeri 1 Kaway XVI",
+  "SMA Negeri 1 Meureubo",
+  "SMA Negeri 1 Samatiga",
+  "SMA Negeri 1 Sungai Mas",
+  "SMA Negeri 1 Woyla",
+  "SMA Negeri 2 Kaway XVI",
+  "SMA Negeri 2 Meulaboh",
+  "SMA Negeri 2 Meurebo",
+  "SMA Negeri 3 Meulaboh",
+  "SMA Negeri 4 Wira Bangsa Meulaboh",
+  "Dayah Inti Darul Aitami",
+  "MAN 1 Aceh Barat",
+  "SMKN 1 Meureubo"
+ ],
+ "bank": [
+  "Bank Syariah Indonesia",
+  "Bank Aceh Syariah"
+ ],
+ "showroom_kendaraan": [
+  "Toyota",
+  "ASTRA DAIHATSU MEULABOH",
+  "PT DARUSSALAM BERLIAN MOTOR",
+  "Showroom CV. Erick Mobil Perkasa"
+ ],
+ "restoran_kafe": [
+  "Es Teh Cekek & Snack",
+  "Rosnawal",
+  "Warkop Bg Pon Elpe",
+  "Warkop Mae 2",
+  "Bay Coffee",
+  "Corner Coffee",
+  "Sate Madura Jembes",
+  "So What Buuble Cheese",
+  "Tobi Coffee",
+  "War Coffee Mae II",
+  "Warkop Aswin Jembes",
+  "Warkop Pondok Coffee",
+  "Warkop Simpang 4",
+  "Warung Jembes",
+  "Ayam Penyet Pak Ulis",
+  "Kafe Rindu 2",
+  "Lamanda Cafe",
+  "Mie Kerang",
+  "RM Abang Ajo 2",
+  "RM Padang Ajo Yan",
+  "Roti Bakar",
+  "Rumah Makan Angrah",
+  "Warung Nasi Padang",
+  "Wizzcoffee & Cake"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Pelabuhan Kuala Bubon",
+  "Terminal Tipe A Meulaboh"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Gedung Olahraga dan Seni Meulaboh",
+  "Stadion Aceh Barat"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Meulaboh"
+ ]
 }

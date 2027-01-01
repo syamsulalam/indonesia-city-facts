@@ -219,6 +219,81 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Pidie_Jaya",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Pidie_Jaya",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Pidie_Jaya",
+    "catatan": ""
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Lamkuta Restaurant",
+  "NAIFA BANGUAN",
+  "pijay waterboom"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "Kantor Bupati Pidie Jaya",
+  "Dinas Perpustakaan dan Kearsipan",
+  "Dinas Pendidikan Pidie Jaya",
+  "Dinas Sosial Pidie Jaya"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Pidie Jaya"
+ ],
+ "klinik": [],
+ "kampus": [
+  "Dayah Jeumala Amal"
+ ],
+ "sekolah": [
+  "SMA Negeri 1 Bandar Baru",
+  "SMA Negeri 1 Bandar Dua",
+  "SMA Negeri 1 Jangka Buya",
+  "SMA Negeri 2 Bandar Baru",
+  "SMA Negeri 2 Bandar Dua",
+  "SMA Negeri Unggul"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

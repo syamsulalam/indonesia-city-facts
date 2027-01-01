@@ -211,6 +211,483 @@
     "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=16&pemda=08",
     "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_hotel_di_Kalimantan_Selatan",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kalimantan_Selatan",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Komplek Permata Jingga",
+  "KOMPLEKS PERUMAHAN PT CITRA",
+  "Perumahan"
+ ],
+ "mall": [
+  "Bajuin Plasa",
+  "Pasar Lawas"
+ ],
+ "gedung_perkantoran": [
+  "Alfamart",
+  "Dinas PUPR Kabupaten Tanah Laut",
+  "BKD Satu Pintu",
+  "Dinas Kelautan dan Perikanan Kabupaten Tanah Laut",
+  "Apotek Anna Farma",
+  "Apotek Sinar keluarga",
+  "Badan Perencanaan Pembangunan Daerah (BAPPEDA) KabupatenTanah Laut",
+  "BP3K Kecamatan Bumi Makmur",
+  "Badan Kepegawaian dan Diklat (BKD) Kabupaten Tanah Laut",
+  "Badan Pertanahan",
+  "Kantor Pasar"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Duta",
+  "Hotel Sinar",
+  "Hotel Linda Lestari",
+  "Sina Hotel Pelaihari",
+  "Hotel Tala Indah",
+  "Hotel Family",
+  "Vila Pribadi"
+ ],
+ "gedung_pemerintah": [
+  "Balai Penyuluh KB",
+  "Gedung Sarbaguna",
+  "Kantor Desa Kintapura",
+  "Kantor Kecamatan Kintap",
+  "Kantor UPT Pendidikan",
+  "Kantor Kecamatan Bati-Bati",
+  "Dinas PUPR Kabupaten Tanah Laut",
+  "Kantor Desa Bajuin",
+  "Kantor Kecamatan Bajuin",
+  "Badan Pelaksana Penyuluhan Pertanian, Perikanan dan Kehutanan (BP4K) Kabupaten Tanah Laut",
+  "Badan Perencanaan Pembangunan Daerah (BAPPEDA) KabupatenTanah Laut",
+  "Kantor Desa Alur",
+  "Kantor Desa Banyu Irang",
+  "Kantor Desa Bentok Kampung",
+  "Kantor Desa Bumi Harapan",
+  "Kantor Desa Handil Babirik",
+  "Kantor Desa Handil Birayang Atas",
+  "Kantor Desa Handil Birayang Bawah",
+  "Kantor Desa Handil Gayam",
+  "Kantor Desa Handil Labuan Amas",
+  "Kantor Desa Handil Negara",
+  "Kantor Desa Handil Suruk",
+  "Kantor Desa Kali Besar",
+  "Kantor Desa Kurau",
+  "Kantor Desa Kurau Utara",
+  "Kantor Desa Pamalongan",
+  "Kantor Desa Sungai Rasau",
+  "Kantor Kecamatan Bumi Makmur",
+  "Kantor Ketahanan Pangan",
+  "Command Center Diskominfo Tanah Laut",
+  "Dinas Peternakan",
+  "Kantor Desa Benua Raya",
+  "Kantor Desa Damar Lima",
+  "Kantor Desa Galam",
+  "Kantor Desa Handil Maluka",
+  "KANTOR DESA SUMBER JAYA",
+  "Kantor Desa Tanjung",
+  "Kantor Kel. Pabahanan",
+  "Kementerian Agama Kab. Tanah Laut",
+  "KUD",
+  "UPT BPTP Kalsel",
+  "DPRD",
+  "Gedung Sarantang Saruntung",
+  "Kantor Bupati Tanah Laut",
+  "Kantor Desa Batalang",
+  "Kantor Desa Kintap Kecil",
+  "Kantor Desa Pemuda",
+  "Kantor Desa Telaga",
+  "Samsat Pelaihari",
+  "Sekretariat Daerah Kab. Tanah Laut",
+  "UPT Penyuluh Pertanian Kec. Pelaihari",
+  "Badan Pertanahan",
+  "Badan PMD Kab. Tanah Laut",
+  "Dinas Kesehatan",
+  "Dinas Pariwisata",
+  "Dinas Pendidikan Tanah Laut",
+  "Kantor Desa Batilai",
+  "Kantor Desa Benua Tengah",
+  "Kantor Desa Gunung Makmur",
+  "Kantor Desa Gunung Mas",
+  "Kantor Desa Jorong",
+  "Kantor Desa Pagatan Besar",
+  "Kantor Desa Panggung",
+  "Kantor Desa Pulau Sari",
+  "Kantor Desa Ranggang",
+  "Kantor Desa Sungai Cuka",
+  "Kantor Desa Takisung",
+  "Kantor Desa Tampang",
+  "Kantor Kecamatan Batu Ampar",
+  "Kantor Kecamatan Pelaihari",
+  "Kantor Kecamatan Takisung",
+  "Kantor Kelurahan Karang Taruna",
+  "Kantor Kelurahan Pelaihari",
+  "Kantor Pasar",
+  "Kantor Pengadilan Agama",
+  "Kejaksaan Negeri Pelaihari",
+  "Pengadilan Negeri Pelaihari",
+  "DPPKA",
+  "Kantor Desa Padang Luas",
+  "PT GMK TENGAH"
+ ],
+ "rumah_sakit": [
+  "RSUD H. Boejasin",
+  "RS Borneo Citra Medika",
+  "RSB Ainun",
+  "POSKES Kodim 1009",
+  "Puskesmas Tajau Pecah",
+  "Pustu Handil Suruk",
+  "Puskesmas Kurau",
+  "Puskesmas Pelaihari",
+  "RSUD Hadji Boejasin",
+  "Polindes",
+  "Polindes Batilai",
+  "Poskes",
+  "Puskesmas Batu Ampar",
+  "Puskesmas Takisung",
+  "Puskesmas Trans 200",
+  "Pustu",
+  "Pustu Asam-Asam",
+  "Pustu Panggung Baru",
+  "Pustu Pantai Linuh",
+  "Pustu Takisunfg",
+  "Pustu Tungkaran",
+  "Pustu Ujung Batu"
+ ],
+ "klinik": [
+  "Puskesmas Pelaihari",
+  "Poskesdes Karang Taruna",
+  "Puskesmas Bati-Bati",
+  "Polindes Guntung Besar",
+  "Polindes Simpang Empat Sungai Baru",
+  "Posyandu Desa Bajuin",
+  "Posyandu Kenangan",
+  "PusKesDes Tampang",
+  "Puskesmas Asam-asam",
+  "PUSTU Desa Bajuin",
+  "Pustu Desa Panjaratan",
+  "Polindes Tirta Jaya",
+  "Posyandu Kintapura",
+  "Pusat Kesehatan Desa (Poskesdes)",
+  "Puskesmas Angsau",
+  "Puskesmas Sungai Riam",
+  "Puskesmas Tirta Jaya",
+  "Pustu Desa Pulau Sari",
+  "Pustu Desa Sungai Riam",
+  "UGD Puskesmas Kintap",
+  "Kompleks Puskesmas Desa Tanjung",
+  "Puskesmas Kintap",
+  "Puskesmas Pembantu Desa Bumi Jaya",
+  "Peskesmas Pembantu",
+  "Polindes",
+  "Polindes Dea Rahayu",
+  "Polindes Desa Bumi Jaya",
+  "Polindes Pamalongan",
+  "Polindes Pegatan Besar",
+  "Pos Bersalin Desa Tanjung",
+  "Pos Bersalin Desa Tanjung Mawar 1",
+  "Pos Yandu Melati",
+  "Posyandu",
+  "Posyandu Anggrek/ Posbindu",
+  "Posyandu Bakti Kencana",
+  "Posyandu Desa Damit",
+  "Posyandu Desa Gunung Raja",
+  "Posyandu Guntung Besar",
+  "Posyandu Mawar",
+  "Posyandu Mawar 1",
+  "Posyandu Mawar 2",
+  "Posyandu RW 2",
+  "Posyandu RW 4",
+  "Puskemas Pembantu",
+  "Puskesdes",
+  "Puskesmas Desa Damit",
+  "PUSKESMAS KEL. SARANG HALANG",
+  "Puskesmas Pembantu Desa Tanjung",
+  "PUSTU",
+  "Pustu Desa Pamalongan",
+  "PUSTU PABAHANAN",
+  "Pustu Pegatan Besar",
+  "Klinik Dr. Aulia Rachman",
+  "Klinik Mitra Sehat",
+  "Polindes Batiali",
+  "POSYANDU DUSUN I",
+  "Posyandu Sungai Cuka",
+  "POSYANDU TEBING SIRING",
+  "Puskesdes Sungai Jelai",
+  "Puskesmas Batalang",
+  "Puskesmas Jorong",
+  "Puskesmas Sungai Cuka",
+  "Puskesmas Tambang Ulang",
+  "PUSTU BIDAN DESA TABANIO",
+  "PUSTU DESA TEBING SIRING",
+  "Pustu Handil Suruk",
+  "Pustu Takisung",
+  "PUSTU DESA BLURU",
+  "Pustu Gunung Makmur",
+  "RSB AINUN"
+ ],
+ "kampus": [
+  "Politeknik Negeri Tanah Laut"
+ ],
+ "sekolah": [
+  "SD BENUA RAYA 1",
+  "SMAN 1 KINTAP",
+  "SMPN 1 KINTAP",
+  "MTSN 6 Tanah Laut",
+  "SDN KINTAPURA 1",
+  "SDN KINTAPURA 2",
+  "MA Al Hidayah Kintap",
+  "MI Hidayatul Athfal",
+  "SD BENUA RAYA 2",
+  "MI Darusalamah",
+  "SDN GALAM",
+  "SMA Negeri 2 Jorong",
+  "SD DAMAR LIMA",
+  "SD N Karang Taruna 2",
+  "SD Negeri Gunung Raja",
+  "MA. Miftahul Ulum Sumber Jaya",
+  "MI. Miftahul Ulum Sumber Jaya",
+  "MIN PABAHANAN",
+  "MTs. Miftahul Ulum Sumber Jaya",
+  "PAUD Harapan Jaya",
+  "Perguruan Tinggi UNU",
+  "PKBM Gajah Mada",
+  "RA. Miftahul Ulum Sumber Jaya",
+  "SD Bumi Jaya 2",
+  "SD Damit 2 (Villial)",
+  "SD N Damit 1",
+  "SD N Damit 2",
+  "SD N Damit 3",
+  "SD N Pegatan Besar 1",
+  "SD N Riam Pinang",
+  "SD N Tanjung 2",
+  "SD N Tanjung 3",
+  "SDN Pelaihari 4",
+  "SDN Pelaihari 8",
+  "SDN Sumber Jaya 1",
+  "SDN Sumber Jaya 2",
+  "SMP 4 Pelaihari",
+  "SMP N 3 Batu Ampar",
+  "SMPN 6 PELAIHARI",
+  "TK ABA",
+  "UPTD SD Negeri 2 Padang Luas",
+  "MTSN 2 Pelaihari",
+  "SD Bumi Jaya 1",
+  "SD Guntung Besar",
+  "SD Negeri Pandahan 2 Bati-Bati",
+  "SD Sungai Jelai 1",
+  "SDN 1 TELAGA",
+  "SDN 2 TELAGA",
+  "SDN HANDIL BIRAYANG BAWAH",
+  "SDN Pabahanan",
+  "SMA Negeri 1 Bati-Bati",
+  "SD Negeri 2 Tambang Ulang",
+  "SD Negeri Pulau Sari 1",
+  "SD Negeri Sungai Cuka 1",
+  "SD Negeri Takisung 2",
+  "SDN Angsau 4",
+  "SDN HANDIL SURUK 1",
+  "SDN HANDIL SURUK 2",
+  "SDN Pelaihari 1",
+  "SDN Pelaihari 2",
+  "SDN Pelaihari 3",
+  "SDN Pelaihari 6",
+  "SDN Pelaihari 7",
+  "SMA 1 BUMI MAKMUR",
+  "SMA Negeri 1 Jorong",
+  "SMA Negeri 1 Kurau",
+  "SMA Negeri 1 Panyipatan",
+  "SMA Negeri 1 Pelaihari",
+  "SMA Negeri 1 Takisung",
+  "SMA Negeri Sungai Cuka",
+  "SMA PGRI Pelaihari",
+  "SMK 1 Pelaihari",
+  "SMK egeri 1 Takisung",
+  "SMKN PP Pelaihari",
+  "SMP 1 Pelaihari",
+  "SMP 2 Pelaihari",
+  "SMP Negeri 1 Takisung",
+  "SMP Negeri 2 Sungai Cuka",
+  "SMPN 3 Pelaihari",
+  "STM",
+  "UPTD SD Negeri 1 Nusa Indah",
+  "BabyQu",
+  "Madrasah Tsanawiyah Negeri 2 Tanah Laut",
+  "MAN",
+  "MAN Insan Cendekia Tanah Laut",
+  "MTs Negeri Batu Ampar",
+  "Pesantren",
+  "SD Negeri Angsau 3",
+  "SDN",
+  "SDN Atu-Atu",
+  "SDN Bluru",
+  "SDN G. Melati 1",
+  "SDN G. Melati 2",
+  "SDN Karang Taruna 3",
+  "SDN Kunyit 1",
+  "SDN Maluka",
+  "SDN Padang Luas",
+  "SDN Panggung Baru",
+  "SDN Ranggang 1",
+  "SDN Ranggang 2",
+  "SDN Ranggang 3",
+  "SDN Tajau Pecah 1",
+  "SDN Takisung 1",
+  "SDN Telaga 2",
+  "SDN Tungkaran",
+  "SDN Ujung Batu 1",
+  "SKB Pelaihari",
+  "SLB",
+  "SMK Negeri 2 Pelaihari",
+  "SMK-SPP Negeri Pelaihari",
+  "SMP 3",
+  "SMP 5",
+  "SMP Negeri 1 Batu Ampar"
+ ],
+ "bank": [
+  "Bank Kalsel",
+  "BANK BRI",
+  "Bank BNI",
+  "Bank BRI Cabang Pelaihari",
+  "Bank BRI Unit Kintap",
+  "Bank Mandiri",
+  "Bank Mega",
+  "KOPERASI BISNIS"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Seafood Selera Sambal",
+  "pentol Naufal",
+  "bakso putro solo",
+  "RM. Bon Sawit",
+  "RM. Tepi Danau"
+ ],
+ "supermarket": [
+  "Indomaret Kh Mansyur - TJHP",
+  "Minimarket"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Terminal Tanah Habang Pelaihari",
+  "Pelabuhan"
+ ],
+ "pabrik": [
+  "Penggilingan Pagi",
+  "BP3K Kecamatan Kurau",
+  "PT KJW"
+ ],
+ "sarana_olahraga": [
+  "Gedung Olahraga",
+  "Gedung SKB",
+  "Pusat Olahraga Desa Sungai Riam",
+  "Gedung Sanggar Seni Desa Bumi Jaya",
+  "Lapangan Golf"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Syuhada Pelaihari",
+  "Mushala Komplek Bajun Raya"
+ ]
 }

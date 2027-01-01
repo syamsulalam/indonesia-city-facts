@@ -259,6 +259,214 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Brebes",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Brebes",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Rich Residence Brebes",
+  "Perum Arba'a Residence"
+ ],
+ "mall": [
+  "Yogya Dept. Store"
+ ],
+ "gedung_perkantoran": [],
+ "apartemen": [
+  "Rumah Rusun Bumiayu"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "Balai Desa Langkap",
+  "Balai Desa Kalierang"
+ ],
+ "rumah_sakit": [
+  "RS Umum Siti Asiyah",
+  "RS Umum Dedy Jaya",
+  "RS Umum Alam Medica",
+  "RS Umum Dera As-Syifa",
+  "RS Ibu dan Anak Permata Insani",
+  "RS Umum Daerah Kabupaten Brebes",
+  "RS Umum Bhakti Asih Jatibarang",
+  "RS Umum Muhammadiyah Siti Aminah",
+  "RS Harapan Sehat Jatibarang",
+  "RS Umum Daerah Ir. Soekarno Kabupaten Brebes",
+  "RS Umum Bhakti Asih Brebes",
+  "RS Harapan Sehat Bumiayu",
+  "RS Umum Islami Mutiara Bunda",
+  "RS Ibu dan Anak Nuzula",
+  "RS Umum Daerah Bumiayu",
+  "RS Umum Amanah Mahmudah",
+  "RS Prima Insan Mulia",
+  "Rumah Sakit Umum Daerah Kabupaten Brebes",
+  "RSU Siti Asiyah Bumiayu",
+  "RSUD Bumiayu",
+  "Rumah sakit umum muhammadiyah Siti Aminah"
+ ],
+ "klinik": [
+  "Puskesmas Pembantu (PUSTU)",
+  "Klinik Dr. dr. Faisal Amri",
+  "Puskesmas"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SDN Adisana 04",
+  "SDN Kaligiri 1",
+  "SMP BU NU",
+  "Madrasah Miftahul Ulum",
+  "Madrasah Tsanawiah Darul Ulum",
+  "Pesantren Yanuris",
+  "SD Negeri Tonjong 1",
+  "SD Negeri Tonjong 2",
+  "SDN Kalierang 2",
+  "SMA Muhammadiyah Bma",
+  "SMA N Paguyangan",
+  "SMA Yanuris",
+  "SMEA Maarif",
+  "SMK MA'ARIF NU 2 BANTARKAWUNG",
+  "SMP 2 WANASARI",
+  "SMP N1 Paguyangan",
+  "SMP N3 Bumiayu",
+  "SMPN1 Bumiayu",
+  "Annuriyah",
+  "Kerabat",
+  "SD Negeri Linggapura 2",
+  "SD Negeri Purwodadi",
+  "SD Negeri Tonjong 4",
+  "SDN 01 Mundu",
+  "SDN Jatisawit 1",
+  "SDN Kalierang 1",
+  "SMA Islam TH",
+  "SMA N1 Bumiayu",
+  "SMK Muhammadiyah",
+  "SMK Muhammadiyah Bumiayu",
+  "SMP N1 Sirampog",
+  "SMP Negeri 1 Tonjong",
+  "SMU Muhammadiyah"
+ ],
+ "bank": [
+  "BRI Unit Losari 1 Brebes",
+  "BNI",
+  "BRI",
+  "KB Bank"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Telur Asin ADNIN",
+  "Telur Asin Alesha",
+  "Telur Asin Adzra",
+  "Telur Asin ADNIN 1",
+  "Kelirumologi Kopi",
+  "Kopi Kabar Bahagia",
+  "House of Blues",
+  "Pecak Bandeng Segar",
+  "Sate Kambing Mooi"
+ ],
+ "supermarket": [
+  "Warung Rahayu"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Brebes",
+  "Bumiayu",
+  "Songgom",
+  "Ketanggungan",
+  "Larangan",
+  "Linggapura",
+  "Patuguran",
+  "Kretek",
+  "Tanjung",
+  "Terminal Angkot Brebes",
+  "Terminal Bumiayu"
+ ],
+ "pabrik": [
+  "Eks Pabrik Gula Banjaratma"
+ ],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Keduagung",
+  "Masjid Agung",
+  "Masjid Wulung Agung"
+ ]
 }

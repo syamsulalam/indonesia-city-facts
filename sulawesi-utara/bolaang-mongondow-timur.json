@@ -227,6 +227,73 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Bolaang_Mongondow_Timur",
     "catatan": ""
    }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Bolaang_Mongondow_Timur",
+    "catatan": ""
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "Kantor Bupati Bolaang Mongondow Timur",
+  "Dinas Kesehatan Tutuyan",
+  "Pos Penyuluhan Desa Tombolikat"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Bolaang Mongondow Timur"
+ ],
+ "klinik": [
+  "Puskesmas Modayag",
+  "Puskesmas Modayag Barat",
+  "Puskesmas Rawat Inap Kotabunan",
+  "Puskesmas Tutuyan",
+  "POSLUHDES Mokitompia"
+ ],
+ "kampus": [],
+ "sekolah": [],
+ "bank": [
+  "Hh 22 jt 23"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Raya Togid"
+ ]
 }

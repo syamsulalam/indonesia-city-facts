@@ -235,6 +235,171 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Asmat",
     "catatan": ""
    }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Asmat",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "Foto kopi Akat"
+ ],
+ "gedung_perkantoran": [
+  "Bank BRI plus ATM",
+  "Kantor Keuskupan",
+  "Dinas Agama",
+  "Dinas Kebudayaan",
+  "Dinas Kehutanan",
+  "Dinas Kelautan",
+  "Dinas Kesehatan",
+  "Dinas Pendidikan",
+  "HOTEL",
+  "Kantor Bupati",
+  "Kantor Distrik Agats",
+  "Kominfo",
+  "Koramil",
+  "KPA",
+  "KPU",
+  "PELNI",
+  "PLN",
+  "Pos Kehutanan"
+ ],
+ "apartemen": [
+  "Pastoran"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "HOTEL",
+  "Hotel Anggrek",
+  "Hotel Yuan"
+ ],
+ "gedung_pemerintah": [
+  "Dinas PUPR",
+  "Dinas Kehutanan",
+  "Dinas Kesehatan",
+  "Dinas Pendidikan",
+  "DPRD",
+  "Kantor Bupati",
+  "Kominfo",
+  "Koramil",
+  "KPU",
+  "Basarnas Timika",
+  "Dinas Pertanian",
+  "Kesehatan Pelabuhan",
+  "Pos Angkatan Laut"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Perpetua J. Safanpo",
+  "RSUD Agats"
+ ],
+ "klinik": [
+  "Klinik Santa Odilia",
+  "Posyandu Bhayangkara",
+  "Puskesmas Mumugu",
+  "Puskesmas Agats",
+  "PUSTU SYURU"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SMA Negeri 1 Agats",
+  "SD Roh Kudus",
+  "TK Roh Kudus",
+  "Sekolah Rimba",
+  "SMKN 1 Asmat"
+ ],
+ "bank": [
+  "Bank BRI plus ATM",
+  "Bank Papua+Atm",
+  "ATM BERSAMA"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Cafe"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Ewer",
+  "Bandar Udara Kamur",
+  "Basim",
+  "Bayun",
+  "Pelabuhan Agats",
+  "Atsy",
+  "Comoro",
+  "Dermaga Primapun",
+  "Pantai",
+  "Dermaga Bayun",
+  "Sawa Erma"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

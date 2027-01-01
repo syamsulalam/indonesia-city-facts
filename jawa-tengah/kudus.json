@@ -259,6 +259,334 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Kudus",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_pusat_perbelanjaan_di_Indonesia",
+    "catatan": ""
+   },
+   {
+    "url": "https://id.wikipedia.org/wiki/Kategori%3APusat_perbelanjaan_di_Kabupaten_Kudus",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Kudus",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pertemuan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Muria Indah 3",
+  "Perumahan Muria Baru",
+  "Perumahan Muria Raya"
+ ],
+ "mall": [
+  "Kudus Extension Mall",
+  "Kudus City Walk Mall",
+  "Kliwon Trade Center",
+  "Mal Kudus",
+  "Plasa Kudus",
+  "Berkah Parfum"
+ ],
+ "gedung_perkantoran": [
+  "muria batik kudus",
+  "Ramayana Mal Kudus",
+  "Ruko",
+  "Taman Bojana",
+  "Toko Hasan Putra",
+  "Eftiga Shop",
+  "SPBU MATAHARI",
+  "Balai Desa Burikan",
+  "Balai Desa Kaliputu"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "@HOM Hotel Kudus by Horison",
+  "Hotel Salam Asri",
+  "King’s hotel",
+  "Hotel Abiyasa Inn",
+  "Hotel Griptha"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Bupati Kudus",
+  "Kantor Desa Undaan Tengah",
+  "Kantor kependudukan dan Pencatatan Sipil",
+  "Kantor Sekretariat Daerah Kabupaten Kudus",
+  "Laboratorium Kesehatan Daerah Kudus",
+  "Kantor Kelurahan Purwosari Kudus",
+  "Aula Kantor Desa Padurenan",
+  "Balai Desa Dersalam",
+  "Kantor Desa Padurenan",
+  "Balai Desa Rendeng",
+  "Kantor KONI",
+  "wisma"
+ ],
+ "rumah_sakit": [
+  "RS Sarkies 'Aisyiyah Kudus",
+  "RS Aisyiyah Kudus",
+  "RS Ibu dan Anak Miriam",
+  "RS Umum Daerah dr. Loekmono Hadi",
+  "RS Umum Islam Sunan Kudus",
+  "Rumkitban 04.08.04 Kartika Husada Kudus",
+  "RS Umum Kumala Siwimijen Kudus",
+  "RS Umum Mardi Rahayu",
+  "RS Umum Nurussyifa",
+  "RS Ibu dan Anak Permata Hati",
+  "RS Ibu dan Anak Harapan Bunda",
+  "Rumah Sakit Sarkies 'Aisyiyah",
+  "M2B KUDUS - TERAPI PIJAT & BEKAM SUNNAH",
+  "RSUD dr. Loekmono Hadi Kudus",
+  "RS Mardi Rahayu",
+  "Puskesmas Padurenan",
+  "RSI Sunan Kudus",
+  "Rumah Sakit Kartika Husada"
+ ],
+ "klinik": [
+  "Prodia Kudus",
+  "Puskesmas Wergu Wetan",
+  "Poliklinik Kesehatan Desa (PKD) Cempaka Indah Undaan Tengah",
+  "Puskesmas Dawe",
+  "Puskesmas",
+  "Puskesmas Induk Ngembal Kulon"
+ ],
+ "kampus": [
+  "IAIN Kudus Kampus Barat",
+  "IAIN Kudus Kampus Timur",
+  "UNIVERSITAS MURIA KUDUS"
+ ],
+ "sekolah": [
+  "MI / MTs / MA NU Ibtidaul Falah",
+  "SMP 1 Kudus",
+  "SDIT Al Islam Kudus",
+  "SMK TAMAN SISWA KUDUS",
+  "SMP 3 Kudus",
+  "Universitas Muhammadiyah Kudus",
+  "SDLB Purwosari Kudus",
+  "Bintang MC CABANG 2",
+  "Mts Negeri I Kudus",
+  "SMAN 2 Kudus",
+  "SMK Muhammadiyah Undaan Kudus",
+  "SMK Negeri 3 Kudus",
+  "SMK Negeri I Kudus",
+  "SMP 3 Jekulo",
+  "SD Negeri 1 Undaan",
+  "SDN1 Kaliwungu",
+  "SMA N 1 Bae",
+  "SMK Raden Umar Said",
+  "SMP N 2 Kudus",
+  "SMP Negeri 3 Satu Atap Gebog",
+  "SMPN2 Kaliwungu",
+  "SD 1 Bae",
+  "SD 2 Karangmalang",
+  "SD 4 Gondosari",
+  "SD 4 Karangmalang",
+  "SD I Purwosari Kudus",
+  "SD Negeri 2 Bae",
+  "SDN Wergu Wetan 1",
+  "SMA 1 KUDUS",
+  "SMP Negeri 2 Gebog",
+  "SMPN 2 Jati Kudus",
+  "TK Sukun I"
+ ],
+ "bank": [
+  "Bank SMBC / BTPN Kudus",
+  "BCA KCU Kudus",
+  "Bank Mandiri KCP Kudus Alun Alun",
+  "BNI Kudus"
+ ],
+ "showroom_kendaraan": [
+  "Hyundai Kudus"
+ ],
+ "restoran_kafe": [
+  "Träffa Coffee & Eatery",
+  "Kopi Seneng",
+  "Point Coffee",
+  "Susu Moeria",
+  "TOMORO COFFEE",
+  "Wipsy Coffee & Meet",
+  "Cocorio Taste (Halal)",
+  "Gayo De Connectie",
+  "Greens Bakery & Bistro",
+  "The.Blust",
+  "Golden Resto",
+  "Kalane Coffee and Eatery",
+  "Konyubi Japan Sushi & Yakiniku",
+  "PDKT Resto & Cafe",
+  "soto kudus pak denuh",
+  "Super Penyet Kudus",
+  "Bebek dan Ayam Mas Budi",
+  "Bu Jatmi",
+  "Chinese Food Pak Sarbini",
+  "OTI Fried Chicken Kudus",
+  "Pizza Hut Restoran",
+  "Soto Kerbau Karso Karsi",
+  "Starbucks",
+  "Toko Bubur Legendaris",
+  "Warung Makan Pak Sugeng",
+  "Warung Spesial Sambal \"SS\"",
+  "Warung Super Penyet Sinox Rebonr",
+  "Bebek Lumpur Manna Wa Salwa",
+  "Dessertin.id - Homecafe",
+  "Ji Tu Coffee",
+  "Ronde Mak Moyong",
+  "Rumah Makan Raja Iwak Undaan Tengah",
+  "Rumah Makan Sedap",
+  "Sate Kerbau Pak Min Jastro",
+  "Ikan Bakar Pak Untung",
+  "Ronde Plenyik'an (Bu Yuli)",
+  "SULTAN KITCHEN",
+  "Mie Ayam Jawa - Den Bejo",
+  "Sate Kerbau Maju 57",
+  "Sidodadi",
+  "Parallel Dot Com",
+  "Rumah Makan Mbak Situn",
+  "Warung Makan Bang Raja Badok",
+  "Garuda Cafe",
+  "Tritis Kopi",
+  "Warung Entog Pak Sumono"
+ ],
+ "supermarket": [
+  "Kudus Extension Mall",
+  "ADA Swalayan",
+  "MATAHARI",
+  "Swalayan ADA Kudus",
+  "toko ibu subiyanti sadang"
+ ],
+ "gedung_pertemuan": [
+  "Crystal Building UMKU"
+ ],
+ "hub_transportasi": [
+  "Terminal Dawe",
+  "Terminal Kudus"
+ ],
+ "pabrik": [
+  "PR Noyorono",
+  "PR Janur Kunir",
+  "djarum",
+  "ice cream",
+  "Pabrik Gula Rendeng",
+  "Bintang Office",
+  "Cintia Box",
+  "CV Albisindo",
+  "CV Buana Mahayasa Sakti",
+  "PR Sukun",
+  "PT. Buana Sandang Indonesia",
+  "PURA"
+ ],
+ "sarana_olahraga": [
+  "GOR Wergu Wetan",
+  "Stadion Wergu Wetan",
+  "Stadion Djarum"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Kudus"
+ ]
 }

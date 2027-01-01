@@ -243,6 +243,351 @@
     "url": "https://id.wikipedia.org/wiki/Kota_Tomohon",
     "catatan": ""
    }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Tomohon",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pertemuan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "Grand Central Tomohon"
+ ],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Mountain View Resort & Spa",
+  "Onong's Homestay Tomohon",
+  "Jhoanie Hotel",
+  "Grand Master Hotel",
+  "Leos",
+  "El Lokon Inn",
+  "Emitta Boutique Hotel Tomohon Utara",
+  "Gracia House of Blessings",
+  "Homestay Mountain View",
+  "Hotel Dan Restoran Makatembo",
+  "Hotel Tambulinas Tinoor",
+  "Kawanua Cottage Lansot",
+  "Lanosa Guest House Lansot",
+  "Lionel Wuisan Homes",
+  "Okoy Flower Garden Resort",
+  "Palmtree Cottage & Restaurant",
+  "Penginapan Keluarga Lokon Mega Mendung",
+  "Wale Sarongsong Lansot",
+  "Highland",
+  "Lokon Boutique Resort",
+  "Lokon Hotel School (LHS)",
+  "Nyiur Melambai Villa",
+  "Sori homestay",
+  "Wise hotel"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Kelurahan Kamasi Satu",
+  "BPKPD",
+  "Disdukcapil",
+  "Dinas Kesehatan Tomohon",
+  "Kantor Lurah Kinilow",
+  "Kantor Lurah Lansot",
+  "Kantor Lurah Matani Tiga",
+  "Kantor Lurah Talete Dua",
+  "Kantor Lurah Tondangow",
+  "Kantor Walikota Tomohon",
+  "Dinas PU Tomohon",
+  "Badan Kepegawaian Daerah",
+  "Balai Penyantunan Anak dan Remaja Maka'aruyen",
+  "Bappelitbang Tomohon",
+  "BKD Kota Tomohon",
+  "Dinas Lingkungan Hidup Kota Tomohon",
+  "Dinas Pendidikan Daerah Tomohon",
+  "Dinas PPKB Tomohon",
+  "Dinas Sosial Tomohon",
+  "DPRD Kota Tomohon",
+  "Kantor Kecamatan Tomohon Tengah",
+  "Kantor Kelurahan Kakaskasen",
+  "Kantor Kelurahan Kakaskasen I",
+  "Kantor Kelurahan Kayawu",
+  "Kantor Kelurahan Pangolombian",
+  "Kantor Kelurahan Paslaten Dua",
+  "Kantor Kelurahan Taratara Dua",
+  "Kantor Kelurahan Tinoor Dua",
+  "Kantor Kementerian Agama Kota Tomohon",
+  "Kantor Lurah Matani II",
+  "Kantor Lurah Woloan Satu",
+  "Kantor Pertanahan Kota Tomohon",
+  "Kejaksaan Negeri Tomohon",
+  "KP2KP Tomohon",
+  "LPKA Kelas II Tomohon",
+  "UPTD Pengujian Kendaraan Bermotor Tomohon",
+  "Kantor-kantor dinas Kota Tomohon"
+ ],
+ "rumah_sakit": [
+  "RSUD Pratama Anugerah",
+  "RS Bethesda GMIM Tomohon",
+  "RS Gunung Maria",
+  "Rumah Sakit GMIM Bethesda Tomohon",
+  "RSUD Anugerah Tomohon",
+  "Gunung Maria Hospital"
+ ],
+ "klinik": [
+  "Puskesmas Rurukan",
+  "Puskesmas Kakaskasen",
+  "Puskesmas Lansot",
+  "Puskesmas Matani",
+  "Puskesmas Pangolombian",
+  "Puskesmas Pembantu Matani Satu",
+  "Puskesmas Taratara",
+  "Puskesmas Tinoor",
+  "Posyandu Marigold",
+  "Pos Kesehatan Desa Kakaskasen 3"
+ ],
+ "kampus": [
+  "Universitas Sariputra Indonesia Tomohon",
+  "Akademi Keperawatan Bethesda Tomohon",
+  "Akper Gunung Maria Tomohon",
+  "Fakultas Ilmu Pendidikan Unima",
+  "Institut Teknologi Minaesa",
+  "Kampus Bersinar UKIT",
+  "Kampus UKIT YPTK",
+  "Pascasarjana Unima Tomohon",
+  "Sekolah Tinggi Pastoral Don Bosco",
+  "Universitas Kristen Indonesia Tomohon",
+  "Universitas Negeri Manado"
+ ],
+ "sekolah": [
+  "SMA Katolik Seminari St. Fransiskus Xaverius Kakaskasen",
+  "SD Katolik St. Fransiskus Xaverius Kakaskasen",
+  "SMA Katolik Seminari Kakaskasen",
+  "SMA Seminari ST Fransiskus Xaverius Kakaskasen",
+  "SMK Kr.2 Tomohon",
+  "SMP Kristen Tomohon",
+  "Luar Biasa Damai",
+  "SD GMIM 1 Kakaskasen",
+  "SD GMIM 1 Tinoor",
+  "SD GMIM II Tinoor",
+  "SD Katolik I ST Yohanes Tomohon",
+  "SD Katolik St Joseph",
+  "Seminari Agustinianum Tomohon",
+  "SMA Kr. 1 Tomohon",
+  "SMA Kr. 2 Tomohon",
+  "SMP Kristen Woloan",
+  "SMP Kristen Yatiba Tinoor",
+  "STT Parakletos",
+  "Frateran CMM St Benediktus Abbas",
+  "SD GMIM 1 Taratara",
+  "SD GMIM 1 Tomohon",
+  "SD GMIM 2 Woloan",
+  "SD GMIM 3 Tomohon",
+  "SD GMIM I Woloan",
+  "SD GMIM II Kakaskasen",
+  "SD GMIM IV Tomohon",
+  "SD GMIM Kinilow",
+  "SD Gmim Pinaras",
+  "SD GMIM Rurukan",
+  "SD GMIM Tondangow",
+  "SD GMIM V Tomohon",
+  "SD GMIM VI Tomohon",
+  "SD GMIM VIII Tomohon",
+  "SD Impres Wailan",
+  "SD Inpres 4/82 Walian",
+  "SD Inpres 6/86 Kakaskasen Satu",
+  "SD Inpres Kakaskasen 3",
+  "SD Inpres Kakasksen Dua",
+  "SD Inpres Kayawu",
+  "SD Inpres Lahendong",
+  "SD Inpres Lansot",
+  "SD Inpres Perumnas Uluindano",
+  "SD Inpres Rurukan",
+  "SD Inpres Taratara",
+  "SD Inpres Taratara Dua",
+  "SD Inpres Tinoor",
+  "SD Inpres Tumatangtang",
+  "SD Inpres Woloan Dua Jalan Inpres",
+  "SD Katholik IV Frater Don Bosco Tomohon",
+  "SD Katolik 1 Sta Margaretha Alacoque Woloan",
+  "SD Katolik 2 Roh Kudus Taratara I",
+  "SD Katolik I Bunda Hati Kudus Taratara",
+  "SD Katolik II St Yoseph Woloan",
+  "SD Katolik Santa Maria Rurukan",
+  "SD Katolik St Antonius Padua Wailan",
+  "SD Katolik V St Agustinus",
+  "SD Lentera Harapan Tomohon",
+  "SD Negeri Sarongsong",
+  "SDN 2 Tomohon",
+  "SMA Kosgoro Tomohon",
+  "SMA Lokon St Nikolaus Tomohon",
+  "SMA Negeri 1 Tomohon",
+  "SMA Negeri 2 Tomohon",
+  "SMK Dharma Bhakti Tomohon",
+  "SMK Kristen 1 Tomohon",
+  "SMK Kristen 3 Tomohon",
+  "SMP Katolik Gonzaga Tomohon",
+  "SMP Katolik Stella Maris Tomohon",
+  "SMP Kosgoro Kayawu",
+  "Smp Kristen Taratara",
+  "SMP Lentera Tomohon",
+  "SMP Lokon St Nikolaus",
+  "SMP Negeri 1 Tomohon",
+  "SMP Negeri 3 Tomohon",
+  "SMP Negeri 4 Tomohon",
+  "SD Katolik Santa Clara",
+  "SMK Negeri 1 Tomohon",
+  "SMP Katolik Bunda Hati Kudus Woloan",
+  "SMP Kristen Kakaskasen",
+  "SMP Kristen Rurukan Tomohon",
+  "SMP Kristen Tondangow",
+  "SMP N2 Tomohon",
+  "SMP PGRI Pangolombian",
+  "SMP SMA Lokon"
+ ],
+ "bank": [
+  "Solutgo"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "rm tanta lily",
+  "Alfamart",
+  "taman mimpi",
+  "Alang-alang cafe",
+  "Tuur Ma'asering Kumelembuai",
+  "Green Garden",
+  "Ragey Von-Von",
+  "Alang-Alang Resto",
+  "Curated Coffee Space",
+  "RM.GOLDFISH",
+  "Anugerah",
+  "Ekonomi 1",
+  "Emonts Coffee & Rostery",
+  "Ragey 21",
+  "Tatow",
+  "Couppi",
+  "Heng Mien",
+  "Ikan Bakar Galilea",
+  "RM. Regen",
+  "Rumah Makan Sari Rasa",
+  "Sineleyan",
+  "Tanjung Batu",
+  "At Pier & Kobox cafe",
+  "Chichi",
+  "Izakaya Kampai",
+  "La Rasa",
+  "Mie Bakso Mas Mino",
+  "Nathan dan Selvie",
+  "Paparazzi",
+  "Pemandangan",
+  "Risoma",
+  "SLIEV Coffee & Eatery",
+  "Tinoor Jaya"
+ ],
+ "supermarket": [
+  "Alfamidi Kakaskasen",
+  "Alfamidi Kolongan Satu",
+  "Alfamidi Matani Tomohon",
+  "Alfamidi Paslaten Satu",
+  "Century Supermarket",
+  "Multi Mart",
+  "Cool Supermarket"
+ ],
+ "gedung_pertemuan": [
+  "Harvest Retreat Center"
+ ],
+ "hub_transportasi": [
+  "Halte Bus Inspirasi",
+  "Halte Bus Jalan Siswa",
+  "Halte Bus Kuranga",
+  "Halte Karitas",
+  "Halte Limondok",
+  "Halte Lokon",
+  "Halte Mahawu Arah Kakaskasen Tiga",
+  "Halte Rindam Arah Inspirasi",
+  "Halte Santa Clara Arah Limondok",
+  "Halte Sineleyan",
+  "Terminal Beriman Tomohon"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Stadion Ir. Dim Sondakh",
+  "Kolam Renang Indraloka",
+  "Lapangan Kamasi"
+ ],
+ "tempat_ibadah_besar": []
 }

@@ -251,6 +251,482 @@
     "url": "https://id.wikipedia.org/wiki/Kota_Bengkulu",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_pusat_perbelanjaan_di_Indonesia",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "menara_gedung_tinggi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "http://www.ciputra.com/index.php/id/portfolio/citradream-hotel-bengkulu-2/",
+    "catatan": ""
+   },
+   {
+    "url": "https://id.wikipedia.org/wiki/Hotel_Santika_Bengkulu",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Bengkulu",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan",
+  "Perumahan Al-Mustanir",
+  "Perumahan Batanghari",
+  "PERUMAHAN BATARA AREKA REGENCY",
+  "Perumahan BI",
+  "Perumahan Cempaka Permai",
+  "PERUMAHAN GRIYA PUSPA MERPATI 4",
+  "Perumahan Korpri",
+  "Perumahan Nusa Indah",
+  "Perumahan Pinang Mas",
+  "Perumahan Raihana Regency",
+  "Perumahan Sakinah",
+  "PERUMAHAN VILLA VETERAN"
+ ],
+ "mall": [
+  "Bencoolen Mall",
+  "Mega Mall Bengkulu",
+  "Matahari",
+  "Puncak Departement Store"
+ ],
+ "gedung_perkantoran": [
+  "Bencoolen Mall",
+  "Rumah Makan Padang Uda Denai",
+  "Kantor Kelurahan Bajak",
+  "Pos 5 Pemadam Kebakaran",
+  "UPTD Dinas Koperasi & UMKM Kota Bengkulu"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [
+  "Dekanat Teknik"
+ ],
+ "hotel": [
+  "Citradream Hotel Bengkulu",
+  "Hotel Santika Bengkulu",
+  "Bank Mega",
+  "Hotel Splash",
+  "Hotel Grage Horizon",
+  "Hotel Raffles City",
+  "Hotel Samudra Dwinka",
+  "Wedika Hotel",
+  "Bumi Endah Hotel",
+  "Hotel Amaris",
+  "Hotel Ananda Bengkulu",
+  "Hotel Andalas Permai",
+  "Xtra Hotel",
+  "Dena Hotel",
+  "Hotel Puteri Gading",
+  "Hotel Rio Asri",
+  "Mercure",
+  "Niaga"
+ ],
+ "gedung_pemerintah": [
+  "Dinas Tenaga Kerja",
+  "bp-paud dan dikmas bengkulu",
+  "dinas kesehatan kota bengkulu",
+  "dinas koperasi provinsi bengkulu",
+  "kementrian agama",
+  "koni provinsi bengkulu",
+  "markas komando Satpol PP",
+  "pengadilan agama bengkulu",
+  "Pengadilan hubungan industrial pada pengadilan negeri kelas 1A",
+  "dinas kelautan dan perikanan prov.bengkulu",
+  "dinas ketahanan pangan provinsi bengkulu",
+  "dinas sosoal provinsi bengkulu",
+  "persatuan tenis meja seluruh indonesia",
+  "Rumah Sakit umum daerah kota bengkulu",
+  "Puskesmas Pembantu",
+  "Bengkulu Province Manpower and Transmigration Office",
+  "Kantor Induk KKP Bengkulu",
+  "Balai Kota Merah Putih",
+  "Kantor KKP Bengkulu Wilker Pelabuhan Pulau Baai",
+  "Kantor Pencarian Dan Pertolongan Bengkulu (SAR)",
+  "KARIPKA BENGKULU",
+  "Kejaksaan Tinggi",
+  "Dinas pendidikan dan kebudayaan",
+  "Dinas Pendidikan Nasional Provinsi",
+  "Kantor Kelurahan Bajak",
+  "Kantor Lurah Pematang Gubernur",
+  "Kejaksaan Negeri",
+  "Kejaksaan Tinggi Bengkulu",
+  "Kementrian Agraria dan Tata Ruang Bengkulu",
+  "KPP Pratama",
+  "PPB Dinas perinsustrian dan perdagangan",
+  "Badan Pusat Statisik Provinsi Bengkulu",
+  "Balai Pengkajian Teknologi Pertanian",
+  "Dinas Pendidikan Nasional Kota",
+  "DPRD Provinsi Bengkulu",
+  "Kantor Camat Muara Bangkahulu",
+  "Badan POM",
+  "Balai Latihan Kerja",
+  "Balai Penjaminan Mutu Pendidikan Bengkulu",
+  "Bapelkes",
+  "Bappeda Kota Bengkulu",
+  "Bappeda Provinsi Bengkulu",
+  "BKKBN",
+  "BPK Bengkulu",
+  "BPKP",
+  "DPRD Kota Bengkulu",
+  "Gedung Daerah",
+  "Kantor Camat Ratu Samban",
+  "Kantor Gubernur Bengkulu",
+  "Kantor Imigrasi",
+  "Kantor Lurah Penurunan",
+  "Kantor Lurah Sumber Jaya",
+  "Kanwil Kemenhumkam",
+  "Koramil",
+  "Radio Republik Indonesia , Bengkulu"
+ ],
+ "rumah_sakit": [
+  "RSUD Kota Bengkulu",
+  "RSUD Dr. M. Yunus",
+  "RS Bengkulu Tingkat IV",
+  "RS Bhayangkara Jitra",
+  "RS Rafflesia",
+  "RS Soeprapto Bengkulu",
+  "RS Tiara Sella",
+  "RS Ummi Bengkulu",
+  "Rumah Sakit Tino Galo",
+  "RSUD Dr. M. Yunus Bengkulu",
+  "Rumah Sakit HD Kota Bengkulu",
+  "Rumah Sakit Rafflesia",
+  "Rumah Sakit Tiara Sella",
+  "Rumah Sakit Bhayangkara Tingkat IV",
+  "Rumah Sakit DKT"
+ ],
+ "klinik": [
+  "Puskesmas Pembantu",
+  "Puskesmas Pembantu Bentiring",
+  "Puskesmas pembantu Pasar Melintang",
+  "Puskesmas",
+  "Puskesmas Kuala Lempuing",
+  "Klinik Ummi Mandiri"
+ ],
+ "kampus": [
+  "Universitas Bengkulu",
+  "Universitas Prof. DR. Hazairin SH",
+  "Universitas Dehasen",
+  "Universitas Muhammadiyah Bengkulu",
+  "Akademi Perawat",
+  "Mes Universitas Bengkulu",
+  "Politeknik Kesehatan",
+  "UIN Fatmawati Sukarno Bengkulu",
+  "Universitas Muhammadiyah Bengkulu Kampus II",
+  "Akademi Farmasi Al Fatah"
+ ],
+ "sekolah": [
+  "SD Negeri 7 Kota Bengkulu",
+  "SMA Negeri 6 Bengkulu",
+  "SMKN 1 KOTA BENGKULU",
+  "SD Negeri 05 Seluma",
+  "SMPN 25 Seluma",
+  "Mi Humairah",
+  "paud bustanul athfal",
+  "PAUD El Rindang",
+  "Sekolah Alam Langit Biru",
+  "SMA Negeri 5",
+  "SMK Negeri 3",
+  "SMP Negeri 2",
+  "SDIT Iqra 1",
+  "SDIT Iqro’ 2",
+  "SMP Negeri 1",
+  "TK/SD Al-Azhar 50/51 Cabang Bengkulu",
+  "Pesantren Qur’an Al Fida’",
+  "Ponpes TQ Salafiyah An Nur",
+  "SD Negeri 3",
+  "SD Negeri 32",
+  "SD Negeri 4",
+  "SD Negeri 68",
+  "SMA Negeri 4 Kota Bengkulu",
+  "SMP Sint Carolus",
+  "MAN 2 BKL",
+  "SD Negeri 2 Bengkulu",
+  "SD Negeri 27 Bengkulu",
+  "SD Negeri 34 Bengkulu",
+  "SD Negeri 43",
+  "SD Negeri 44",
+  "SD Negeri 47",
+  "SMA Pembangunan",
+  "SMP Negeri 13",
+  "MAN 1",
+  "Patria Dharma",
+  "Pondok Pesantren Darussalam",
+  "Rumah Tahfidz",
+  "SD 20",
+  "SD 55",
+  "SD Negeri 1",
+  "SD Negeri 11",
+  "SD Negeri 38",
+  "SD Negeri 5",
+  "SD Negeri 50",
+  "SD Negeri 51",
+  "SD Negeri 54",
+  "SD Negeri 57",
+  "SD Negeri 58",
+  "SD Negeri 61 Kota Bengkulu",
+  "SD Negeri 62",
+  "SD Negeri 69",
+  "SD Negeri 79",
+  "Sekolah Alam Mahira",
+  "SMA Negeri 1",
+  "SMA Plus Negeri 7",
+  "SMK 6",
+  "SMK Negeri 2",
+  "SMP 8",
+  "SMP Negeri 11",
+  "SMP Negeri 12",
+  "SMP Negeri 14",
+  "SMP Negeri 15",
+  "SMP Negeri 17",
+  "SMP Negeri 21",
+  "SMP Negeri 3",
+  "SMP Negeri 4",
+  "SMP Negeri 6",
+  "SMP Negeri 7",
+  "SMP Negeri 9",
+  "SMPIT Iqra",
+  "STIKES",
+  "TK Auladunna"
+ ],
+ "bank": [
+  "Bank Bengkulu",
+  "BTN",
+  "BANK MEGA",
+  "Bank BRI Bengkulu",
+  "BRI",
+  "Bank BNI Bengkulu",
+  "Bank Mandiri",
+  "Bank Muamalat",
+  "Bank BRI",
+  "Bank Danamon",
+  "Bank Mega Syariah",
+  "Bank Syariah Syafir",
+  "Maybank",
+  "PANIN Bank",
+  "UOB Bank",
+  "Bank Indoesia"
+ ],
+ "showroom_kendaraan": [
+  "Agung Auto Mall",
+  "Chevrolet",
+  "PT Lautan Berlian",
+  "Yamaha"
+ ],
+ "restoran_kafe": [
+  "Raya Factory",
+  "Aloha Resto",
+  "Djakarta",
+  "Marola",
+  "Pondok 19 Sea Food and Chinese Food",
+  "Restoran Bumbu Desa",
+  "Restoran Semalam Suntuk",
+  "Sari Wangi",
+  "Buffet Tris",
+  "Seafood Bang Jek",
+  "Sinar Padang",
+  "Warung Kopi Palembang",
+  "Bakso Bahari Tegal",
+  "Bakso Mang Min",
+  "Bakso Mang Min Tebeng",
+  "Buffet Betty",
+  "Cemara Cafe",
+  "Kantin",
+  "Lesehan \"Mas Irvan\"",
+  "Mr. Food",
+  "Pondok Salero",
+  "Rumah Makan Si Kabayan",
+  "Saimen",
+  "Seafood Asila",
+  "Steak Woow",
+  "Sushi By Suzi",
+  "Toko Roti Surya",
+  "Bakso 354",
+  "Bakso Arema Rizky",
+  "Bencoolen Coffee House",
+  "Dream Cafe & Resto",
+  "Get 2",
+  "Hara Kitchen",
+  "Homemade Food",
+  "Hotel Bidadari",
+  "Kafe Kecil",
+  "Karapaorium",
+  "Kedai A'three",
+  "Kripik Kentang",
+  "Lays Resto & Cafe",
+  "Lesehan Bu Defat",
+  "Lubuk Sandi Coffee",
+  "Maya Sari Catering",
+  "Mie Ayam Bakso Lestari",
+  "Mie Ayam Bakso Solo",
+  "Mie pangsit Bandung",
+  "Pangsit Tris",
+  "Pempek 7 Ulu Cek Toni",
+  "Pempek Karin",
+  "Pondok Fajar",
+  "Rafcake",
+  "Ratu Pisang",
+  "RM Nusantara",
+  "RM Padang Sederhana",
+  "RM R2 Masakan Khas Bengkulu",
+  "RM Sumpit Mas",
+  "RM Tanjung Karang",
+  "RM. Farida",
+  "Rumah Makan Embun Pagi",
+  "Rumah Makan Yar",
+  "Seblak Bang Doli 3",
+  "Seblak Cece",
+  "Seblak Dewi",
+  "Seblak Mama Ami",
+  "Sendi Putra",
+  "Solaria",
+  "Syauqi Snack",
+  "Teras Kitchen",
+  "The Bencoolen Cafe",
+  "Umak Coffee Cafe",
+  "Waroeng Kupi Rumoh Atjeh",
+  "WArung tika"
+ ],
+ "supermarket": [
+  "MR. DIY Pagar Dewa",
+  "Bencoolen",
+  "Kinibalu Market",
+  "Giant Supermarket",
+  "Hypermart",
+  "Toko Bima 2000",
+  "Mini Market 88"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Fatmawati Soekarno",
+  "Stesen Bas San",
+  "Dermaga Perintis Pulau Baai",
+  "Putra Rafflesia",
+  "Terminal air Sebakul",
+  "Terminal Betungan"
+ ],
+ "pabrik": [
+  "STOKIS BENGKULU (D'Kriuk Fried Chicken)",
+  "Sinar Harapan Teknik - Simpang Kandis",
+  "Sinar Harapan Teknik - Tebeng"
+ ],
+ "sarana_olahraga": [
+  "Stadion Sawah Lebar",
+  "Gedung Pemuda dan Olah Raga",
+  "Sport Center",
+  "Stadion UNIB",
+  "Lapangan Golf"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Raya Baitul Izzah"
+ ]
 }

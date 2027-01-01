@@ -243,6 +243,491 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Tabanan",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Tabanan",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pertemuan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Graha Luhur Damai"
+ ],
+ "mall": [
+  "Baju Kaos Bali souvenirs",
+  "Tegal Sari Bali Coffee & Spices"
+ ],
+ "gedung_perkantoran": [
+  "UBS PAVING BALI",
+  "Kantor NOTARIS - PPAT Fenty Puspitasari,SH.Mkn",
+  "kantor Satpol PP Tabanan",
+  "Main Office"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Nyuh Lengkong Living & Dining",
+  "Nirjhara",
+  "Balian Green Lagoon",
+  "Cempaka Belimbing Villas",
+  "The Aura santhi retreat",
+  "Clove Tree Hill",
+  "Le Méridien",
+  "Pondok Pitaya",
+  "villa 2",
+  "Swell Hotel, Pool & Bar",
+  "Ashram",
+  "Bali Lush",
+  "Evara lifestyle homes by Aayan",
+  "Hotel Vista",
+  "Kusfarm Bali Eco Resort",
+  "Prana Dewi",
+  "Sanda Boutique Hotel",
+  "Saras",
+  "Strawberry Hill",
+  "villa keong",
+  "Villa The Cloud",
+  "Amarta Beach Retreat by Nakula",
+  "Bali Abian Suites Villa",
+  "bali absolute beach front villa",
+  "Boutique Hotel Sensation",
+  "Dahlia Indah",
+  "Diah kumara house",
+  "Diani Village",
+  "Enjung Beji Resort",
+  "Five Elements Bali-Club House",
+  "Kebun Kita Bali",
+  "KuSuma House",
+  "LUX Tibubiu",
+  "Mantra Nature Retreat Hotel",
+  "Mcreet pondok",
+  "Ombac",
+  "Pantai Hitam Villa",
+  "villa 1",
+  "Villa 3",
+  "Villa Babar",
+  "Villa Dihati",
+  "Atas awan - above the clouds",
+  "Balian Villas",
+  "BaliGreen Resort",
+  "Citra Ayu",
+  "CLV",
+  "Eco Lodge Tangguntiti",
+  "Lembah Cinta Mayungan",
+  "Oshom Bali",
+  "Pacung Mountain Resort",
+  "Phi Camp Hotel",
+  "Pondok Pisces Bungalow",
+  "Puri Candikuning Resort",
+  "Puri Taman Sari Resort",
+  "Royal tulyp",
+  "Tanahlot",
+  "Ulaman Eco Retreat Avatar",
+  "Vila Sinta"
+ ],
+ "gedung_pemerintah": [
+  "Bapelitbang Kabupaten Tabanan",
+  "Kantor Desa Batungsel",
+  "Kantor Pertanahan Kabupaten Tabanan",
+  "Kantor Perbekel Desa Tiying Gading",
+  "Office of the Regional Representatives Council of Tabanan Regency",
+  "Kantor Bupati Tabanan",
+  "Kantor Camat Selemadeg Barat",
+  "Marga Dauh Puri Village Goverment Office",
+  "Bale Banjar, Banjar Anyar Desa Perean Kangin",
+  "Kantor Perbekel Desa Angkah",
+  "Resor Pengelolaan Hutan Candikuning",
+  "Balai Banjar",
+  "Balai Banjar Jagatamu",
+  "Balai Banjar Lumajang",
+  "Kantor Desa",
+  "Kantor Desa Sudimara",
+  "Kantor Perbekel desa Baraban",
+  "KANTOR PERBEKEL DESA TIMPAG",
+  "PERBEKEL DESA BELIMBIMBING",
+  "Wantilan Desa Adat Kukuh",
+  "WANTILAN DESA BELIMBIMG",
+  "Balai Banjar Kutuh Kelod",
+  "Kantor Camat Pupuan",
+  "Kantor Camat Selemadeg",
+  "Kantor Camat Tabanan",
+  "Kantor Desa Dauh Peken",
+  "Kantor Pelayanan Pajak Pratama Tabanan",
+  "Kantor Perbekel Desa Antosari",
+  "Kantor Perbekel Desa Lalang Linggah",
+  "Kantor Perbekel Desa Pupuan",
+  "Kantor SAMSAT Bersama Tabanan",
+  "kantor Satpol PP Tabanan",
+  "Dinas Pekerjaan Umum dan Tata ruang Tabanan",
+  "Dinas Pendidikan Kabupaten Tabanan",
+  "Kantor Kependudukan dan Catatan Sipil Tabanan",
+  "Kantor Perbekel Desa Candikuning",
+  "Manajemen Operasional Daya Tarik Wisata Tanah Lot",
+  "Rumah Jabatan Bupati Tabanan"
+ ],
+ "rumah_sakit": [
+  "RS Umum Wisma Prashanti",
+  "RS Umum Bali Holistik",
+  "RS Ibu dan Anak Puri Bunda Tabanan",
+  "RS Umum Kasih Ibu Tabanan",
+  "RS Umum Daerah Kabupaten Tabanan",
+  "RS Umum Bhakti Rahayu Tabanan",
+  "RS Umum Daerah Singasana",
+  "RS Ibu dan Anak Cahaya Bunda",
+  "RS Umum Dharma Kerti",
+  "RS Umum Semara Ratih",
+  "Rumah Sakit Umum Daerah Tabanan",
+  "Puskesmas Selemadeg Barat",
+  "Rumah Sakit Dharma Kerti",
+  "Kasih Ibu Hospital Tabanan",
+  "RSU Semara Ratih",
+  "Rumah Sakit Kasih Ibu"
+ ],
+ "klinik": [
+  "PUSKESMAS MARGA 2"
+ ],
+ "kampus": [
+  "POLTRADA BALI"
+ ],
+ "sekolah": [
+  "SMA Negeri 1 Tabanan",
+  "SMP Negeri 1 Selemadeg",
+  "MI Al Hidayah",
+  "SD Negeri 1 Tiying Gading",
+  "SD Negeri 2 Bajera",
+  "SMPN 1 Kerambitan",
+  "SMPN 2 PUPUAN",
+  "Balai Banjar Subamia Bale Agung",
+  "S.D.Islam school",
+  "SD Bintang Persada",
+  "SD Negeri 1 Angkah",
+  "SD Negeri 1 Bajera",
+  "SD Negeri 1 Lalang Linggah",
+  "SDN 1 BABAHAN",
+  "SDN 2 Penarukan",
+  "SDN 2 Subamia",
+  "SDN 3 JATILUWIH",
+  "SMA Negeri 1 Kerambitan",
+  "SMA SURYA WISATA",
+  "SMAN 1 Marga",
+  "SMP Negeri 1 Selemadeg Barat",
+  "SMP Negeri 2 Selemadeg Barat",
+  "SMP NEGERI 4 PUPUAN",
+  "SMPN 1 KEDIRI",
+  "SMPN 1 PENEBEL",
+  "SMPN 3 BATURITI",
+  "SMPN 4 TABANAN",
+  "ProEdGlobal",
+  "SD Muhammadiyah Tabanan",
+  "SD N 1 Apuan",
+  "SD Negeri 1 Pupuan",
+  "SD Negeri 2 Pupuan",
+  "SD Negeri 3 Luwus",
+  "SD Negeri 4 Baturiti",
+  "SDN 1 Subamia",
+  "SMA Negeri 1 Selemadeg",
+  "SMA Negeri 2 Tabanan",
+  "SMAN 1 PENEBEL",
+  "SMK Bintang Persada",
+  "SMK Restumuning",
+  "SMKN 2 TABANAN",
+  "SMP N 3 Penebel",
+  "SMP Negeri 1 Pupuan",
+  "SMP Negeri 1 Tabanan",
+  "SMPN 1 PUPUAN",
+  "Universitas Tabanan"
+ ],
+ "bank": [
+  "BRI",
+  "BNI",
+  "LPD Desa Adat Tiyinggading",
+  "Western Union",
+  "Bank Mandiri",
+  "Bank BPD Bali",
+  "BPD Bali",
+  "BRI UNIT Surabrata",
+  "sinar"
+ ],
+ "showroom_kendaraan": [
+  "Agung Automol"
+ ],
+ "restoran_kafe": [
+  "Punapi Pisang Keju",
+  "IstanaBalian",
+  "Be Tu Na",
+  "Tipsy Pigs",
+  "De Danau",
+  "Wadesa",
+  "Jogelo Corner",
+  "Batukaru coffee estate",
+  "Cafe Tahu",
+  "Babi guling selingsing bu Suci",
+  "Jati Harum",
+  "warung pacung panorama",
+  "Warung Tamansari",
+  "Cerita Tani",
+  "Warung Gueek",
+  "Begonia Restaurant",
+  "Mentari Buffet",
+  "Rumah Gemuk Bali",
+  "Stuja di Danau",
+  "Babi Guling Depot Betty",
+  "Balian Surf Camp Canteen",
+  "Bedegul Lake View Restaurant",
+  "Beugenville",
+  "Billy's Lake View",
+  "C’Bezt fried chicken",
+  "Entil Sanda",
+  "Groovy café",
+  "MAII",
+  "Nadi Farm Cafe Jatiluwih",
+  "Pondok Surya Giri",
+  "Sultan",
+  "The Restaurant",
+  "Warung made",
+  "Warung Sarras",
+  "Warung Tibu Sampi",
+  "Wr. Bu Ketut Taman Tanda",
+  "AMBU",
+  "Babi Guling Andi Jaya Perean",
+  "Bamboo Forest Restaurant",
+  "Betutu Dewi Sri",
+  "Buffet",
+  "Chocolate House",
+  "Dewi Sinta",
+  "Famo",
+  "Gloria Jean’s Coffees",
+  "Kopi Luwak Bali",
+  "Labhagga Restaurant Pacung",
+  "Moglong",
+  "Purnama",
+  "Restaurant 369",
+  "Sang Tirta Resort",
+  "Saras",
+  "Sari Amerta Luwak Coffee",
+  "Soto",
+  "starbucks",
+  "Strawberry hill",
+  "Strawberry Stop",
+  "Svarga Villa Restaurant",
+  "Tektek Jungle Kitchen",
+  "Tom's Garden Cafe",
+  "Ulun Danu Coffee",
+  "Warung Bu Masti",
+  "warung bu radit",
+  "warung buk tedy",
+  "warung bupur",
+  "Warung D’Bucu",
+  "Warung jatiluwih 259",
+  "Warung Makan OCA",
+  "Warung nyoman",
+  "Warung Pan Bintang",
+  "Warung Resto",
+  "Warung SATE LETHUNE",
+  "100% Sukla",
+  "Anda",
+  "As Siddiq - cuisine of West nusa tenggara",
+  "asian food",
+  "Babi guling slingsing bu suci",
+  "Bali Strawberry",
+  "Bali Ti Amo",
+  "Bingo",
+  "Bite Cafe",
+  "Cafe Kumbakarna",
+  "Casa",
+  "Dodik Pizza",
+  "Eat Drink Love",
+  "Elysium Lounge",
+  "Gimora Garden",
+  "Hot Sugar",
+  "House of curry",
+  "House of tundra",
+  "Jatiluwih Eco Farm",
+  "Jelly Beans",
+  "Joshua District",
+  "local cheap warung",
+  "Lost Cafe",
+  "Magoes Warung Bedugul",
+  "Nasi Ayan Kedewatan",
+  "Pondok Pitaya",
+  "Rumah Makan Saras",
+  "Talasi",
+  "Taman Sari Bali",
+  "Tekor",
+  "The Ocean",
+  "Tridatung Waroeng Bamboo",
+  "Utopia Cave Club",
+  "Waroeng Billy's D'desa",
+  "Warung",
+  "Warung Ayu",
+  "Warung Babi Guling Andi Jaya",
+  "Warung Barokah",
+  "Warung Cryshan",
+  "Warung Dedari",
+  "Warung Hendra",
+  "Warung Makan Anda",
+  "warung makan wayan",
+  "Warung Mayungan",
+  "Warung pantai",
+  "warung samboga",
+  "Warung Surabaya Muslim",
+  "warung tepi sawah"
+ ],
+ "supermarket": [
+  "Super Indo",
+  "Pepito Supermarket",
+  "Alive Wholefoods",
+  "Indomaret",
+  "COCO MARKET;Coco Supermarket",
+  "besugo market",
+  "Minimart"
+ ],
+ "gedung_pertemuan": [
+  "Balai Desa Tiying Gading",
+  "Gedung Kesenian I Ketut Maria",
+  "Jatiluwih Rice Terraces",
+  "Ash"
+ ],
+ "hub_transportasi": [
+  "Terminal Pesiapan",
+  "Terminal Kediri"
+ ],
+ "pabrik": [
+  "TPS 3R Belalang Berseri",
+  "Hall of TPST Motah Beraban",
+  "TPS 3R Belalang",
+  "PT Kartika Agung Dewata",
+  "Anugrah Swarna Glass",
+  "Balinese Wine",
+  "Manik Sablon Kaos",
+  "Pabrik Penggilingan Padi",
+  "Penggiling Plastik Bali Tabanan",
+  "PT Asti Dama Adhimukti"
+ ],
+ "sarana_olahraga": [
+  "Stadion Debes",
+  "Prana Padel",
+  "Sila 's Agrotourism",
+  "Lapangan Buruan"
+ ],
+ "tempat_ibadah_besar": [
+  "Pura Agung Sari Desa Pakraman Banjar Anyar",
+  "Pura Desa Puseh lan Bale Agung Desa Pakraman Banjar Anyar",
+  "Pura Bale Agung Desa Subamia",
+  "Pura Bale Agung Poyan",
+  "Griya Agung Teguh Wana Tangguntiti",
+  "Merajan Agung Pasek Tohjiwa Jeroan Tangguntiti",
+  "Pura Desa Puseh Bale Agung Tangguntiti.Tabanan",
+  "Pura Luhur Taksu Agung",
+  "Pura Penataran Agung",
+  "Pura Puseh Lan Bale Agung"
+ ]
 }

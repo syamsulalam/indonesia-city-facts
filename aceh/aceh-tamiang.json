@@ -227,6 +227,108 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Aceh_Tamiang",
     "catatan": ""
    }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Aceh_Tamiang",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "Kantor Bupati Aceh Tamiang",
+  "Kantor DPRK Aceh Tamiang",
+  "Kejaksaan Negeri Aceh Tamiang",
+  "Dinas Kesehatan Aceh Tamiang",
+  "Kantor Datok Aras Sembilan",
+  "Pemerintah Aceh Dinas Pendidikan"
+ ],
+ "rumah_sakit": [
+  "RS Umum Pertamina Rantau",
+  "RS Umum Daerah Muda Sedia Kabupaten Aceh Tamiang",
+  "RSUD Muda Sedia",
+  "Puskesmas Banda Mulia"
+ ],
+ "klinik": [
+  "Puskesmas Sapta Jaya"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SMP Negeri 6 Kejuruan Muda",
+  "SMA Negeri 1 Bandar Pusaka",
+  "SMA Negeri 1 Bendahara",
+  "SMA Negeri 1 Karang Baru",
+  "SMA Negeri 1 Kejuruan Muda",
+  "SMA Negeri 1 Manyak Payed",
+  "SMA Negeri 1 Rantau",
+  "SMA Negeri 1 Seruway",
+  "SMA Negeri 1 Tamiang Hulu",
+  "SMA Negeri 1 Tenggulun",
+  "SMA Negeri 2 Bendahara",
+  "SMA Negeri 2 Patra Nusa Manyak Payed",
+  "SMA Negeri 2 Percontohan Karang Baru",
+  "SMA Negeri 2 Tamiang Hulu",
+  "SMA Negeri 3 Kejuruan Muda",
+  "SMA Negeri 4 Kejuruan Muda",
+  "SMK",
+  "MIN 5 Aceh Tamiang (MIN Telaga Meuku)",
+  "MTs Telaga Meuku",
+  "SMP Negeri 2 Bendahara"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Angga Warkop",
+  "loyals.id",
+  "Samalanga"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Sungai Liput"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

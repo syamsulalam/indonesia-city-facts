@@ -235,6 +235,598 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Deli_Serdang",
     "catatan": ""
    }
+  ],
+  "perumahan_elit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/CitraLand_Gama_City_Medan",
+    "catatan": ""
+   },
+   {
+    "url": "https://id.wikipedia.org/wiki/CitraLand_Tanjung_Morawa",
+    "catatan": ""
+   },
+   {
+    "url": "https://id.wikipedia.org/wiki/Medan_Estate%2C_Percut_Sei_Tuan%2C_Deli_Serdang",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.lamudi.co.id/journal/perumahan-elit-di-medan/",
+    "catatan": ""
+   }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_pusat_perbelanjaan_di_Indonesia",
+    "catatan": ""
+   },
+   {
+    "url": "https://id.wikipedia.org/wiki/Suzuya_Tanjung_Morawa",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "menara_gedung_tinggi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Deli_Serdang",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Deli_Serdang",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Deli_Serdang",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pertemuan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [
+  "CitraLand Gama City Medan",
+  "CitraLand Tanjung Morawa",
+  "Medan Resort City",
+  "River Valley Residence",
+  "Cemara Asri"
+ ],
+ "perumahan": [
+  "Perumahan Salam Tani",
+  "Beverly Hills",
+  "Rochester Park",
+  "Citraland Gama City",
+  "Citraland Helvetia",
+  "Citraland Sampali",
+  "Jewel Garden",
+  "Komplek Namorambe City Blok K",
+  "Perumahan Bayur Permai",
+  "Komplek Namorambe City Blog M dan L",
+  "Komplek Namorambe City Blok N dan O",
+  "Kompleks Perumahan Padang Hijau",
+  "Medan Resort City",
+  "Mutiara Residence",
+  "Perumahan Griya Wisata Indah",
+  "Perumahan Hawila Residence 2"
+ ],
+ "mall": [
+  "Delimas Plaza",
+  "Living Plaza Cemara Asri",
+  "Suzuya Tanjung Morawa",
+  "Suzuya Mall Plaza Tanjung Morawa"
+ ],
+ "gedung_perkantoran": [
+  "Dinas Kependudukan dan Pencatatan Sipil Kabupaten Deli Serdang"
+ ],
+ "apartemen": [
+  "Perumahan Salam Tani"
+ ],
+ "menara_gedung_tinggi": [
+  "d‘primahotel Kualanamu Medan"
+ ],
+ "hotel": [
+  "Horison Sky Hotel",
+  "d‘primahotel Kualanamu Medan",
+  "Reddoorz Plus near Kualanamu Airport",
+  "Amelia Guest House",
+  "Hotel Sehati",
+  "Nusa Hotel",
+  "OYO 359 The Executive Inn",
+  "OYO 623 MMTC Guest House",
+  "Aero Hotel",
+  "Anara Sky Kualanamu",
+  "Hotel Anita",
+  "KNO hotel",
+  "Miyana",
+  "RedDoorz",
+  "RedDoorz Sumarsono Inn Helvetia",
+  "Siba Island Resort",
+  "T HOTEL KUALANAMU",
+  "Wing Hotel"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Bupati Deli Serdang",
+  "Kantor Desa Durin Simbelang",
+  "Kantor Desa Namosimpur",
+  "Kantor Desa Tengah",
+  "Kantor Desa Namo Riam",
+  "Camat Pancur Batu",
+  "Lapas Pancurbatu",
+  "Jambur Jamin Ginting",
+  "Kantor Desa Bintang Meriah",
+  "KANTOR DESA NAMO BINTANG",
+  "KANTOR DESA SALAM TANI",
+  "Kantor Camat Sibolangit",
+  "Kantor Desa Batu Mbelin",
+  "Kantor Desa Bingkawan",
+  "Kantor Desa Kuala",
+  "Kantor Desa Pertampilen",
+  "Kantor Desa Rambung Baru",
+  "Kantor Desa Sembahe",
+  "Kantor Desa Sugau",
+  "Kantor Desa Tiang Layar",
+  "Kejaksaan Pancur Batu",
+  "BPBD Sumatera Utara",
+  "Dinas Kependudukan dan Pencatatan Sipil Kabupaten Deli Serdang",
+  "KANTOR DESA HULU",
+  "Kantor desa Sei Mencirim",
+  "KEPALA DESA SUKAMAJU",
+  "Sumut Sport Center",
+  "Kantor Desa Sampali",
+  "KEPALA DESA BARU",
+  "Kantor Desa Namorube julu",
+  "Panti Rehabilitasi Narkoba INSYAF",
+  "BADAN NARKOTIKA NASIONAL PROV. SUMATERA UTARA",
+  "Balai Besar Pengawas Obat dan Makanan",
+  "Balai Desa Desa Denai Lama",
+  "Dinas Kesehatan Provinsi Sumatera Utara UPT Laboratorium Kesehatan Daerah",
+  "Dinas Pendidikan Pusat Layanan Autis",
+  "Kantor Desa Batu Penjemuran",
+  "Kantor Desa Desa Denai Lama",
+  "Kantor Desa Pantai Labu Baru",
+  "Kantor Desa Pantai Labu Pekan",
+  "Kantor Desa Tanjung Rejo",
+  "Kantor Kepala Desa Bagan Serdang",
+  "Kantor Kepala Desa Desa Kelambir",
+  "Kantor Kepala Desa Desa Rugemuk",
+  "Kantor Kepala Desa Desa Sei Tuan",
+  "Kantor Kepala Desa Kota Datar",
+  "Kantor Kepala Desa Pematang Johar",
+  "Kantor Kepala Desa Pematang Lalang",
+  "Kantor Kepala Desa Tandam Hilir II",
+  "Kantor kepala Desa Tandem Hilir 1",
+  "KONI Sumut"
+ ],
+ "rumah_sakit": [
+  "RS Umum Dr. Gerhard L. Tobing",
+  "RS Umum Mitra Sehat",
+  "RS Umum Mitra Medika",
+  "RS Umum Full Bethesda",
+  "RS Umum Kasih Insani",
+  "RS Ibu dan Anak Maharani",
+  "RS Jiwa Bina Karsa Tuntungan",
+  "RS Umum Rahmad Hidayah",
+  "RS Umum Mitra Guray Petumbukan",
+  "RS Umum Daerah Bangun Purba",
+  "RS Umum Mahawira Prima Indonesia",
+  "RS Umum Haji Medan",
+  "RS Umum Citra Medika",
+  "RS Umum Keliat",
+  "RS Umum Daerah Drs. H. Amri Tambunan",
+  "RS Umum Pancur Batu",
+  "RS Umum Sembiring Deli Tua",
+  "RS Umum Yoshua",
+  "RS Umum Sari Mutiara Lubuk Pakam",
+  "RS Umum Hidayah",
+  "RS Grandmed",
+  "RS Umum Sinar Husni",
+  "RS Ibu dan Anak Pramaliesa",
+  "RS Umum Patar Asih",
+  "Rumah Sakit Umum Mitra Medika Bandar Klippa (Tembung)",
+  "Klinik Arapenta",
+  "RSU Haji Medan",
+  "RSU Sari Mutiara",
+  "RSU Sinar Husni",
+  "RSUD Deli Serdang",
+  "Rumah Sakit Grandmed Lubuk Pakam",
+  "RS umum Dermaga"
+ ],
+ "klinik": [
+  "Klinik Atlantis",
+  "Puskesmas Sibolangit",
+  "BIDAN RAMA SIREGAR 2",
+  "Dokter Gigi Irda Saleh",
+  "Puskesmas Kota Datar",
+  "Klinik Pratama BPBD Sumatera Utara",
+  "Praktek dr. Henry Sitanggang",
+  "Klinik Dewi Sri",
+  "Klinik Pratama Mitra Sehat Husada",
+  "Puskemas Pematang Johar",
+  "Posyandu Mawar",
+  "Puskemas Pembantu Desa Pematang Lalang"
+ ],
+ "kampus": [
+  "UIN Sumatera Utara",
+  "Universitas Negeri Medan",
+  "Universitas Medan Area",
+  "Politeknik Wilmar Bisnis Indonesia",
+  "Universitas Amir Hamzah",
+  "Kampus 2 STMIK Pelita Nusantara",
+  "STT Abdi Sabda",
+  "Akademi Perawat & Akademi Kebidanan RS. Haji",
+  "Institut Kesehatan Medistra",
+  "Kampus Akademi Manajemen Informatika Komputer Widyaloka",
+  "Politeknik Kesehetan Gizi Lubuk Pakam",
+  "Politeknik Pariwisata Medan",
+  "STIP - AP Medan",
+  "Universitas Islam Negeri Sumatera Utara Kampus IV"
+ ],
+ "sekolah": [
+  "SD Negeri 068009 Medan",
+  "SMA Negeri 11 Medan",
+  "MTs Darul Arifin Annahdly",
+  "Chandra Kumala School",
+  "MIN 1 Medan",
+  "Ponpes Mawaridussalam",
+  "MIS Habib Nursalmani Center",
+  "SD Negeri 105309",
+  "SD Negeri Durin Simbelang",
+  "SD Negri 105309",
+  "SDN 105855 PTPN II",
+  "Pesantren Lau Bakeri",
+  "SEKOLAH JAYA",
+  "SEKOLAH RAKYAT",
+  "SD Negeri 1",
+  "SD Negeri 6",
+  "Sekolah Babar Sari",
+  "SMA Negeri 1",
+  "SMK Manajemen Penerbangan Medan",
+  "SMP Negeri 2",
+  "SD 105387 Sei karang",
+  "SEKOLAH ERA UTAMA",
+  "Sekolah Putra Bangsa Berbudi",
+  "SMA Methodist Lubuk Pakam",
+  "SMP YPAK SEI KARANG PTPN 3",
+  "MAN 1 Deli Serdang",
+  "Medan Tourism Academy",
+  "MTS YPI Al-Hidayah",
+  "Perguruan Al Jamilatul Washliyah Tembung",
+  "Perguruan PAB Wilayah - VI Helvetia",
+  "SD Negeri",
+  "SD Negeri 101900",
+  "SD Negeri 105358",
+  "SD Negeri Kuta Bangun",
+  "SDN 101786 Helvetia",
+  "SDN 101899, SDN 101901,",
+  "Sekolah Cinta Budaya",
+  "Sekolah Maitreyawira",
+  "SEKOLAH METHODIST",
+  "Sekolah Tahfizh Qur'an Amanan",
+  "SMA Tamansiswa Lubuk Pakam",
+  "SMP NEGERI 1",
+  "SMP Negeri 1 Lubuk Pakam",
+  "SMP Negeri 4 Lubuk Pakam",
+  "Wellington Intelligence School II",
+  "Wellington Intelligence School III",
+  "Yayasan Pembangunan Daerah Lubuk pakam",
+  "YP Sinar Husni",
+  "YPI DRA Islamic School",
+  "Kingston School",
+  "MAN 1 Medan",
+  "MAN 2 Model Medan",
+  "MTS N 2 Medan",
+  "Perg. Perkumpulan Amal Bhakti Wil. I SD-SMP-SMA-SMK",
+  "Perguruan Muhammadiyah SD - SMP - SMA",
+  "Perguruan PAB XII Medan Estate",
+  "Pesantre Tahfizul Qur'an",
+  "Pesantren Nurul Hakim",
+  "SD Harapan",
+  "SD Negeri 107405",
+  "SD Negeri Namo Keling",
+  "SD Negeri No. 101772",
+  "SD Negeri No. 101781",
+  "SD Negeri No. 104248",
+  "SD Negeri No. 104255",
+  "SD Negeri No. 104256",
+  "SD Negeri No. 104258",
+  "SD Negeri No. 106447",
+  "SD Negeri No. 106827",
+  "SDN 104192 Tandam Hilir II",
+  "SDN 104193 Tandam Hilir II",
+  "SDN 105278 Tandam Hilir II",
+  "SDN No. 101778 Medan Estate",
+  "SEKOLAH AL WASHLIYAH",
+  "SEKOLAH BAKTI",
+  "Sekolah Cinta Budaya/Chongwen",
+  "Sekolah Dasar Negeri 068007",
+  "Sekolah No 068868",
+  "Sekolah Parulian",
+  "SMA Katolik Budi Murni 3",
+  "SMA Negeri 1 Percut Sei Tuan",
+  "SMA Nusantara",
+  "SMA Unggulan Chairul Tanjung Foundation",
+  "SMK - SMA Swasta Teladan Medan",
+  "SMKN 1 Percut Sei Tuan",
+  "SMP Negeri 1 Pantai Labu",
+  "SMP Negeri 2 Percut Sei Tuan",
+  "SMP Negeri 3 Pantai Labu",
+  "SMP Negeri 6 Percut Sei Tuan",
+  "SMP Negeri 7 Percut Sei Tuan",
+  "SMP Swasta RK Makmur",
+  "SMPN 2 Hamparan Perak",
+  "SMPN 35 Medan",
+  "SMPN 4 Pantai Labu",
+  "TK NUR HAJIZAH",
+  "YAPIM Mabar",
+  "Yayasan Pendidikan Gema Buana",
+  "Yayasan Pendidikan Sinar Husni",
+  "Yayasan Perguruan Advent",
+  "Yayasan Perguruan Al-Jami'yatul Washliyah"
+ ],
+ "bank": [
+  "Bank Danamon",
+  "Pegadaian",
+  "Bank Sumut",
+  "BNI",
+  "Bank Negara Indonesia (BNI)",
+  "Bank Rakyat Indonesia (BRI)",
+  "Bank Syariah Indonesia",
+  "BCA",
+  "BRI",
+  "Bank Mandiri",
+  "Bank Permata",
+  "Maybank",
+  "BRI Pancur Batu",
+  "CU.MANDIRI",
+  "Bank Artha Graha",
+  "Bank Syariah Amanah Insan Cita",
+  "BPR Eka Prasetya",
+  "Bank BRI Unit Tanjong Marowa",
+  "Bank BTN",
+  "BNI Bandara Kualanamu"
+ ],
+ "showroom_kendaraan": [
+  "Toyota"
+ ],
+ "restoran_kafe": [
+  "RM Raja",
+  "RM Cahaya Putri",
+  "Ayam Penyet Arya",
+  "Don Tei",
+  "Gwen Bosque Coffe Shop",
+  "PappaRich",
+  "Sands Dining",
+  "Warung Makan Kak Siti",
+  "Juro",
+  "Kedai Kopi Tanggi",
+  "Mie Kampak",
+  "Moemoe Thaitea",
+  "Restoran Sederhana",
+  "Starbucks",
+  "Bua Resto",
+  "Our's Brew",
+  "Cindelaras",
+  "Warung Burung Goreng Pak Haji",
+  "Warung Rafli Dan Riski",
+  "Angkringan Move On",
+  "Bakso Simas",
+  "Ingot Babi Panggang",
+  "Pare House 31",
+  "Waroeng Steak & Shake",
+  "Warung Muslim",
+  "Ayam Penyet Pak Sarwo",
+  "Club House Cafe",
+  "Fortunate Coffee",
+  "Good Luck Restaurant",
+  "Iga Iga Bakso",
+  "Kopi Sadis",
+  "Lee Durian",
+  "Mami Eca",
+  "Nasi Goreng",
+  "RM Saiyo Padang",
+  "Rumah Makan Ambun Pagi",
+  "Rumah Makan Ampera",
+  "Rumah Makan Danau Toba",
+  "Rumah Makan Holat - Padang Bolak",
+  "Rumah Makan Minang",
+  "Rumah Makan Moro Rene",
+  "selera deli",
+  "Tourist Restaurant",
+  "Warkop Nonstop Kopi",
+  "Warung Bundo Syauqi",
+  "Warung kopi",
+  "Warung Lamongan",
+  "Warung nasi",
+  "Warung Wak rabu",
+  "Ayam Gokil Pasar Tanjong Marowa",
+  "Bakso Dua Rizki",
+  "Bang U Coffee Shake",
+  "Bebek Goreng Pawito",
+  "Bebrk Ungkep",
+  "Bihun Bebek Atak",
+  "Doamamak",
+  "Faris Kupi",
+  "Good luck",
+  "Ikan Bakar Pondok Pesisir",
+  "Kedai Nasi Aceh",
+  "Lontong Si Yudi",
+  "Mie Aceh Kicau",
+  "Mie Aceh, Nasi Sate Matang C' Mun, dll",
+  "Mr. Pilot",
+  "Ocean",
+  "Plaza Premium Lounge",
+  "Pondok Es Kelapa",
+  "RM Bebek Parwito",
+  "RM Padang Bypass Tj Morawa",
+  "RM Popeye",
+  "RM. Puteri Padan",
+  "RM. Saudara baru",
+  "RM. Sederhana",
+  "Ruang-Singgah",
+  "Soto Lontong",
+  "Warung Kak April",
+  "Warung Mahaza",
+  "Warung Mas Joko",
+  "Warung Mie Sop Mbak Yanti"
+ ],
+ "supermarket": [
+  "Yoga Pranata Store",
+  "Maju Bersama",
+  "Irian Supermarket"
+ ],
+ "gedung_pertemuan": [
+  "Balairung Pemkab Deli Serdang"
+ ],
+ "hub_transportasi": [
+  "Bandar Udara Internasional Kualanamu",
+  "Lubuk Pakam",
+  "Araskabu",
+  "Bandar Khalipah",
+  "Batang Kuis",
+  "Kualanamu",
+  "Terminal Lubuk Pakam"
+ ],
+ "pabrik": [
+  "PT. Charoen Pokphand",
+  "PT. Nippon Indosari Corpindo Tbk.",
+  "PT. Penguin Medan",
+  "Pabrik",
+  "Water works"
+ ],
+ "sarana_olahraga": [
+  "Stadion Utama Sumatera Utara",
+  "Stadion Madya Atletik",
+  "Kompleks Olahraga Deli",
+  "Arena Bela Diri",
+  "Arena Voli",
+  "Sumut Sport Center",
+  "Bukit Barisan Country Club Golf Course",
+  "Cemara Swimming Pool",
+  "Club House Citraland Gama City",
+  "Graha Helvetia Golf & Country Club",
+  "Kolam Renang Deli Serdang",
+  "Martabe Sejahtera Golf Club",
+  "Sumut Sport Centre",
+  "GOR Deliserdang",
+  "Lapangan Golf Tanjung Morawa",
+  "Stadion Baharuddin Siregar"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Raya Baitul Amin",
+  "Masjid Agung Sultan Thaf Sinar Basarsyah Deli Serdang",
+  "Masjid Jami' Agung Lubuk Pakam",
+  "Masjid Raya Istiqomah",
+  "Masjid Raya Lubuk Pakam"
+ ]
 }

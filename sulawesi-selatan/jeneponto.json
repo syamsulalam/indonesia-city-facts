@@ -259,6 +259,287 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Jeneponto",
     "catatan": ""
    }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Jeneponto",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "bintang karaeng"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Desa Kayuloe Timur",
+  "Kantor Bupati Jeneponto",
+  "Kantor Camat Arungkeke",
+  "Kantor Camat Bangkala",
+  "Kantor Camat Bangkala Barat",
+  "Kantor Camat Batang",
+  "Kantor Camat Binamu",
+  "Kantor Camat Bontoramba",
+  "Kantor Camat Kelara",
+  "Kantor Camat Rumbia",
+  "Kantor Camat Tamalatea",
+  "Kantor Camat Tarowang",
+  "Kantor Camat Turatea",
+  "Kantor DPRD Kab. Jeneponto",
+  "Badan Pusat Statistik Kab. Jeneponto",
+  "Kantor Desa Arpal",
+  "Kantor Desa Balang Loe Tarowang",
+  "KANTOR DESA BONTORAPPO",
+  "Kantor Desa Boronglamu",
+  "Kantor Desa Bulusuka",
+  "Kantor Desa Gunung Silanu",
+  "kantor desa kaluku",
+  "Kantor Desa Paitana",
+  "Kantor Desa Tarowang",
+  "Kantor Desa Tino",
+  "Kantor Desa Tuju",
+  "Kantor Lurah Bontorannu",
+  "Kantor Lurah Togo-togo",
+  "Kantor Syahbandar Pelabuhan Jeneponto",
+  "Kantor Urusan Agama Kec. Bontoramba",
+  "Kantor Urusan Agama Kec. Tamalatea",
+  "Kantor Urusan Agama Kec. Turatea",
+  "Kejaksaan Negeri Jeneponto",
+  "Balai Besar Karantina Hewan Ikan dan Tumbuhan Sulawesi Selatan Satuan Pelayanan Pelabuhan Laut Jeneponto",
+  "Dinas Komunikasi, Informatika, dan Statistik Kab. Jeneponto",
+  "Dinas Perhubungan Kab. Jeneponto",
+  "Inspektorat Kab. Jeneponto",
+  "Kantor ATR/BPN Kab. Jeneponto",
+  "kantor desa",
+  "Kantor Desa Batujala",
+  "KANTOR DESA BEROANGING",
+  "Kantor Desa Bontosunggu",
+  "kantor Desa Datara",
+  "KANTOR DESA KAPITA",
+  "Kantor Kependudukan dan Catatan Sipil",
+  "Kantor Pelayanan Terpadu",
+  "mesjid",
+  "UPT Pengujian Kendaraan Bermotor Dinas Perhubungan Komunikasi dan Informatika Kab. Jeneponto",
+  "UPT Samsat wilayah Jeneponto",
+  "Dinas",
+  "Kantor Desa Maero"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Lanto Daeng Pasewang",
+  "RS Umum Daerah Pratama Rumbia",
+  "RSUD Lanto Dg. Pasewang",
+  "RSUD Pratama Rumbia",
+  "PUSTU Desa Garassikang",
+  "Pustu Desa Maero"
+ ],
+ "klinik": [
+  "Puskesmas Bangkala",
+  "Puskesmas Bontoramba",
+  "Puskesmas Bontosunggu Kota",
+  "Puskesmas Buludoang",
+  "Puskesmas Tarowang",
+  "Puskesmas Tino",
+  "Puskesmas Togo-togo",
+  "Polindes",
+  "POSKESDES KHADIJAH",
+  "Puskesdes Panrang",
+  "PUSKESMAS KAPITA",
+  "Pustu Arpal",
+  "Pustu Desa Batujala",
+  "Pustu",
+  "pustu maccinibaji"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "MTs Negeri Mallasoro",
+  "SDI SARROANGING",
+  "MTs dan MA Swasta Nurul Iman Tarowang",
+  "SD Negeri 4 Bangkala",
+  "SDK Dusun Saluka",
+  "SDN 106 kulanga",
+  "SDN 255 MACCINI BAJI",
+  "SDN 26 Arungkeke",
+  "SDN 36 KAPITA",
+  "SDN. NO 8 BONTORAPPO",
+  "SMA Negeri 1 Bangkala",
+  "SMA Negeri 1 Bangkala Barat",
+  "SMA Negeri 1 Batang",
+  "SMA Negeri 1 Binamu",
+  "SMA Negeri 1 Kerala",
+  "SMA Negeri 1 Tamalatea",
+  "SMA Negeri 12 Jeneponto",
+  "SMA Negeri 2 Binamu",
+  "SMA Negeri 8 Jeneponto",
+  "SMA Negeri 9 Jeneponto",
+  "SMP Negeri 1 Bangkala",
+  "SMP Negeri 2 Bangkala Barat",
+  "SMP Negeri 3 Tarowang",
+  "SMPN 1 Arungkeke",
+  "Aliyah Taqwa Ujung",
+  "Gedung SD Tamasongo",
+  "MA. Muhammadiyah",
+  "Masjid Baji Atia",
+  "MI KAPITA",
+  "MI POKANGA",
+  "MIN PINJONGGA",
+  "Mis Taqwa Ujung",
+  "Mts Al-Figrih Baltar",
+  "MTS Babul Rajab",
+  "MTS KAPITA",
+  "MTs Muhammadiyah",
+  "MTS Taqwa Ujung",
+  "Perpustakaan SMPS DDI",
+  "ponpes an nuriah",
+  "popes an nuriah",
+  "SD 10 Baltar",
+  "SD BONT LA'BUA",
+  "SD bontosua",
+  "SD bungungkonci",
+  "SD INPRES BUNGUNG-BUNGUNG",
+  "SD kaluku",
+  "SD Negeri 24 Bangkala",
+  "SD PANGALAWAKKANG",
+  "SD Ujung",
+  "sdi 243 bonto cini",
+  "SDI No. 209 Tappalo",
+  "SDI NO. 233 BEROANGING",
+  "SDN 100 Parang Boddong",
+  "SDN 188 Tombo-tombolo",
+  "SDN 6 Kalumpang",
+  "SDN 62 BEROANGING",
+  "SDN 82 Bontokatangka",
+  "SDN 87 PAMISORANG",
+  "SDN 91 panrang",
+  "SDN Campagaya",
+  "Sekolah Dasar",
+  "SMK",
+  "SMP",
+  "SMP 2 Tarowang",
+  "SMP 5 BONTORAMBA",
+  "SMP NEGERI 2 BATANG",
+  "SMPN 4 Tamalatea",
+  "SMPS DDI Bulusuka",
+  "TK Darma Wanita",
+  "TK Handayani Parang Boddong",
+  "Tk Isyah",
+  "TK PERTIWI",
+  "MI TOMPO BALANG KAPITA",
+  "MTS DDI Kassi",
+  "SD Batujala",
+  "SD Birangloe",
+  "SD Bulo-Bulo Toa 147",
+  "SD Garassikang",
+  "SD INPRES BORONGKELORO",
+  "SD Kampoa",
+  "SD Kassi",
+  "SD No. 18 maero",
+  "SMK Bangkala",
+  "SMP Negeri 2 Bontoramba"
+ ],
+ "bank": [
+  "BRI",
+  "Bank Mandiri",
+  "Bank Sulselbar"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Coto Turatea Belokallong",
+  "Tahu Sumedang Renyah",
+  "Diresapi Kopi",
+  "Rumah Makan Mahkota Daeng"
+ ],
+ "supermarket": [
+  "Pasar Tradisional Tamanroya"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Halte Dusun Saluka"
+ ],
+ "pabrik": [
+  "Penggilingan Padi"
+ ],
+ "sarana_olahraga": [
+  "Lapangan Bola Kuda Lebang",
+  "Lapangan Sepak Bola Ci'nong",
+  "Stadion Jeneponto"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Raya Nurul Taqwa",
+  "Masjid Agung Jeneponto"
+ ]
 }

@@ -243,6 +243,184 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Biak_Numfor",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Biak_Numfor",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "perumahan warga kampung adoki"
+ ],
+ "mall": [
+  "Hadi Deprtment Store"
+ ],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Basana inn",
+  "Swissbel Hotel Cendrawasih Biak",
+  "Hotel Agung",
+  "Hotel Arumbai",
+  "Hotel Mapia"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Pelayanan Pajak Pratama Biak",
+  "BKK Wilker PLB",
+  "Immigration",
+  "Pos KPLP 2"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Biak",
+  "RS Angkatan Laut dr. R Gandhi AT",
+  "Rumah Sakit TNI AL Dr Raden Gandhi Biak"
+ ],
+ "klinik": [
+  "BP Elisabeth"
+ ],
+ "kampus": [
+  "IISIP YAPIS BIAK"
+ ],
+ "sekolah": [
+  "SMP N 1 YENDIDORI",
+  "SMA Negeri 1 Biak",
+  "SMA Negeri 1 Biak Barat",
+  "SMA Negeri 1 Biak Timur",
+  "SMA Negeri 1 Biak Utara",
+  "SMA Negeri 1 Numfor Barat",
+  "SMA Negeri 1 Warsa",
+  "SMA Negeri 2 Biak",
+  "SMA Negeri 3 Biak",
+  "SMA Negeri Bruyadori",
+  "SMA Negeri Samber",
+  "SMA Negeri Swandiwe",
+  "SD St. Yoseph I",
+  "SD St. Yoseph II",
+  "SD ST. Yoseph III",
+  "SD YPK 1 IMPENDI",
+  "SMA Katolik Yos Sudarso",
+  "SMP YPPK Tillemans",
+  "TK Sukaria",
+  "Elementary school",
+  "Kampung Warsa School",
+  "SD Mandouw",
+  "Shool SD Inpres Aru",
+  "SMP Negeri 2 Biak"
+ ],
+ "bank": [
+  "Bank Mandiri",
+  "Mandiri",
+  "Bank Papua"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Kedai Kopi Pace Papua (KPP)",
+  "Mie ayam maesa",
+  "Restoran Jakarta & Cafe - Hawai Bakery",
+  "RM Pondok Bambu",
+  "Cafe Kodja",
+  "Kedai NK18",
+  "Kitong Cafe",
+  "KOPIBAR",
+  "Twinzz",
+  "Waring Makan Sari Kapau",
+  "Warkop Tanadoang",
+  "Warmindo Mamaro",
+  "Wi-Fi caffes"
+ ],
+ "supermarket": [
+  "Hadi supermarket & department store"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Frans Kaisiepo",
+  "Bandar Udara Numfoor",
+  "Bus Taxi station",
+  "Pasar central bus, to supiori"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Baiturrahman"
+ ]
 }

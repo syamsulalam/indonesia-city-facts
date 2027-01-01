@@ -235,6 +235,262 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Konawe",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Konawe",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Kejaksaan Konawe",
+  "Perumahan Griya Sakinah Unaaha",
+  "BTN Tumpas Residence I",
+  "BTN Villa Permata Konawe",
+  "Perumahan Amerton Residence",
+  "Perumahan Amna Residen Aswan",
+  "Perumahan Anggaberi Permai",
+  "Perumahan Annafiu Resciden",
+  "Perumahan Anova Idaman Indah",
+  "Perumahan Grand Perdana Asambu",
+  "Perumahan Grand Win",
+  "Perumahan Griya Alam Pratama",
+  "Perumahan Griya Husada Permai",
+  "Perumahan Idaman Indah Wawonggole",
+  "Perumahan Mandiri Recidence",
+  "Perumahan Neisya 1 Ambekairi",
+  "Perumahan Perkantoran Permai",
+  "Perumahan Simpang Emas Residens",
+  "Perumahan Tumpas Residence II",
+  "Perumahan Villa Anawai"
+ ],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Bangunan Pemerintah",
+  "Kios Aulia"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Arisandi",
+  "Hotel Tiga Putra"
+ ],
+ "gedung_pemerintah": [
+  "Balai Desa Asipako",
+  "Balai Desa Mataiwoi",
+  "Kantor Desa Ahuhu",
+  "Kantor Bupati Konawe",
+  "Kantor Desa Pohara",
+  "Kantor Kelurahan Sampara",
+  "rumah jabatan Wakil Bupati Konawe",
+  "ATR/BPN Kab. Konawe",
+  "Badan Kesatuan Bangsa dan Politik Kab. Konawe",
+  "Badan Pemberdayaan Masyarakat Desa",
+  "Balai Desa Amaroa",
+  "Balai Desa Ameroro",
+  "Balai Desa Anggopiu",
+  "Balai Desa Rawua",
+  "Bangunan Pemerintah",
+  "BNPB Konawe",
+  "BPKAD Kab. Konawe",
+  "Dinas Kebersihan dan Pertahanan",
+  "Dinas Kehutanan",
+  "Dinas Kelautan dan Perikanan",
+  "Dinas Keluarga Berencana",
+  "Dinas Kesehatan Kab. Konawe",
+  "Dinas Komunikasi dan Informatika Unaaha",
+  "Dinas Koperasi dan UKM Kab. Konawe",
+  "Dinas Lingkungan Hidup Kab. Konawe",
+  "Dinas Pemuda & Olahraga",
+  "Dinas Pendidikan Kab. Konawe",
+  "Dinas Perindustrian dan Perdagangan Kab. Konawe",
+  "Dinas Pertanian",
+  "Dinas Peternakan dan Kesehatan Hewan",
+  "Dinas PU Dan Tata Ruang kab. Konawe",
+  "Dinas PU dan Tata Ruang Kab. Konawe Bid. Sumber Daya Air",
+  "Dinas Tenaga kerja dan Transmigrasi",
+  "Inspektorat",
+  "Kantor Bapedda",
+  "Kantor BKD kab. Konawe",
+  "Kantor BPS",
+  "Kantor Camat Uepai",
+  "Kantor Catatan Sipil",
+  "Kantor Darma Wanita Persatuan Kab. Konawe",
+  "Kantor Desa Anggotoa",
+  "Kantor Kecamatan Kapoiala",
+  "Kantor PKK Kab. Konawe",
+  "Kementerian Agama Kab. Konawe",
+  "Komisi Pemilihan Umum Kab. Konawe",
+  "Office Subdistrik Amonggedo",
+  "Perusahaan Daerah Air Minum",
+  "Rujab Bupati Konawe",
+  "SAMSAT Unaaha"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Konawe",
+  "RS Umum Setia Bunda",
+  "Puskesmas Wonggeduku Barat"
+ ],
+ "klinik": [
+  "Puskesmas Sampara",
+  "Puskesmas Anggalamoare",
+  "Puskesmas Kecamatan Soropia"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SDN 2 Analahumbuti",
+  "SDN 2 Anggotoa",
+  "SMAN 2 Wawotobi",
+  "SMPN 2 Wawotobi",
+  "SD Negeri Asinua Utama",
+  "SDN 1 Anggaberi",
+  "MTSN 3 Konawe - Desa Lalonggasumeeto",
+  "SDN 2 Lalonggasumeeto",
+  "Sekolah Dasar Negeri Arombu",
+  "SMP Negeri 1 Wonggeduku",
+  "Pesantren Almunawarah",
+  "SD Negeri 1 Andaroa",
+  "SD Negeri 1 Tapulaga",
+  "SD Negeri 2 Puosu",
+  "SDN 02 LAOSU",
+  "Sekretariat Majelis Dzikir Ittihadul ummat Muhammad. Saw konawe",
+  "SMA Negeri 1 Sampara",
+  "SMAN 1 Anggaberi",
+  "SMAN 6 Konawe",
+  "SMAS TRIDHARMA MKGR UNAAHA",
+  "MA Negeri 1 Konawe",
+  "MTs Al-Abrar",
+  "MTs Negeri 1 Konawe",
+  "SD dan TK Anggopiu",
+  "SDN 1 Argamulya",
+  "SDN 1 Matahoalu",
+  "SDN 1 MUARA SAMPARA",
+  "SDN 1 Rawua",
+  "SDN 1 Unaaha",
+  "SDN 2 Argamulya",
+  "SDN 2 Matahoalu",
+  "SDN 2 Rawua",
+  "SDN 2 Unaaha",
+  "SDN AMBONIKI",
+  "SDN Ameroro",
+  "SMAN 1 Uepai",
+  "SMK AL-MUJAHIDIN",
+  "SMKN 1 Unaaha",
+  "SMN 2 Konawe",
+  "SMP Negeri 1 Meluhu",
+  "SMP Negeri 2 Uepai",
+  "SMPN 2 Unaaha",
+  "STM Negeri Unaaha",
+  "TK Weka Bhakti Desa Ahuhu"
+ ],
+ "bank": [
+  "BRI",
+  "Bank Sultra Unaaha"
+ ],
+ "showroom_kendaraan": [
+  "CV. Rahma Tani"
+ ],
+ "restoran_kafe": [
+  "Arni Indah Cafe & Resto",
+  "Delicious Cafe & Resto",
+  "Delima Food",
+  "Faris Cafe Unaaha",
+  "KeDA'I Beppa Unaaha",
+  "Mbakoy Coffe",
+  "RM. Sudi Mampir",
+  "RM. Warung Pangkep",
+  "Rumah Makan Trend",
+  "Sari Laut Bang Jhua",
+  "Sari Laut Mas Zaini",
+  "Warkop Idaman",
+  "Warung Makan Meohai",
+  "Warung Makan Mojosari",
+  "Warung Makan Noni",
+  "Warung Mie Ayam Solo",
+  "Warung Pangkep Daeng Kulle",
+  "Warung Pangkep Putri"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Terminal Rahabangga"
+ ],
+ "pabrik": [
+  "CV. Sinar Permai",
+  "UD Makmur Abadi"
+ ],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

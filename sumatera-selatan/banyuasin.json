@@ -227,6 +227,325 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Banyuasin",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_pusat_perbelanjaan_di_Indonesia",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Banyuasin",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pertemuan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Cluster Cendana",
+  "Perumahan Pertamina Sungai Gerong",
+  "Cluster PNS OPI",
+  "Perumahan Alexandria",
+  "Topaz 3 Regency",
+  "Anggrek Residence",
+  "Perumahan",
+  "Perumahan Jaya Indah Sejahtera"
+ ],
+ "mall": [
+  "OPI Mall",
+  "Matahari Department Store",
+  "Mal Opi Mall"
+ ],
+ "gedung_perkantoran": [
+  "Kantor Desa Wonosari",
+  "Kantor Desa Marga Sungsang",
+  "Kantor Camat Betung",
+  "Kantor Desa Muara Sungsang",
+  "Kantor Lurah Mariana",
+  "Kantor Lurah Mariana Ilir",
+  "Kantor Lurah Talang Keramat",
+  "Kantor Camat Air Kumbang",
+  "Kantor Camat Banyuasin III",
+  "Kantor Camat Suak Tapeh",
+  "Kantor Desa Bangun Sari",
+  "Kantor Desa Banyu Urip",
+  "Kantor Desa Cinta Manis Baru",
+  "Kantor Desa Gasing",
+  "Kantor Desa Lalang Sembawa",
+  "Kantor Desa Langkan",
+  "Kantor Desa Limbang Mulya",
+  "Kantor Desa Lubuk Saung",
+  "Kantor Desa Manggar Raya",
+  "Kantor Desa Merah Mata",
+  "Kantor Desa Muara Damai",
+  "Kantor Desa Pangkalan Panji",
+  "Kantor Desa Pelajau",
+  "Kantor Desa Pulau Harapan",
+  "Kantor Desa Pulau Rajak",
+  "Kantor Desa Purwosari",
+  "Kantor Desa Rimba Jaya",
+  "Kantor Desa Sri Kembang",
+  "Kantor Desa Sungai Rebo",
+  "Kantor Desa Sungai Rengit",
+  "Kantor Desa Sungai Rengit Murni",
+  "Kantor Desa Talang Buluh",
+  "Kantor Desa Telang Sari",
+  "Kantor Desa Tirto Sari",
+  "Kantor Desa Ujung Tanjung",
+  "Kantor Kepala Desa Air Senggeris",
+  "Kantor Kepala Desa Biyuku",
+  "Kantor Kepala Desa Pangkalan Benteng",
+  "Kantor Kepala Desa Sungai Gerong",
+  "Kantor Kepala Desa Sungai Pinang",
+  "Kantor Lurah Betung",
+  "Kantor Lurah Kayuara Kuning",
+  "Kantor Lurah Kedondong Raye",
+  "Kantor Lurah Kenten",
+  "Kantor Lurah Mulia Agung",
+  "Kantor Lurah Pangkalan Balai",
+  "Kantor Lurah Rimba Asam",
+  "Kantor Lurah Seterio",
+  "Kantor Lurah Sukajadi",
+  "Kantor Lurah Sukamoro",
+  "Kantor Lurah Tanah Mas",
+  "Kantor Samsat Banyuasin",
+  "PT. SEMEN BATURAJA"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Wyndham OPI Hotel",
+  "OPI Hotel Jakabaring",
+  "Penginapan Wisma Kenanga"
+ ],
+ "gedung_pemerintah": [
+  "BNN Provinsi Sumatera Selatan",
+  "Kantor Desa Marga Sungsang",
+  "Kantor Kepala Desa Sako",
+  "Kantor Korwil Dinas Pendidikan dan Kebudataan Kecamatan Rambutan",
+  "Kantor Camat Betung",
+  "Kantor Desa Muara Sungsang",
+  "Kantor Lurah Mariana",
+  "Kantor Lurah Mariana Ilir",
+  "Kantor Lurah Talang Keramat",
+  "Kantor Camat Air Kumbang",
+  "Kantor Camat Banyuasin III",
+  "Kantor Camat Suak Tapeh",
+  "Kantor Desa Bangun Sari",
+  "Kantor Desa Banyu Urip",
+  "Kantor Desa Cinta Manis Baru",
+  "Kantor Desa Gasing",
+  "Kantor Desa Lalang Sembawa",
+  "Kantor Desa Langkan",
+  "Kantor Desa Limbang Mulya",
+  "Kantor Desa Lubuk Saung",
+  "Kantor Desa Manggar Raya",
+  "Kantor Desa Merah Mata",
+  "Kantor Desa Muara Damai",
+  "Kantor Desa Pangkalan Panji",
+  "Kantor Desa Pelajau",
+  "Kantor Desa Pulau Harapan",
+  "Kantor Desa Pulau Rajak",
+  "Kantor Desa Purwosari",
+  "Kantor Desa Rimba Jaya",
+  "Kantor Desa Sri Kembang",
+  "Kantor Desa Sungai Rebo",
+  "Kantor Desa Sungai Rengit",
+  "Kantor Desa Sungai Rengit Murni",
+  "Kantor Desa Talang Buluh",
+  "Kantor Desa Telang Sari",
+  "Kantor Desa Tirto Sari",
+  "Kantor Desa Ujung Tanjung",
+  "Kantor Kecamatan Air Salek",
+  "Kantor Kecamatan Karang Agung Ilir",
+  "Kantor Kepala Desa Air Senggeris",
+  "Kantor Kepala Desa Biyuku",
+  "Kantor Kepala Desa Pangkalan Benteng",
+  "Kantor Kepala Desa Sungai Gerong",
+  "Kantor Kepala Desa Sungai Pinang",
+  "Kantor Lurah Betung",
+  "Kantor Lurah Kayuara Kuning",
+  "Kantor Lurah Kedondong Raye",
+  "Kantor Lurah Kenten",
+  "Kantor Lurah Mulia Agung",
+  "Kantor Lurah Pangkalan Balai",
+  "Kantor Lurah Rimba Asam",
+  "Kantor Lurah Seterio",
+  "Kantor Lurah Sukajadi",
+  "Kantor Lurah Sukamoro",
+  "Kantor Lurah Tanah Mas",
+  "Kantor Samsat Banyuasin",
+  "Kantor Desa Wonosari",
+  "Kantor Kepala Desa Sungai Kedukan"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Banyuasin",
+  "RS Umum Daerah Sukajadi",
+  "RS Bunda Medika Jakabaring",
+  "RS Hermina OPI Jakabaring",
+  "RS Umum Daerah Pratama Makarti Jaya",
+  "RS Umum Pusat Dr. Rivai Abdullah",
+  "RS Kusta Dr. Rivai Abdullah",
+  "Rumah Sakit Umum Daerah Kabupaten Banyuasin.",
+  "POSKESDES",
+  "Rumah Sakit Hermina Jakabaring"
+ ],
+ "klinik": [
+  "KLINIK PRATAMA WIKAR MEDIKA"
+ ],
+ "kampus": [
+  "Politeknik Transportasi Sungai Danau dan Penyeberangan"
+ ],
+ "sekolah": [
+  "SD Negeri 13 Banyuasin III",
+  "SD Negeri 40 Banyuasin III",
+  "SMA Negeri 2 Banyuasin III",
+  "SMK Negeri 2 Banyuasin III",
+  "SMP Negeri 2 Banyuasin III",
+  "MTs Miftahul Ulum Pangkalan Balai",
+  "SLB Negeri Banyuasin",
+  "SMAN 1 Suak Tapeh",
+  "SMAN 3 Pulau Rimau",
+  "MAN 1 Banyuasin",
+  "SMA Negeri 19 Palembang",
+  "SDN 12 Pulau Rimau",
+  "SDN 5 Pulau Rimau",
+  "SMP Negeri 1 Rambutan",
+  "SD Negeri 8 Rambutan",
+  "SDN 9 Pulau Rimau",
+  "SKB Banyuasin",
+  "Al-Fahd Islamic Boarding School",
+  "SD Negeri 81 Palembang",
+  "Sekolah Olahraga Sriwijaya",
+  "SMK PERTANIAN PEMBANGUNAN NEGERI SEMBAWA",
+  "SD Negeri 5 Rambutan",
+  "SD Negeri 7 Rambutan",
+  "Sekolah Dasar Negeri 027 (SDN)"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Edy House",
+  "warung bakso mbak puji",
+  "RM Palapa",
+  "Warung Sate Pak Heri 1"
+ ],
+ "supermarket": [
+  "MM RATIH ALIF"
+ ],
+ "gedung_pertemuan": [
+  "Balai Desa Sako"
+ ],
+ "hub_transportasi": [
+  "DJKA",
+  "MPS",
+  "Daya Makmur",
+  "Dermaga Daya Utama",
+  "Dermaga Sidomulyo",
+  "Dermaga Sidorejo",
+  "Bentayan Airport"
+ ],
+ "pabrik": [
+  "PABRIK PT SIP"
+ ],
+ "sarana_olahraga": [
+  "Stadion Ir. Poerdjianto"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Raya Jami' Al-Mukhlisin",
+  "Masjid Pembela Agung Alhusna Desa Pangkalan Gelebak"
+ ]
 }

@@ -219,6 +219,243 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Toraja_Utara",
     "catatan": ""
    }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "menara_gedung_tinggi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Toraja_Utara",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pertemuan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "Mitra Bangkang"
+ ],
+ "gedung_perkantoran": [
+  "Kantor Lembang Lilikira",
+  "kantor Pelayanan Pajak",
+  "PSP Tangmentoe"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [
+  "Kantor Kecamatan Rantepao"
+ ],
+ "hotel": [
+  "Banua Hotel",
+  "D'Rij Hotel & Convention Hall",
+  "Hotel Rantepao Lodge",
+  "Manubackpacker",
+  "Wisma monica",
+  "Bobatu Hera",
+  "Hotel Indra Toraja",
+  "Hotel Torsina",
+  "Luta Resort Toraja",
+  "Mentirotiku",
+  "NIEL HOTEL",
+  "Rate madong",
+  "Redoorz Rantepao",
+  "Wisma Maria",
+  "Madarana",
+  "Panorama Homestay",
+  "Toraja Heritage Hotel",
+  "Toraja Misiliana",
+  "Victoria",
+  "Villa Bait Lino"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Bupati Toraja Utara",
+  "Dinas Kepemudaan dan Olahraga Kab. Toraja Utara",
+  "KPU Toraja Utara"
+ ],
+ "rumah_sakit": [
+  "Rumah Sakit Umum Elim Rantepao",
+  "Rumah Sakit Umum Daerah Pongtiku",
+  "RS Santa Teresa Marampa Rantepao",
+  "Naira Health Hospital",
+  "RS Elim"
+ ],
+ "klinik": [
+  "Pustu",
+  "Kodim",
+  "Praktik dokter dan Apotik Vivi Farma"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SMA Negeri 1 Kesu",
+  "SMA Negeri 1 Nanggala",
+  "SMA Negeri 1 Rantepao",
+  "SMA Negeri 1 Rindingallo",
+  "SMA Negeri 1 Sesean",
+  "SMA Negeri 1 Tondon",
+  "SMA Negeri 2 Rantepao",
+  "SMA Negeri 7 Toraja Utara",
+  "SD Kristen 2 Malango'",
+  "SMA Kristen Rantepao",
+  "SD Negeri 1 Rantepao",
+  "SDN 3 Sesean",
+  "Sekolah Lentera Harapan (SLH)",
+  "SMA Barana'",
+  "SMK Negeri 1 Tallunglipu"
+ ],
+ "bank": [
+  "Mandiri",
+  "Bank BTPN",
+  "Bank Pundi",
+  "BRI",
+  "Kredit Plus Finance"
+ ],
+ "showroom_kendaraan": [
+  "Toyota Hadji Kalla"
+ ],
+ "restoran_kafe": [
+  "The house bistro & galleria",
+  "Tropical",
+  "Jak Koffie",
+  "See food - Z coffee",
+  "Warung Tersedia",
+  "Cimsky",
+  "Monika Cafe & Resto",
+  "Rimiko",
+  "Warung",
+  "Warung Malada",
+  "Ayam penyet ria",
+  "Café Kapitoo",
+  "Felisha",
+  "Kalua Resto",
+  "Lakus Cafe",
+  "Little food stands",
+  "Monika Lolo",
+  "WMKB Warung",
+  "Aras",
+  "Coffee J' Five Singki'",
+  "Kedai Tedong bonga",
+  "Mambo",
+  "Mentirotiku",
+  "Mitra Fatma",
+  "Pizza Kinaya",
+  "Saman",
+  "Warung Pong Buri'",
+  "Abma'ul Usha",
+  "Cafe Aras",
+  "Cafe Resto Rumto",
+  "Café Cofe",
+  "Epi",
+  "Kaana Toraya Coffee",
+  "Kelana Street Coffee",
+  "Lemon 84 Coffee",
+  "Queen Café & Resto",
+  "Randan Uma Toraja",
+  "Saruran resto",
+  "Tinimbayo coffee shop",
+  "Toraja",
+  "Tori Coffee",
+  "Villa",
+  "Waroenk Gentong",
+  "Warung Muru Seneng Putra Jogia",
+  "Warung Pong Yona"
+ ],
+ "supermarket": [
+  "JENNIE MART",
+  "Sejahtera Mart"
+ ],
+ "gedung_pertemuan": [
+  "D'Rij Hotel & Convention Hall"
+ ],
+ "hub_transportasi": [
+  "Terminal Bolu"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Lapagan Bakti"
+ ],
+ "tempat_ibadah_besar": []
 }

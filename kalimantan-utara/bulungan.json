@@ -219,6 +219,385 @@
     "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=34&pemda=01",
     "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kalimantan_Utara",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pertemuan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Villa Manunggal Asri",
+  "Perumahan Dinas PMI",
+  "Kayan Residence",
+  "Perumahan Graha Permata Selimau 1",
+  "Selimau Regency"
+ ],
+ "mall": [
+  "TOKO FORTUNA",
+  "Family Mart",
+  "Panen Square",
+  "ratu wangi parfum"
+ ],
+ "gedung_perkantoran": [
+  "Kantor Kelurahan Tanjung Selor Hulu",
+  "KitaMart Swalayan",
+  "zona ilmu"
+ ],
+ "apartemen": [
+  "Mess TVRI Kalimantan Utara",
+  "Perumahan Villa Manunggal Asri"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Kaltara",
+  "RedDoorz",
+  "Hotel Luminor",
+  "Crown Hotel",
+  "Hotel B'Lien",
+  "Hotel Grand Pangeran Khar"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Kelurahan Tanjung Selor Hulu",
+  "KPP Mikro Tanjung Selor",
+  "Kantor Desa Bekiliu",
+  "Kantor Desa Kelising",
+  "Kantor Desa Paru Abang",
+  "Kantor Desa Ujang",
+  "Kantor Desa Jelarai Selor",
+  "Kantor Desa Kelembunan",
+  "Kantor Desa Keriting",
+  "Kantor Desa Pentian",
+  "Kantor Desa Pimping",
+  "Kantor Desa Punan Dulau",
+  "Kantor Desa Pungit",
+  "Kantor Desa Sekatak Buji",
+  "Kantor Desa Turung",
+  "Kantor Kecamatan Sekatak",
+  "Kantor Kecamatan Tanjung Palas Utara",
+  "Kantor Kecamatan Tanjung Selor",
+  "Kantor Kelurahan Tanjung Palas Hulu",
+  "Kantor Kelurahan Tanjung Palas Tengah",
+  "Kantor Kelurahan Tanjung Selor Hilir",
+  "Dinas Kesehatan Kab. Bulungan",
+  "Dinas Lingkungan Hidup Kab. Bulungan",
+  "Dinas Pendidikan Kabupaten Bulungan",
+  "Dinas Pertanian Kab. Bulungan",
+  "Dinas Transmigrasi dan Tenaga Kerja Kab. Bulungan",
+  "Kantor Bupati Kabupaten Bulungan",
+  "Kantor Desa Ambalat",
+  "Kantor Desa Anjar Arip",
+  "Kantor Desa Antutan",
+  "Kantor Desa Ardi Mulyo",
+  "Kantor Desa Bambang",
+  "Kantor Desa Bunau",
+  "Kantor Desa Gunung Putih",
+  "Kantor Desa Gunung Seriang",
+  "Kantor Desa Karang Agung",
+  "Kantor Desa Kelincauan",
+  "Kantor Desa Kendari",
+  "Kantor Desa Maritam",
+  "Kantor Desa Panca Agung",
+  "Kantor Desa Pejalin",
+  "Kantor Desa Sekatak Bengara",
+  "Kantor Desa Tenggiling",
+  "Kantor Desa Tengkapak",
+  "Kantor Desa Teras Baru",
+  "Kantor Desa Terindak",
+  "Kantor Dinas Ketahanan Pangan Kab. Bulungan",
+  "Kantor Gubernur Kalimantan Utara",
+  "Kantor Kecamatan Tanjung Palas",
+  "Kantor Kelurahan Karang Anyar",
+  "Kantor Kelurahan Tanjung Palas Hilir",
+  "Kantor Kelurahan Tanjung Selor Timur",
+  "UPTD Perlindungan Perempuan dan Anak",
+  "Badan Pendapatan Daerah Kabupaten Bulungan",
+  "Balai Karantina Pertanian Kelas II Tarakan Wilayah Kerja Tanjung Selor",
+  "Balai Prasarana Permukiman Wilayah Kalimantan Utara",
+  "Depo Arsip Dinas Perpustakaan dan Kearsipan Kab. Bulungan",
+  "Dinas Kelautan dan Perikanan Kabupaten Bulungan",
+  "Dinas Kependudukan dan Pencatatan Sipil Kabupaten Bulungan",
+  "Dinas Pekerjaan Umum Kalimantan Utara",
+  "Gedung Gabungan Dinas Kalimantan Utara",
+  "Inspektorat Kabupaten Bulungan",
+  "Kantor Bersama Samsat Bulungan",
+  "Kantor Bupati Bulungan",
+  "Kantor Desa Liagu",
+  "Kantor DPRD Kab. Bulungan",
+  "Kejaksaan Negeri Kalimantan Utara",
+  "KP2KP Tanjung Selor",
+  "Mal Pelayanan Publik Kabupaten Bulungan",
+  "Sekretariat Kantor DPRD Provinsi Kalimantan Utara",
+  "Badan Kepegawaian dan Pengembangan SDM Kabupaten Bulungan",
+  "BPD dan BUMDes Ardi Mulyo",
+  "Dinas Koperasi, UMKM, Perindustrian, dan Perdagangan Kab. Bulungan",
+  "Dinas Pemberdayaan Masyarakat dan Desa Kabupaten Bulungan",
+  "Dinas Pemuda dan Olahraga Kabupaten Bulungan",
+  "Dinas Perumahan Rakyat dan Kawasan Permukiman Kabupaten Bulungan",
+  "Inspektorat Daerah Provinsi Kalimantan Utara",
+  "Kantor Desa Bumi Rahayu",
+  "Kantor Perwakilan BPKP Provinsi Kalimantan Utara",
+  "Kantor PKK Kec. Tanjung Selor",
+  "Kantor PKK Prov. Kalimantan Utara",
+  "Kantor Wilayah Kementerian Agama Kalimantan Utara",
+  "Puskesmas Pembantu"
+ ],
+ "rumah_sakit": [
+  "RSUD Dr. H. Soemarno Sosroatmodjo Tanjung Selor",
+  "RSU Tanjung Selor"
+ ],
+ "klinik": [
+  "Puskesmas Pembantu Sabanar Baru",
+  "Puskesmas Tanjung Selor",
+  "Kantor Kesehatan Pelabuhan Kelas IIB Wilker Tanjung Selor",
+  "Puskesmas Tanjung Palas",
+  "Puskesmas Pimping",
+  "Puskesmas Sekatak",
+  "Poskesdes Bambang",
+  "Poskesdes Respen Tangap"
+ ],
+ "kampus": [
+  "Universitas Kaltara"
+ ],
+ "sekolah": [
+  "SD Negeri 011 Tanjung Palas Utara",
+  "SD Negeri 001 Sekatak",
+  "SMP Negeri 3 Tanjung Palas Utara",
+  "SD Negeri 003 Sekatak",
+  "SDIT Cendekia Taka",
+  "SMA Negeri 1 Sekatak",
+  "SMA Negeri 1 Tanjung Palas Utara",
+  "SMPIT Bina Benuanta",
+  "SD Negeri 002 Sekatak",
+  "SD Negeri 005 Sekatak",
+  "SD Negeri 006 Sekatak",
+  "SD Negeri 009 Sekatak",
+  "SMK Negeri 1 Tanjung Palas Utara",
+  "SMP Negeri 1 Sekatak",
+  "SMP Negeri 1 Tanjung Palas Utara",
+  "SMP Negeri 2 Bunyu",
+  "SMP Negeri 2 Sekatak",
+  "SMP Negeri 4 Tanjung Palas",
+  "SD Negeri 005 Tanjung Palas Utara",
+  "SD Negeri 026 Tanjung Selor",
+  "MI Negeri 1 Bulungan",
+  "MTs Negeri Bulungan",
+  "SD Negeri 003 Tanjung Selor",
+  "SD Negeri 019 Tanjung Selor",
+  "SD Negeri 025 Tanjung Selor",
+  "SMA Negeri 1 Tanjung Selor",
+  "SMA Swasta Agape",
+  "SMK Negeri 2 Tanjung Selor",
+  "SMP Swasta Agape",
+  "Kompleks Sekolah Al Khairaat",
+  "MAN Bulungan",
+  "Pondok Pesantren Hidayatullah",
+  "SD Negeri 001 Tanjung Palas Utara",
+  "SD Negeri 005 Peso",
+  "SD Negeri 006 Bunyu",
+  "SD Negeri 008 Peso",
+  "Kompleks Sekolah Yayasan Pendidikan Al Anshar",
+  "Ponduk Pesantren Nuur Al-Khairat",
+  "SD IT Nurul Hikmah",
+  "SD Negeri 001 Tanjung Palas",
+  "SD Negeri 002 Tanjung Selor",
+  "SD Negeri 005 Tanjung Palas",
+  "SD Negeri 006 Tanjung Palas",
+  "SD Negeri 010 Tanjung Palas",
+  "SD Negeri 010 Tanjung Selor",
+  "SD Negeri 014 Tanjung Palas",
+  "SD Negeri 015 Tanjung Selor",
+  "SD Negeri 016 Tanjung Palas",
+  "SD Qur'ani Ashkarna",
+  "SDN 001 Tanjung Selor",
+  "SDN 020 Tanjung Selor",
+  "SMK Negeri 1 Tanjung Selor",
+  "SMP & SMA Bulungan",
+  "SMP Negeri 1 Tanjung Palas",
+  "SMP Negeri 1 Tanjung Selor",
+  "SMP Negeri 3 Tanjung Palas"
+ ],
+ "bank": [
+  "BRI",
+  "BNI",
+  "Bank Kaltimtara",
+  "Bank Mandiri",
+  "Bankaltimtara KCP Sekatak",
+  "BRI Unit Panca Agung"
+ ],
+ "showroom_kendaraan": [
+  "Mitsubishi Mandau Bulungan",
+  "Toyota Sumber Harapan"
+ ],
+ "restoran_kafe": [
+  "Mie Gacoan",
+  "Rocket chiken",
+  "Warung makan trengalek",
+  "Hotways chicken tanjung selor",
+  "pizzabull",
+  "Warung Makan Cilacap",
+  "dbesto",
+  "gorengan rongolawe",
+  "lalapan putra jaya",
+  "RM Cahaya 99",
+  "RM Sederhana",
+  "rumah makan arema",
+  "sambel ijo cak nun",
+  "tahu Sumedang",
+  "warung lamongan putra jaya",
+  "Warung Makan Amanah",
+  "warung makan berkah",
+  "Warung Nasgor Panca Agung",
+  "warung sate"
+ ],
+ "supermarket": [
+  "KitaMart Swalayan",
+  "Panen Square",
+  "Warung Pak Gunawan"
+ ],
+ "gedung_pertemuan": [
+  "Aula Rujab Bupati Bulungan",
+  "Gedung Pemuda",
+  "Gedung Tamadun",
+  "Gedung Wanita"
+ ],
+ "hub_transportasi": [
+  "Bandar Udara Tanjung Harapan",
+  "Pelabuhan Speed Boat Kayan II",
+  "Tambangan Tanjung Palas Tengah",
+  "Ancam",
+  "Bunyu Airport",
+  "Kantor Pelabuhan Kayan VI",
+  "Dermaga Tambangan Selimau 3",
+  "Dermaga Tambangan SP 8"
+ ],
+ "pabrik": [
+  "AMP PT. Kayan Lestari",
+  "Banuanta Berdikari Beton",
+  "pdam"
+ ],
+ "sarana_olahraga": [
+  "GOR Dome Sport Centre",
+  "Stadion Andi Tjatjok",
+  "Tribun Sirkuit Bulungan"
+ ],
+ "tempat_ibadah_besar": [
+  "Gereja Katedral Tanjung Selor",
+  "Masjid Agung Istiqomah",
+  "Pura Agung Jagat Benuanta"
+ ]
 }

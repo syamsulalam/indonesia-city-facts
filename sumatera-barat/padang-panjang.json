@@ -267,6 +267,267 @@
     "url": "https://id.wikipedia.org/wiki/Kota_Padang_Panjang",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Padang_Panjang",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Aries",
+  "Komplek Perumahan Sakinah",
+  "PERUMAHAN"
+ ],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Camat Padang Panjang Timur",
+  "Kantor Lurah Sigando",
+  "Kejaksaan Negeri Padang Panjang",
+  "BPS Kota Padang Panjang",
+  "Dinas Perdagangan, Koperasi, dan UMKM Kota Padang Panjang",
+  "Dinas Perhubungan Kota Padang Panjang",
+  "Kantor Lurah Balai-Balai",
+  "Kantor Lurah Ekor Lubuk",
+  "Kantor Lurah Kampung Manggis",
+  "Kantor Lurah Koto Katik",
+  "Kantor Lurah Tanah Hitam",
+  "Kantor Pelayanan Terpadu Satu Pintu",
+  "Poskeskel Koto Panjang",
+  "Puskesmas Pembantu Silaing Bawah",
+  "SKB Dinas Pendidikan",
+  "Stageof BMKG Padang Panjang",
+  "Balai Bibit Ikan Padang Panjang",
+  "BPP Ganting",
+  "UPT Dinas PU Pengairan"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Pangeran",
+  "Hotel Bungalau Indah"
+ ],
+ "gedung_pemerintah": [
+  "Badan Perencanaan Pembangunan Daerah",
+  "KUA Padang Panjang Barat",
+  "BPKD Kota Padang Panjang",
+  "BAZNAS (Badan Amil Zakat Nasional) Padang Panjang",
+  "Kantor Camat Padang Panjang Timur",
+  "Kantor Lurah Sigando",
+  "Kejaksaan Negeri Padang Panjang",
+  "SMK N 2 Padang Panjang",
+  "BPS Kota Padang Panjang",
+  "Dinas Perdagangan, Koperasi, dan UMKM Kota Padang Panjang",
+  "Dinas Perhubungan Kota Padang Panjang",
+  "Dinas Sosnaker",
+  "Kantor Kelurahan Ganting",
+  "Kantor Lurah Balai-Balai",
+  "Kantor Lurah Ekor Lubuk",
+  "Kantor Lurah Kampung Manggis",
+  "Kantor Lurah Koto Katik",
+  "Kantor Lurah Tanah Hitam",
+  "Kantor Pelayanan Terpadu Satu Pintu",
+  "Poskeskel Koto Panjang",
+  "Puskesmas Pembantu Silaing Bawah",
+  "SKB Dinas Pendidikan",
+  "Stageof BMKG Padang Panjang",
+  "Kantor Walikota Padang Panjang"
+ ],
+ "rumah_sakit": [
+  "RSUD Kota Padang Panjang",
+  "RS Ibnu Sina Padang Panjang",
+  "Rumah Sakit Islam",
+  "RSUD Padang Panjang"
+ ],
+ "klinik": [
+  "Puskesmas Pembantu Gantiang"
+ ],
+ "kampus": [
+  "Institut Seni Indonesia Padang Panjang",
+  "Akper Nabila"
+ ],
+ "sekolah": [
+  "SMA Negeri 1 Padang Panjang",
+  "SMP Negeri 1 Padang Panjang",
+  "SMP Negeri 5 Padang Panjang",
+  "MAS KMI Diniyah Puteri",
+  "MAS KUI Thawalib Putra",
+  "MAS Serambi Mekkah",
+  "MAS Thawalib Gunung",
+  "MAS Thawalib Putri",
+  "MIS Rahmah El Yunusiyah Diniyyah Puteri",
+  "MTSS Diniyyah Puteri",
+  "MTSS Thawalib Gunung",
+  "MTSS Thawalib Putra",
+  "MTSS Thawalib Putri",
+  "Politeknik Siti Nadhira",
+  "MAN 1 Padang Panjang",
+  "MAN 2 Padang Panjang/MAN PK Padang Panjang",
+  "MAN 3 Padang Panjang",
+  "MIS Al Khairiyah",
+  "MIS MIUT Thawalib",
+  "Pesantren Thawalib Putra",
+  "SD Fransiskus",
+  "SDN 1 Padang Panjang Barat",
+  "SDN 1 Padang Panjang Timur",
+  "SDN 10 Padang Panjang Barat",
+  "SDN 10 Padang Panjang Timur",
+  "SDN 11 Padang Panjang Barat",
+  "SDN 11 Padang Panjang Timur",
+  "SDN 12 Padang Panjang Barat",
+  "SDN 12 Padang Panjang Timur",
+  "SDN 13 Padang Panjang Barat",
+  "SDN 13 Padang Panjang Timur",
+  "SDN 14 Padang Panjang Barat",
+  "SDN 14 Padang Panjang Timur",
+  "SDN 15 Padang Panjang Barat",
+  "SDN 15 Padang Panjang Timur",
+  "SDN 16 Padang Panjang Barat",
+  "SDN 17 Padang Panjang Barat",
+  "SDN 2 Padang Panjang Barat",
+  "SDN 2 Padang Panjang Timur",
+  "SDN 3 Padang Panjang Barat",
+  "SDN 3 Padang Panjang Timur",
+  "SDN 4 Padang Panjang Barat",
+  "SDN 4 Padang Panjang Timur",
+  "SDN 5 Padang Panjang Barat",
+  "SDN 5 Padang Panjang Timur",
+  "SDN 6 Padang Panjang Barat",
+  "SDN 6 Padang Panjang Timur",
+  "SDN 7 Padang Panjang Barat",
+  "SDN 7 Padang Panjang Timur",
+  "SDN 8 Padang Panjang Barat",
+  "SDN 8 Padang Panjang Timur",
+  "SDN 9 Padang Panjang Barat",
+  "SDN 9 Padang Panjang Timur",
+  "SD Islam Jihad",
+  "SD Subsidi Merapi",
+  "SDIT Al Ma'arif",
+  "SDIT Juara",
+  "SDIT Tahfidz H. Mhd Syarif",
+  "SMA Genetika Al Quran",
+  "SMA Muhammadiyah Padang Panjang",
+  "SMA Uswatun Hasanah Padang Panjang",
+  "SMAN 1 Sumatra Barat",
+  "SMAN 2 Padang Panjang",
+  "SMAN 3 Padang Panjang",
+  "SMKN 1 Padang Panjang",
+  "SMKN 2 Padang Panjang",
+  "SMKS Cendana Padang Panjang",
+  "SMKS Karya Padang Panjang",
+  "SMKS Pemda Padang Panjang",
+  "SMP Diniyyah Puteri",
+  "SMP Hikmah",
+  "SMP Islam Jihad",
+  "SMP Islam Terpadu Juara",
+  "SMP Muhammadiyah Padang Panjang",
+  "SMP Uswathun Hasanah",
+  "SMP-QU Cahaya Al Quran",
+  "SMPIT Al Hijrah",
+  "SMPIT Al Ma'arif",
+  "SMPN 2 Padang Panjang",
+  "SMPN 3 Padang Panjang",
+  "SMPN 4 Padang Panjang",
+  "SMPN 6 Padang Panjang",
+  "SD Negeri 10 Padang Panjang Timur",
+  "SLB Negeri 1 Padang Panjang",
+  "SMA Negeri 3 Padang Panjang"
+ ],
+ "bank": [
+  "BRI",
+  "Bank Nagari"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Martabak Mesir Kubang",
+  "Ngopi laalu",
+  "Rain Forest Coffee & Kitchen",
+  "MINARKO PADANG PANJANG",
+  "Dam's Pizza",
+  "Bakso Pak De",
+  "Nasi Bunkui",
+  "sate mak syukur"
+ ],
+ "supermarket": [
+  "AB Mart"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Islamic Center Padang Panjang"
+ ]
 }

@@ -243,6 +243,154 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Sekadau",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Sekadau",
+    "catatan": ""
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Bupati Sekadau"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "UPTD PKB SEKADAU",
+  "Kantor Kecamatan Belitang Hilir",
+  "Kantor Kecamatan Belitang Hulu",
+  "Badan Petanahan Nasional",
+  "Badan Pusat Statistik Bps Sekadau",
+  "Departemen Agama",
+  "Kantor Bupati Sekadau",
+  "Kantor Desa Sepantak",
+  "Kejaksaan Negeri Sekadau",
+  "Kantor Camat Belitang",
+  "Kantor Desa Landau Kodah",
+  "Kantor Desa Maboh Permai",
+  "Kantor Desa Pantok",
+  "Kantor Desa Seraras",
+  "Kantor Desa Sungai Ayak Dua",
+  "Kantor Desa Tapang Pulau"
+ ],
+ "rumah_sakit": [
+  "RSUD Sekadau"
+ ],
+ "klinik": [
+  "Puskesmas Belitang",
+  "Puskesmas Maboh Permai",
+  "Posyandu",
+  "Anugerah",
+  "Puskesmas Sei Ayak"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "Sd Negeri 01 Sekadau",
+  "Sd Negeri 21 Sekadau",
+  "Sd Slamet Riyadi",
+  "SDN 03 NANGA KIUNGKANG",
+  "SDN 05 LUBUK TAJAU",
+  "SDN 06 PENITI",
+  "SDN 06 SUMBAI SAMBANG",
+  "SDN 08 CUPANG",
+  "SDN 26 MONDI",
+  "Sma Karya Sekadau",
+  "SMA Negeri 1 Sekadau",
+  "Madrasah Al-Amin",
+  "SD Negeri 04 Sungai Ayak",
+  "SD Negeri 11 SP Satu Belitang",
+  "SD Negeri 12 Desa Seraras",
+  "SD Negeri 24",
+  "SD Negeri 6 Maboh Permai",
+  "SD Negeri 6 Tapang Pulau",
+  "SDLB Sekadau",
+  "SDN 01 RAWAK HULU",
+  "SDN 02 NANGA TAMAN",
+  "SDN 04 NANGA KOMAN",
+  "SDN 12 RAWAK HILIR",
+  "SDN 12 RIRANG JATI",
+  "SDN 20 SEJIRAK LAMAU",
+  "SDN 22 KEMANTAN",
+  "SDN 22 PANTOK",
+  "Sekolah Dasar",
+  "SMA Ar Rahmah Sekadau",
+  "SMA Negeri 1 Belitang",
+  "SMK Negeri 1 Sekadau",
+  "SMP Negeri 1",
+  "SMP Negeri 1 Belitang",
+  "SMP Negeri 1 Belitang Hilir",
+  "SMP Negeri 2 Belitang Hilir",
+  "SMP Negeri 6 Belitang Hilir",
+  "SMP Negeri 6 Sekadau Hilir",
+  "SMP Negeri 7 Satu Atap Desa Seraras"
+ ],
+ "bank": [
+  "BPD KALBAR",
+  "BRI"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Penyebrangan Ferry Madya",
+  "Penyebrangan Klotok Madya",
+  "Penyebrangan Ferry Tanjung",
+  "Penyebrangan Klotok Seberang Kapuas",
+  "Penyebrangan Klotok Sekadau",
+  "Terminal Lawang Kuari"
+ ],
+ "pabrik": [
+  "Dharma Satya Nusantara Mill 8 (Agro Andalan)",
+  "Sumatera Makmur Lestari"
+ ],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

@@ -235,6 +235,179 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Sijunjung",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Sijunjung",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan"
+ ],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Bank BRI",
+  "Kantor Wali Nagari Kumanis",
+  "Kantor Wali Nagari Lalan",
+  "Kantor Wali Nagari Lubuk Tarok",
+  "Kantor Wali Nagari Manganti",
+  "Kantor Wali Nagari Nagari Kampung Dalam",
+  "Kantor Wali Nagari Tanjung Bonai Aur",
+  "Kantor Wali Nagari Tanjung Lolo",
+  "Kantor Wali Nagari Durian Gadang",
+  "Kantor Wali Nagari Muaro",
+  "Kantor Wali Nagari Pematang Panjang",
+  "Kantor Wali Nagari Unggan",
+  "Kantor Wali Nagari",
+  "Kantor Wali Nagari Kandang Baru",
+  "Kantor Wali Nagari Koto Tuo",
+  "Kantor Wali Nagari Palangki",
+  "MESJID NURUL IMAN",
+  "Kantor Camat IV Nagari",
+  "Kantor Camat Kamang Baru",
+  "Kantor Camat Sumpur Kudus",
+  "spbu tanah badantuang"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Bukik Gadang",
+  "Wisma Mentari",
+  "Wisma Anggrek"
+ ],
+ "gedung_pemerintah": [
+  "Badan Kepegawaian Dan Pengembangan Sumber Daya Manusia",
+  "Dinas Kesehatan",
+  "Dinas Komunikasi Dan Informatika",
+  "Dinas Pariwisata, Pemuda Dan Olah Raga",
+  "Dinas Pengendalian Penduduk Dan Keluarga Berencana",
+  "Dinas Sosial, Pemberdayaan Perempuan Dan Perlindungan Anak",
+  "Kantor Bupati Sijunjung",
+  "Kantor Wali Nagari Kumanis",
+  "Kantor Wali Nagari Lalan",
+  "Kantor Wali Nagari Lubuk Tarok",
+  "Kantor Wali Nagari Manganti",
+  "Kantor Wali Nagari Nagari Kampung Dalam",
+  "Kantor Wali Nagari Tanjung Bonai Aur",
+  "Kantor Wali Nagari Tanjung Lolo",
+  "Kejaksaan",
+  "Pengadilan Agama Sijunjung",
+  "BAPPPEDA Kab. Sijunjung",
+  "Dinas Ketenagakerjaan Dan Transmigrasi",
+  "Kantor Wali Nagari Durian Gadang",
+  "Kantor Wali Nagari Pematang Panjang",
+  "Kantor Wali Nagari Unggan",
+  "Dinas Kehutanan Kab. Sijunjung",
+  "Dinas Pekerjaan Umum",
+  "Dinas Pengelolaan Keuangan Daerah",
+  "DPMPTSP Kab. Sijunjung",
+  "Kantor Wali Nagari Kandang Baru"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Ahmad Syafi'I Ma'arif",
+  "RS Khusus Ibu dan Anak Haryanda",
+  "Puskesmas Gambok",
+  "Rumah Sakit Umum Daerah Sijunjung"
+ ],
+ "klinik": [
+  "Pustu Pasar Jumat"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SD Negeri 7 Timbulun",
+  "SMA Negeri 3 Sijunjung",
+  "SMP Negeri 28 Sijunjung",
+  "SMA Negeri 1 Sijunjung",
+  "SMA Negeri 10 Sijunjung",
+  "SMA Negeri 11 Sijunjung",
+  "SMA Negeri 2 Sijunjung",
+  "SMA Negeri 4 Sijunjung",
+  "SMA Negeri 5 Sijunjung",
+  "SMA Negeri 8 Sijunjung",
+  "SMA Negeri 12 Sijunjung",
+  "SMA Negeri 6 Sijunjung",
+  "SMA Negeri 9 Sijunjung",
+  "SMA Negeri 7 Sijunjung",
+  "SMK Negeri 1 Sijunjung",
+  "SMP Negeri 1 Sijunjung"
+ ],
+ "bank": [
+  "Bank Nagari",
+  "Bank Nagari Unit Tanjung Ampalu",
+  "BRI Unit Tanjung Ampalu"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [],
+ "supermarket": [
+  "Pasar Tanjung Ampalu"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "GOR Sibinuang",
+  "Lapangan Prof. M. Yamin"
+ ],
+ "tempat_ibadah_besar": []
 }

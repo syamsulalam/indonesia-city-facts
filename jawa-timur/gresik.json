@@ -259,6 +259,562 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Gresik",
     "catatan": ""
    }
+  ],
+  "perumahan_elit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/CitraLand_City_Kedamean",
+    "catatan": ""
+   },
+   {
+    "url": "https://id.wikipedia.org/wiki/CitraLand_Driyorejo_CBD",
+    "catatan": ""
+   },
+   {
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Gresik",
+    "catatan": ""
+   }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_pusat_perbelanjaan_di_Indonesia",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "menara_gedung_tinggi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Gresik",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [
+  "CitraLand Driyorejo CBD",
+  "CitraLand City Kedamean",
+  "CitraLand Gresik Kota"
+ ],
+ "perumahan": [
+  "Citraland",
+  "Citraland Gresik Kota",
+  "De Graha Suci Residence",
+  "De Naila Garden",
+  "De Naila Village",
+  "Pondok Permata Suci",
+  "AKR Grand Estate Marina City",
+  "Alana Hills Regency",
+  "Alana Regency",
+  "Bayleaf Natural Residence",
+  "Bella Casa Village",
+  "Berlian Village",
+  "Bukit Menganti Regency",
+  "Bunga Regency",
+  "Bunga Residence",
+  "Cahaya Suci Residence",
+  "Cerme Square Residence",
+  "Citra Sari Regency",
+  "Citraland City Kedamean",
+  "De Naila Park",
+  "De Naila Residence",
+  "Galang Bagus Regency",
+  "Ganara City",
+  "Garden Hills",
+  "Garden Tulip",
+  "Golden Berry Regency",
+  "Golden City Residence",
+  "Graha Permata Wahana",
+  "Graha Tara Regency",
+  "Grand Cerme Regency",
+  "Grand Choiriyah",
+  "Grand Choiriyah 2",
+  "Grand Choiriyah 3",
+  "Grand Domas",
+  "Grand Nirwana Residence",
+  "Grand North",
+  "Grand North Regency",
+  "Grand Royal Cerme 1",
+  "Grand Royal Cerme 2",
+  "Grand Sahara Peganden",
+  "Grand Shanaya",
+  "Grand Sunrise",
+  "Grand Verona Regency",
+  "Green Cerme",
+  "Green Garden Regency",
+  "Green Menganti",
+  "Green River Park",
+  "Greenland Residence",
+  "Gresik Modern Residence",
+  "Griya Boteng Regency",
+  "Jess Residence",
+  "Kembangan Regency",
+  "La Diva Green Hill",
+  "Mars Regency",
+  "Maura Garden",
+  "Maura Garden Javana",
+  "Menganti Mas Regency",
+  "OMA Green Land",
+  "Opra City",
+  "Permata Botanical",
+  "Permata Green Menganti Regency",
+  "Permata Harmony",
+  "Permata Lokavazza",
+  "Permata Natura",
+  "Permata Opal",
+  "Permata Optima",
+  "Permata Rivera",
+  "Permata Serenity",
+  "Permata Sportivo",
+  "Permata Symphony",
+  "Permata Terrace",
+  "Permata Village",
+  "Permata Visio",
+  "Perumahan Banjarsari Permai",
+  "Perumahan Griya Indah Permai",
+  "Perumahan Menganti Permai",
+  "Perumahan Semen Gresik",
+  "Puri Safira Regency",
+  "Royal City",
+  "Royal Residence",
+  "Stonegate Park",
+  "Surya Nusantara Residence",
+  "Surya Nusantara Residence 4",
+  "Swan Park Menganti",
+  "Tata Nirwana Residence",
+  "Terranova Residence",
+  "The Menganti Regency",
+  "The Queen Residence",
+  "The Savana Regency",
+  "Wang Village",
+  "Bukit Citra Mas",
+  "Citra Graha",
+  "Citraland Driyorejo CBD",
+  "D'Ahsana Regency",
+  "D'Fortune Estate",
+  "Emerald Residence",
+  "Grand Bunder Regency",
+  "Grand Bunder Regency 2",
+  "Grand Galaxy Residence",
+  "Grand Gresik Harmoni",
+  "Grand Prambangan Residence",
+  "Grand Sungkono",
+  "Grand Symphony",
+  "Green Hill",
+  "Istana Regency",
+  "Kembangan Indah Residence",
+  "Komplek Perumahan Petrokimia Gresik",
+  "Perumahan Bukit Bambe",
+  "Perumahan GKGA",
+  "Perumahan Wilmar Nabati Indonesia",
+  "Platinum Residence",
+  "Puri Permata Sari",
+  "Regency Mayjend Soengkono",
+  "SWP Residence"
+ ],
+ "mall": [
+  "Gressmall",
+  "Gresik Mall"
+ ],
+ "gedung_perkantoran": [
+  "Toko Jamu AA / Toko AA Family",
+  "JIIPE Office Center",
+  "Kantor Pemasaran Citraland Kedamean",
+  "Kantor Pusat Petrokimia Gresik",
+  "Plaza Gresik",
+  "Kantor Kecamatan Cerme",
+  "Kantor Kelurahan Cerme Kidul",
+  "Toilet d'Krobyokan"
+ ],
+ "apartemen": [
+  "Tower A",
+  "Tower B",
+  "Tower C",
+  "Tower D"
+ ],
+ "menara_gedung_tinggi": [
+  "Santika Gresik",
+  "JIIPE Office Center",
+  "Tower A",
+  "Tower B",
+  "Tower C",
+  "Tower D"
+ ],
+ "hotel": [
+  "Santika Gresik",
+  "Aston Inn Gresik",
+  "Firdaus"
+ ],
+ "gedung_pemerintah": [
+  "DINAS PEKERJAAN UMUM DAN TATA RUANG KABUPATEN GRESIK",
+  "Balai Desa BEDANTEN",
+  "Balai DEsa BUNGAH",
+  "BPBD Kab. Gresik",
+  "Balai desa",
+  "Kantor Urusan Agama (Kua) Kec. Sangkapura",
+  "balai desa Dukun Anyar",
+  "Balai desa Gedong kedoan",
+  "balai desa jrebeng",
+  "BALAI DESA MOJOPURO GEDE",
+  "BALAI DESA MOJOPURO WETAN",
+  "balai desa Sekar Gadung",
+  "Balai desa sukoredjo",
+  "balai desa tiremenggal",
+  "Kantor Desa Ngawen",
+  "BALAI DESA MELIRANG",
+  "KANTOR DESA GEDANGKULUT",
+  "Kantor Kecamatan Kedamean",
+  "Kantor Kecamatan Ujungpangkah",
+  "Balai Desa Setrohadi",
+  "Kantor Balai Desa Pudakittimur",
+  "Kantor Desa Balongmojo",
+  "Kantor Desa Banjaragung",
+  "Kantor Desa Cermen",
+  "Kantor Desa Glindah",
+  "Kantor Desa Gluranploso",
+  "Kantor Desa Kedungpring",
+  "Kantor Desa Lundo",
+  "Kantor Desa Mojogede",
+  "Kantor Desa Sedapurklagen",
+  "Kantor Desa Sidoraharjo",
+  "Kantor Desa Tenggor",
+  "Kantor Desa Tulung",
+  "Kantor Kecamatan Balongpanggang",
+  "Kantor Kepala Desa Sumput",
+  "Kantor Kecataman Wringinanom"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Ibnu Sina Kabupaten Gresik",
+  "RS Umum Nyai Ageng Pinatih Gresik",
+  "RS Muhammadiyah Gresik",
+  "RS Denisa",
+  "RS Fathma Medika",
+  "RS PKU Muhammadiyah Sekapuk",
+  "RS Umum Randegansari Husada",
+  "RS Grha Husada Gresik",
+  "RS Ibu dan Anak Khodijah",
+  "RS Semen Gresik",
+  "RS Umum Wates Husada",
+  "RS Umum Mabarrot MWC NU",
+  "RS Umum Wali Songo I",
+  "RS Petrokimia Gresik",
+  "RS Eka Husada",
+  "RS Umum Islam Cahaya Giri Gresik",
+  "RS Umum Daerah Umar Mas'ud Bawean",
+  "RS Surya Medika",
+  "RS Petrokimia Gresik Driyorejo",
+  "RS Umum Rachmi Dewi",
+  "RSUD UMAR MAS'UD BAWEAN",
+  "RSUD Ibnu Sina",
+  "Puskesmas Gending",
+  "MABAROT",
+  "RSUD GRESIK SEHATI",
+  "Rumah Sakit Grha Husada",
+  "Rumah Sakit Petrokimia Gresik",
+  "Rumah Sakit Semen Gresik",
+  "Rumah Sakit Walisongo",
+  "RS Muhammadiyah Gresik Gedung 1",
+  "RS MUHAMMADIYAH GRESIK Gedung 2"
+ ],
+ "klinik": [
+  "Puskesmas Sangkapura",
+  "Puskesmas Tambak",
+  "Posyandu Dahlia",
+  "Ponkesdes Sumput",
+  "polindes",
+  "Polindes BEDANTEN",
+  "POSKESDES",
+  "Klinik Semen Gresik",
+  "PUSKESMAS Dapet",
+  "Puskesmas Menganti"
+ ],
+ "kampus": [
+  "Universitas Qomarudin",
+  "Universitas Airlangga Kampus Gresik",
+  "Universitas Internasional Semen Indonesia (A)",
+  "POLTEKSI",
+  "Universitas Internasional Semen Indonesia (B)",
+  "Universitas Muhammadiyah Gresik"
+ ],
+ "sekolah": [
+  "SMA NEGERI 1 KEBOMAS GRESIK",
+  "SMAN I Mnganti GRESIK",
+  "SMAN I Menganti Gresik",
+  "Balai desa",
+  "Madrasah Manbaul ULUM",
+  "Ponpes Al-Ishlah Jl. Pesantren RT. 14",
+  "Ponpes Qomaruddin",
+  "TK ASSA'ADAH' Nongkokerep",
+  "UPT SD NEGERI 34 GRESIK",
+  "KB Al Hidayah",
+  "KB PAUD Baitul Muslimin",
+  "MI Al Islami",
+  "Mts assa'adah bungah",
+  "SD Negeri 2 Sumput (UPT SDN 166 Gresik)",
+  "SDN Sukoredjo",
+  "SMA Muhammadiyah 4 Sidayu",
+  "SMA YPM 4 Driyorejo",
+  "SMPN 29 Gresik",
+  "Tadrijud dirosah",
+  "TK Dharma Wanita Persatuan Sumput 1",
+  "TKQ/TPQ 166",
+  "UPT SDN 165 Gresik",
+  "Chalidana Islamic School",
+  "Kelompok bermain man arotul ulum",
+  "MTS YKUL Sekar Gadung",
+  "SD Muhammadiyah 2 GKB Gresik",
+  "SMA Muhammadiyah 10 GKB Gresik",
+  "SMA Semen Gresik",
+  "SMAN 1 Cerme",
+  "SMK MUHAMMADIYAH 1",
+  "SMPN 34 Gresik",
+  "TK Dharma Wanita",
+  "TK MUSLIMAT NU",
+  "TK MUSLIMAT NU 51",
+  "UPT SD Negeri 111 Gresik",
+  "UPT SD NEGERI 32 GRESIK",
+  "UPT SD NEGERI 33 GRESIK",
+  "Al-Ibrah Global School",
+  "MI Nurul Huda Sumput",
+  "Pondok Pesantren Daruttaqwa III",
+  "SD NEGERI 1 BALONGMOJO",
+  "SDN Sidokumpul 2",
+  "SMAN 1 Sidayu",
+  "SMAN Balongpanggang",
+  "SMAN Wringinanom",
+  "SMK Al Masyhudiyah",
+  "SMK Negeri 1 Cerme",
+  "SMK Negeri 1 Driyorejo",
+  "SMK Negeri 1 Sidayu",
+  "SMP Semen Gresik",
+  "SMP YPM 5 Driyorejo",
+  "SMPN 1 KEDAMEAN",
+  "SMPN 1 MENGANTI",
+  "SMPN 12 GRESIK / SMPN 1 WRINGINANOM",
+  "SMPN 14 GRESIK / SMPN 1 BENJENG",
+  "SMPN 15 GRESIK / SMPN 1 DUDUKSAMPEYAN",
+  "SMPN 2 Balongpanggang",
+  "SMPN 2 WRINGINANOM",
+  "SMPN 24 GRESIK / SMPN 2 CERME",
+  "SMPN 27 GRESIK / SMPN 2 BALONGPANGGANG",
+  "SMPN 28 GRESIK / SMPN 2 BENJENG",
+  "SMPN 29 GRESIK / SMPN 2 MENGANTI",
+  "SMPN 31 Gresik",
+  "SMPN 31 GRESIK / SMPN BALONGPANGGANG",
+  "SMPN 33 GRESIK / SMPN 1 DRIYOREJO",
+  "SMPN 5 GRESIK / SMPN 1 CERME",
+  "SMPN 9 GRESIK / SMPN 1 BALONGPANGGANG",
+  "TK Al Fatah",
+  "TK Al Kautsar",
+  "TK As Sajidah",
+  "TK Bunga Pertiwi",
+  "TK Cendika 1 Sumput Asri",
+  "TK Citra Mandiri",
+  "TPQ Nurul Huda",
+  "UPT SDN 136 Gresik",
+  "UPT SDN 172 GRESIK",
+  "MI Negeri 1 Kedamean",
+  "Miftahul ulum",
+  "MINU 22 AL-FALAH",
+  "SD Negeri Kedamean 2",
+  "SDN madumulyorejo",
+  "SDN Petis Benem",
+  "SDN Sukoanyar II",
+  "Sekolah Ciputra",
+  "SMA Muhammadiyah 1 Gresik",
+  "SMAN 1 KEDAMEAN",
+  "SMAN 1 SANGKAPURA",
+  "SMKN 1 Duduksampeyan",
+  "SMP IT AL-FALAH PUDAKIT",
+  "SMP Negeri 3 Gresik",
+  "SMPN 7 GRESIK",
+  "UPT 386 GRESIK",
+  "UPT SD NEGERI 362 GRESIK",
+  "UPT SDN 377 GRESIK",
+  "Yayasan Al-Asyhar"
+ ],
+ "bank": [
+  "Atm bri",
+  "Bank Bri",
+  "bank jatim",
+  "Mandiri"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Mana Cafe",
+  "Jagadjawi Cab. Petiken",
+  "Warung Makan Delima",
+  "canai cinta kasih",
+  "indorasa nasi goreng",
+  "kedai pojokkopi kerrong",
+  "masakan padang",
+  "nasi goreng bu edi",
+  "PICO signature",
+  "Rumah makan apung 70",
+  "warkop simpang 4 Sangkapura",
+  "warung canai Alastimur",
+  "warung pancoran tengghi",
+  "Evan Jaya Coffe",
+  "Solaria",
+  "Tomoro Coffee",
+  "Yogi Coffe",
+  "Boksa Bakso",
+  "Kopi Kane",
+  "Mapan Kopi",
+  "mie ayam bukkol",
+  "Pujasera d'Krobyokan",
+  "Rizqy Kopi 82",
+  "Warkop Cak Ali",
+  "Warkop Ceria",
+  "Warkop Pitaloka",
+  "Warung APJ",
+  "Warung Kopi PDI",
+  "warung pojok",
+  "warung spensa",
+  "Luminous Gresik Cafe",
+  "Warung Ultra"
+ ],
+ "supermarket": [
+  "TIK GRESIK",
+  "Konco Plekk",
+  "Mainan Ciputat Gresik",
+  "diaz jaya toko",
+  "pasar telukdalam",
+  "toko hendra razan",
+  "Greens mart",
+  "JIHAN CELL",
+  "Kastoba Fish",
+  "Pasar Kecamatan Cerme",
+  "Sentra Bhumi",
+  "Superindo"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Cerme",
+  "Duduk",
+  "Indro",
+  "Bandar Udara Harun Thohir",
+  "Terminal Bunder"
+ ],
+ "pabrik": [
+  "PT. Bina Megah Indowood",
+  "WIRA9",
+  "gudang",
+  "gudang 2",
+  "gudang 3"
+ ],
+ "sarana_olahraga": [
+  "Stadion Gelora Joko Samudro",
+  "Stadion Petrokimia Gresik",
+  "Kolam Renang TK Pembina",
+  "Gelanggang Olahraga Joko Samudro",
+  "GOR Tri Dharma Petrokimia Gresik",
+  "Kompleks Serbaguna Tri Dharma",
+  "Lapangan Volleyball d'Krobyokan",
+  "Padang Golf Petrokimia"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Gresik",
+  "Masjid Agung"
+ ]
 }

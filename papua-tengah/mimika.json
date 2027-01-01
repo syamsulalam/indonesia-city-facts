@@ -251,6 +251,182 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Mimika",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Mimika",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Lahan Perumahan 7 ha",
+  "PERUMAHAN KURNIA RECIDENCE"
+ ],
+ "mall": [
+  "Family Shopping"
+ ],
+ "gedung_perkantoran": [
+  "Balai kampung Fakafuku",
+  "demaga"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Rimba Papua Hotel",
+  "Rimba Papu Hotel",
+  "Bane Heritage",
+  "Emerald Hotel",
+  "Hotel Horison Ultima Timika"
+ ],
+ "gedung_pemerintah": [
+  "Kantor DPRD Kabinet Mimika"
+ ],
+ "rumah_sakit": [
+  "RS PT. Freeport Indonesia",
+  "RS Umum Daerah Kabupaten Mimika",
+  "Tjandra Medika Hospital",
+  "RS Mitra Masyarakat Timika",
+  "RS Kasih Herlina",
+  "RSUD Kabupaten Mimika",
+  "Rumah Sakit Mitra Masyarakat",
+  "Kuala Kencana Hospital"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "SMA Negeri 1 Mimika",
+  "SMA Negeri 5 Sentra Pendidikan",
+  "SMA Negeri 6 Mimika",
+  "Sekolah Internasional YPJ Kuala Kencana",
+  "SMA Negeri 1 Kuala Kuncana",
+  "YPJ Kuala Kencana Junior High School",
+  "SMA Negeri 2 Mimika"
+ ],
+ "bank": [
+  "Bank Mandiri"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Coffeeshop Company",
+  "Lupa Lelah Club",
+  "mess hole",
+  "Hadi Bakery",
+  "Golf Club Restaurant",
+  "Oriental (Cinneses food)"
+ ],
+ "supermarket": [
+  "Diana Supermarket",
+  "Gilal Supermarket"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Mozes Kilangin",
+  "Bandar Udara Akimuga",
+  "Bandara Jila",
+  "Bandar Udara Kokonao",
+  "Bandar Udara Jita",
+  "Pelabuhan Pomako Timika",
+  "Alama",
+  "Arwanop",
+  "Tsinga Mulu",
+  "Timika"
+ ],
+ "pabrik": [
+  "MPCC"
+ ],
+ "sarana_olahraga": [
+  "Gedung Olahraga Futsal Outdoor",
+  "Gedung Olahraga Futsal Timika",
+  "Gedung Olahraga Basket",
+  "Gedung Olahraga Billiard",
+  "Gelanggang Olahraga Mimika",
+  "Klub Golf Rimba Irian"
+ ],
+ "tempat_ibadah_besar": [
+  "Katedral Tiga Raja"
+ ]
 }

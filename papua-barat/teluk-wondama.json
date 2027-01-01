@@ -219,6 +219,114 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Teluk_Wondama",
     "catatan": ""
    }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Teluk_Wondama",
+    "catatan": ""
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "BAKESBANGPOL",
+  "BAPPEDA",
+  "BPMPK",
+  "Bupati & Wakil Bupati",
+  "Dinas Kependudukan dan Catatan Sipil",
+  "Dinas Pekerjaan Umum",
+  "Dinas Pendidikan",
+  "DPPKB",
+  "DPRD",
+  "Gedung Sasana Karya",
+  "INSPEKTORAT",
+  "KOMINFO",
+  "SATPOL PP",
+  "Sekretariat Daerah",
+  "Sekretariat DPRD",
+  "BKAD",
+  "Dinas Kesehatan",
+  "Dinas Perhubungan",
+  "Komando rayon militer 1703-07wsr"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Dr. Alberth H. Torey"
+ ],
+ "klinik": [
+  "Puskesmas Nikiwar"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SMA Negeri 1 Wondama",
+  "SMA Negeri 2 Windesi",
+  "SMA YPK Aitumieri",
+  "sekolah windesi"
+ ],
+ "bank": [
+  "Bank BRI",
+  "bank papua"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Bakso and shop",
+  "Warung Buka"
+ ],
+ "supermarket": [
+  "marketplace"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Wasior"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

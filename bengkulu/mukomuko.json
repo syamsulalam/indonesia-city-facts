@@ -227,6 +227,340 @@
     "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=07&pemda=07",
     "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Mukomuko",
+    "catatan": ""
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan PT. DDP Lubuk Bento"
+ ],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Camat Air Rami",
+  "Kantor Camat Teras Terunjam",
+  "Kantor Camat V Koto",
+  "Kantor Desa Bunga Tanjung",
+  "Kantor Desa Lubuk Sanai",
+  "Kantor Kepala Desa Air Buluh",
+  "Kantor Kepala Desa Pauh Terenja",
+  "Kantor Kepala Desa Ranah Karya",
+  "Kantor Kepala Desa Tunggang",
+  "Kantor Camat Air Dikit",
+  "Kantor Camat Air Manjuto",
+  "Kantor Camat Ipuh",
+  "Kantor Camat Kota Mukomuko",
+  "Kantor Camat Lubuk Pinang",
+  "Kantor Camat Malin Deman",
+  "Kantor Camat Penarik",
+  "Kantor Camat Pondok Suguh",
+  "Kantor Camat Selagan Raya",
+  "Kantor Camat Teramang Jaya",
+  "Kantor Camat XIV Koto",
+  "Kantor Desa Air Rami",
+  "Kantor Desa Arah Tiga",
+  "Kantor Desa Bandar Jaya",
+  "Kantor Desa Brangan Mulya",
+  "Kantor Desa Bukit Mulya",
+  "Kantor Desa Dusun Baru V Koto",
+  "Kantor Desa Lalang Luas",
+  "Kantor Desa Marga Mulya Sakti",
+  "Kantor Desa Mekar Mulya",
+  "Kantor Desa Nelan Indah",
+  "Kantor Desa Nenggalo",
+  "Kantor Desa Pasar Bantal",
+  "Kantor Desa Pasar Sebelah",
+  "Kantor Desa Pernyah",
+  "Kantor Desa Pondok Baru",
+  "Kantor Desa Pulai Payung",
+  "Kantor Desa Rami Mulya",
+  "Kantor Desa Sido Makmur",
+  "Kantor Desa Suka Maju",
+  "Kantor Desa Talang Sakti",
+  "Kantor Desa Tanjung Alai",
+  "Kantor Desa Tanjung Harapan",
+  "Kantor Desa Wonosobo",
+  "Kantor Kepala Desa Agung Jaya",
+  "Kantor Kepala Desa Lubuk Bento",
+  "Kantor Kepala Desa Lubuk Cabau",
+  "Kantor Kepala Desa Lubuk Gedang",
+  "Kantor Kepala Desa Lubuk Pinang",
+  "Kantor Kepala Desa Lubuk Talang",
+  "Kantor Kepala Desa Manjunto Jaya",
+  "Kantor Kepala Desa Mekarsari",
+  "Kantor Kepala Desa Pasar Baru",
+  "Kantor Kepala Desa Pondok Batu",
+  "Kantor Kepala Desa Pondok Makmur",
+  "Kantor Kepala Desa Pondok Suguh",
+  "Kantor Kepala Desa Pulau Makmur",
+  "Kantor Kepala Desa Retak Mudik",
+  "Kantor Kepala Desa Sidodadi",
+  "Kantor Kepala Desa Suka Pindah",
+  "Kantor Kepala Desa Sumber Makmur",
+  "Kantor Kepala Desa Sumber Mulya",
+  "Kantor Kepala Desa Sungai Rengas",
+  "Kantor Kepala Desa Talang Arah",
+  "Kantor Kepala Desa Talang Baru",
+  "Kantor Kepala Desa Tirta Makmur",
+  "Kantor Lurah Bandar Ratu",
+  "Kantor Lurah Koto Jaya",
+  "Kantor Lurah Pasar Mukomuko",
+  "KUA Teras Terunjam",
+  "Kantor Camat Sungai Rumbai",
+  "Kantor Pos Lubuk Pinang",
+  "Polsek Penarik Raya",
+  "Balai Desa Air Hitam",
+  "Kantor Desa Bumi Mekar Jaya",
+  "Kantor Desa Talang Sepakat",
+  "KUA Kecamatan V Koto",
+  "Pasar Ikan"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Abyan Hotel",
+  "Hotel Abyan Mukomuko"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Desa Gajah Mati",
+  "Kantor Camat Air Rami",
+  "Kantor Camat Teras Terunjam",
+  "Kantor Camat V Koto",
+  "Kantor Desa Bunga Tanjung",
+  "Kantor Desa Lubuk Sanai",
+  "Kantor Kecamatan Sungai Rumbai",
+  "Kantor Kepala Desa Air Buluh",
+  "Kantor Kepala Desa Pauh Terenja",
+  "Kantor Kepala Desa Ranah Karya",
+  "Kantor Kepala Desa Tunggang",
+  "Kantor Camat Air Dikit",
+  "Kantor Camat Air Manjuto",
+  "Kantor Camat Ipuh",
+  "Kantor Camat Kota Mukomuko",
+  "Kantor Camat Lubuk Pinang",
+  "Kantor Camat Malin Deman",
+  "Kantor Camat Penarik",
+  "Kantor Camat Pondok Suguh",
+  "Kantor Camat Selagan Raya",
+  "Kantor Camat Teramang Jaya",
+  "Kantor Camat XIV Koto",
+  "Kantor Desa Air Rami",
+  "Kantor Desa Arah Tiga",
+  "Kantor Desa Bandar Jaya",
+  "Kantor Desa Brangan Mulya",
+  "Kantor Desa Bukit Mulya",
+  "Kantor Desa Dusun Baru V Koto",
+  "Kantor Desa Lalang Luas",
+  "Kantor Desa Marga Mulya Sakti",
+  "Kantor Desa Mekar Mulya",
+  "Kantor Desa Nelan Indah",
+  "Kantor Desa Nenggalo",
+  "Kantor Desa Pasar Bantal",
+  "Kantor Desa Pasar Sebelah",
+  "Kantor Desa Pernyah",
+  "Kantor Desa Pondok Baru",
+  "Kantor Desa Pulai Payung",
+  "Kantor Desa Rami Mulya",
+  "Kantor Desa Sido Makmur",
+  "Kantor Desa Suka Maju",
+  "Kantor Desa Talang Sakti",
+  "Kantor Desa Tanjung Alai",
+  "Kantor Desa Tanjung Harapan",
+  "Kantor Desa Wonosobo",
+  "Kantor Kepala Desa Agung Jaya",
+  "Kantor Kepala Desa Lubuk Bento",
+  "Kantor Kepala Desa Lubuk Cabau",
+  "Kantor Kepala Desa Lubuk Gedang",
+  "Kantor Kepala Desa Lubuk Pinang",
+  "Kantor Kepala Desa Lubuk Talang",
+  "Kantor Kepala Desa Manjunto Jaya",
+  "Kantor Kepala Desa Mekarsari",
+  "Kantor Kepala Desa Pasar Baru",
+  "Kantor Kepala Desa Pondok Batu",
+  "Kantor Kepala Desa Pondok Makmur",
+  "Kantor Kepala Desa Pondok Suguh",
+  "Kantor Kepala Desa Pulau Makmur",
+  "Kantor Kepala Desa Retak Mudik",
+  "Kantor Kepala Desa Sidodadi",
+  "Kantor Kepala Desa Suka Pindah",
+  "Kantor Kepala Desa Sumber Makmur",
+  "Kantor Kepala Desa Sumber Mulya",
+  "Kantor Kepala Desa Sungai Rengas",
+  "Kantor Kepala Desa Talang Arah",
+  "Kantor Kepala Desa Talang Baru",
+  "Kantor Kepala Desa Tirta Makmur",
+  "Kantor Lurah Bandar Ratu",
+  "Kantor Lurah Koto Jaya",
+  "Kantor Lurah Pasar Mukomuko",
+  "Balai Desa Banjar Sari",
+  "Kantor Desa Kota Praja"
+ ],
+ "rumah_sakit": [
+  "RS Ibu dan Anak AL-Barra",
+  "RS Umum Daerah Mukomuko",
+  "RS Pratama Ipuh"
+ ],
+ "klinik": [
+  "Puskesmas Retak Mudik"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SD Negeri 5 Teramang Jaya",
+  "SMP Negeri 3 Mukomuko",
+  "SD Negeri 3 V Koto",
+  "SD Negeri 4 V Koto",
+  "SD Negeri 1 Selagan Raya",
+  "SD Negeri 1 V Koto",
+  "SD Negeri 2 Selagan Raya",
+  "SD Negeri 2 Sungai Rumbai",
+  "SD Negeri 4 Selagan Raya",
+  "SD Negeri 5 Selagan Raya",
+  "SD Negeri 6 Selagan Raya",
+  "SD Negeri 6 XIV Koto",
+  "SD Negeri 7 Selagan Raya",
+  "SD Negeri 9 Air Rami",
+  "SMA Negeri 7 Mukomuko",
+  "SMP Negeri 12 Mukomuko",
+  "MTs Al-Ihsan",
+  "SD Negeri 1 Kota Mukomuko",
+  "SD Negeri 1 Malin Deman",
+  "SD Negeri 2 Air Dikit",
+  "SD Negeri 2 Ipuh",
+  "SD Negeri 2 Malin Deman",
+  "SD Negeri 3 Kota Mukomuko",
+  "SD Negeri 3 Pondok Suguh",
+  "SD Negeri 3 Selagan Raya",
+  "SD Negeri 3 XIV Koto",
+  "SD Negeri 4 Air Dikit",
+  "SD Negeri 4 Kota Mukomuko",
+  "SD Negeri 4 Teramang Jaya",
+  "SD Negeri 4 XIV Koto",
+  "SD Negeri 5 Lubuk Pinang",
+  "SD Negeri 5 V Koto",
+  "SD Negeri 6 Kota Mukomuko",
+  "SD Negeri 6 Teras Terunjam",
+  "SMA Negeri 15 Mukomuko",
+  "SMA Negeri 6 Mukomuko",
+  "SMK Negeri 3 Mukomuko",
+  "SMP Negeri 1 Mukomuko",
+  "SMP Negeri 6 Mukomuko",
+  "SMP Negeri 9 Mukomuko",
+  "MAN 2 Mukomuko",
+  "SLB Negeri 2 Mukomuko",
+  "SMA Negeri 1 Mukomuko",
+  "SMA Negeri 11 Mukomuko",
+  "SMA Negeri 12 Mukomuko",
+  "SMA Negeri 13 Mukomuko",
+  "SMA Negeri 16 Mukomuko",
+  "SMA Negeri 2 Mukomuko",
+  "SMA Negeri 5 Mukomuko",
+  "SMP Negeri 13 Mukomuko",
+  "SMP Negeri 14 Mukomuko",
+  "SMP Negeri 17 Mukomuko",
+  "SMP Negeri 22 Mukomuko",
+  "SMP Negeri 23 Mukomuko",
+  "SMP Negeri 25 Mukomuko",
+  "SMP Negeri 41 Mukomuko",
+  "SMP Negeri 42 Mukomuko",
+  "SMP Negeri 43 Mukomuko",
+  "Pondok Pesantren Hisnul Ummah",
+  "SMP Negeri 26 Muko Muko",
+  "TK Telang Perindu",
+  "PAUD Puti Bungsu",
+  "SD Negeri 1 Lubuk Pinang",
+  "SMP Negeri 16 Mukomuko"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "TOKO ROKI",
+  "Lotek",
+  "Penarik Riverside",
+  "RM Sinar Pagi II",
+  "Lontong sayur pagi"
+ ],
+ "supermarket": [
+  "Che Che supermarket beer"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Mukomuko"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Tribun Lapangan"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung"
+ ]
 }

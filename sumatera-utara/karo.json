@@ -235,6 +235,215 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Karo",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Karo",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Pengungsi Sinabung"
+ ],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Bupati Karo"
+ ],
+ "apartemen": [
+  "Kaesa",
+  "Wisma Sunrise Homestay"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Sapo Karo Rest House",
+  "Bagus Inn Hotel",
+  "Brastagi Cottage",
+  "New Dieng",
+  "Sibayak Ncole",
+  "Simalem Resort",
+  "Bukit Kubu Hotel",
+  "Guesthouse Simole",
+  "Hotel Grand Orri",
+  "Hotel Miranda",
+  "Hotel Sinabung Hills Berastagi",
+  "Pariban Hotel",
+  "Penginapan TR-INN",
+  "RedDoorz @ Jalan Ujung Aji Berastagi",
+  "Sinabung Hills",
+  "Smiley‘s Homestay",
+  "Zia Coffee"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Bupati Karo",
+  "Kantor Desa Kuta Rayat",
+  "Kantor Desa Pulo Tebu",
+  "Kantor Kepala Desa Suka"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Kabupaten Karo",
+  "RS Ibu dan Anak Mina Husada",
+  "RS Umum Efarina Etaham",
+  "RS Umum Amanda",
+  "RS Umum Kusta Lau Simomo",
+  "Rumah Sakit Umum Kabanjahe",
+  "Puskesmas Naman Teran"
+ ],
+ "klinik": [
+  "Pustu Pulo Tebu"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SMP NEGERI 1 NAMAN TERAN",
+  "SD NEGERI 047174 Kuta Rayat",
+  "SDN 044853 sp.Mulawari",
+  "SMAN 1 TIGAPANAH",
+  "SDN Paya Nderket",
+  "SD Negeri 040542 Suka",
+  "Sekolah Alcoran",
+  "SMP Negeri 2 Tigapanah",
+  "YAPIM Merek",
+  "Yayasan Perguruan SD SLTP Advent Barus Julu"
+ ],
+ "bank": [
+  "BRI"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Rose Eatery & Coffee",
+  "Berastagi Mountain View Homestay & Pizzeria",
+  "Meilin Noodle Shop",
+  "Jabu",
+  "RM Muslim Suroboyo",
+  "BPK Aji Mbelang II",
+  "Kamuna Garden",
+  "Raymond cafe",
+  "Cafe Raymond",
+  "Family Restaurant H. Ramli NST",
+  "Green Leuser Café & Resto",
+  "Rumah Makan Sibayak",
+  "Ayam Penyet Cindelaras",
+  "Bangun Pardis",
+  "Good cafe for evening party.",
+  "Hotel Mexico",
+  "Restoran Puncak",
+  "RM Family",
+  "RM Rahayu",
+  "Sudi Mampir",
+  "Tourist Restaurant",
+  "Warkop Jengok",
+  "Warkop Karto",
+  "Warkop Nuel",
+  "Warkop Reno",
+  "Awesome Pancakes",
+  "Biji hitam",
+  "BPK Aynge",
+  "breakfast place in the city fo local ppl",
+  "Brothershood cafe",
+  "Deep_artcafe",
+  "Family Baru",
+  "Java Taste",
+  "Kuliner 8",
+  "Monalisa Restaurant",
+  "Pak Tua Coffee",
+  "Restoran Asia",
+  "Restoran Ummi",
+  "Rumah Makan Mars",
+  "Tebu Manis Rumah Makan",
+  "Warkop Barus",
+  "Warkop Lapontado",
+  "Waroeng FB Family Baru",
+  "Warung"
+ ],
+ "supermarket": [
+  "Tiga Binanga"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bus Station",
+  "Minibus to Kabajanhe",
+  "Sibayak"
+ ],
+ "pabrik": [
+  "Agro processing"
+ ],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

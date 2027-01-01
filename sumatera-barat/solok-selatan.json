@@ -227,6 +227,189 @@
     "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=03&pemda=19",
     "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Solok_Selatan",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "BRI",
+  "Kantor Camat Sungai Pagu",
+  "Zaytun",
+  "Bank Nagari",
+  "Kantor Wali Nagari Pasir Talang",
+  "Kantor Wali Nagari Padang Limau Sundai",
+  "Kantor Wali Nagari Pakan Rabaa Utara",
+  "Kantor Wali Nagari Pasir Talang Barat",
+  "Kantor Camat Sangir",
+  "Kantor Kepala Jorong Balun Sungai Ipuh",
+  "Kantor Wali Nagari Bidar Alam",
+  "Kantor Wali Nagari Kapau Alam Pauh Duo",
+  "Kantor Wali Nagari Talao Sungai Kunyit",
+  "Kantor Camat Pauh Duo",
+  "Kantor Wali Nagari Alam Pauh Duo",
+  "Kantor Wali Nagari Luak Kapau Alam Pauh Duo",
+  "Kantor Wali Nagari Pulakek Koto Baru",
+  "KUA Kecamatan Pauh Duo"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Red door hotel",
+  "Wisma Gemini",
+  "Wisma Sakinah"
+ ],
+ "gedung_pemerintah": [
+  "BP2K Koto Parik Gadang di Ateh",
+  "DPRD Solok Selatan",
+  "Kantor Bupati Solok Selatan",
+  "Kantor Camat Koto Parik Gadang Diateh",
+  "Kantor Wali Nagari Padang Limau Sundai",
+  "Kantor Wali Nagari Pakan Rabaa Utara",
+  "Kantor Wali Nagari Pasir Talang Barat",
+  "Kejaksaan Sungai Pagu",
+  "Kantor Kepala Jorong Balun Sungai Ipuh",
+  "TNKS Resort Sungai Lambai"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Batang Sangir",
+  "RS Umum Daerah Muara Labuh",
+  "Puskesmas Muara Labuh"
+ ],
+ "klinik": [
+  "Puskesmas Rawatan Lubuk Gadang",
+  "Puskesmas Pakan Rabaa",
+  "Polindes",
+  "Puskesmas Pembantu"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SMP Negeri 3 Solok Selatan",
+  "SD Negeri 14 Padang Aro",
+  "SMA Negeri 3 Solok Selatan",
+  "SMA Negeri 4 Solok Selatan",
+  "SMA Negeri 5 Solok Selatan",
+  "SMA Negeri 6 Solok Selatan",
+  "SMA Negeri 1 Solok Selatan",
+  "SD 02 & 04",
+  "SD Negeri 16 Sipotu",
+  "SD Negeri 03 Pekonina",
+  "SD Negeri 07 Sitapus",
+  "SD 01 LUBUK GADANG",
+  "SD Negeri 03 Sungai Kalu",
+  "SDN 03 Liki",
+  "SDN 25 Pulakek",
+  "SDN 6 Pekan Rabaa",
+  "SMP Negeri 14 Solok Selatan",
+  "MAN Sungai Pagu",
+  "PAUD Seroja",
+  "Sanggar Kegiatan Belajar",
+  "SD Kiambang",
+  "SD Negeri 06 Durian Taruang",
+  "SD Negeri 07 Sungai Lambai",
+  "SD Negeri 09 Ampalu",
+  "SDN 10 Batang Pasampan",
+  "SLB Negeri 1 Sangir",
+  "SLTPN 01 Sungai Pagu",
+  "SLTPN 02 Solok Selatan",
+  "SMA Negeri 11 Solok Selatan",
+  "SD 04 Padang Limau Sundai",
+  "SMKN 1 Solok Selatan"
+ ],
+ "bank": [
+  "BRI",
+  "Bank Nagari",
+  "BNI"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Zaytun",
+  "RM Suliti Permai",
+  "Saung Asgar",
+  "Bakso Tiara",
+  "Mie Rajo Padeh",
+  "Rumah Makan Barokah",
+  "Rumah Makan Intan Mutiara",
+  "Rumah Makan Simpang JJ",
+  "Sakinah Ayam Bakar",
+  "Warung Nasi Tina"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [],
+ "pabrik": [
+  "Batu bata"
+ ],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Raya Mr. Syarifuddin Prawira Negara",
+  "Masjid Raya Pasar Muara Labuh",
+  "Masjid Raya Al Jihad Pekonina",
+  "Masjid Raya Koto Baru",
+  "Masjid Raya Pakan Rabaa"
+ ]
 }

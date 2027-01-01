@@ -235,6 +235,258 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Pelalawan",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Pelalawan",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Desa Trimulya Jaya"
+ ],
+ "mall": [
+  "Ramayana Pangkalan Kerinci"
+ ],
+ "gedung_perkantoran": [
+  "Pasar Tradisional",
+  "Kantor Camat Pangkalan Lesung",
+  "Kantor Desa Mulya Subur",
+  "Kantor Kepala Desa Pesaguan",
+  "Kantor Lurah Pangkalan Lesung",
+  "Kantor Lurah Sekijang",
+  "Kantor Polisi",
+  "Bank Perkreditan Rakyat (BPR) Dana Amanah. PT"
+ ],
+ "apartemen": [
+  "Komp. Rukan Akasia PT. RAPP"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Dangau Sorek",
+  "Sardella Hotel",
+  "Hotel Unigraha"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Camat",
+  "Gedung Daerah Kab. Pelalawan",
+  "Kantor Camat Pangkalan Lesung",
+  "Kantor Desa Mulya Subur",
+  "Kantor DPRD Kabupaten Pelalawan",
+  "Kantor Kepala Desa Pesaguan",
+  "Kantor Lurah Pangkalan Lesung",
+  "Kantor Lurah Sekijang",
+  "Balai Adat Datuk Bandar Setia Diraja",
+  "DINAS PERHUBUNGAN KAB. PELALAWAN",
+  "Kantor Bupati Pelalawan",
+  "Kantor Camat Kuala Kampar"
+ ],
+ "rumah_sakit": [
+  "RS Umum Amalia Medika",
+  "RS Umum Daerah Selasih Riau",
+  "RS Umum Efarina",
+  "RS Umum Medicare Sorek",
+  "Puskesmas Ukui",
+  "Elephant Hospital",
+  "Hospital Efarina Etaham Pangkalan Kerinci",
+  "RSUD Selasih"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "SD Negeri 8 Sekijang",
+  "SMP Negeri 1 Bandar Sei Kijang",
+  "SDN O11 Kuala Panduk",
+  "SD Negeri 005",
+  "SMPN 1 Pangkalan Kuras",
+  "SMA Negeri 1 Bandar Petalangan",
+  "SMA Negeri 1 Kerumutan",
+  "SMA Negeri 1 Pangkalan Kerinci",
+  "SMA Negeri 1 UKUI",
+  "SMA Negeri 2 Pangkalan Kuras",
+  "MDTA Miftahul Huda",
+  "SD Negeri 010 Kerumutan",
+  "SMK Negeri 1 Kerumutan",
+  "MTS Teluk Dalam",
+  "SD Negeri 001 Pelalawan",
+  "SDN 012 Gambut Mutiara",
+  "SDN 020 Pangkalan Tampoi",
+  "SMA Negeri 1 Pelalawan",
+  "SMAN 1 Kuala Kampar",
+  "SMK Negeri 1 Pangkalan Lesung",
+  "SMP Negeri 1 Pelalawan",
+  "SMPN 1 Kuala Kampar"
+ ],
+ "bank": [
+  "BNI",
+  "Bank Riau Kepri",
+  "BRI",
+  "Bank Mandiri Sorek",
+  "BNI KCP Sorek",
+  "ATM Mandiri",
+  "PT. Bank Syariah Mandiri"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Bakso Kobar",
+  "Warung Sederhana Mbak Dewi",
+  "Cafe HD",
+  "Karya Baru",
+  "KIK Food Court",
+  "Ampera Fitri",
+  "Bakso Idola",
+  "Martabak Mesir Pondok Kubang",
+  "Mie Bacok Lesehan Bu Gun",
+  "Nasi Goreng Daau",
+  "RM. Restu Bundo",
+  "Rumah Makan Ikan Asin",
+  "Warung Pecel Lele Sederhana",
+  "Restaurant & Cafe Nilam Sari",
+  "Ampera Putri Langkat",
+  "Bofet Garuda",
+  "Foodcourt Townsite 2",
+  "Kedai Kopi 99",
+  "Pecel Lele Mba Yu",
+  "Restoran Sederhana",
+  "Rindu Cafe",
+  "RM Talago Biru",
+  "Rotte Bakery",
+  "Rumah Ice Cream",
+  "Warung Mbak Tri Pangkalan Kerinci",
+  "Akau",
+  "Ampera Ancak",
+  "Pondok Baung dan Patin “RITA”"
+ ],
+ "supermarket": [
+  "Nexus Computer",
+  "Planet Swalayan",
+  "Mandiri Supermarket",
+  "Market C33",
+  "Sukses Mart",
+  "Surya Mart"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Pelalawan",
+  "Dermaga Biru Pangkalan Terap",
+  "Pelabuhan Teluk Beringin"
+ ],
+ "pabrik": [
+  "Open Ground Area Kerinci Central Nursery 2",
+  "Usaha Tani",
+  "Warung Nexsa",
+  "Warung Tessa",
+  "APRIL Learning Institute (ALI)",
+  "Kerinci Central Nursery 2 Office",
+  "Mother Plant House Kerinci Nursery 2",
+  "Office Pool Transport PT RAPP",
+  "Procurement Office PT RAPP",
+  "Production House Kerinci Central Nursery 2",
+  "RGE Technology Center",
+  "Rooting Area Kerinci Central Nursery 2",
+  "Selection Area Kerinci Central Nursery 2",
+  "Tissu Culture Lab APRIL",
+  "Weighbride Pos 2 APRIL",
+  "Inti Indosawit Subur PT",
+  "PT CIOMAS ADISATWA",
+  "PT. Asian Agri"
+ ],
+ "sarana_olahraga": [
+  "GOR TENGKU PANGERAN"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Raya Al_Huda",
+  "Masjid Raya Kerinci",
+  "Mesjid Raya Al-Muhajirin"
+ ]
 }

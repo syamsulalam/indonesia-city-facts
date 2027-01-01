@@ -243,6 +243,246 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Ngada",
     "catatan": ""
    }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Ngada",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "LOCA LOBO LODGES",
+  "Hotel Happy Happy",
+  "Gemo Beach Cottages",
+  "Bajawa Roo Hotel",
+  "Edelweis",
+  "Fadilah Homestay",
+  "Hotel Florida",
+  "New Bintang",
+  "Virgo",
+  "Anggrek",
+  "Ariesta",
+  "Bintang",
+  "Bintang Wisata",
+  "Cafe del Mar",
+  "Elizabeth",
+  "Johny",
+  "Kambera",
+  "Kembang",
+  "Korina",
+  "Korina Hotel",
+  "Nusantara",
+  "Nusantara 2",
+  "Plankton cafe",
+  "Pondok SVD",
+  "Sanian",
+  "Sebastian's house homestay",
+  "Sehati",
+  "Villa Silverin"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Pertanahan Kabupaten Ngada",
+  "Dinas Kearsipan dan Perpustakaan Kabupaten Ngada",
+  "Kantor Desa Ubedolumolo",
+  "Dinas Perindustrian",
+  "Kantor Desa Batajawa",
+  "Kantor Desa Genamere",
+  "Kantor Bupati Ngada",
+  "Kantor Kepala Desa Watumanu",
+  "Village Hall Be'a Pawe",
+  "Village Office Rakalaba",
+  "BUMDESMA District Golewa",
+  "Departemen Agama",
+  "District Office Golewa",
+  "Kantor Camat Jerebuu",
+  "Village Office Doka Radabata",
+  "Village Office Sobo",
+  "District Office Golewa Barat",
+  "Kantor Desa Tiworiwu Satu",
+  "Village Office Mangulewa",
+  "Village Office Rakateda 1",
+  "Village Office Rakateda II",
+  "Village Office Ratogesa",
+  "Village Office Ulubelu",
+  "Village Office Wae La",
+  "Village Office Watunay",
+  "Village Office Wogo"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Bajawa",
+  "Puskesmas Watumanu",
+  "POSKESDES BATAJAWA"
+ ],
+ "klinik": [
+  "Pustu Wolomeli"
+ ],
+ "kampus": [
+  "Sekolah Tinggi Pertanian Floraa Bajawa"
+ ],
+ "sekolah": [
+  "SDI Perawea",
+  "SDK Wolomeli",
+  "KOBER WONGA RUNU",
+  "SMK Batara",
+  "TKK Negeri Bajawa",
+  "SMP Catholic Soegidjapranata Mataloko",
+  "Kartini Catholic Primary School",
+  "SD TUDE",
+  "SDI Dolupore Mataloko",
+  "SDI Lebijaga",
+  "SDI Ngedumee",
+  "SDI Wariked",
+  "SDI Waruwaja",
+  "SDK Kisanata",
+  "SDK Ngedukelu",
+  "SDK Rakalaba",
+  "SDK Regina Pacis",
+  "SDK Tanalodu",
+  "SDN Bena",
+  "SDN Bopoma",
+  "SDN Dizigedha",
+  "SDN Doka",
+  "SDN Koeloda",
+  "SDN Sobo",
+  "SDN Wajamala",
+  "SMA Katolik St. Thomas Aquinas Mataloko",
+  "SMAK Regina Pacis",
+  "SMAN 1",
+  "SMAN 1 Bajawa",
+  "SMEA PGRI",
+  "SMK TUDE",
+  "SMKS Bangun Mandiri",
+  "SMP PGRI",
+  "SMP Satap 1 Golewa",
+  "SMPK Regina Pacis",
+  "SMPN 1",
+  "SMPN 1 Bajawa",
+  "SMPN 1 Golewa Barat",
+  "SMPN 3 Golewa",
+  "SMPN NEGERI 1 Bajawa",
+  "STM Sanjaya"
+ ],
+ "bank": [
+  "BNI",
+  "BRI Cabang Bajawa",
+  "BRI",
+  "Bank BRI",
+  "Bank NTT",
+  "NTT"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Credo",
+  "MaiBeth",
+  "Milonari",
+  "Anugrah",
+  "Bajawa Food Corner",
+  "Pato Resto",
+  "Warung Barokah",
+  "Bakmie Ayam Bareta",
+  "Heaven's Door",
+  "Indah Jaya",
+  "Istana Minang",
+  "Lestari",
+  "Nusantara Cafe",
+  "Restaurant Camelia",
+  "Suyra Indah",
+  "Warung",
+  "Warung Labuhan Raso",
+  "Bakso Tenda Biru",
+  "Best GadoGado",
+  "D'Yellow Kitchen",
+  "Dito's",
+  "Indonesia restaurant",
+  "Juicebar (very good)",
+  "Lekosoro coffee",
+  "Lucas",
+  "Moku Dia",
+  "Padang Garuda",
+  "Rico rico",
+  "Rumah Makan",
+  "Rumah makan Andalas Masakan Padang",
+  "Rumah Makan Murah Muriah",
+  "Small Restaurant",
+  "Soto lamongan Refa Jaya",
+  "Warung Makan",
+  "Warung Mama Ria",
+  "Warung sederhana"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Soa",
+  "Terminal Watujaji"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Stadion Lebijaga"
+ ],
+ "tempat_ibadah_besar": []
 }

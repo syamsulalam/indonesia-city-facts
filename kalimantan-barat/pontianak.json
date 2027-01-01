@@ -275,6 +275,554 @@
     "url": "https://id.wikipedia.org/wiki/Kota_Pontianak",
     "catatan": ""
    }
+  ],
+  "perumahan_elit": [
+   {
+    "url": "https://www.lamudi.co.id/journal/perumahan-mewah-di-pontianak/",
+    "catatan": ""
+   }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_pusat_perbelanjaan_di_Pontianak",
+    "catatan": ""
+   },
+   {
+    "url": "https://id.wikipedia.org/wiki/Mal_Matahari_Pontianak",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_bangunan_tertinggi_di_Pontianak",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "menara_gedung_tinggi": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_bangunan_tertinggi_di_Pontianak",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Aston_Pontianak_Hotel",
+    "catatan": ""
+   },
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_bangunan_tertinggi_di_Pontianak",
+    "catatan": ""
+   },
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_hotel_di_Kota_Pontianak",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Pontianak",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pertemuan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [
+  "Grand Perdana Residences",
+  "Glow De Paris",
+  "Le Paradis Pontianak",
+  "Family Residence",
+  "Mega Purnama",
+  "Springwood Residence",
+  "Paris Asri",
+  "Green Aurelia"
+ ],
+ "perumahan": [
+  "The Green Park Eco Modern Living",
+  "komplek perumahan blki"
+ ],
+ "mall": [
+  "Aneka Pavilion",
+  "Ayani Megamal",
+  "Khatulistiwa Plaza",
+  "Mal Pontianak",
+  "Nusa Indah Plaza",
+  "Pontianak Mall",
+  "Pusat Perbelanjaan Kapuas Indah",
+  "Mal Matahari Pontianak",
+  "Kompleks Pertokoan Kapuas Indah",
+  "M&M Mama Market- beer available here",
+  "Mall Matahari"
+ ],
+ "gedung_perkantoran": [
+  "ex-Benua Indah Building",
+  "DonutGenic",
+  "Kopegtel Group",
+  "Grand Panca Marketing Office",
+  "Bank Mandiri Pontianak Siantan",
+  "Pontianak Post",
+  "Bank Mega KCP Pontianak Siantan",
+  "Pontianak Convention Center",
+  "Bank BNI 46",
+  "Kantor KSOP Kelas I Pontianak",
+  "Real Mart",
+  "Ayani Mega Mall",
+  "Komplek Kios PSP",
+  "RRI",
+  "Toko Ali"
+ ],
+ "apartemen": [
+  "The Green Park Eco Modern Living"
+ ],
+ "menara_gedung_tinggi": [
+  "Bina Mulia Pontianak",
+  "Hotel Harris",
+  "Hotel Neo",
+  "Hotel Orchardz",
+  "Gajahmada Avara Boutique Hotel",
+  "Hotel GajahMada Pontianak"
+ ],
+ "hotel": [
+  "Golden Tulip Pontianak",
+  "Grand Mahkota Hotel Pontianak",
+  "Mercure Hotel Pontianak",
+  "Harris Hotel Pontianak",
+  "Maestro Hotel Pontianak",
+  "G Hotel",
+  "Borneo Hotel",
+  "Hotel Gajahmada",
+  "Gajahmada Avara Boutique Hotel",
+  "Hotel Neo",
+  "Star Hotel",
+  "Orchardz Hotel Gajahmada",
+  "Hotel Kini",
+  "Ibis Pontianak City Center",
+  "Transera Hotel Pontianak",
+  "Orchardz Hotel Ayani",
+  "Hotel Kapuas Palace",
+  "Garuda Hotel",
+  "Hotel Santika",
+  "Grand Hotel Pontianak",
+  "Hotel My Home Pontianak",
+  "Hotel Kartika",
+  "Aston Pontianak Hotel & Convention Center",
+  "Ibis Hotel Pontianak",
+  "Myhome Hotel",
+  "Hotel Harris",
+  "Airy Pontianak Selatan Imam Bonjol 89",
+  "Dipta Haryono",
+  "Hotel Nusantara",
+  "Hotel Orchardz",
+  "Hotel Mercure",
+  "Hotel Orient",
+  "Ateng House",
+  "Golden Tulip Hotel",
+  "Hotel Kapuas",
+  "Hotel Surya",
+  "Pontianak Hotel Garuda",
+  "Aston Hotel",
+  "Hotel Khatulistiwa",
+  "Hotel Mahkota",
+  "Hotel My Home",
+  "Hotel Star",
+  "Transera Hotel",
+  "Urbanview Hotel Syariah Dapen Pontianak By RedDoorz"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Dinas PU",
+  "Kantor DPRD",
+  "Kantor Gubernur Kalimantan Barat",
+  "Kantor Kehutanan",
+  "Pengadilan Tinggi Negeri",
+  "UNIT PEMBELAJARAN FKIP",
+  "Kantor OJK Provinsi Kalimantan Barat",
+  "Kantor Bapenda Prov. Kalimantan Barat",
+  "Gedung Auditorium Ki Hajar Dewantara BPMP",
+  "Balai Penyuluhan Pertanian Kec. Pontianak Barat",
+  "DPRD Kota Pontianak",
+  "Kantor Pengadilan Negeri",
+  "Badan Pelayanan Perijinan Terpadu Pontianak",
+  "Balai Penjaminan Mutu Pendidikan Kalimantan Barat",
+  "Darma Wanita Persatuan Kota Pontianak dan Pejabat Pembuat Akta Tanah (PPPAT) Sementara Kecamatan Pontianak Barat",
+  "Dinas Perhubungan Kota Pontianak",
+  "Kantor Imigrasi",
+  "Kantor Kecamatan Pontianak Barat",
+  "Kantor Kelurahan Sungaijawi Dalam",
+  "KPP Pratama Pontianak",
+  "KPP Pratama Pontianak - Barat",
+  "Kwartir Cabang Gerakan Pramuka",
+  "Pemerintah Kota Pontianak Rumah Baca Kecamatan Pontianak Barat",
+  "Pendopo Gubernur Kalimantan Barat, Indonesia",
+  "Rumah Pemotongan Hewan (RPH) Sapi Kota Pontianak",
+  "Badan Keuangan Daerah Kota Pontianak",
+  "BPS pontianak",
+  "Kantor Camat Pontianak Kota",
+  "Kantor Walikota Pontianak",
+  "Rumah Tahanan"
+ ],
+ "rumah_sakit": [
+  "RSU Santo Antonius Pontianak",
+  "RSUD dr. Soedarso Pontianak",
+  "RSUD Sultan Syarif Mohammad Alkadri",
+  "RS Universitas Tanjungpura",
+  "RS Mitra Medika Pontianak",
+  "RSI Yarsi Pontianak",
+  "RS Anugerah Bunda Khatulistiwa",
+  "RS Anton Soedjarwo Pontianak",
+  "RS Pro Medika Pontianak",
+  "RSU Kharitas Bhakti",
+  "RSJD Sei Bangkong Pontianak",
+  "RSB Jeumpa Pontianak",
+  "RSB Nabasa Pontianak",
+  "Promedika Hospital",
+  "Rumah Sakit Umum Daerah Dokter Yos Soedarso",
+  "RS Kharitas Bhakti",
+  "Rumah Sakit Santo Antonius",
+  "RSUD Sultan Syarif Mohamad Alkadrie",
+  "Rumah Sakit Anugerah Bunda Khatulistiwa",
+  "RS Bhayangkara Anton Soedjarwo Pontianak",
+  "RS. Mitra Medika",
+  "Rumah Sakit Uni. Tanjung Pura"
+ ],
+ "klinik": [
+  "Pos Kesehatan Desa Ampera Raya",
+  "Klinik Pratama Pacificus BOS",
+  "Paraktek Umum dr. Buddy S",
+  "Klinik Kasih Karunia",
+  "Apotek Kasih",
+  "Cantik Aesthetic Clinic",
+  "Dokter Sihar Donald",
+  "Apotek Gaby",
+  "Apotek Murni",
+  "HealCare"
+ ],
+ "kampus": [
+  "Universitas Tanjungpura",
+  "Institut Agama Islam Negeri Pontianak",
+  "Sekolah Tinggi Theologia Kalimantan",
+  "Confucius Institute at Universitas Tanjungpura",
+  "Fakultas Kehutanan UNTAN",
+  "Program Pasca Sarjana Untan",
+  "GEDUNG AKADEMIK FKIP",
+  "Markas Utama Tanah (MUTAN) - KAMAHITA",
+  "Laboratorium MIPA",
+  "Sekretariat Himagrotek Untan",
+  "markas himbun",
+  "Politeknik Negeri Pontianak",
+  "Fakutas Hukum UNTAN",
+  "Universitas Panca Bhakti",
+  "Univ. Muhammadiyah Pontianak",
+  "Magister Management Untan",
+  "Sekretariat UKM dan HMJ",
+  "University Muhammadiyah Pontianak",
+  "Widya Dharma Pontianak"
+ ],
+ "sekolah": [
+  "SD Negeri 20 Kota Pontianak",
+  "SD Plus Gembala Baik",
+  "SD Swasta Gembala Baik II",
+  "SMP Gembala Baik Plus",
+  "SD N 41 Pontianak Utara",
+  "SMA Gembala Baik",
+  "SMP Gembala Baik Reguler",
+  "SMK Santa Maria",
+  "SMP & SMA Santu Petrus - SD Karya Yosef",
+  "Sekolah Al-Azhar",
+  "SMK Negeri 1",
+  "MA Imaduddin Pontianak",
+  "SDN 71",
+  "SDN 72",
+  "Sekolah Dasar Negeri 10 Pontianak Timur",
+  "SMAN 8 PONTIANAK",
+  "Kompleks SMA Negeri 4 Pontianak",
+  "SD Negeri 41 Sungai Ambawang",
+  "SDK Immanuel",
+  "SDN 16 Pontianak Timur",
+  "SDN 26 Pontianak Tenggara",
+  "SMK Negeri 3 Pontianak",
+  "Lembaga Pendidikan Mujahiddin",
+  "MTSN 1 PONTIANAK",
+  "SD Bayangkari 8",
+  "SD NEGERI 28",
+  "SD SMP SMA Immanuel",
+  "SDN 04",
+  "SDN 5 Pontianak",
+  "SMA Negeri 1 Pontianak",
+  "SMA Negeri 3",
+  "SMA St Paulus",
+  "SMP Negeri 3 Pontianak",
+  "SMP SMA SMK Immanuel",
+  "SMPN NEGERI 10",
+  "TK - SD Karya Yosef"
+ ],
+ "bank": [
+  "Bank Mandiri",
+  "BRI",
+  "BPR Bank Pasar",
+  "Permata Bank",
+  "Bank Kalbar",
+  "Bank BNI 46",
+  "Bank Central Asia",
+  "Bank Indonesia (BI)",
+  "Bank Danamon",
+  "Maybank",
+  "UOB",
+  "Bank",
+  "Bank Kalbar Syariah",
+  "BCA Tanjungpura",
+  "BNI",
+  "BRI Cabang Barito",
+  "BRI DANAU SENTARUM",
+  "Bank Indonesia",
+  "BRI CABANG PEMBANTU SSA",
+  "Mandiri"
+ ],
+ "showroom_kendaraan": [
+  "Anzon Toyota Ayani",
+  "Honda Daya Motor",
+  "Sorum"
+ ],
+ "restoran_kafe": [
+  "Rumah Kita Coffee & Eatery",
+  "Cafe Resto Astra",
+  "1918 Coffee&Space",
+  "DonutGenic",
+  "Bakmie Atie",
+  "Toss",
+  "Rumah Makan Selera Anda",
+  "Ayam Ketiga",
+  "CW Coffee KS Tubun",
+  "Kwetiau Sapi Arang Ahim",
+  "SatuWATT Merdeka",
+  "Sushi Phe Garden",
+  "Crunch 'N Crunch KS Tubun",
+  "Elaia Coffee & Eatery",
+  "Jawi Ria",
+  "Lokale Select Merdeka",
+  "Nara Chicken & Korean Food",
+  "Rice 'N Shine KS Tubun",
+  "Roemah Eyang (Kedai MW Ny Soejoto)",
+  "AMING COFFE",
+  "Bubur Ikan / Sup Ikan Afie",
+  "Cafe NANA",
+  "Freddo Bingsoo & Toast",
+  "Kwe tiaw legend",
+  "Aming kopitiam",
+  "Bakso Ikan Telur Asin Ahan",
+  "Bakso Tyga Sapi",
+  "Blackpoint Cafe",
+  "CCP Riory",
+  "Doyan Ayam Pontianak Selatan, Pontianak",
+  "Doyan Ayam Pontianak Tenggara, Pontianak",
+  "Kantin Yusra",
+  "Mixue",
+  "Remaja Express",
+  "RM Simpang Ampek",
+  "Rumah Makan Gea",
+  "Sushi Phe",
+  "Warung Mie Aceh Seulanga",
+  "Warung Nini",
+  "Warung Selera Kita",
+  "A Siang kopitiam",
+  "Bakmi Kepiting",
+  "Ikan Bakar Nusantara",
+  "Jazz Bubble",
+  "JoJo Juice",
+  "Kang Tao",
+  "King Cafe",
+  "Moz Coffee",
+  "Nasi Kuning Martina",
+  "Sate Rakyat",
+  "Sedap Wangi",
+  "Aming Coffee Podomoro",
+  "bubur ikan AHIAN",
+  "Coffee House",
+  "Corner Cafe",
+  "D'Crispy",
+  "El Luna",
+  "Goela Pasta & Pizza",
+  "Jojo Juice Purnama",
+  "Kantin Digulist",
+  "LA VICA",
+  "Nasi Akwang",
+  "Saksang Sungai Jawi",
+  "Savala",
+  "Abang Kepiting",
+  "Angi",
+  "Bakso 3 Dara",
+  "Community Station",
+  "Gajah Mada Restaurant",
+  "Gohan-Ku",
+  "LeGita",
+  "LOKALE JERUJU",
+  "Nasi Lemak Kak Rosh",
+  "Nasi Lupa Kulit",
+  "Panorama Coffee",
+  "Pochajjang",
+  "Restoran New Hawaii",
+  "RM Anggrek",
+  "RM Family",
+  "RM Sin Sin",
+  "RUMAH OLEH-OLEH KU PONTIANAK",
+  "Sari Bento Restorant",
+  "Abang Cabe",
+  "Aila Cafe",
+  "Angow Juice",
+  "Ayam Geprek",
+  "Ayam Kunyit Siantan",
+  "Bakso Ikan",
+  "Bakso Malang",
+  "Bubur Ayam Bandung",
+  "Chaikue TIAN MELLY Siantan",
+  "Gleam Cafe",
+  "Kopi Asiang",
+  "Ligo Bakery",
+  "Mie Tiaw Daging Sapi Apollo",
+  "nasi campur asan 333",
+  "Nasi Kuning Paris 2",
+  "Nordu",
+  "Padang Express",
+  "Pispang",
+  "Raja Uduk",
+  "Restoran Padang Sederhana",
+  "RM Tabiang",
+  "RM Zakaria",
+  "Sky Garden Star Hotel",
+  "Warung Rembulan"
+ ],
+ "supermarket": [
+  "Kolikolian",
+  "Mitra Mart Sepakat",
+  "Supermarket Kaisar",
+  "Xing Mart",
+  "Mitra Anda",
+  "Mo Star",
+  "Dapur Kita",
+  "Gajah kembar Toko",
+  "Harum Manis Supermarket",
+  "LAMINGTON",
+  "Mitra Anda Supermarket",
+  "Mitramart",
+  "premium mart",
+  "Supermarket Garuda Mitra"
+ ],
+ "gedung_pertemuan": [
+  "Pontianak Convention Center"
+ ],
+ "hub_transportasi": [
+  "Terminal Pelampung Pontianak",
+  "Terminal Siantan",
+  "Bus terminal (Damri)",
+  "Terminal Batulayang"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Vigor Sport Center",
+  "Komplek GOR"
+ ],
+ "tempat_ibadah_besar": [
+  "Paroki Santo Yoseph Katedral Pontianak"
+ ]
 }

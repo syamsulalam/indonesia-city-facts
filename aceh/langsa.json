@@ -251,6 +251,135 @@
     "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=01&pemda=14",
     "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
    }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Langsa",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "Langsa Town Square"
+ ],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Harmoni Hotel"
+ ],
+ "gedung_pemerintah": [
+  "Dinas Perpustakaan dan Kearsipan Kota Langsa",
+  "Kantor BKSDA Resor Langsa",
+  "Kantor Camat Langsa Baro",
+  "Dinas Perhubungan Langsa"
+ ],
+ "rumah_sakit": [
+  "RSUD Kota Langsa",
+  "RS Cut Meutia Langsa",
+  "RS Cut Nyak Dhien",
+  "RS Ummi Langsa",
+  "Rumah Sakit Umum Daerah Langsa",
+  "RS. Cut Meutia Medika Nusantara"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "SMA Negeri 1 Langsa",
+  "SMA Negeri 2 Langsa",
+  "SMA Negeri 3 Langsa",
+  "SMA Negeri 4 Langsa",
+  "SMA Negeri 5 Langsa",
+  "SMP Negeri 1 Langsa"
+ ],
+ "bank": [
+  "Bank Syariah Indonesia",
+  "Bank Aceh",
+  "BSI"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "KOSASI Spot Coffee",
+  "Mie Gacoan Langsa",
+  "Pos Kupi",
+  "Mie Aceh Ismi",
+  "Poska Kopu",
+  "Central Kupi 3",
+  "Stasiun Kupi",
+  "Warkop Damai",
+  "Warkop Pak Wan"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Banda Aceh - Medan",
+  "Terminal Bus Langsa"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Stadion Kota Langsa"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Raya Kota Langsa"
+ ]
 }

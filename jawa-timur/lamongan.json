@@ -267,6 +267,367 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Lamongan",
     "catatan": ""
    }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_pusat_perbelanjaan_di_Indonesia",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Lamongan",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "Lamongan Plaza",
+  "Moola (Mall Oleh-oleh Lamongan)"
+ ],
+ "gedung_perkantoran": [
+  "Alfamart",
+  "Kantor Kepala Desa Lawak",
+  "Kantor Pemerintah Daerah Lamongan",
+  "Graha Bhineka Karya",
+  "KANTOR KEPALA DESA DEKETKULON",
+  "Kantor Pengolahan Data Elektronik Kab. Lamongan"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Sunan Drajat"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Kecamatan Ngimbang",
+  "Balai Desa Jegreg",
+  "Kantor Kepala Desa Banggle",
+  "Kantor Kepala Desa Tebluru",
+  "Kantor Camat Sukorame",
+  "Kantor Kecamatan Bluluk",
+  "Kantor Kecamatan Sambeng",
+  "Kantor Kepala Desa Ardirejo",
+  "Kantor Kepala Desa Banjargondang",
+  "Kantor Kepala Desa Barurejo",
+  "Kantor Kepala Desa Bluluk",
+  "Kantor Kepala Desa Bronjong",
+  "Kantor Kepala Desa Candisari",
+  "Kantor Kepala Desa Cangkring",
+  "Kantor Kepala Desa Drujugurit",
+  "Kantor Kepala Desa Durikedungjero",
+  "Kantor Kepala Desa Ganggantingan",
+  "Kantor Kepala Desa Garung",
+  "Kantor Kepala Desa Gebangangkrik",
+  "Kantor Kepala Desa Gempolmanis",
+  "Kantor Kepala Desa Girik",
+  "Kantor Kepala Desa Jatipandak",
+  "Kantor Kepala Desa Kakatpenjalin",
+  "Kantor Kepala Desa Kedungbanjar",
+  "Kantor Kepala Desa Kedungkumpul",
+  "Kantor Kepala Desa Kedungmentawar",
+  "Kantor Kepala Desa Kedungwangi",
+  "Kantor Kepala Desa Kreteranggon",
+  "Kantor Kepala Desa Kuwurejo",
+  "Kantor Kepala Desa Lamongrejo",
+  "Kantor Kepala Desa Lawak",
+  "Kantor Kepala Desa Mendogo",
+  "Kantor Kepala Desa Mlati",
+  "Kantor Kepala Desa Munungrejo",
+  "Kantor Kepala Desa Ngasemlemahbang",
+  "Kantor Kepala Desa Ngimbang",
+  "Kantor Kepala Desa Nogojatisari",
+  "Kantor Kepala Desa Pamotan",
+  "Kantor Kepala Desa Pataan",
+  "Kantor Kepala Desa Pendowokumpul",
+  "Kantor Kepala Desa Primpen",
+  "Kantor Kepala Desa Purwokerto",
+  "Kantor Kepala Desa Sekidang",
+  "Kantor Kepala Desa Selorejo",
+  "Kantor Kepala Desa Semampirejo",
+  "Kantor Kepala Desa Sembung",
+  "Kantor Kepala Desa Sendangrejo",
+  "Kantor Kepala Desa Sewor",
+  "Kantor Kepala Desa Sidokumpul",
+  "Kantor Kepala Desa Slaharwotan",
+  "Kantor Kepala Desa Songowareng",
+  "Kantor Kepala Desa Sukorame",
+  "Kantor Kepala Desa Sumberbanjar",
+  "Kantor Kepala Desa Sumbersari",
+  "Kantor Kepala Desa Talunrejo",
+  "Kantor Kepala Desa Tlemang",
+  "Kantor Kepala Desa Wateswinangun",
+  "Kantor Kepala Desa Wonorejo",
+  "Kantor Kepala Desa Wudi",
+  "kelurahan laren",
+  "KORAMIL LAREN",
+  "Bank Jatim Lamongan",
+  "Kantor Kecamatan Llaren",
+  "Kantor Kepala Desa Cerme",
+  "Kantor Kepala Desa Jejel",
+  "Kantor Kepala Desa Wedoro",
+  "kec. laren",
+  "Perhutani Bluluk",
+  "Balai Desa Lohgung",
+  "Balai Desa Pengangsalan",
+  "Dinas Pertanian Kabupaten Lamongan",
+  "Kantor Desa Kebalandono",
+  "Kantor Kejaksaan Negeri Kabupaten Lamongan",
+  "Kantor Pengadilan Negeri Kabupaten Lamongan",
+  "Kantor UPP Pelabuhan Brondong",
+  "Kementrian Agama Kantor Lamongan",
+  "SPPG LAMONGAN LAREN"
+ ],
+ "rumah_sakit": [
+  "RS Umum Muhammadiyah Lamongan",
+  "RS Nahdlatul Ulama Babat",
+  "RS Permata Hati Lamongan",
+  "RS Mata KMU Lamongan",
+  "RS Umum Daerah Dr. Soegiri Lamongan",
+  "RS Umum Fatimah Lamongan",
+  "RS An-Noor Medika Lamongan",
+  "RS Umum dr. Suyudi",
+  "RS Umum Daerah Ngimbang",
+  "RS Umum Daerah Karangkembang",
+  "RS Umum Intan Medika",
+  "RS Islam Nashrul Ummah",
+  "RS Umum Permata Bunda",
+  "RS Muhammadiyah Kalikapas Lamongan",
+  "RS Muhammadiyah Babat",
+  "RS Umum Citra Medika Lamongan",
+  "RS K.H. Abdurrahman Syamsuri",
+  "RS Bedah Mitra Sehat",
+  "RS Umum Muhammadiyah Babat",
+  "RS Muhammadiyah Lamongan",
+  "RSU dr. Suyudi",
+  "RSUD Dr. Soegiri",
+  "PONKESDES DEKETKULON",
+  "puskesmas",
+  "Puskesmas Bluluk",
+  "Puskesmas Ngimbang",
+  "RS. Fatimah",
+  "RSUD Ngimbang",
+  "Puskesmas 24 Jam Kembang Bahu",
+  "puskesmas laren"
+ ],
+ "klinik": [
+  "PUSKESMAS LAREN",
+  "Puskesmas Pembantu Desa Kebalandono",
+  "polindes truni",
+  "puskesmas karang kembang",
+  "Puskesmas Gendong/Plangwot",
+  "Klinik Diana Medika",
+  "Praktek Perawat Ny.Elli"
+ ],
+ "kampus": [
+  "Universitas Airlangga Kampus Lamongan",
+  "UNIVERSITAS SUNAN DRAJAT LAMONGAN ( UNSUDA )",
+  "STIKES Muhammadiyah Lamongan",
+  "Universitas Islam Lamongan",
+  "Universitas PGRI Adi Buana"
+ ],
+ "sekolah": [
+  "SMP Negeri 1 Solokuro",
+  "MIS MUHAMMADIYAH 1 PANGKATREJO",
+  "YAYASAN PONDOK PESANTREN SUNAN DRAJAT LAMONGAN",
+  "SMP Negeri 1 Paciran",
+  "MINU Pangkatrejo",
+  "MTS SUNAN DRAJAT",
+  "SMA Darul Rohmah Laren",
+  "SMA WACHID HASJIM MADURAN",
+  "SMK SUNAN DRAJAT LAMONGAN",
+  "SMP Negeri 1 Babat",
+  "SMPN 2 PACIRAN",
+  "PPTQ ROUDLOTUL QUR'AN PASARSORE",
+  "Sekolah Dasar Negeri (SDN) Pangkaterejo",
+  "SMA Negeri 2 Lamongan",
+  "Yayasan Pondok Pesantren Roudlotul Muta'abidin",
+  "LP HIDAYATUL MUTA'ALIMIN",
+  "MI PAPI RM",
+  "SD Gampangan",
+  "LP MAARIF HIDAYATUL MUTA'ALIMIN",
+  "MI Muhammadiyyah 06 Tebluru",
+  "MI thoriqul",
+  "SDN Kebalandono",
+  "SEKOLAH DASAR NEGERI KEMANTREN",
+  "SMA Panca Marga 1",
+  "Yayasan Sekolah Ma'arif",
+  "MI ISLAMIYAH",
+  "MTSs Maulana Ishaq",
+  "PONDOK PESANTREN MAULANA ISHAQ",
+  "Pondok Pesantren Sulthon Auliya' Pangkatrejo (LDII)",
+  "SD Negeri Sumbersari",
+  "SDN Drujugurit",
+  "SDN Gebangangkrik 1",
+  "SDN Ngimbang",
+  "Sekolahan",
+  "SMA Muga Maduran",
+  "SMK Tarbiyatus Shibyan Paciran",
+  "SMK WACHID HASJIM MADURAN",
+  "SMP Al Akbar",
+  "SMP WACHID HASJIM MADURAN",
+  "TK MUSLIMAT NU AL ISLAMIYAH",
+  "TK Tarbiyatus Shibyan",
+  "TPQ AL-ABROR",
+  "Madrasah Ibtidaiyah Miftahul Ulum",
+  "Paud",
+  "Pondok Pesantren Al Mizan, Mts & MA Muhammadiyah Lamongan",
+  "SDN Plosowahyu",
+  "SDN Tlogoagung",
+  "SDN Wangkit/Kaliwates",
+  "Sekolah MI, MTs, MA, Al-Munawwaroh Kb. Bahu",
+  "Sekolah MI-MTS Kedung Megarih",
+  "SMK Muhammadiyah 5 Babat",
+  "SMP Muhammadiyah 1 babat",
+  "SMP Negeri 4 Lamongan",
+  "TK Tunas Harapan Bangsa"
+ ],
+ "bank": [
+  "PT BPR BANK DAERAH LAMONGAN (PERSERODA)",
+  "BRI",
+  "BANK BRI Lamongan",
+  "Bank Daerah Lamongan",
+  "BCA Lamongan",
+  "KSPPS BMT Surya Raharja Cab. Maduran"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Warung Sambelan Asapan Mangut",
+  "Mie Gacoan Lamongan",
+  "Moola Cafe",
+  "Tiko Cafe",
+  "Umayumcha Lamongan",
+  "WARUNG KUTHUK PAK SUPENO",
+  "bakso",
+  "Kantin Pelabuhan",
+  "rumah makan",
+  "Rumah Makan Pecel Bu Nanik",
+  "Rumah Makan Sederhana",
+  "Seblak kanjengmami Laren",
+  "Warung Apung Rahmawati",
+  "Bakso Terminal Laren since 1971",
+  "Cafe Cemara",
+  "Cafe ZAZAZIZIE JR",
+  "Kopi Sugeng Enak Poooollll",
+  "Restoran Tanjung Kodok Beach",
+  "Soto Ayam Mak Kah",
+  "Sr Cafe Laren Lamongan",
+  "Terminal Bakso Laren",
+  "Warung Kopi",
+  "Warung Kopi Tandon Pak Slamet",
+  "Warung Sate Bu Riya Jaya"
+ ],
+ "supermarket": [
+  "Toserba Pondok Pesantren Sunan Drajat",
+  "KUD Kembang Bahu",
+  "Pasar Umum (Kliwon) Kb. Bahu",
+  "Garasi KENKRISNA grup",
+  "Pasar Baru",
+  "Pasar Desa Labuhan",
+  "TIARA SWALAYAN",
+  "Toko Klontong"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Babat",
+  "Gembong",
+  "Lamongan",
+  "Pucuk",
+  "Surabayan",
+  "Terminal Babat",
+  "Terminal Lamongan",
+  "Terminal Sukorame"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Gedung Olah Raga",
+  "Kemantren Sport Center",
+  "LSC (Lamongan SPort Center)",
+  "Stadion Surajaya"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjing Agung Lamongan",
+  "Masjid Agung Sunan Drajat Putra"
+ ]
 }

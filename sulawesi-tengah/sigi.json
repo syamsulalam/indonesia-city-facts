@@ -235,6 +235,227 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Sigi",
     "catatan": ""
    }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Sigi",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "Kantor Desa Lewara",
+  "Balai Pertemuan Tuva",
+  "Kantor Desa Boladangko",
+  "Kantor Desa Boladangko Sementara",
+  "Kantor Desa Bolapapu",
+  "Kantor Desa Salua",
+  "Kantor Desa Tangkulowi",
+  "Kantor Desa Tuva",
+  "Kantor Camat Kulawi",
+  "Kantor Desa Omu",
+  "Gedung Serbaguna",
+  "Kantor Panwaslu Kabupaten Sigi",
+  "Kantor UPTD Kecamatan Kulawi",
+  "Pasanggerahan Kulawi",
+  "PLN Bolapapu",
+  "Kantor Pertanian BPTPH",
+  "Pusat Kesehatan Hewan",
+  "RT 13",
+  "RT 14",
+  "SAMSAT",
+  "BAPEDA Sigi",
+  "Dinas Ketahanan Pangan",
+  "Kantor BPN Sigi",
+  "Kantor Camat Sigi Biromaru",
+  "Kantor Desa Langleso",
+  "Kantor Desa Sidera",
+  "RT 2",
+  "RT 9",
+  "Kantor Camat Dolo Barat",
+  "Kantor Desa Baluase",
+  "Kantor Desa Bora",
+  "Kantor Desa Pakuli",
+  "Kantor Desa Rarakampade",
+  "Kantor Desa Sibowi",
+  "Kantor Desa Tulo"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Tora Belo",
+  "RSUD Tora Belo"
+ ],
+ "klinik": [
+  "Polides",
+  "Puskesmas Pembantu Desa Omu",
+  "Klinik BK",
+  "Poskesdes Boladangko",
+  "Poskesdes Tuva",
+  "Posyandu Tuva",
+  "Puskesmas",
+  "Puskesmas Kulawi",
+  "Puskesmas Pembantu Salua",
+  "Poskesdes Salua",
+  "Posyandu",
+  "Polindes Dusun 03 RT 04",
+  "Puskesmas Pembantu",
+  "Pustu",
+  "Posyandu Dusun 01 Rt 03",
+  "Posyandu Dusun 04 Rt 04",
+  "PosKesDes",
+  "Posyandu Dusun 01 Rt 01",
+  "Posyandu Dusun 05 Rt 02",
+  "Poskesdes Watunonju",
+  "Puskesdes Kalake",
+  "Puskesmas Biromaru",
+  "PUSTU Sambo"
+ ],
+ "kampus": [
+  "Yayasan DDI Paud - Perguruan Tinggi",
+  "UIN Datokarama Palu (Kampus II Sigi)",
+  "UIN Datokarama Palu ( Kampus 2 Sigi)"
+ ],
+ "sekolah": [
+  "SMP Negeri Satap Uwelopi",
+  "SDN Boladangko",
+  "SDN Inpres Tangkulowi",
+  "SD Al-Khairat",
+  "SD Negeri 2 Omu",
+  "TK Permai Indah Saluki",
+  "MTS Al Khoirot",
+  "Pondok Pesantren Assunnah Sibowi",
+  "SD Bala Keselamatan Lewara",
+  "SD Inpres Jono Oge",
+  "SD Inpres Sibowi",
+  "SMP BK Jono Oge",
+  "MTs",
+  "MTs AL Khairat",
+  "SD Inpres Salua",
+  "SD Inpres Tuwa",
+  "SD Lolu",
+  "SD Negeri 1 Biromaru",
+  "SD Negeri Omu",
+  "SDN 1 Bolapapu",
+  "SDN 2 Sibowi",
+  "SDS Bala Keselamatan",
+  "SMAN 5 Sigi",
+  "SMP Negeri 2 Gumbasa",
+  "SMPN 3 Sigi",
+  "Panti Asuhan Munzalan",
+  "SD AlKhairaat",
+  "SD Negeri 1 Langleso",
+  "MA Al Khairat",
+  "SD Inpres Sidera",
+  "SD Negeri 2 Biromaru",
+  "SD Negeri Bulupountu Jaya",
+  "SD Negeri Inpres Biromaru",
+  "SD Negeri Inti 1 Lonja",
+  "SD Negeri Karavana",
+  "SDN Impres",
+  "SDN Impres Langleso",
+  "SMA Al Ikhsan",
+  "SMA Negeri 1 Biromaru",
+  "SMK Negeri 1 Sigi",
+  "SMK PGRI Palu",
+  "SMP 13 Sigi",
+  "SMP Negeri 1 Biromaru",
+  "Madrasah Diniyah Awaliyah",
+  "SD Inpres Rarampade",
+  "SD Negeri 1 Bora",
+  "SD Negeri 2 Bora",
+  "SD Negeri Bojolu",
+  "SD Negeri Lonja",
+  "SD Negeri Wisolo",
+  "SMA Negeri 10",
+  "SMK Negeri 4",
+  "SMP Negeri 1 Sigi",
+  "SMP Negeri 4",
+  "SMP Negeri 8 Sibowi"
+ ],
+ "bank": [
+  "Bank BRI Bolapapu",
+  "KUD Gumbasa",
+  "BRI Unit Biromaru"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Dapoer Marins"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Terminal Tambuli"
+ ],
+ "pabrik": [
+  "Gilingan Padi",
+  "Gilingan Padi tanggul"
+ ],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Raya Kulawi"
+ ]
 }

@@ -227,6 +227,204 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Administrasi_Kepulauan_Seribu",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Jakarta",
+    "catatan": ""
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Dinas"
+ ],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Port of Tidung Island"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Pulau Kotok"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Lurah Pulau Kelapa",
+  "Balai RW 04",
+  "Dinas Pertambangan DKI Jakarta (Unit Pengolahan Air Payau dan Asin Sistem Reservasi Osmosis)",
+  "Kantor Kesyahbandaran dan Otoritas Pelabuhan Kelas V",
+  "Kantor Lurah Pulau Harapan",
+  "Kementerian Agama Kab Kepulauan Seribu",
+  "KUA Kecamatan Pulau Seribu Utara",
+  "Pos RW 02",
+  "Sudin Ketahanan Pangan Kelautan dan Pertania Kab Kepulauan Seribu",
+  "Balai RW 01",
+  "Balai RW 03",
+  "Kantor Camat Kepulauan Seribu Selatan",
+  "Kantor Kabupaten Administrasi Kepulauan Seribu",
+  "Kantor Lingkungan Hidup IPAL Pulau Untung Jawa",
+  "Kantor Lurah Pulau Panggang",
+  "Kantor Lurah Pulau Pari",
+  "Kantor Perhubungan Pulau Lancang",
+  "KUA Kec. Kepulauan Seribu Selatan",
+  "Pelabuhan Penyeberangan Dinas Perhubungan",
+  "Pusat Budidaya dan Konservasi Laut Balai Benih Ikan Laur (BBIL)",
+  "Sekertariat RW 01",
+  "Sekretariat RW 03",
+  "Sekretariat RW 04",
+  "Docking Kapal Pulau Kelapa",
+  "Kantor Administrator Pelabuhan Kepulauan Seribu",
+  "Kantor Lurah Pulau Tidung",
+  "Kantor Lurah Pulau Untung Jawa",
+  "Sekretariat RW 02",
+  "SPTN II Pulau Harapan",
+  "Kewedanaan Pulau Panggang",
+  "Sasana Krida Karang Taruna",
+  "Gedung Serbaguna",
+  "Kantor Kecamatan Kepulauan Seribu Utara",
+  "BPS Kabupaten Kepulauan Seribu",
+  "Kantor Suku Dinas Pulau Panggang",
+  "Koperasi Pulau Panggang"
+ ],
+ "rumah_sakit": [
+  "RSUD Kepulauan Seribu",
+  "RS Darurat Pulau Sebaru"
+ ],
+ "klinik": [
+  "Puskesmas Kelurahan Pulau Untung Jawa",
+  "Puskesmas Kecamatan Kepulauan Seribu Selatan",
+  "Puskesmas Kelurahan Pulau Pari",
+  "Puskesmas Pulau Panggang",
+  "Posyandu Mawar II",
+  "Posyandu Melati I",
+  "Posyandu Melati II",
+  "Posyandu Teratai",
+  "PUSKESMAS PEMBANTU",
+  "Puskesmas Kelurahan Harapan",
+  "BLUD Puskesmas Kec Kepulauan Seribu Utara",
+  "Puskesmas Kec Pulau Seribu Utara",
+  "Posyandu Mawar",
+  "Posyandu Cempaka I"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SMA Negeri 69 Jakarta",
+  "MAN 1 Jakarta (Kampus B)",
+  "MI Negeri 17 Kampus C",
+  "MTs Negeri 26 Kampus B Pulau Tidung",
+  "SD Negeri 02 Pulau Kelapa",
+  "SD Negeri 02 Pulau Panggang",
+  "MTs Negeri 26 Pulau Harapan",
+  "MTs Negeri 26 Pulau Tidung",
+  "SD Negeri Pulau Harapan 01 Pagi",
+  "SD Negeri Pulau Tidung 01 Pagi",
+  "SD Negeri Pulau Tidung 03 Pagi",
+  "SMP Negeri 241 Jakarta",
+  "MA Ar-Rahman",
+  "SMP Negeri Pulau Harapan 260",
+  "SD Negeri Pulau Pari 01, SMP Negeri Satu Atap",
+  "SD Negeri 01 Pulau Kelapa",
+  "SD Negeri 01 Pulau Panggang",
+  "SD Negeri 03 Pulau Panggang",
+  "Pusat Kegiatan Belajar Mengajar",
+  "SMP Negeri 133 Jakarta",
+  "SMP Negeri 288 Jakarta",
+  "MI Negeri 17",
+  "PKBM Negeri 36",
+  "SD Negeri Pulau Untung Jawa 01 Pagi",
+  "SMK Negeri 61 Jakarta",
+  "SMP Negeri 285 Jakarta",
+  "MI Negeri Pulau Tidung",
+  "SD Negeri Pulau Pari 02 Pagi",
+  "SD Negeri Pulau Tidung 02 Pagi",
+  "SD Negeri Pulau Tidung 04 Pagi",
+  "Mazu Divers"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Tony Café",
+  "Good and Cheap Restaurant (corner)",
+  "Es Teler Doyong",
+  "Warung makan seafood barokah"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Dermaga Utama Dishub",
+  "Pelabuhan Pulau Lancang",
+  "Dermaga Utara",
+  "Pelabuhan Dermaga Timur",
+  "Dermaga",
+  "Pelabuhan Perhubungan",
+  "Dermaga Cinok",
+  "Dermaga Utama Pulau Harapan"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "GOR Pulau Pramuka"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Nurul Huda"
+ ]
 }

@@ -235,6 +235,324 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Timor_Tengah_Selatan",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Timor_Tengah_Selatan",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Desa Noemeto",
+  "Saung Poktan Bersaudara",
+  "Kejaksaan Negeri SoE",
+  "Kantor KPA SoE",
+  "kantor Perijinan & Penanaman Modal",
+  "Kantor Telkom Niki-niki",
+  "Pengadilan negeri SoE"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Timor Megah Hotel",
+  "Hotel Sejati",
+  "Hotel Blessing",
+  "DENA",
+  "Hotel Bahagia 1",
+  "Hotel Bahagia 2",
+  "Hotel Mahkota"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Desa Binaus",
+  "Kantor Lurah Nunumeu",
+  "Dinas Kearsipan dan Perpustakaan",
+  "Kantor Bidang KSDA Wilayah I",
+  "Kantor Desa Ajaobaki",
+  "Kantor Desa Fatukoko",
+  "Kantor Desa Hane",
+  "Kantor Desa Laob",
+  "Kantor Desa Netpala",
+  "Kantor Desa Nobi-nobi",
+  "Kantor Desa Tetaf",
+  "TVRI Satuan Transmisi Soe",
+  "Dinas Tanaman Pangan Hortikultura dan Perkebunan",
+  "Kantor Badan Penyuluh Pertanian",
+  "Kantor Balai Bibit Unggul",
+  "Kantor Desa Benlutu",
+  "Kantor Desa Loli",
+  "Kantor Desa Naukae",
+  "Kantor PDAM",
+  "Pusat Pelatihan Misi Terpadu (PPMT) SoE",
+  "Taman Teknologi Pertanian Mollo",
+  "Kantor Desa Nusa",
+  "Rumah Jabatan Kades",
+  "Rumah Jabatan Sekdes",
+  "UPT Sanggar Kegiatan Belajar Molo Utara"
+ ],
+ "rumah_sakit": [
+  "RS Umum Soe",
+  "RS Pratama Kualin",
+  "RS Umum Muder Ignacia",
+  "Puskesmas Kie",
+  "Puskesmas Kuanfatu",
+  "Puskesmas Niki-niki",
+  "Puskesmas Lama"
+ ],
+ "klinik": [
+  "Posyandu",
+  "Pustu Sonapolen",
+  "Puskesmas Niki-niki",
+  "Ruang Bersalian Puskesmas Niki-niki",
+  "UGD Puskesmas Niki-niki",
+  "Puskesmas Panite",
+  "Polindes Kesetnana",
+  "pustu desa boentuka",
+  "Polindes Noinbila",
+  "Posyandu Alfa Omega",
+  "Posyandu Fatuenon",
+  "Posyandu Leun",
+  "Posyandu Nonohonis",
+  "Posyandu Oetolas",
+  "Posyandu Sayang Ibu",
+  "Pusdes",
+  "Polindes Oelbubuk",
+  "Posyandu Oelbubuk",
+  "Puskesmas Pembantu Laob",
+  "Polindes Desa Nusa",
+  "Polindes Naukae",
+  "Posyandu 1",
+  "Posyandu 2 Oelnanan",
+  "Posyandu 3",
+  "Posyandu Desa Nunbaki",
+  "Posyandu Dusun Ekanaek",
+  "Posyandu Fetomone",
+  "Posyandu Kobe",
+  "Posyandu Leobisa",
+  "Posyandu Melati",
+  "Posyandu Oekese",
+  "Posyandu Oemolo",
+  "Posyandu Oenoah",
+  "Posyandu Sikam",
+  "Puskesmas Pembantu Desa Fatukoko",
+  "Pustu Benlutu",
+  "Pustu Hane"
+ ],
+ "kampus": [
+  "SMUN 1 Amanuban Selatan"
+ ],
+ "sekolah": [
+  "SMK Kristen Niki-Niki",
+  "SMA Negeri 1 Soe",
+  "SD Inpress Nunumeu",
+  "SLBN Nunumeu Soe",
+  "SMK Kristen SOE",
+  "SD GMIT SOE 1",
+  "SMA Negeri 1 Mollo Selatan",
+  "SMP Negeri 2 SOE",
+  "SD GMIT Biloto",
+  "SD GMIT Oelbubuk",
+  "SD Inpres Enobesa",
+  "SD Inpres Nenonaheun",
+  "SD Negeri Nekmese",
+  "SD Oenay",
+  "SDN Neonmat",
+  "SMP Negeri 1 SoE",
+  "SMP Negeri 2 Nenonaheun",
+  "TK Melati SoE",
+  "SD GMIT Bakiteba",
+  "SD Negeri Kesetnana",
+  "SD Negeri Oelbubuk",
+  "SMA Negeri 1 Amanuban Tengah",
+  "SMA Negeri 1 Amanuban Timur",
+  "SMA Negeri Ayotupas",
+  "SMA Negeri Banat",
+  "SMA Negeri Benlutu",
+  "SMA Negeri Fatukopa",
+  "SMA Negeri Kapan",
+  "SMA Negeri Kie",
+  "SMA Negeri Kiubaat",
+  "SMA Negeri Kualin",
+  "SMA Negeri Kuanfatu",
+  "SMA Negeri Noebana",
+  "SMA Negeri Oeleu",
+  "SMA Negeri Saenam",
+  "SMA Negeri Santian",
+  "SMA Negeri Tobu",
+  "SMA Negeri Toineke",
+  "SMA Negeri Usapimnasi",
+  "SMK Teknik Anugerah SOE",
+  "SD GMIT Ajaobaki",
+  "SD GMIT Benlutu",
+  "SD Inpres Fafinisin",
+  "SD Inpres Nu'nain TRK Tunbase Ekanaek",
+  "SD Inpres Oenunuh",
+  "SD Inpres PAnite II",
+  "SD Inpres Sonapolen",
+  "SD Negeri Hane",
+  "SD Negeri Nobi-nobi",
+  "SD Negeri Oebeko",
+  "SD Yaswari Benlutu",
+  "SDLB, SMPLB & SMALB SOE",
+  "SMP Kristen 1 Mollo Selatan",
+  "SMP Negeri 2 Aban Barat",
+  "Aula SMP",
+  "Mess Guru",
+  "Mess Guru 1",
+  "Mess Guru 2",
+  "Mess Guru 3",
+  "Mess Guru Satap",
+  "Oeupun-SD",
+  "Oeupun-SMP",
+  "PPA Binhonis",
+  "SD GMIT Balu",
+  "SD GMIT Baob",
+  "SD GMIT Konbaki",
+  "SD Inpres Meo",
+  "SD Inpres Nu'nain",
+  "SD Inpres Sikam",
+  "SD INPRES Susmeni",
+  "SD Inpres Taetimo",
+  "SD Negeri Mnesatanen",
+  "SD Negeri Muken",
+  "SD Negeri Neonmat",
+  "SD Negeri Oekamusa",
+  "SD Negeri Tupibanam",
+  "SDI Bone",
+  "SDI. Kuku",
+  "SDN Bakibait",
+  "SDN Fatukoko",
+  "SDN Usapitoko",
+  "SMK Benfomeni Kapan",
+  "SMK Berdikarya Pika",
+  "SMK Kristen Nunain",
+  "SMP Negeri Nu'nain",
+  "SMPN Balu",
+  "SMPN Niki-niki",
+  "SMPN SATAP Muken",
+  "SMTK Oelbubuk",
+  "TK Bethel Baob",
+  "TRK Noelafenu",
+  "SD GMIT NIKI-NIKI 1",
+  "SD GMIT Panite I",
+  "SD I Linamnutu",
+  "SD I Oetua",
+  "SD Inpres Batnun",
+  "Sd Inpres Bestobe",
+  "SD Inpres Ekpulen",
+  "SD Inpres Maiskolen",
+  "SD Inpres Oekiu",
+  "SD Inpres Toinnunu",
+  "SD Katholik Panite",
+  "SDI. Besakolka",
+  "SDI. Kilobesa",
+  "SDI. Nusa",
+  "SDK. Yaswari Naukae",
+  "SLTP Negeri 1 Amanuban Selatan",
+  "SMP Swasta Daerah"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Warung makan",
+  "Mahal",
+  "Rumah Makan Singgalang"
+ ],
+ "supermarket": [
+  "Oinlasi Tuesday Market"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Terminal Haumeni Soe"
+ ],
+ "pabrik": [
+  "Pabrik Air Minum Soefitta",
+  "Pabrik Batako"
+ ],
+ "sarana_olahraga": [
+  "GOR NEKMESE",
+  "Lapangan Volly"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Al-Ikhlas Soe"
+ ]
 }

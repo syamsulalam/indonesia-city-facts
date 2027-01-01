@@ -235,6 +235,89 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Nagan_Raya",
     "catatan": ""
    }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Nagan_Raya",
+    "catatan": ""
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Grand Nagan Hotel"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Tuha Peut Keude Linteung",
+  "Dinas Perpustakaan dan Kearsipan Kabupaten Nagan Raya",
+  "Diskominfotik"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Sultan Iskandar Muda Nagan Raya"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "SMA Negeri 1 Darul Makmur",
+  "SMA Negeri 1 Kuala",
+  "SMA Negeri 1 Seunagan",
+  "SMA Negeri 1 Tadu Raya",
+  "SMA Negeri 2 Darul Makmur",
+  "SMA Negeri 2 Kuala",
+  "SMA Negeri 3 Darul Makmur",
+  "SMA Negeri 3 Kuala",
+  "SMA Negeri 4 Kuala",
+  "SMA Negeri Bunga Bangsa",
+  "SMP Negeri 1 Seunagan",
+  "SDN 1 Beutong Ateuh",
+  "SMPN Beutong Ateuh"
+ ],
+ "bank": [
+  "Bank Aceh Syariah Capem Jeuram"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Cut Nyak Dhien"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

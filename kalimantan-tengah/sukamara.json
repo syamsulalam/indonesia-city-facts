@@ -235,6 +235,83 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Sukamara",
     "catatan": ""
    }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kalimantan_Tengah",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "Kantor Kecamatan Balai Riam",
+  "DPRD SUKAMARA",
+  "Kantor Bupati Sukamara",
+  "Kantor Kejaksaan",
+  "Kantor Camat Sukamara",
+  "Kantor dinas PU",
+  "KPUD SUKAMARA"
+ ],
+ "rumah_sakit": [
+  "RSUD Sukamara",
+  "Puskesmas Sukamara"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "SDN Padang 1",
+  "SMAN 1 Sukamara",
+  "SMPN 1 Sukamara",
+  "Madrasah Tsanawiyah",
+  "SDN Mendawai 1",
+  "SMKN 1 Sukamara"
+ ],
+ "bank": [
+  "BANK BPK SUKAMARA"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Sukamara"
+ ]
 }

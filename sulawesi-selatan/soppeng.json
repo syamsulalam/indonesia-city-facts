@@ -227,6 +227,131 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Soppeng",
     "catatan": ""
    }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Soppeng",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "Kantor Bupati Soppeng",
+  "Kantor Desa Enrekeng",
+  "Dinas Pemberdayaan Perempuan, Perlindungan Anak, Pengendalian Penduduk, dan Keluarga Berencana Kab. Soppeng",
+  "Dinas Perpustakaan dan Kearsipan Kab. Soppeng"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Latemmamala Soppeng",
+  "Puskesmas",
+  "Rumah Sakit Umum Daerah Latemmalala"
+ ],
+ "klinik": [
+  "Rumah Sakit Cangadi",
+  "Rumah Sakit Pacongkang"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SDN 133 TAKALALA",
+  "SMA Negeri 1 Donri-Donri",
+  "SMA Negeri 1 Liliriaja",
+  "SMA Negeri 1 Lilirilau",
+  "SMA Negeri 1 Marioriawa",
+  "SMA Negeri 1 Marioriwawo",
+  "SMA Negeri 1 Watansoppeng",
+  "SMA Negeri 2 Watansoppeng",
+  "SMA Negeri 3 Watansoppeng",
+  "SD Gallengge",
+  "Pesantren Yasrib",
+  "SD Takalalla",
+  "SDN 77 Ganra",
+  "SDN 78",
+  "Sekolah Dasar",
+  "SMP 2 Takalalla",
+  "SMP Maccope",
+  "SMP Takalalla",
+  "SMP Takalalla 2",
+  "SMP Takallala"
+ ],
+ "bank": [
+  "BRI",
+  "BANK BRi"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Hidangan"
+ ],
+ "supermarket": [
+  "Toko Irma Furniture",
+  "pusat pertokoan"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Gedung Olahraga"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Darussalam",
+  "Masjid Raya"
+ ]
 }

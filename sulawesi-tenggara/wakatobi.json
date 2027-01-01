@@ -259,6 +259,152 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Wakatobi",
     "catatan": ""
    }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Wakatobi",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "Pasar Sentral Usuku"
+ ],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Marind Dive Eco Resort",
+  "Waodhe Beach Diving Resort",
+  "Wakatobi Dive Resort",
+  "Labore Home Stay",
+  "Motel Anjungan Bosoa",
+  "Penginapan .......",
+  "Naya Resort",
+  "Wisata Beach"
+ ],
+ "gedung_pemerintah": [
+  "Loka Perekayasaan Teknologi Kelautan",
+  "Balai Pertemuan Kecamatan Tomia Timur",
+  "Kantor Pemerintah Desa Kahianga",
+  "Kantor pemerintah Kecamatan Tomia Timur",
+  "Kantor Pemerintah Kelurahan Bahari",
+  "Kantor Pemerintah Kelurahan Tongano Barat",
+  "Gedung Pemuda",
+  "Kantor LPTK",
+  "Rujab Camat"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Kabupaten Wakatobi",
+  "Puskesamas Usuku",
+  "Wakatobi Medical Room"
+ ],
+ "klinik": [
+  "Klinik perawatan",
+  "Puskesmas Tomia"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SDN 2 Usuku",
+  "SDN Lawanata",
+  "SDN Negeri Haka",
+  "SMAN 2 Tomia",
+  "SMPN 1 Tomia"
+ ],
+ "bank": [
+  "Bank Sultra Kas Tomia"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "K20 Coffee & Resto",
+  "Laroka",
+  "Wakatobi Restaurant",
+  "Cahaya Minang",
+  "Warung makanan"
+ ],
+ "supermarket": [
+  "Toko.........",
+  "Tweety Mart"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Matahora",
+  "Terminal Penumpang Pelabuhan Binongko",
+  "Terminal Penumpang Pelabuhan Kaledupa",
+  "Terminal Penumpang Pelabuhan Tomia",
+  "Terminal Penumpang Pelabuhan Wanci",
+  "Maranggo Airport"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Raya Al Hikmah Usuku",
+  "Masjid Raya Nurul Hidayah"
+ ]
 }

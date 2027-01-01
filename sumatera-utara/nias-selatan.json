@@ -227,6 +227,398 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Nias_Selatan",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Nias_Selatan",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Bank Sumut",
+  "Kantor Camat Lahusa",
+  "Kantor Desa Bawootalua",
+  "Kantor Pertanahan Kabupaten Nias Selatan",
+  "Badan Pengelolaan Keuangan dan Aset Daerah",
+  "Dinas Penanaman Modal dan Pelayanan Perizinan Terpadu Satu Pintu",
+  "Dinas Perumahan Rakyat dan Kawasan Permukiman",
+  "Kantor Kelurahan Pasar Teluk Dalam",
+  "Kantor Kementerian Agama Kabupaten Nias Selatan",
+  "Kantor PKK",
+  "Badan Kepegawaian Daerah",
+  "BPJS Kesehatan Kabupaten Nias Selatan",
+  "Dinas Pertanian",
+  "Kantor Camat Fanayama",
+  "Kantor Camat Teluk Dalam",
+  "Dinas Kependudukan dan Pencatatan Sipil",
+  "Badan Penanggulangan Bencana Daerah",
+  "Dinas Komunikasi dan Informatika",
+  "Dinas Lingkungan Hidup",
+  "Dinas Perhubungan",
+  "Kantor Bersama UPT Samsat Teluk Dalam"
+ ],
+ "apartemen": [
+  "Kampus STIE Telukdalam"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Keitaro",
+  "Baga Hotel & Resort",
+  "Baloho Beach ressort",
+  "First Inn",
+  "Hash & family surf camp",
+  "Kemah Cesin",
+  "Lisa Losmen",
+  "Losmen",
+  "Molani Homestay",
+  "Oichoda Losmen",
+  "Patricia Losmen",
+  "Sibaranun Inn",
+  "Tello Island Lodge"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Bupati Nias Selatan",
+  "Kantor Camat Lahusa",
+  "Kantor Desa Bawootalua",
+  "Kantor Pertanahan Kabupaten Nias Selatan",
+  "Badan Perencanaan Pembangunan Daerah",
+  "Badan Pusat Statistik Kabupaten Nias Selatan",
+  "Badan Pengelolaan Keuangan dan Aset Daerah",
+  "Dinas Penanaman Modal dan Pelayanan Perizinan Terpadu Satu Pintu",
+  "Dinas Pendidikan",
+  "DPRD Kabupaten Nias Selatan",
+  "Dinas Kesehatan",
+  "Dinas Pekerjaan Umum dan Penataan Ruang",
+  "Dinas Perumahan Rakyat dan Kawasan Permukiman",
+  "Kantor Kelurahan Pasar Teluk Dalam",
+  "Kantor Kementerian Agama Kabupaten Nias Selatan",
+  "Kantor PKK",
+  "Kejaksaan Negeri Nias Selatan",
+  "Satuan Polisi Pamong Praja dan Perlindungan Masyarakat",
+  "Badan Kepegawaian Daerah",
+  "Kantor Camat Toma",
+  "CAMAT AMANDRAYA",
+  "Dinas Pendidikan Kec. Amandraya",
+  "Dinas Pertanian",
+  "Kantor Camat Fanayama",
+  "Kantor Camat Teluk Dalam",
+  "Dinas Kependudukan dan Pencatatan Sipil",
+  "Dinas Ketahanan Pangan",
+  "Kantor Camat Somambawa",
+  "Badan Penanggulangan Bencana Daerah",
+  "Dinas Komunikasi dan Informatika",
+  "Dinas Perpustakaan",
+  "Dinas Lingkungan Hidup",
+  "Dinas Perhubungan",
+  "Kantor Bersama UPT Samsat Teluk Dalam",
+  "Kantor Kecamatan Hibala"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Lukas Hilisimaetano",
+  "RS Umum Stella Maris",
+  "RS Umum Daerah Nias Selatan",
+  "Rumah Sakit Stella Maris"
+ ],
+ "klinik": [
+  "Puskesmas Hilisataro",
+  "Puskesmas Perawatan Plus Lahusa",
+  "Puskesmas Somambawa",
+  "Puskesmas Teluk Dalam",
+  "UPTD Puskesmas Bawomataluo",
+  "PUSKESMAS Amandraya",
+  "Klinik Kasih",
+  "Stela Duce"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SD Negeri 071097 Teluk Dalam",
+  "SD Negeri 071122 Teluk Dalam",
+  "SMK Swasta BNKP Daro-Daro",
+  "SMP Negeri 1 Lahusa",
+  "SD Negeri 071098 Teluk Dalam",
+  "SD Negeri 071103 Onohondro",
+  "SD Negeri 071106 Hilizihono",
+  "SD Negeri 071107 Saua",
+  "SD Negeri 071108 Hilisataro Gewa",
+  "SD Negeri 071116 Siwalawa",
+  "SD Negeri 071119 Hilisondrekha",
+  "SD Negeri 071202 Helezalulu",
+  "SD Negeri 071203 Lahusa",
+  "SD Negeri 071204 Lahusa",
+  "SD Negeri 071207 Laowi",
+  "SD Negeri 071209 Bawonauru",
+  "SD Negeri 071211 Helezalulu",
+  "SD Negeri 071215 Sifalago Susua",
+  "SD Negeri 074065 Balaekha Hilisimaetano",
+  "SD Negeri 074070 Hilisataro Nandisa",
+  "SD Negeri 074071 Bawodobara",
+  "SD Negeri 075071 Hiligeho",
+  "SD Negeri 075100 Hilidohona",
+  "SD Negeri 075102 Bawozihono",
+  "SD Negeri 075105 Hilizamurugo",
+  "SD Negeri 075109 Hilimboho",
+  "SD Negeri 076092 Baruzo",
+  "SD Negeri 076103 Bawozaua",
+  "SD Negeri 076105 Bawonahono",
+  "SD Negeri 076709 Hilialawa",
+  "SD Negeri 076726 Hilinifaoso",
+  "SD Negeri 076727 Hiliamaetaluo",
+  "SD Negeri 076728 Bawolowalani",
+  "SD Negeri 077302 Golambanua I",
+  "SD Negeri 077303 Hiligambukha",
+  "SD Negeri 077314 Hilisaotoniha",
+  "SD Negeri 077789 Sihareo",
+  "SD Negeri 078141 Tetezou",
+  "SD Negeri 078356 Hilitobara",
+  "SD Negeri 078439 Mehaga",
+  "SD Negeri 078440 Hilionaha",
+  "SD Negeri 078456 Balaekha Lahusa",
+  "SD Negeri 078457 Sitema Hilisawato",
+  "SD Negeri 078458 Toese Lahusa",
+  "SD Negeri 078459 Suka Maju",
+  "SD Negeri 078460 Sinarmara",
+  "SD Negeri 078476 Hiliamuri",
+  "SD Negeri 078493 Orahua Balaekha",
+  "SD Negeri 078508 Hiliwosi",
+  "SD Negeri 078517 Sinar Baru",
+  "SD Negeri 078518 Tafaeri Balaekha",
+  "SD Negeri 078525 Dharma Caraka",
+  "SD Negeri 078530 Hilifaema Balaekha",
+  "SD Negeri 078531 Sinar Mas",
+  "SD Negeri 078532 Hoya Fana",
+  "SD Negeri 078533 Hoya Ambukha",
+  "SD Negeri 0785478 Hilianaa",
+  "SD Negeri 078556 Bawolato",
+  "SD Negeri 078561 Hilisoromi",
+  "SD Negeri 078566 Hiliofonaluo",
+  "SD Negeri 078568 Hilisataro Ehosofayo",
+  "SD Negeri 078572 Siwalawa",
+  "SD Negeri 078575 Hilitoele",
+  "SMA Negeri 1 Lahusa",
+  "SMP Negeri 1 Fanayama",
+  "SMP Negeri 1 Sidua Ori",
+  "SMP Negeri 1 Somambawa",
+  "SMP Negeri 1 Toma",
+  "SMP Negeri 1 Ulususua",
+  "SMP Negeri 2 Lahusa",
+  "SMP Negeri 2 Somambawa",
+  "SMP Negeri 2 Teluk Dalam",
+  "SMP Negeri 3 Amandraya",
+  "SMP Negeri 3 Satu Atap Lahusa",
+  "SMP Negeri 3 Siduaori",
+  "SMP Negeri 3 Somambawa",
+  "SMP Negeri 4 Fanayama",
+  "SMP Negeri 4 Lahusa",
+  "SMP Negeri 4 Ulu Idanotae",
+  "SMP Negeri 5 Lahusa",
+  "SMP Negeri 5 Susua",
+  "SD Negeri 071208 Barawanu",
+  "SD Negeri 075072 Hilindrasoniha Raya",
+  "SD Negeri 075076 Hilinamoniha",
+  "SD Negeri 076091 Umbuzuo",
+  "SD Negeri 076102 Sotoo Hilialawa",
+  "SD Negeri 077301 Fanedanu",
+  "SD Negeri 078555 Hilisataro Raya",
+  "SMP Negeri 1 Susua",
+  "SMP Negeri 2 Toma",
+  "SMP Negeri 3 Toma",
+  "SMP Negeri 4 Somambawa",
+  "SMP Negeri 6 Susua",
+  "SMP Swasta Amal Mas 1 Lahusa",
+  "Asrama Putri St. Barbara",
+  "SD Negeri 071109 Bawoganowo",
+  "SD Negeri 078143 Hilimagari",
+  "SMA NEGERI 1 AMANDRAYA",
+  "SMP Negeri 2 Onohazumba",
+  "SDN No 071114 Amandraya",
+  "SMK NEGERI 1 AMANDRAYA",
+  "SMP NEGERI 1 AMANDRAYA",
+  "Taman Kanak- Kanak",
+  "SMA Negeri 2 Lahusa",
+  "SMK Negeri 1 Lahusa",
+  "SMP SWASTA RIDO BALAEKHA CEMERLANG",
+  "SD NEGERI 071101 BAWOMATALUO",
+  "SD NEGERI 071102 BAWOMATALUO",
+  "SD NEGERI 071111 HILIZALOOTANO",
+  "SD NEGERI 071120 HILILAZA HILINAWALO",
+  "SD NEGERI 071130 EHO",
+  "SD NEGERI 071186 SIMANDRAOLO",
+  "SD NEGERI 071206 TALUZUSUA",
+  "SD NEGERI 071217 SIFALAGO SUSUA BOE",
+  "SD NEGERI 071221 MAZO",
+  "SD NEGERI 074079 BAWOMATALUO",
+  "SD NEGERI 075099 HILINAMAZIHONO",
+  "SD NEGERI 075108 SUSUA",
+  "SD NEGERI 076088 SISAWOSI",
+  "SD NEGERI 076104 BAWOLAHUSA DOLI-DOLI",
+  "SD NEGERI 076107 RAMBA-RAMBA BOHOLU",
+  "SD NEGERI 076132 TEBOLO",
+  "SD NEGERI 076729 HILIAURIFA HILISIMAETANO",
+  "SD NEGERI 076730 HILIMBULAWA",
+  "SD NEGERI 077298 HILIDANAYAO",
+  "SD NEGERI 077313 LOLOMOYO",
+  "SD NEGERI 078442 BONIA",
+  "SD Negeri 078444 Hiliorahua Soi",
+  "SD NEGERI 078446 LUAHANDROITO",
+  "SD NEGERI 078455 HAWAUSO",
+  "SD NEGERI 078464 FOIKHU FONDRAKO",
+  "SD NEGERI 078474 HILIMAUFA",
+  "SD NEGERI 078485 HILISALOO",
+  "SD NEGERI 078495 LOLOZARIA",
+  "SD NEGERI 078498 LOLOABOLO",
+  "SD NEGERI 078506 TANOMOKINU",
+  "SD NEGERI 078510 SISOBAMBOWO ARAMO",
+  "SD NEGERI 078523 BINTANG BARU",
+  "SD NEGERI 078535 HILITOBARA",
+  "SD NEGERI 078536 SISOBAHILI",
+  "SD NEGERI 078537 SISIWAEWALI",
+  "SD NEGERI 078562 SIFAOROASI",
+  "SD NEGERI 078563 TAFULU BAWOZALUKHU",
+  "SD NEGERI 078564 ORAHUAHILI",
+  "SD NEGERI 078576 ORAHILI SUSUA",
+  "SD NEGERI 078583 SEJATI HILIKANA",
+  "SD SWASTA BINTANG LAUT",
+  "SD SWASTA PKMI TELUKDALAM",
+  "SMP NEGERI 1 MAZO",
+  "SMP NEGERI 1 OOU",
+  "SMP NEGERI 2 AMANDRAYA",
+  "SMP NEGERI 2 ARAMO",
+  "SMP NEGERI 2 HIBALA",
+  "SMP NEGERI 2 MAZINO",
+  "SMP NEGERI 2 MAZO",
+  "SMP NEGERI 2 SATU ATAP MANIAMOLO",
+  "SMP NEGERI 2 SUSUA",
+  "SMP NEGERI 3 FANAYAMA",
+  "SMP NEGERI 3 SATU ATAP IDANOTAE",
+  "SMP NEGERI 3 SUSUA",
+  "SMP NEGERI 3 ULUSUSUA",
+  "SMP NEGERI 4 AMANDRAYA",
+  "SMP Negeri 4 Susua",
+  "SMP NEGERI 5 MAZO",
+  "SMP NEGERI 8 SUSUA",
+  "SMP SWASTA BINTANG LAUT",
+  "SMP SWASTA FAJAR MAS LASORI I",
+  "SMP SWASTA HARAPAN NIAS",
+  "SMP SWASTA IMANUEL TELUKDALAM",
+  "SMP SWASTA KRISTEN BNKP TELUK DALAM",
+  "SD NEGERI 078449 TAREWE HILIUSO",
+  "SMA Swasta Hoya Sejahtera",
+  "SMP Swasta Hoya Sejahtera",
+  "SMP Negeri 1 Telukdalam"
+ ],
+ "bank": [
+  "Bank Sumut",
+  "BRI",
+  "BNI",
+  "Koperasi Simpan Pinjam (ksp3)"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "fadah coffee",
+  "Babi Panggang Thesalonika",
+  "Coffee Time",
+  "Kalihuna Cafe",
+  "RM. Ina Helpin",
+  "Rumah Makan Deddy",
+  "Rumah Makan Arfan",
+  "Bambu Cafe",
+  "Blessing Beach",
+  "Rumah Makan Salman",
+  "UD. Family",
+  "Walo Green Beach",
+  "Warung Mas Jawa",
+  "Genasi cafe",
+  "Harus Damai Lagundri"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Lasondre",
+  "Airfiled Sorake (under construction)",
+  "Lasondre",
+  "Pulau Tello",
+  "Teluk Dalam",
+  "Teluk Dalam Ferry Station"
+ ],
+ "pabrik": [
+  "Tempat Pelelangan Ikan (TPI)"
+ ],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Aula Caritas St. Mathias Amandraya"
+ ]
 }

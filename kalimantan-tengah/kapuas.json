@@ -251,6 +251,328 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Kapuas",
     "catatan": ""
    }
+  ],
+  "mall": [
+   {
+    "url": "https://www.nwpproperty.com/citimall-bontang/?lang=id",
+    "catatan": ""
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kalimantan_Tengah",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "Citimall Kuala Kapuas"
+ ],
+ "gedung_perkantoran": [
+  "Kantor Kelurahan Selat Barat",
+  "ATR BPN Kapuas",
+  "Badan Pelayanan Perijinan Terpadu (BPPT) Kabupaten Kapuas",
+  "Badan Pengelola Pajak dan Retribusi Daerah Kab. Kapuas",
+  "Bank Kalteng Sei Hanyo",
+  "BLK Kapuas",
+  "BPP Kapuas Hulu",
+  "BPS Kapuas",
+  "Depag Kapuas",
+  "Diknas Kapuas",
+  "Dinas Kebudayaan, Pemuda dan Olahraga",
+  "Dinas Perikanan dan Kelautan Kapuas",
+  "Dinas Perindustrian Perdagangan Kapuas",
+  "Dinas Sosial Kapuas",
+  "DishubKomInfo",
+  "Kantor Balai Wilayah Sungai Kalimantan II",
+  "Kantor Kecamatan Kapuas Hulu",
+  "Kantor PMD Kapuas",
+  "Kantor Pos",
+  "KesbangLinMas",
+  "Koramil Kapuas Hulu",
+  "Koramil Selat",
+  "KPU Kapuas",
+  "KSDA Kapuas",
+  "KUA Selat",
+  "Partai Golkar",
+  "Pengadilan Negeri Kapuas",
+  "Perusahaan Daerah Tingang Menteng",
+  "PU Kapuas",
+  "PU Pengairan",
+  "PWI Kapuas",
+  "Samsat Kapuas",
+  "Sekretariat DPRD Kapuas",
+  "SKB",
+  "Telkom"
+ ],
+ "apartemen": [
+  "Rusun PU"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Bayu",
+  "Hotel Fovere",
+  "Hotel Roos"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Pemerintah Desa Mantangai Hilir",
+  "Sekretariat Karang Taruna",
+  "Aula Kantor Mantangai",
+  "Aula Koorwil Pendidikan Mantangai",
+  "Gedung Serbaguna",
+  "Kantor Pemerintah Kecamatan Mantangai",
+  "Kantor Desa Mantangai Tengah",
+  "Kantor KUA Mantangai",
+  "Kantor Koorwil Pendidikan Mantangai",
+  "Gedung DPRD Kapuas",
+  "Kantor Akper Pemerintah Kabupaten Kapuas",
+  "Kantor Bupati Kapuas",
+  "Kantor Desa Anjir Mambulau Tengah",
+  "Kantor Desa Anjir Mambulau Timur",
+  "Kantor Desa Anjir Serapat Tengah",
+  "Kantor Kecamatan Kapuas Kuala",
+  "Kantor Kelurahan Selat Hulu",
+  "Kantor Kelurahan Selat Tengah",
+  "Kantor Desa Anjir Mambulau Barat",
+  "Kantor Desa Bandar Raya",
+  "Kantor Desa Bangun Harjo",
+  "Kantor Desa Lunuk Ramba",
+  "Kantor Desa Sidomulyo",
+  "Kantor Desa Sidorejo",
+  "Kantor Desa Tamban Baru Mekar",
+  "Kantor Desa Tamban Baru Selatan",
+  "Kantor Desa Tamban Baru Tengah",
+  "Kantor Desa Tamban Baru Timur",
+  "Kantor Desa Tamban Jaya",
+  "Kantor Desa Tamban Luar",
+  "Kantor Desa Tamban Makmur",
+  "Kantor Desa Warna Sari",
+  "Kantor Kecamatan Basarang",
+  "Kantor Kecamatan Selat",
+  "Kantor Kecamatan Tamban Catur",
+  "Kantor Kelurahan Mambulau",
+  "Kantor Kelurahan Selat Dalam",
+  "Kantor Kelurahan Selat Hilir",
+  "Balai Desa Lahei Mangkutup",
+  "Disdukcapil Kapuas",
+  "Kantor Desa Anjir Serapat Barat",
+  "Kantor Desa Anjir Serapat Baru",
+  "Kantor Desa Anjir Serapat Timur",
+  "Kantor Desa Basarang",
+  "Kantor Desa Basarang Jaya",
+  "Kantor Desa Batu Nindan",
+  "Kantor Desa Maluen",
+  "Kantor Desa Pangkalan Rekan",
+  "Kantor Desa Pulau Mambulau",
+  "Kantor Desa Pulau Telo",
+  "Kantor Desa Pulau Telo Baru",
+  "Kantor Desa Sei Gawing",
+  "Kantor Desa Sei Lunuk",
+  "Kantor Desa Tambun Raya",
+  "Kantor Desa Timpah",
+  "Kantor Kecamatan Bataguh",
+  "Kantor Kecamatan Kapuas Hilir",
+  "Kantor Kecamatan Kapuas Timur",
+  "Kantor Kecamatan Pulau Petak",
+  "Kantor Kecamatan Timpah",
+  "Kantor Kelurahan Barimba",
+  "Kantor Kelurahan Dahirang",
+  "Kantor Kelurahan Hampatung",
+  "Kantor Kelurahan Murung Keramat",
+  "Kantor Kelurahan Panamas",
+  "Kantor Kelurahan Pulau Kupang",
+  "Kantor Kelurahan Sei Pasah",
+  "Kantor Kelurahan Selat Barat",
+  "Kantor Kelurahan Selat Utara",
+  "Dinas Kesehatan Kabupaten Kapuas",
+  "Kantor Kecamatan Mandau Talawang",
+  "Kantor Kecamatan Pasak Talawang",
+  "Dinas tenaga Kerja Kabupaten Kapuas"
+ ],
+ "rumah_sakit": [
+  "RSUD dr. H. Soemarno Sosroatmodjo Kuala Kapuas",
+  "RS Pratama Pujon",
+  "RSUD dr. H. Soemarno Sosroatmodjo"
+ ],
+ "klinik": [
+  "Poskesdes",
+  "Puskesmas Melati",
+  "Puskesmas Pembantu Anjir Mambulau Barat",
+  "Puskesmas Pembantu Murung Keramat",
+  "Puskesmas Barimba",
+  "Puskesmas Anjir Serapat",
+  "Puskesmas Pulau Kupang",
+  "Pukesmas Pembatu Selat"
+ ],
+ "kampus": [
+  "Sekolah Tinggi Agama Islam (STAI) Kuala Kapuas"
+ ],
+ "sekolah": [
+  "MADIN ASSASUL ISLAM",
+  "SMP Negeri 1 Mantangai",
+  "Yayasan Ubudiyah Mantangai",
+  "SD Negeri 2 Mantangai Hilir",
+  "SD Negeri 1 Hampatung",
+  "SD Negeri 2 Hampatung",
+  "SD Negeri 1 Lunuk Ramba",
+  "SD Negeri 1 Sei Pasah",
+  "SD Negeri 1 Tambun Raya",
+  "SMP Negeri 2 Kapuas Timur",
+  "SD Negeri 1 Barimba",
+  "SD Negeri 1 Basarang",
+  "SD Negeri 1 Pangkalan Rekan",
+  "SD Negeri 1 Pulau Kupang",
+  "SD Negeri 1 Pulau Mambulau",
+  "SD Negeri 1 Pulau Telo",
+  "SD Negeri 2 Barimba",
+  "SD Negeri 2 Basarang",
+  "SD Negeri 2 Pangkalan Rekan",
+  "SD Negeri 2 Pulau Kupang",
+  "SD Negeri 3 Basarang",
+  "SD Negeri 3 Murung Keramat",
+  "SD Negeri 5 Selat Hulu",
+  "SMA Negeri 1 Kapuas Hilir",
+  "SMP Negeri 1 Kapuas Timur",
+  "MA Negeri Kapuas",
+  "MI Negeri 1 Kapuas",
+  "SD Muhammadiyah Plus Mambulau",
+  "SMA Negeri 1 Timpah",
+  "SMP Negeri 1 Timpah",
+  "TK Dharma Wanita Dahirang",
+  "TK Harapan Kita",
+  "Pakrkir Roda 2",
+  "PAUD KB Melati",
+  "SMK",
+  "TK-SD-SMP Katolik Santo Paulus",
+  "MTs Nurul Islam",
+  "SD Negeri Bangaris",
+  "SLB",
+  "SMP Negeri 4 Mantangai"
+ ],
+ "bank": [
+  "CU BETANG ASI",
+  "Bank BPD Kalteng",
+  "Bank Mandiri",
+  "Bank Kalteng",
+  "BRI"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Warung Bakso Family",
+  "Warung Mie Ayam & Bakso Anjasmoro",
+  "Warung PAS",
+  "RM Amel Lia"
+ ],
+ "supermarket": [
+  "Pasar Rabu"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Dermaga Patih Rumbih",
+  "Pelabuhan Batanjung",
+  "Terminal",
+  "Mandomai",
+  "Sei Pitung (Sei Kayu)"
+ ],
+ "pabrik": [
+  "Bandsaw",
+  "Lokasi Kuala kapuas 2"
+ ],
+ "sarana_olahraga": [
+  "GOR Panunjung Tarung",
+  "Stadion Panunjung Tarung"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Al-Mukarram Amanah"
+ ]
 }

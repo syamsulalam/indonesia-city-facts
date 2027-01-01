@@ -259,6 +259,134 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Timor_Tengah_Utara",
     "catatan": ""
    }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Timor_Tengah_Utara",
+    "catatan": ""
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Victory",
+  "Hotel Ariesta",
+  "Hotel Cendana",
+  "Hotel Frawijaya",
+  "Hotel Setangkai",
+  "Livero Hotel",
+  "Losmen Kasih"
+ ],
+ "gedung_pemerintah": [
+  "Dinas Perpustakaan dan Kearsipan",
+  "Pos Lintas Batas Negara Wini",
+  "Kantor Desa Humusu Wini"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Kefamenanu",
+  "RS Umum Bunda Pembantu Abadi Naob",
+  "RS Umum Leona",
+  "RS Pratama Ponu"
+ ],
+ "klinik": [
+  "Puskesmas Wini"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SMKS Katolik Kefamenanu",
+  "SMA Negeri 1 Insana",
+  "SMA Negeri 1 Kefamenanu",
+  "SMA Negeri 1 Taekas",
+  "SMA Negeri 2 Kefamenanu",
+  "SMA Negeri 3 Kefamenanu",
+  "SMA Negeri Biboki Anleu",
+  "SMA Negeri Bikomi Nilulat",
+  "SMA Negeri Binino",
+  "SMA Negeri Fafinesu",
+  "SMA Negeri Insana Barat",
+  "SMA Negeri Insana Tengah",
+  "SMA Negeri Lurasik",
+  "SMA Negeri Manamas",
+  "SMA Negeri Manufui",
+  "SMA Negeri Miomaffo Tengah",
+  "SMA Negeri Mutis",
+  "SMA Negeri Mutis Eban",
+  "SMA Negeri Noemuti",
+  "SMA Negeri Noemuti Timur",
+  "SMA Negeri Oekolo",
+  "SMA Negeri Oenopo",
+  "SMA Negeri Pantura"
+ ],
+ "bank": [
+  "BRI"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Eden Kitchen x Kopi Dari Hati",
+  "Aldo Sakunab",
+  "Sumber Baru"
+ ],
+ "supermarket": [
+  "Hero Supermarket"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Kefamenanu Bus Terminal"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

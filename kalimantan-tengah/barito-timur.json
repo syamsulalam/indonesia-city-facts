@@ -227,6 +227,341 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Barito_Timur",
     "catatan": ""
    }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kalimantan_Tengah",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Ade",
+  "Hotel Annes",
+  "Hotel Indra Jaya",
+  "Hotel Pandawa 5 Jaya",
+  "Hotel Sesfer Nyarus",
+  "Hotel Trio Pramana",
+  "Hotel Wahyu Perdana"
+ ],
+ "gedung_pemerintah": [
+  "BLH Barito Timur",
+  "BPMMD Barito Timur",
+  "Dinas Kehutanan dan Perkebunan Barito Timur",
+  "Dinas Pertanian, Peternakan dan Perikanan Barito Timur",
+  "Dinsosnakertrans Barito Timur",
+  "Disdukcapil Barito Timur",
+  "Kantor Desa Magantis",
+  "Kantor Pertanahan Kabupaten Barito Timur",
+  "BPS Barito Timur",
+  "Dinas Koperasi, UMKM, Perindustrian, dan Perdagangan Barito Timur",
+  "Kantor Desa Baruyan",
+  "Kantor Desa Puri",
+  "Kantor Kecamatan Dusun Tengah",
+  "Kantor Kecamatan Raren Batuah",
+  "Dinas Pengelolaan Keuangan dan Aset Daerah Barito Timur",
+  "Kantor Desa Bagok",
+  "Kantor Desa Bamban",
+  "Kantor Desa Banyu Landas",
+  "Kantor Desa Kandris",
+  "Kantor Desa Kupang Baru",
+  "Kantor Desa Maipe",
+  "Kantor Desa Mawani",
+  "Kantor Desa Pulau Padang",
+  "Kantor Desa Simpang Bangkuang",
+  "Kantor Desa Tewah Pupuh",
+  "Kantor Kecamatan Paku",
+  "Kantor Kecamatan Patangkep Tutui",
+  "Kemenag Barito Timur",
+  "Satpol PP Barito Timur",
+  "Kantor Desa Ampah II",
+  "Kantor Desa Ampari",
+  "Kantor Desa Apar Batu",
+  "Kantor Desa Balawa",
+  "Kantor Desa Bambulung",
+  "Kantor Desa Bangkirayen",
+  "Kantor Desa Bantai Napu",
+  "Kantor Desa Bararawa",
+  "Kantor Desa Batuah",
+  "Kantor Desa Biwan",
+  "Kantor Desa Danau",
+  "Kantor Desa Dayu",
+  "Kantor Desa Didi",
+  "Kantor Desa Dorong",
+  "Kantor Desa Gudang Seng",
+  "Kantor Desa Gumpa",
+  "Kantor Desa Harara",
+  "Kantor Desa Haringen",
+  "Kantor Desa Hayaping",
+  "Kantor Desa Jaar",
+  "Kantor Desa Janah Mansiwui",
+  "Kantor Desa Kalamus",
+  "Kantor Desa Karang Langit",
+  "Kantor Desa Lagan",
+  "Kantor Desa Lalap",
+  "Kantor Desa Lampeong",
+  "Kantor Desa Lebo",
+  "Kantor Desa Lenggang",
+  "Kantor Desa Luau Jawuk",
+  "Kantor Desa Malintut",
+  "Kantor Desa Mangkarap",
+  "Kantor Desa Maragut",
+  "Kantor Desa Matabu",
+  "Kantor Desa Matarah",
+  "Kantor Desa Muru Duyung",
+  "Kantor Desa Nagaleah",
+  "Kantor Desa Netampin",
+  "Kantor Desa Paku Beto",
+  "Kantor Desa Pangkan",
+  "Kantor Desa Patung",
+  "Kantor Desa Pianggu",
+  "Kantor Desa Pulau Patai",
+  "Kantor Desa Putai",
+  "Kantor Desa Putut Tawuluh",
+  "Kantor Desa Rodok",
+  "Kantor Desa Runggu Raya",
+  "Kantor Desa Saing",
+  "Kantor Desa Sarapat",
+  "Kantor Desa Sibung",
+  "Kantor Desa Simpang Naneng",
+  "Kantor Desa Sumber Garunggung",
+  "Kantor Desa Sumber Rejo",
+  "Kantor Desa Sumur",
+  "Kantor Desa Tampa",
+  "Kantor Desa Tangkan",
+  "Kantor Desa Tangkum",
+  "Kantor Desa Tarinsing",
+  "Kantor Desa Tumpung Ulung",
+  "Kantor Desa Turan Amis",
+  "Kantor Desa Tuyau",
+  "Kantor Desa Unsum",
+  "Kantor Desa Wungkur Nanakan",
+  "Kantor Desa Wuran",
+  "Kantor Kecamatan Awang",
+  "Kantor Kecamatan Benua Lima",
+  "Kantor Kecamatan Dusun Timur",
+  "Kantor Kecamatan Karusen Janang",
+  "Kantor Kecamatan Pematang Karau",
+  "Kantor Kelurahan Ampah Kota",
+  "Kantor Kelurahan Tamiang Layang",
+  "Kantor Kelurahan Taniran",
+  "Kantor Pemerintah Desa Ipu Mea",
+  "Kantor Desa Bentot",
+  "Kantor Desa Murutuwu",
+  "Kantor Desa Siong",
+  "Kantor Desa Telang",
+  "Kantor Kecamatan Paju Epat",
+  "Dinas Kebudayaan, Pariwisata, Kepemudaan, dan Olahraga Kabupaten Barito Timur",
+  "Dinas Pendidikan, Pemuda dan Olahraga Barito Timur",
+  "Kantor Bupati Barito Timur",
+  "Kantor Dinas Pekerjaan Umum Barito Timur",
+  "Kantor Urusan Agama Kecamatan Pematang Karau",
+  "Kejaksaan Negeri Barito Timur"
+ ],
+ "rumah_sakit": [
+  "RSUD Tamiang Layang",
+  "POLINDES DESA IPU MEA",
+  "POSHYANDU",
+  "UPTD Puskesmas Dayu"
+ ],
+ "klinik": [
+  "POSYANDU DESA IPU MEA",
+  "Puskesmas Pembantu Bagok",
+  "Puskesmas Pembantu Baruyan",
+  "Puskesmas Pembantu Eba Raya",
+  "Puskesmas Pembantu Bantai Napu",
+  "Puskesmas Pembantu Batuah",
+  "Puskesmas Pembantu Gudang Seng",
+  "Puskesmas Pembantu Malintut",
+  "Puskesmas Pembantu Tarinsing",
+  "Puskesmas Pembantu Turan Amis",
+  "Poskesdes Mawani",
+  "Poskesdes Nagaleah",
+  "Poskesdes Sumber Rejo",
+  "Puskesmas Dusun Timur",
+  "Puskesmas Magantis",
+  "Puskesmas Paku",
+  "Puskesmas Pembantu Balawa",
+  "Puskesmas Pembantu Pulau Padang",
+  "Puskesmas Pembantu Pulau Patai",
+  "Puskesmas Pembantu Tewah Pupuh",
+  "Puskesmas Unsum",
+  "Polindes Balawa",
+  "Polindes Wigas Marahati",
+  "Poskesdes Haringen",
+  "Poskesdes Kambitin",
+  "Poskesdes Kandris",
+  "Poskesdes Pulau Padang",
+  "Poskesdes Sumur",
+  "Puskesmas Hayaping",
+  "Puskesmas Telang"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SD Negeri 2 Balawa",
+  "SD Negeri 2 Tamiang Layang",
+  "SD Negeri 4 Tamiang Layang",
+  "SD Negeri 5 Tamiang Layang",
+  "SMP Negeri 3 Tamiang Layang",
+  "SD Negeri 1 Balawa",
+  "SD Negeri 2 Jaar",
+  "SD Negeri Eba Raya",
+  "SD Negeri Hepung Wewai",
+  "SD Negeri Maipe",
+  "SD Negeri Murutuwu",
+  "SD Negeri Sarapat",
+  "SD Negeri Tampu Langit",
+  "SD Negeri Telang Siong",
+  "SMA Negeri 1 Dusun Tengah",
+  "SMA Negeri 1 Patangkep Tutui",
+  "SMP Negeri 2 Raren Batuah",
+  "TK Al-Hidayah",
+  "MTs Negeri Tamiang Layang",
+  "SD Negeri 1 Bentot",
+  "SD Negeri 2 Bentot",
+  "SD Negeri Bagok",
+  "SD Negeri Kambitin",
+  "SD Negeri Sumur",
+  "SMP Negeri 1 Patangkep Tutui",
+  "pps.darussalam (ampah)",
+  "SD Negeri Kandris",
+  "SD Negeri Marahu",
+  "SMP Negeri 2 Benua Lima",
+  "SMP Negeri Satu Atap 1 Paju Epat",
+  "SD Negeri Ipu Mea",
+  "SMP Negeri Satu Atap 2 Paju Epat",
+  "SMK Jajaka Bartim",
+  "SD Negeri 1 Bambulung",
+  "SD Negeri 1 Burum",
+  "SD Negeri 1 Jaar",
+  "SD Negeri 2 Bambulung",
+  "SD Negeri 3 Unsum",
+  "SD Negeri 5 Ampah",
+  "SD Negeri 5 Jaar",
+  "SD Negeri 7 Ampah",
+  "SD Negeri Apar Batu",
+  "SD Negeri Bantai Karau",
+  "SD Negeri Biwan",
+  "SD Negeri Gudang Seng",
+  "SD Negeri Haringen",
+  "SD Negeri Janah Mansiwui",
+  "SD Negeri Kalamus",
+  "SD Negeri Malintut",
+  "SD Negeri Paku Beto",
+  "SD Negeri Pianggu",
+  "SD Negeri Putut Tawuluh",
+  "SD Negeri Simpang Muru Duyung",
+  "SD Negeri Tange Landa",
+  "SD Negeri Tangkan",
+  "SD Negeri Wakatitir",
+  "SD Negeri Wuran",
+  "SMA Negeri 1 Awang Lapai",
+  "SMA Negeri 1 Benua Lima",
+  "SMA Negeri 1 Paku",
+  "SMP Negeri 1 Raren Batuah",
+  "MIN 1 Barito Timur",
+  "SD Negeri Batu Putih",
+  "SD Negeri Katambung",
+  "SD Negeri Netampin",
+  "SMAN 1 - Karusen Jenang",
+  "SMK BETHEL MATARAH",
+  "SMK NEREGI 1 PAKU",
+  "SMP Negeri 1 Awang Lapai",
+  "SMP Negeri 1 Satu Atap Awang",
+  "SMP Negeri 1 Satu Atap Karusen Janang",
+  "SMP Negeri Satu Atap 1 Dusun Tengah"
+ ],
+ "bank": [
+  "Bank Kalteng Cabang Tamiang Layang",
+  "BRI Unit Sabarang"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "RM Doyan Ayam",
+  "RM Gajah Mada",
+  "RM Ummi",
+  "Warung Makan Madoya (B2)"
+ ],
+ "supermarket": [
+  "Pasar Sabtu Desa Wuran",
+  "PASAR BARU DESA IPU MEA",
+  "Penggilingan Padi Sinar Pamona",
+  "Toko Alya Ayunda"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Terminal Ampah",
+  "Terminal Pasar Panas"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Gereja Katolik Santo Petrus Stasi Runggu Raya",
+  "GKE Ekklesia Runggu Raya",
+  "Masjid Agung Ar-Rahman"
+ ]
 }

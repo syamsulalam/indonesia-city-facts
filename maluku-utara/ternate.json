@@ -259,6 +259,232 @@
     "url": "https://id.wikipedia.org/wiki/Kota_Ternate",
     "catatan": ""
    }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Ternate",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "Plaza Gamalama",
+  "Muara mart"
+ ],
+ "gedung_perkantoran": [
+  "Kanwil Ditjen Perbendaharaan Provinsi Maluku Utara",
+  "Jatiland Mall"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Corner Place",
+  "Hotel Austine Ternate",
+  "Batik hotel",
+  "Bukit Pelangi",
+  "Emerald Hotel",
+  "Hotel Nirwana",
+  "Hotel Nusantara",
+  "Royal Resto Hotel",
+  "Boulivard ternate",
+  "Forum hotel",
+  "Home Stay ABZ Abbaz",
+  "Hotel & Resto",
+  "Hotel Menara Archie",
+  "RedDoors Falajawa",
+  "Ternate City Hotel",
+  "Villa Ma'Rasai"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Pelayanan Pebendaharaan Negara Ternate",
+  "KPP Ternate",
+  "PPN Ternate",
+  "Agraria & Tata Ruang Kota Ternate",
+  "Badan Pusat Statistik (BPS) Maluku Utara",
+  "Balai Karantina Pertanian",
+  "BPN Kota Ternate",
+  "DISNAKER Kota Ternate",
+  "Kantor Imigrasi Ternate",
+  "Kantor Lurah Makassar Barat",
+  "Kantor Lurah Stadion",
+  "Kanwil BPN Maluku Utara",
+  "Kanwil Ditjen Perbendaharaan Provinsi Maluku Utara",
+  "KUA Ternate Tengah",
+  "Pos pengamatan gunungapi Gamalama",
+  "Kantor Lurah Loto",
+  "Walikota Ternate"
+ ],
+ "rumah_sakit": [
+  "RSUD Dr. Chasan Boesoirie",
+  "RS Dharma Ibu",
+  "RS Islam Ternate",
+  "RS Medika Harifalm",
+  "RS Prima Ternate",
+  "RS TNI AD Ternate",
+  "RSU Dr Chasan Boesoirie",
+  "RS. TENTARA",
+  "Dharma Ibu Hospital"
+ ],
+ "klinik": [
+  "Posyandu Cempaka Putih",
+  "Asa Laboratorium Klinik",
+  "Puskesmas Kota",
+  "Rumah Sakit Kota Ternate"
+ ],
+ "kampus": [
+  "Khairun University",
+  "Universitas Khairun",
+  "IAIN Ternate",
+  "Balai Latihan Kerja Vokasi Ternate",
+  "Hairun"
+ ],
+ "sekolah": [
+  "Sekolah Luar Biasa Negeri Sasa Ternate",
+  "MAN 1 Ternate",
+  "SMA Negeri 3 Kota Ternate",
+  "SMK Negeri 4 Ternate",
+  "SD Tifore",
+  "SMA Negeri 1 Kota Ternate",
+  "SMA Negeri 10 Kota Ternate",
+  "SMA Negeri 2 Kota Ternate",
+  "SMA Negeri 4 Kota Ternate",
+  "SMA Negeri 4 Ternate",
+  "SMA Negeri 5 Kota Ternate",
+  "SMA Negeri 6 Kota Ternate",
+  "SMA Negeri 7 Kota Ternate",
+  "SMA Negeri 8 Kota Ternate",
+  "SMA Negeri 9 Kota Ternate",
+  "SMK Negeri 1 Kota Ternate",
+  "SMK Negeri 2 Ternate",
+  "SMK Negeri 3 Ternate",
+  "SMK Negeri 5 Kota Ternate",
+  "SMP Negeri 5 Ternate",
+  "SMP Negeri 7 Ternate",
+  "SMP Tifore",
+  "SD Sub GGM Tifure",
+  "SDN 04 Kota Ternate"
+ ],
+ "bank": [
+  "Bank BNI",
+  "Bank Indonesia",
+  "Bank Mandiri",
+  "Bank syariah",
+  "BSI",
+  "Mandrin"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Kablakang",
+  "Nila bakar barokah",
+  "Bukit Bintang Rumah Makan",
+  "Lamami - cafe Argentino",
+  "OUTLET HABIBI VAPE TERNATE",
+  "Pak RT Resto",
+  "Pink Resto Cafe",
+  "Red Star Resto",
+  "Akustik",
+  "D'premiere",
+  "Floridas",
+  "RM. Jailolo",
+  "Sate maryam-1",
+  "Warung Bagdad",
+  "Warung Pasar Ikan",
+  "Warung Tita"
+ ],
+ "supermarket": [
+  "Toko Nabila",
+  "Hypermart",
+  "Dua Sekawan",
+  "Multi Mart"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Sultan Babullah",
+  "Pelabuhan Dufa Dufa"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Stadion Gelora Kie raha",
+  "Lapangan",
+  "Malut United Sport Centre"
+ ],
+ "tempat_ibadah_besar": []
 }

@@ -235,6 +235,234 @@
     "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=06&pemda=12",
     "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
    }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Ogan_Ilir",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "Toko Badri",
+  "Toko Herman",
+  "Raja Toko",
+  "Toko 4 Raja",
+  "Toko Evan",
+  "Toko H. KUtni",
+  "Toko Violeta Yasmin",
+  "Warung Ibu Lisnawati",
+  "Warung Pak Umar"
+ ],
+ "gedung_perkantoran": [
+  "Kantor POS Tanjung Raja",
+  "Kantor Desa Pulau Negara",
+  "Waskita Sriwijaya Tol"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Perumahan Kostrad Agus Pratama",
+  "Villa Mercy"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Desa Pulau Negara",
+  "Balai Desa Tambang Rambang",
+  "Eks. Pengadilan OKI",
+  "Gedung Birokrat",
+  "Pemda Lama Ogan Ilir"
+ ],
+ "rumah_sakit": [
+  "RS Ar-Royyan",
+  "RS Umum Daerah Kabupaten Ogan Ilir",
+  "RS Umum Mahyuzahra",
+  "Puskesmas Timbangan",
+  "Rumah Sakit Ar Royyan"
+ ],
+ "klinik": [
+  "Klinik Unsri",
+  "Puskemas Tanjung Raja",
+  "BIDAN ERAMAWATI"
+ ],
+ "kampus": [
+  "Universitas Sriwijaya",
+  "Gedung B Ilmu Komunikasi",
+  "Gedung FISIP",
+  "Auditorium",
+  "Auditorium FE Unsri",
+  "Fakultas Ekonomi Unsri",
+  "Fakultas Kedokteran Unsri",
+  "Fakultas Kesehatan Masyarakat Unsri",
+  "Fakultas Pertanian Unsri",
+  "Fakultas Teknik Unsri",
+  "Gedung LPPM Unsri",
+  "Student Center"
+ ],
+ "sekolah": [
+  "SD Negeri 3 Tanjung Raja",
+  "MTs Negeri 2 Ogan Ilir",
+  "SD Negeri 5 Tanjung Raja",
+  "SD Negeri 7 Tanjung Raja",
+  "SMP Negeri 1 Tanjung Raja",
+  "SD Negeri 16 Tanjung Raja",
+  "SD Negeri 20 Tanjung Raja",
+  "SMA Negeri 1 Tanjung Raja",
+  "SMA Muhammadiyah Tanjung Raja",
+  "SMK Muhammadiyah Tanjung Raja",
+  "SD Negeri 02 Pemulutan",
+  "SD Negeri 14 Pemulutan",
+  "SD Negeri 15 Pemulutan",
+  "SMA Negeri 1 Indralaya",
+  "SMA Negeri 1 Pemulutan",
+  "SMP Muhammadiyah Tanjung Raja",
+  "Pondok Pesantren Al-Ittifaqiah Indralaya",
+  "SMK PGRI Tanjung Raja",
+  "SDIT Robbani",
+  "SDN 83 PRABUMULIH",
+  "Sman 1 Indralaya Utara",
+  "SMAN 1 Payaraman",
+  "SMAN 1 Tanjung Batu",
+  "SMAN 2 Tanjung Raja",
+  "SMK Negeri 1 Indralaya Selatan",
+  "SMP Cinta Manis",
+  "SMP Negeri 1 Indralaya Selatan"
+ ],
+ "bank": [
+  "Bank Sumsel, Tanjung Raja",
+  "Mandala",
+  "Bank BRI",
+  "PT Bank Cinta Manis Agroloka",
+  "Serasan Setunggal"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "CFC",
+  "Bakau Kedai",
+  "Gado-gado & Pindang Cakok",
+  "Khasanah Bundo",
+  "KNA Coffe",
+  "Lintau Buo",
+  "Mang Model",
+  "Minang Saiyo",
+  "Rocket Chiken",
+  "Warung Bakso Om Suprek",
+  "Warung Nasi Dewi",
+  "Warung Nasi JAMILA",
+  "Warung Pindang Senna",
+  "Warung Sate & Gorengan",
+  "Warung Wonogiri",
+  "WR Gado2 Buk Suk",
+  "Es Kocok Nayla",
+  "Hanida",
+  "Kedai Kopi Sarjana",
+  "Kios Icha",
+  "Merpati 14",
+  "Mini Resto Pemadam Kelaparan",
+  "Ragil",
+  "RM Lasehan Tjg. Bulan",
+  "RM Pagi Sore",
+  "Rocket Chicken",
+  "Sudi Mampir",
+  "Suka Cinta Ogan Ilir",
+  "Ulan Dewi",
+  "Warung Bakso Mas Lar",
+  "Warung Bu Kunting",
+  "Warung Pindang Mat Kasih"
+ ],
+ "supermarket": [
+  "CV. KARYA PRIMA",
+  "Pasar Betung",
+  "Pasar Jum'at Seri Kembang OI",
+  "Pasar Payaraman",
+  "Simpang Empat Desa Seri Kembang OI",
+  "SRC Azam Betung"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Payakabung",
+  "Indralaya"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Agung An-Nur"
+ ]
 }

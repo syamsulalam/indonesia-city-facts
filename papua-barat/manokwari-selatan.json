@@ -219,6 +219,118 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Manokwari_Selatan",
     "catatan": ""
    }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Manokwari_Selatan",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "Kantor Distrik Oransbari",
+  "Balai Desa Kobray",
+  "kantor distrik ransiki",
+  "Kantor Kepala Kampung Abresso",
+  "Kantor Bupati Manokwari Selatan",
+  "Kantor DPRD Manokwari Selatan"
+ ],
+ "rumah_sakit": [
+  "RS Umum Elia Waran",
+  "Rumah Sakit Oransbari"
+ ],
+ "klinik": [
+  "Puskesmas Ransiki"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "Kantor Distrik Oransbari",
+  "SD Inpres 37 Abresso",
+  "SD Inpres Sidomulyo Oransbari",
+  "SD YPPK 03 Ransiki",
+  "SMA N 1 Ransiki",
+  "SMP Negeri 01 Oransbari",
+  "SMP N RANSIKI",
+  "SMA Negeri Momiwaren",
+  "SMA Negeri Oransbari",
+  "SD YPPK Oransbari",
+  "SD Inpres Margomulyo Oransbari"
+ ],
+ "bank": [
+  "BRI",
+  "Bank Papua Ransiki"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Rumah Makan Mangga Dua",
+  "DEPOT CITRA",
+  "Warung Sawah"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Ransiki",
+  "Nenei",
+  "Bandar Udara Waren",
+  "Lapangan Terbang Momi"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "GOR olahraga ransiki",
+  "Ranch"
+ ],
+ "tempat_ibadah_besar": []
 }

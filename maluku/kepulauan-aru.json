@@ -211,6 +211,313 @@
     "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=25&pemda=08",
     "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Kepulauan_Aru",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Dewan Perwakilan Rakyat Daerah"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Mazda"
+ ],
+ "gedung_pemerintah": [
+  "Badan Penanggulangan Bencana Daerah",
+  "Badan Kepegawaian dan Pengembangan Sumber Daya Manusia",
+  "Dinas Kesehatan",
+  "Dinas Pemuda dan Olahraga",
+  "Dinas Perikanan",
+  "Sekretariat DPRD",
+  "Badan Kesatuan Bangsa dan Politik",
+  "Badan Pendapatan Daerah",
+  "Badan Pengelolaan Keuangan dan Aset Daerah",
+  "Badan Perencanaan, Penelitian dan Pengembangan",
+  "Badan Pusat Statistik Kepulauan Aru",
+  "Bagian Pengadaan Barang dan Jasa",
+  "Balali Penyuluh Pertanian Kecamatan Pulau-Pulau Aru",
+  "Dinas Koperasi dan Usaha Mikro",
+  "Dinas Pariwisata dan Ekonomi Kreatif",
+  "Dinas Pemberdayaan Masyarakat dan Desa",
+  "Dinas Penanaman Modan dan Pelayanan Terpadu Satu Pintu",
+  "Dinas Pendidikan dan Kebudayaan",
+  "Dinas Pengendalian Penduduk dan Keluarga Berencana",
+  "Dinas Perdagangan dan Perindustrian",
+  "Dinas Perhubungan",
+  "Dinas Pertanian",
+  "Dinas Perumahan dan Kawasan Permukiman",
+  "Dinas Transmigrasi dan Tenaga Kerja",
+  "Inspektorat",
+  "Kantor Bupati Kepulauan Aru",
+  "Kantor Kecamatan Aru Selatan",
+  "Kantor Kecamatan Aru Selatan Timur",
+  "Kantor Kecamatan Aru Selatan Utara",
+  "Kantor Kecamatan Aru Tengah",
+  "Kantor Kecamatan Aru Tengah Selatan",
+  "Kantor Kecamatan Aru Tengah Timur",
+  "Kantor Kecamatan Aru Utara",
+  "Kantor Kecamatan Sir-Sir",
+  "Kelurahan Siwalima",
+  "Satuan Polisi Pamong Praja",
+  "Sekretariat Daerah",
+  "UPTD Pengelolaan Sampah",
+  "Badan Pengelola Perbatasan Daerah",
+  "Badan Pusat Statistik",
+  "Bagian Administrasi Kesejahteraan Rakyat Setda",
+  "Bagian Administrasi Pembangunan Setda",
+  "Bagian Hukum Setda",
+  "Bagian Kerjasama Setda",
+  "Bagian Organisasi Setda",
+  "Bagian Perekonomian Setda",
+  "Bagian Protokoler dan Komunikasi Pimpinan Setda",
+  "Bagian Tata Pemerintahan Setda",
+  "Bagian Umum Setda",
+  "Balai Desa Lau-Lau",
+  "Balai Desa Tasinwaha",
+  "Balai Penyuluh Pertanian Aru Selatan Timur",
+  "Balai Penyuluh Pertanian Kecamatan Aru Selatan Utara",
+  "Balai Penyuluh Pertanian Kecamatan Aru Tengah",
+  "Balai Penyuluh Pertanian Kecamatan Aru Tengah Selatan",
+  "Balai Penyuluh Pertanian Kecamatan Aru Utara",
+  "Balai Penyuluh Pertanian Kecamatan Aru Utara Timur",
+  "Balai Penyuluh Pertanian Kecamatan Pulau-Pulau Aru",
+  "Balai Penyuluh Pertanian Kecamatan Sir-Sir",
+  "Dinas Kependudukan dan Pencatatan Sipil",
+  "Dinas Ketahanan Pangan",
+  "Dinas Komunikasi dan informatika",
+  "Dinas Kumunikasi dan Informatika",
+  "Dinas Lingkungan Hidup",
+  "Dinas Pekerjaan Umum dan Penataan Ruang",
+  "Dinas Pemadam Kebakaran dan Penyelamatan",
+  "Dinas Pemberdayaan Perempuan dan Perlindungan Anak",
+  "Dinas Penanaman Modal dan Pelayanan Terpadu Satu Pintu",
+  "Dinas Perpustakaan dan Kearsipan",
+  "DInas Sosial",
+  "Gedung DPRD",
+  "Kantor Desa Doka TImur",
+  "Kantor Desa Gorar",
+  "Kantor Desa Karangguli",
+  "Kantor Desa Lutur",
+  "Kantor Desa Ngaiguli",
+  "Kantor Desa Selibatabata",
+  "Kantor Desa Ujir",
+  "Kantor Kecamatan Aru Utara Timur",
+  "Kecamatan Pulau-Pulau Aru",
+  "Kelurahan Galay Dubu",
+  "UPTB Pasar Jargaria",
+  "UPTD Penyelenggara Jasa Kapal",
+  "Balai Penyuluh Pertanian Kecamatan Aru Tengah Timur",
+  "Kantor Balai Desa Wokam",
+  "Kantor Desa Algadang",
+  "Kantor Desa Dosinamalau",
+  "Kantor Desa Jorang",
+  "Kantor Desa Selilau",
+  "Kantor Desa Tungu",
+  "Dewan Perwakilan Rakyat Daerah"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Cendrawasih Dobo",
+  "RSUD Cenderawasih Dobo",
+  "Puskesmas Kobadangar",
+  "Puskesmas Lorang",
+  "Puskesmas Pattydjalabil",
+  "Puskesmas Perawatan Benjina",
+  "Puskesmas Rawat Inap Jerol",
+  "Puskesmas Rawat Inap Meror",
+  "Puskesmas Rawat Inap Penambulai",
+  "Puskesmas Rawat Inap Rebi",
+  "Puskesmas Siwalima",
+  "Puskesmas Tabarfane",
+  "Polindes Wahayum",
+  "Poskesdes Gorar",
+  "Poskesdes Kobraur",
+  "Poskesdes Papakula Besar",
+  "Posyandu Belakang Wamar",
+  "Posyandu Marfenfen",
+  "Posyandu Maririmar",
+  "Puseksemas Perawatan Longgar Apara",
+  "Puskesdes Nafar",
+  "Puskesmas Batugoyang",
+  "Puskesmas Dokabarat",
+  "Puskesmas Gomarmeti",
+  "Puskesmas Jambu Air",
+  "Puskesmas Kalar-Kalar",
+  "Puskesmas Karaway",
+  "Puskesmas Kobamar",
+  "Puskesmas Leting",
+  "Puskesmas Lutur",
+  "Puskesmas Marlasi",
+  "Puskesmas Ngaibor",
+  "Puskesmas Perawatan Mesiang",
+  "Puskesmas Popjetur",
+  "Puskesmas Rawat Inap Kabalsiang Benjuring",
+  "Puskesmas Rawat Inap Koijabi",
+  "Puskesmas rawat Inap Warialau",
+  "Puskesmas Ujir",
+  "Puskesmas Wakua",
+  "Pustu Durjela",
+  "Pustu Fatlabata",
+  "Pustu Fatujuring",
+  "Pustu Foket",
+  "Pustu Jabulenga",
+  "Pustu Jelia",
+  "Pustu Jerol",
+  "Pustu Jerwatu",
+  "Pustu Jorang",
+  "Pustu Kaiwabar",
+  "Pustu Kobror",
+  "Pustu Kolaha",
+  "Pustu Londe",
+  "Pustu Lor-Lor",
+  "Pustu Maekor",
+  "Pustu Ngaiguli",
+  "Pustu Salarem",
+  "Pustu Samang",
+  "Pustu Selibata-Bata",
+  "Pustu Selmona",
+  "Pustu Tasinwaha",
+  "Pustu Tunguwatu",
+  "Pustu Warjukur",
+  "Pustu Wokam",
+  "Ruang Bersalin Basada",
+  "Puskesmas Dobo"
+ ],
+ "klinik": [
+  "Pustu Dosimar"
+ ],
+ "kampus": [
+  "MI Al Hudzaifah Dobo",
+  "MTs Basuki Rahmat Dobo",
+  "MTs Muhammadiyah Dobo",
+  "SD Al-Hilal Wahayum",
+  "SD Inpres 4 Dobo",
+  "SD Inpres 5 Dobo",
+  "SD Inpres Marlasi",
+  "SD Inpres Rabiajala",
+  "SD Kristen 1 Dobo",
+  "SD Kristen Balatan",
+  "SD Kristen Durjela",
+  "SD Kristen Foket",
+  "SD Kristen Kalar-Kalar",
+  "SD Kristen Maekor",
+  "SD Kristen Wakua",
+  "SD Kristen Warloy",
+  "SD Muhammadiyah Dobo",
+  "SD Naskat Wafan",
+  "SD Negeri 1 Dobo",
+  "SD Negeri 2 Dobo",
+  "SD Negeri 3 Dobo",
+  "SD Negeri 6 Dobo",
+  "SD Negeri 7 Dobo",
+  "SD Negeri Gomarmeti",
+  "SD Negeri Gorar",
+  "SD Negeri Gwamar Dobo",
+  "SD Negeri Jerwatu",
+  "SD Negeri Kabofin",
+  "SD Negeri Marlasi",
+  "SD Negeri Salarem",
+  "SD Negeri Walay",
+  "SD Negeri Warialau",
+  "SD Yos Sudarso 1 Dobo",
+  "SD Yos Sudarso 2 Dobo",
+  "SMA Muhammadiyah Dobo",
+  "SMA Negeri 4 Kabalsiang Benjuring",
+  "SMK Arafura Dobo",
+  "SMP Jeljakaka Dobo",
+  "SMP Kristen 1 Dobo",
+  "SMP Kristen 5 Maekor",
+  "SMP Naskat Beltubur",
+  "SMP Negeri 1 Dobo",
+  "SMP Negeri 10 Ngaibor",
+  "SMP Negeri 2 Dobo",
+  "SMP Negeri 4 Marlasi",
+  "SMP Negeri 7 Batugoyang",
+  "SMP Negeri 9 Rebi",
+  "SMP Negeri Gwamar Dobo",
+  "SMP Yos Sudarso Dobo",
+  "SD Kristen Wangel",
+  "SD Negeri 8 Dobo",
+  "SMA Yos Sudarso Dobo",
+  "SMP Naskat Kabalsiang Benjuring"
+ ],
+ "sekolah": [],
+ "bank": [
+  "BRI"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Naqila Cake Cafe",
+  "RM. Gloria",
+  "RM. Nusantara Food"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Dobo",
+  "Bandar Udara Benjina",
+  "Bandar Udara Aru"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

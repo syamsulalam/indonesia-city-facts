@@ -251,6 +251,389 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Sikka",
     "catatan": ""
    }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Sikka",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "Pasar"
+ ],
+ "gedung_perkantoran": [
+  "Kantor BPD",
+  "Kantor BPD Timutawa"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "CAPA Maumere Resort",
+  "Coconut Garden Beach Resort",
+  "Amrita",
+  "Capa Resort Maumere",
+  "Bamboo House (Peginapan)",
+  "Budi Sun Dive Resort",
+  "La Paga",
+  "Sea World Club Hotel",
+  "Wailiti",
+  "Ankermi",
+  "Beng Goan (1+2)",
+  "Bogor",
+  "Gading",
+  "Gardena",
+  "Go Hotel",
+  "Inna's Homestay",
+  "Lareska",
+  "Lokaria Indah",
+  "Mathilda",
+  "Merlin Hotel",
+  "Permata Sari",
+  "Wini Rai I",
+  "Wini Rai II"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Desa Tuwa",
+  "KANTOR BPD",
+  "Kantor Kecamatan Magepanda",
+  "Kantor Desa Detubinga",
+  "Kantor Desa Kolisia B",
+  "Kantor Desa Parabubu",
+  "Kantor Desa Bu Watuweti",
+  "Kantor desa Loke",
+  "Kantor Desa Napugera",
+  "Kantor Desa Wolorega",
+  "Kantor Kecamatan Tanah Wawo",
+  "Kantor Balai penyuluhan kecamatan",
+  "Kantor Desa Koro Bhera",
+  "Kantor Desa Ladobewa",
+  "Kantor Desa Renggarasi",
+  "Kantor Desa Wolodhesa",
+  "Badan Perwakilan Desa (BPK)",
+  "Kantor BPD Bu Watuweti",
+  "Kantor BPD Desa Wolodhesa",
+  "Kantor Desa Bhera",
+  "Kantor desa persiapan Desa Bu Nuapuu",
+  "Kantor Desa Reroroja",
+  "Kantor Kecamatan Mego",
+  "Kantor BPD Desa Renggarasi",
+  "kantor desa",
+  "Kantor Desa Magepanda",
+  "Imigration",
+  "Kantor Camat Paga",
+  "Kantor Desa Timutawa",
+  "BPP Paga",
+  "Kantor desa persiapan",
+  "Kantor PLN Paga",
+  "KUA Paga",
+  "Kantor Desa Gera",
+  "Kantor desa paga",
+  "UPTD Pendidikan dan Kebudayaan Paga",
+  "Kantor Desa Masebewa",
+  "Kantor Desa Persiapan Aebubu",
+  "Kantor Desa Persiapan Leguwoda",
+  "Kantor Desa Persiapan Lowolabo",
+  "Kantor Desa Persiapan Rega Puu Waturesa",
+  "Kantor BPD Desa Bhera",
+  "Kantor KSOP Kelas IV Laurentius Say",
+  "Kantor PLKB",
+  "Kantor PLN Lekebai",
+  "Kantor UPTD Pendidikan"
+ ],
+ "rumah_sakit": [
+  "RS Umum St. Gabriel Kewapante Sikka",
+  "RS St Elizabeth Lela",
+  "RS Umum Dr TC Hillers Maumere",
+  "RS Mini Masebewa"
+ ],
+ "klinik": [
+  "Pustu Gaikiu",
+  "Posyandu Fata",
+  "Poskesdes",
+  "Posyandu Pemopombo 2",
+  "Posyandu Ratebajo",
+  "Pustu Korobhera",
+  "Polindes Ratetegu",
+  "Poskesdes Done",
+  "POSKESDES PARABUBU",
+  "Posyandu",
+  "Posyandu + paud",
+  "Posyandu dan PAUD Mbeja",
+  "Posyandu Ratetegu",
+  "Posyandu Watu Wa",
+  "Posyandu Woloboa",
+  "Puskesmas Wolorea",
+  "Pustu",
+  "Polindes",
+  "Poskesdes detunggawa",
+  "Poskesdes Loke",
+  "Posyandu + PAUD Au Pase",
+  "Posyandu + paud Leda Baga",
+  "Posyandu dan PAUD Rejo",
+  "Posyandu dan PAUD Waturesa",
+  "Posyandu Faipanda dan PAUD",
+  "Posyandu Ladobewa",
+  "Posyandu Nawuteu",
+  "Posyandu tugumuri",
+  "Posyandu Wolobela",
+  "posyandu woloone",
+  "Posyandu Wolosoko",
+  "Puskesdes Bhana",
+  "Puskesmas Feondari",
+  "Rumah Inap Bersalin Puskesmas Wolofeo",
+  "Polindes Magepanda",
+  "Polindes Nuaria",
+  "Polindes Wolodhesa",
+  "Posyandu & paud dusun Liafua",
+  "Posyandu Gaikiu",
+  "Posyandu Koro",
+  "Posyandu Nuaria",
+  "Posyandu Ratebito",
+  "Posyandu tanamerah",
+  "Posyandu Wolomage",
+  "Posyandu Wolosaga, Paud Tunas Harapan",
+  "Puskesmas Rawat Jalan Kec. Tanah Wawo",
+  "Pustu Feondari",
+  "Pustu Nuaria",
+  "Lab Puskesmas Wolofeo",
+  "Posyandu Endo",
+  "Posyandu Kisa",
+  "Posyandu pembantu Ratelabu",
+  "Posyandu Watuteke dan PAUD",
+  "Puskesmas",
+  "Pustu Kisa",
+  "Rawat Inap Umum Puskesmas Wolofeo",
+  "polindes liakutu",
+  "Posyandu dan PAUD Tunas Harapan",
+  "Posyandu Sokowaga",
+  "Posyandu woloara",
+  "Posyandu Wolojita",
+  "Polindes Parabubu",
+  "Posyandu Wara",
+  "Puskesmas Paga",
+  "Polindes Dungan",
+  "Polindes Ekko",
+  "Posyandu Aebubu",
+  "Posyandu Bubuk",
+  "Posyandu Dungan",
+  "Posyandu Ekko",
+  "Poskesdes Desa Liakutu",
+  "Posyandu Ratenggoma",
+  "Puskesmas Lekebai",
+  "PAUD dan Posyandu Bunda Maria Bistio",
+  "PAUD dan Posyandu Kober St. Lusiana Masebewa",
+  "PAUD dan Posyandu Melati Tanangalu",
+  "Polindes Masebewa",
+  "Poskesdes Ratekalo",
+  "Posyandu Dusun Nualolo",
+  "Posyandu Jitabewa",
+  "Posyandu Ratekalo",
+  "Posyandu Tanahli",
+  "Pustu lama Masebewa",
+  "Pustu Masebewa"
+ ],
+ "kampus": [
+  "Universitas Terbuka",
+  "Sekolah Tinggi Filsafat Katolik Ledalero",
+  "Universitas Nusa Nipa"
+ ],
+ "sekolah": [
+  "SDK Wolooja",
+  "smpk st maria imakulata",
+  "SMAN 1 Magepanda",
+  "SDK Paipenga",
+  "SDK Woloone",
+  "SD Inpres Duli",
+  "SD Negeri Wololangga",
+  "SD Rate Kombo",
+  "SDI Ladubewa",
+  "SDK Wolofeo",
+  "SDN AEBARA",
+  "SDN Wolorea",
+  "SMP NEGRI 3 PAGA MASE",
+  "SD Inpres Waturesa",
+  "SD Inpres Welafole",
+  "SDI Kolisia",
+  "SDI Mbiramboa Rejo",
+  "sdi wolondeto",
+  "SDK 010 Paga",
+  "SDK Nua Bhana",
+  "SDK Wolobela",
+  "SDN Gaikiu",
+  "SDI Duli (SD lama)",
+  "SDK Nuaria",
+  "SDN VII MANUKAKO",
+  "SLTP Negeri II Mego",
+  "SLTP Satu Atap Kolisia",
+  "SDI Mageloo",
+  "sdi wolobheto",
+  "SDK Feondari",
+  "SDK Mokekapa",
+  "SDK Wolondeto",
+  "SDK Wolowajo",
+  "SMPK Maria Gunung Karmel",
+  "SD Negeri Wara",
+  "SDI Woloara",
+  "SDK Aebubu",
+  "SMPK Pancasila Lekebai",
+  "SD Inpres Lowolabo",
+  "SD Inpres Paga",
+  "SD Inpres Wara",
+  "SMAK Alvares",
+  "SMP N Satap Wara",
+  "SMP PGRI 3",
+  "SMPK Alvares",
+  "SMPN 1 Mego",
+  "SD Inpres Dungan",
+  "SD Inpres Key",
+  "SD Inpres Nuaria",
+  "SMK St. Markus",
+  "SDI Datukopi",
+  "SDN 4 Tubumuri",
+  "SMP N 2 Paga",
+  "SD Inpres Batukuku",
+  "SD Inpres Bistio",
+  "SD Inpres Magepanda",
+  "SD Inpres Tanangalu",
+  "SDK 016 Lekebai",
+  "SDK 034 Masebewa",
+  "SDK Datuleda",
+  "SDK Magepanda",
+  "SDN 304 AEREA",
+  "SMA Negeri 1 Roledelu Paga",
+  "SMP Swasta Tananuwa Masebewa",
+  "SD 1 Habiratin",
+  "SMA Negeri 1 Talibura",
+  "SMK Negeri Talibura",
+  "SD Inpres Faipanda",
+  "SD Inpres Ratekalo",
+  "SDI Patisomba",
+  "SDN 33 Kojadoi",
+  "SDN Paruman 01",
+  "SDN Paruman 02",
+  "SMK Pelayaran Yappen",
+  "SMPN 4 Maumere"
+ ],
+ "bank": [
+  "Bank NTT",
+  "BRI",
+  "Pegadaian Paga",
+  "BNI",
+  "BRI Unit Paga",
+  "Bank BNI"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Flaviano Kitchen",
+  "Bunda",
+  "Flamboyan Fish Seafood",
+  "Madona",
+  "Pasar Senja",
+  "Sunrise",
+  "Wares 77",
+  "Warung Makan",
+  "Big Gong",
+  "Central",
+  "Chany",
+  "Golden Fish",
+  "Jakarta Ikan Bakar",
+  "Lokaria Indah",
+  "Ratu Shin",
+  "Restaurant",
+  "RESTO 78",
+  "Sante Sante",
+  "Sea World Club",
+  "Tanjung Kolisia Cafe",
+  "Warung Dahlia",
+  "Warung Makan Koka 99",
+  "Warung Mama Dita",
+  "Warung tadanong"
+ ],
+ "supermarket": [
+  "Barata",
+  "Roxy"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Terminal Lokarya",
+  "Terminal Madawat",
+  "Bandar Udara Fransiskus Xaverius Seda",
+  "Terminal Penumpang Pelabuhan Maumere"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

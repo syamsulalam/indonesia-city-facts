@@ -243,6 +243,226 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Indramayu",
     "catatan": ""
    }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_pusat_perbelanjaan_di_Jakarta",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Indramayu",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "Mall Indramayu",
+  "Yogya"
+ ],
+ "gedung_perkantoran": [
+  "Aulia Fotocopy",
+  "Kantor Kuwu Larangan Jambe",
+  "TPI Eretan Kulon"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Aneka Baru",
+  "Prambanan",
+  "Sejahtera Abadi"
+ ],
+ "gedung_pemerintah": [
+  "Desa Cipancuh",
+  "KANTOR DESA SUMBERJAYA KROYA",
+  "Kantor Kuwu Rancajawat",
+  "Kantor Bupati Indramayu",
+  "Kantor Camat Haurgeulis",
+  "Kantor Desa Kopyah",
+  "Kantor Balai Desa Nunuk",
+  "Kantor Desa Bogor",
+  "Linggajati"
+ ],
+ "rumah_sakit": [
+  "RS Umum Bhayangkara Indramayu",
+  "RS Mitra Plumbon Indramayu",
+  "RS Umum Pertamina Balongan Indramayu",
+  "RS Umum Daerah Kabupaten Indramayu",
+  "RS Syahid Al Irsyad",
+  "RS Islam Zam-Zam Muhammadiyah Jatibarang",
+  "RS Ibu dan Anak Irhamna Indramayu",
+  "RS Sentra Medika Langut",
+  "RS Mitra Plumbon Patrol",
+  "RS Umum Daerah Mursid Ibnu Syafiuddin",
+  "RS Umum Daerah M. A. Sentot Patrol",
+  "RS Umum MM Indramayu",
+  "RSUD Indramayu",
+  "KLINIK UTAMA TERATAI BUNDA",
+  "RS. Zamzam"
+ ],
+ "klinik": [
+  "Puskesmas Kopyah",
+  "UPTD Puskesmas Kedokanbunder"
+ ],
+ "kampus": [
+  "RA Al-Jannah Gabuswetan",
+  "Stikes Yasindra"
+ ],
+ "sekolah": [
+  "SDN Rancajawat 1",
+  "SDN Rancajawat 2",
+  "SMP Negeri 2 Tukdana",
+  "SDN Kliwed 1",
+  "Ma'had Al-Zaytun",
+  "SMK Teladan Kertasemaya",
+  "SMP PGRI Kedokan Bunder",
+  "SMPN 2 Sindang, Indramayu",
+  "SDN 2 Jatibarang",
+  "SDN 3 Jatibarang",
+  "SMP Negeri 1 Gabuswetan",
+  "SMPN 3 Jatibarang",
+  "Diniyah Takmiliyah Awaliyah",
+  "MDTA Tarbiya Wata'lim",
+  "SD Negeri 1 Kopyah",
+  "SD Negeri 2 Kopyah",
+  "SDN 2 Linggajati",
+  "SDN BALONGAN I & IV",
+  "SDN Walahar",
+  "SMA Negeri 1 Anjatan",
+  "SMAN 1 Sindang, Indramayu",
+  "SMP Negeri 1 Anjatan",
+  "SMPN I Jatibarang"
+ ],
+ "bank": [
+  "BRI Unit Gadel",
+  "Agen BRILink Mobile",
+  "KCP bjb - Samsat Otlet"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Doyan Ayam Sukagumiwang, Indramayu",
+  "Bakso Mas Edi",
+  "Rm. Empat Saudara",
+  "Warkop Abah",
+  "Warung Bi Endut/Ma Ayi",
+  "Kantin Politeknik Negeri Indramayu",
+  "Tahu Sumedang Nurohman",
+  "coba",
+  "Warung Nasi Mimi"
+ ],
+ "supermarket": [
+  "Toko Fahril",
+  "TOKO DAGING MU'JIZAT INDONESIA",
+  "Sinar Jaya",
+  "Surya"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Cilegeh",
+  "Haurgeulis",
+  "Jatibarang",
+  "Kadokangabus",
+  "Kertasemaya",
+  "Telagasari",
+  "Terisi",
+  "Terminal Bus Jatibarang",
+  "Terminal Antarkota Indramayu",
+  "Terminal bis \"Karawang Indah\"",
+  "Terminal Dalam Kota",
+  "Terminal Patrol"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Area GOR Singalodra",
+  "GOR Singalodra",
+  "Stadion dan Kolam Renang Tridaya",
+  "Stadion Tridaya"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Indramayu",
+  "Masjid Raya Haurgeulis"
+ ]
 }

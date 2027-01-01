@@ -259,6 +259,206 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Pacitan",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Pacitan",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Mini Timur Diknas"
+ ],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Balai Desa Kledung",
+  "Plasa Telkom Pacitan"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Srikandi",
+  "IstanaOmbak Eco Resort",
+  "Desa Limasan Retreat",
+  "Harry's Ocean House",
+  "Melody bungalows",
+  "Prapto Homestay",
+  "Harrys Ocean House 2 (It’s here, right place)",
+  "Hotel Graha Prima",
+  "Hotel HBB",
+  "Hotel Manggala Syariah",
+  "Hotel Permata",
+  "Hotel Prasasti",
+  "Hotel Surya Dharma",
+  "Villa Hembers surf camp"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Pertanahan Kabupaten Pacitan (Kementerian Agraria dan Tata Ruang / Badan Pertanahan Nasional Republik Indonesia)",
+  "Kantor Bupati Pacitan",
+  "Kantor Desa Kebonagung",
+  "Kantor Kecamatan Kebonagung",
+  "Kantor Kecamatan Ngadirojo Lorok",
+  "Kantor Kecamatan Pacitan",
+  "Balai Desa Nanggungan",
+  "Dinas Kependudukan dan Pencatatan Sipil Kab. Pacitan",
+  "Dinas Ketahanan Pangan dan Pertanian",
+  "Dinas Pendidikan Pacitan",
+  "Kantor Desa Nanggungan",
+  "Kantor Desa Ngadirojo",
+  "Kantor Desa Widoro",
+  "Balaikota Lorok",
+  "BAPPEDA Kab. Pacitan",
+  "BKD Kab. Pacitan",
+  "Kantor DPRD Kab. Pacitan",
+  "Sekretariat Daerah Kab. Pacitan"
+ ],
+ "rumah_sakit": [
+  "RS Umum Medical Mandiri Pacitan",
+  "RS Umum Daerah dr. Darsono",
+  "RSU Agung Mulia",
+  "RSU Medical Mandiri",
+  "IGD RSUD Pacitan",
+  "Puskesmas Lorok",
+  "RSUD Pacitan"
+ ],
+ "klinik": [],
+ "kampus": [
+  "Akademi Komunitas Negeri Pacitan"
+ ],
+ "sekolah": [
+  "MI Muhammadiyah Sooka",
+  "SD IT Ar Rahmah",
+  "SDN Sirnoboyo 1",
+  "SMK Negeri 2 Pacitan",
+  "Pondok Pesantren Al Anwar",
+  "SDN 1 Pacitan",
+  "SDN 3 Bomo",
+  "SDN Sirnoboyo 2",
+  "SDN Sirnoboyo 3",
+  "SMP N 1 Arjosari",
+  "SMPN 3 Pacitan"
+ ],
+ "bank": [
+  "BRI",
+  "BNI",
+  "Bank Jatim",
+  "BRI Kantor Cabang Pacitan"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Dopamin Coffe",
+  "ES Degan Seger",
+  "Hotel Srikandi",
+  "Warung Bubur Kacang Hijau",
+  "Gandrung Pangan",
+  "RM Sehat JLS Pacitan",
+  "Rocket Chicken Pacitan",
+  "Desa Limasan Retreat",
+  "Fresh fruit juice",
+  "Warung Khase restaurant",
+  "Beni Cafe 18+",
+  "KIPOKOPI Space & Beverage",
+  "Lesehan Ayu",
+  "Warung Makan Bu Gandos"
+ ],
+ "supermarket": [
+  "Jenang Dodol Sari Rasa",
+  "Toserba Luwes",
+  "Toko Pelangi",
+  "Pasar Ngudirejo Kecamatan Bandar",
+  "Pasar Besar Ngadirojo"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Terminal Lorok",
+  "Terminal Tipe A Pacitan (Zona Merah Grab)",
+  "Terminal Pacitan"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Lapangan Pacuan Kuda Intan Samodra",
+  "GOR Pacitan",
+  "Stadion Pacitan"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Pacitan"
+ ]
 }

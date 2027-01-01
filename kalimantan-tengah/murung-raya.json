@@ -227,6 +227,142 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Murung_Raya",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kalimantan_Tengah",
+    "catatan": ""
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Desa Tumbang Tohan",
+  "Kantor desa"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Juli"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Desa Muara Sumpoi",
+  "Kantor Kelurahan Puruk Cahu",
+  "Aula Kantor Desa Sungai Lunuk",
+  "Kantor Bupati Murung Raya",
+  "Kantor Desa Bahitom",
+  "Kantor Desa Danau Usung",
+  "Kantor Desa Datah Kotou",
+  "Kantor Desa Dirung Lingkin",
+  "Kantor Desa Juking Pajang",
+  "Kantor Desa Karali",
+  "Kantor Desa Konut",
+  "Kantor Desa Mangkahui",
+  "Kantor Desa Olung Nango",
+  "Kantor Desa Olung Siron",
+  "Kantor Desa Oreng",
+  "Kantor Desa Puruk Kambang",
+  "Kantor Desa Tahujan Ontu",
+  "Kantor Desa Tino Talih",
+  "Kantor Desa Tumbang Tohan",
+  "Kantor Kecamatan Murung",
+  "Kantor Kecamatan Tanah Siang",
+  "Kantor Kecamatan Tanah Siang Selatan",
+  "Kantor Kelurahan Beriwit",
+  "Kantor Kelurahan Saripoi",
+  "Gedung DPRD Murung Raya",
+  "Kantor Desa Dirung Bakung",
+  "Kantor Kecamatan Barito Tuhup Raya",
+  "Kantor Kecamatan Permata Intan",
+  "Kantor Kelurahan Muara Tuhup",
+  "Kantor Desa"
+ ],
+ "rumah_sakit": [
+  "RSUD Puruk Cahu"
+ ],
+ "klinik": [
+  "Puskesmas Pembantu Sungai Gula",
+  "Puskesmas Pembantu Danau Usung",
+  "Puskesmas Pembantu Oreng",
+  "Puskesmas Pembantu Tahujan Ontu",
+  "Puskesmas Pembantu Tino Talih",
+  "Puskesmas Pembantu Tumbang Tabulus",
+  "Puskesmas Datah Kotou",
+  "Puskesmas Konut",
+  "Puskesmas Mangkahui",
+  "Puskesmas Puruk Cahu Seberang",
+  "Puskesmas Saripoi",
+  "SMP Negeri 1 Tanah Siang"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SD Negeri 1 Puruk Kambang",
+  "SD Negeri Karali 3",
+  "SD Negeri Puruk Cahu Seberang 3",
+  "SD Negeri Tino Talih 1",
+  "SD Negeri Tumbang Naan",
+  "SD Negeri Tumbang Nango 1",
+  "SD Negeri Tumbang Tabulus",
+  "SD Puruk Batu",
+  "SMA Negeri 1 Tanah Siang"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Warung Makan Mama Siti",
+  "Warung Nasi Kuning Mira-Bella"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Dirung Lingkin",
+  "Dermaga"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

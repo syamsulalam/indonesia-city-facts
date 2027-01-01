@@ -235,6 +235,537 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Penajam_Paser_Utara",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "menara_gedung_tinggi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kalimantan_Timur",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pertemuan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Rusun ASN 1 West Residence"
+ ],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Alfamart Nusantara",
+  "Swissôtel Nusantara",
+  "Kampung Kecil",
+  "Pasar Segar Nusantara",
+  "Sekretariat Presiden",
+  "Bank Indonesia",
+  "Paviliun Presiden"
+ ],
+ "apartemen": [
+  "ASN 2 Tower 1",
+  "ASN 2 Tower 2",
+  "ASN 2 Tower 3",
+  "ASN 2 Tower 4",
+  "ASN 2 Tower 5",
+  "ASN 2 Tower 6",
+  "ASN 2 Tower 7",
+  "ASN 2 Tower 8",
+  "ASN 4 Tower 1",
+  "ASN 4 Tower 2",
+  "ASN 4 Tower 3",
+  "ASN 4 Tower 4",
+  "ASN 4 Tower 5",
+  "ASN 4 Tower 6",
+  "ASN 4 Tower 7",
+  "ASN 4 Tower 8",
+  "Hunian ASN 1 Precinct Core",
+  "Rusun ASN 1 West Residence",
+  "Rusun ASN 2",
+  "Rusun ASN 4",
+  "Tower 1",
+  "Tower 2",
+  "Tower 3",
+  "Tower 4",
+  "Tower 5",
+  "Tower 6",
+  "Tower A",
+  "Tower B",
+  "Tower C",
+  "Tower D",
+  "Tower E",
+  "Hunian BIN",
+  "Hunian Paspampres",
+  "Hunian Polri",
+  "Rusun ASN 3",
+  "Tower 7",
+  "Tower 8",
+  "Tower 9"
+ ],
+ "menara_gedung_tinggi": [
+  "Kantor Otorita Nusantara",
+  "ASN 2 Tower 1",
+  "ASN 2 Tower 2",
+  "ASN 2 Tower 3",
+  "ASN 2 Tower 4",
+  "ASN 2 Tower 5",
+  "ASN 2 Tower 6",
+  "ASN 2 Tower 7",
+  "ASN 2 Tower 8",
+  "ASN 4 Tower 1",
+  "ASN 4 Tower 2",
+  "ASN 4 Tower 3",
+  "ASN 4 Tower 4",
+  "ASN 4 Tower 5",
+  "ASN 4 Tower 6",
+  "ASN 4 Tower 7",
+  "ASN 4 Tower 8",
+  "Tower 1",
+  "Tower 2",
+  "Tower 3",
+  "Tower 4",
+  "Tower 5",
+  "Tower 6",
+  "Tower A",
+  "Tower B",
+  "Tower C",
+  "Tower D",
+  "Tower E",
+  "Tower 7",
+  "Tower 8",
+  "Tower 9"
+ ],
+ "hotel": [
+  "Swissôtel Nusantara",
+  "Qubika Hotel",
+  "Hotel Kalimantan",
+  "Hotel Pantai Istana Amal",
+  "Hotel Royal Babulu",
+  "Forza Fino Hotel",
+  "Hotel Aqila",
+  "Ika Hotel",
+  "The Rich Hotel"
+ ],
+ "gedung_pemerintah": [
+  "Istana Garuda",
+  "Istana Negara",
+  "Kantor Kelurahan Sungai Parit",
+  "Kantor Kelurahan Maridan",
+  "TVRI Nusantara",
+  "Kantor Desa Gunung Intan",
+  "Kantor Desa Gunung Mulia",
+  "Kantor Desa Karang Jinawi",
+  "Kantor Desa Labangka Barat",
+  "Kantor Kecamatan Penajam",
+  "Kantor Kelurahan Nipah-Nipah",
+  "Kantor Kelurahan Riko",
+  "Kantor Desa Gunung Makmur",
+  "Kantor Desa Rintik",
+  "Kantor Desa Sukaraja",
+  "Kantor Kelurahan Buluminung",
+  "Kantor Kelurahan Lawe-Lawe",
+  "Kantor Kelurahan Nenang",
+  "Kantor Kelurahan Pemaluan",
+  "Kantor Kelurahan Saloloang",
+  "Kantor Kelurahan Sepaku",
+  "Kantor Kelurahan Sepan",
+  "Kantor Kelurahan Sesumpu",
+  "Kantor Kelurahan Sotek",
+  "Dinas Tenaga Kerja Dan Transmigrasi Kabupaten Penajam Paser Utara",
+  "Kantor Desa Argo Mulyo",
+  "Kantor Desa Babulu Darat",
+  "Kantor Desa Bangun Mulya",
+  "Kantor Desa Binuang",
+  "Kantor Desa Bukit Raya",
+  "Kantor Desa Bumi Harapan",
+  "Kantor Desa Girimukti",
+  "Kantor Desa Giripurwa",
+  "Kantor Desa Rawa Mulia",
+  "Kantor Desa Sebakung Jaya",
+  "Kantor Desa Semoi Dua",
+  "Kantor Desa Sidorejo",
+  "Kantor Desa Sri Raharja",
+  "Kantor Desa Suko Mulyo",
+  "Kantor Desa Sumber Sari",
+  "Kantor Desa Telemow",
+  "Kantor Desa Tengin Baru",
+  "Kantor Desa Wonosari",
+  "Kantor Kecamatan Sepaku",
+  "KANTOR KECAMATAN WARU",
+  "Kantor Kelurahan Gersik",
+  "Kantor Kelurahan Gunung Seteleng",
+  "Kantor Kelurahan Jenebora",
+  "Kantor Kelurahan Kampung Baru",
+  "Kantor Kelurahan Mentawir",
+  "Kantor Kelurahan Pejala",
+  "Kantor Kelurahan Penajam",
+  "Kantor Kelurahan Tanjung Tengah",
+  "Kantor Otorita Nusantara",
+  "Sekretariat Presiden",
+  "UPT. Pengujian Kendaraan Bermotor Dinas Perhubungan Kab. Penajam Paser Utara",
+  "Badan Kepegawaian dan Pengembangan Sumber Daya Manusia (BKPDSM) Kabupaten Penajam Paser Utara",
+  "Badan Perencanaan, Penelitian, dan Pengembangan (Bapelitbang) Kabupaten Penajam Paser Utara",
+  "Dinas Kependudukan Dan Catatan Sipil Kabupaten Penajam Paser Utara",
+  "Dinas Kesehatan Penajam Paser Utara",
+  "Dinas Komunikasi dan Informatika Kabupaten Penajam Paser Utara",
+  "Dinas Koperasi, UKM, Perindustrian dan Perdagangan Kabupaten Penajam Paser Utara",
+  "Dinas Penanaman Modal dan Perizinan Terpadu Satu Pintu Kabupaten Penajam Paser Utara",
+  "Dinas Penanggulangan Kebakaran dan Penyelamatan Kabupaten Penajam Paser Utara",
+  "Dinas Perhubungan Kabupaten Penajam Paser Utara",
+  "Dinas Pertanian Kabupaten Penajam Paser Utara",
+  "Dinas PUPR Kabupaten PPU",
+  "Kantor Desa Api-Api",
+  "Kantor Desa Babulu Laut",
+  "Kantor Kelurahan Pantai Lango",
+  "KANTOR KELURAHAN WARU",
+  "Kantor Pertanahan Kabupaten Penajam Paser Utara",
+  "Samsat Penajam Paser Utara",
+  "Sekretariat Negara",
+  "H. Sanusi",
+  "Kantor Bupati Penajam Paser Utara",
+  "Kantor Kelurahan Petung"
+ ],
+ "rumah_sakit": [
+  "RSUD Ratu Aji Putri Botung",
+  "Rumah Sakit Umum Daerah (RSUD) Sepaku",
+  "RS ITCI Kartika Utama",
+  "Rumah Sakit Hermina Nusantara",
+  "Pos Kesehatan Desa",
+  "Puskesmas Pembantu Kelurahan Sungai Parit",
+  "doctors",
+  "RS Hermina",
+  "RS Kemenkes Nusantara",
+  "Mayapada Hospital"
+ ],
+ "klinik": [
+  "Puskesmas Penajam",
+  "Puskesmas Gunung Intan",
+  "Puskesmas Pembantu Gunung Seteleng",
+  "Puskesmas Pembantu Karang Jinawi",
+  "Puskesmas Pembantu Nenang",
+  "Puskesmas Pembantu Sumber Sari",
+  "Polindes Gunung Mulia",
+  "Polindes Sepan",
+  "Poskesdes Mentawir",
+  "Puskesmas Maridan",
+  "Puskesmas Pembantu Buluminung",
+  "Puskesmas Pembantu Giripurwa",
+  "Puskesmas Pembantu Maridan",
+  "Puskesmas Pembantu Pejala",
+  "Puskesmas Pembantu Tanjung Tengah",
+  "Puskesmas Sebakung Jaya",
+  "Puskesmas Semoi II",
+  "Puskesmas Sepaku I",
+  "Klinik Dioratu Medicalindo",
+  "Polindes Kelurahan Sepaku",
+  "Posyandu Manggis",
+  "Puskesmas IKN",
+  "Puskesmas Pembantu Argo Mulyo",
+  "Puskesmas Pembantu Riko",
+  "Puskesmas Pembantu Semoi Dua",
+  "Puskesmas Pembantu Sukaraja",
+  "Puskesmas Petung",
+  "Puskesmas Sepaku III",
+  "Puskesmas Sotek"
+ ],
+ "kampus": [
+  "Universitas Gunadarma PSDKU Penajam",
+  "Universitas Gunadarma IKN"
+ ],
+ "sekolah": [
+  "SD Negeri 004 Waru",
+  "SD Negeri 005 Penajam",
+  "SD Negeri 010 Sepaku",
+  "SD Negeri 017 Penajam",
+  "SD Negeri 024 Penajam",
+  "SD Negeri 034 Penajam",
+  "SMK Negeri 6 Penajam Paser Utara",
+  "SMP Negeri 2 Penajam Paser Utara",
+  "SMP Negeri 6 Penajam Paser Utara",
+  "SMP Negeri 7 Penajam Paser Utara",
+  "SD Negeri 001 Waru",
+  "SD Negeri 002 Sepaku",
+  "SD Negeri 002 Waru",
+  "SD Negeri 003 Babulu",
+  "SD Negeri 004 Babulu",
+  "SD Negeri 004 Sepaku",
+  "SD Negeri 005 Babulu",
+  "SD Negeri 007 Babulu",
+  "SD Negeri 007 Sepaku",
+  "SD Negeri 009 Sepaku",
+  "SD Negeri 011 Sepaku",
+  "SD Negeri 012 Penajam",
+  "SD Negeri 013 Babulu",
+  "SD Negeri 013 Sepaku",
+  "SD Negeri 015 Penajam",
+  "SD Negeri 017 Babulu",
+  "SD Negeri 018 Penajam",
+  "SD Negeri 018 Sepaku",
+  "SD Negeri 019 Penajam",
+  "SD Negeri 020 Babulu",
+  "SD Negeri 020 Sepaku",
+  "SD Negeri 021 Babulu",
+  "SD Negeri 022 Babulu",
+  "SD Negeri 022 Penajam",
+  "SD Negeri 022 Sepaku",
+  "SD Negeri 023 Sepaku",
+  "SD Negeri 032 Penajam",
+  "SMA Negeri 6 Penajam Paser Utara",
+  "SMP Negeri 13 Penajam Paser Utara",
+  "SMP Negeri 14 Penajam Paser Utara",
+  "SMP Negeri 20 Penajam Paser Utara",
+  "SMPN 1 Penajam",
+  "SD Negeri 021 Penajam",
+  "SD Negeri 027 Penajam",
+  "SDIT Ma'arif Sepaku",
+  "MTs Negeri 3 PPU",
+  "SMK Negeri 5 Penajam Paser Utara",
+  "SMP Negeri 12 Penajam Paser Utara",
+  "SMP Negeri 3 Penajam Paser Utara",
+  "TK Rimba Kencana",
+  "MA Darul Ulum",
+  "SD Negeri 003 Penajam",
+  "SD Negeri 026 Penajam",
+  "SMA Taruna Nusantara Kampus IKN",
+  "TK PGRI 3 Babulu",
+  "MA Negeri Penajam Paser Utara",
+  "Madrasah Ibtidaiyah Al-Maun",
+  "SD Negeri 005 Sepaku",
+  "SD Negeri 007 Penajam",
+  "SD Negeri 011 Babulu",
+  "SD Negeri 016 Babulu",
+  "SD Negeri 023 Penajam",
+  "SD Negeri 037 Penajam",
+  "SD Negeri 3 Waru",
+  "SMA Negeri 1 Penajam Paser Utara",
+  "SMK Negeri 2 Penajam Paser Utara",
+  "SMP Negeri 15 Penajam Paser Utara",
+  "SMP Negeri 22 Penajam Paser Utara",
+  "SMP Negeri 25 Penajam Paser Utara",
+  "MTSN 1 Waru",
+  "SD Muhammadiyah 1 Penajam",
+  "SD Negeri 002 Penajam",
+  "SD Negeri 013 Penajam",
+  "SD Negeri 016 Penajam",
+  "SD Negeri 028 Penajam",
+  "SD Negeri 038 Penajam",
+  "SDIT Nurul Hikmah",
+  "SDN 001 Waru",
+  "SDN 005 Waru",
+  "SDN 008 Waru",
+  "SDN 009 Penajam",
+  "SDN 014 Penajam",
+  "SMAN 02 PPU",
+  "SMK Negeri 1 Penajam Paser Utara",
+  "SMK Pelita Gamma",
+  "SMP Negeri 11 PPU",
+  "SMP Negeri 19 PPU",
+  "SMP Negeri 21 PPU",
+  "SMP Negeri 5 Penajam"
+ ],
+ "bank": [
+  "BRI",
+  "BRI Waru",
+  "BTN",
+  "Bank Syariah Indonesia",
+  "Bank Indonesia",
+  "Bank Mandiri",
+  "Bank Kaltim",
+  "Bank Mandiri KCP Penajam Paser Utara",
+  "Bankaltimtara KK Argo Mulyo",
+  "Bankaltimtara KK Gersik",
+  "Bankaltimtara KK Gunung Mulia",
+  "Bankaltimtara KK Maridan",
+  "BRI Unit Sepaku",
+  "BRI Unit Sotek",
+  "Mandiri Mitra Usaha Sepaku"
+ ],
+ "showroom_kendaraan": [
+  "Toyota Auto 2000"
+ ],
+ "restoran_kafe": [
+  "Warung Pecel Nganjuk Mbah Di, IKN",
+  "FAKESTORE",
+  "Maccarina Cafe",
+  "Mixue",
+  "Kampung Kecil",
+  "THE COFFCAFFE",
+  "Bhinneka Coffee",
+  "Excelso Nusantara",
+  "Mie Ayam Bakso Solo",
+  "Cafe 24",
+  "Kedai Argopuro",
+  "Kedai Circel Nusantara",
+  "RM Pelangi",
+  "RM Sederhana Ibu Haji",
+  "Warung Inara Minang",
+  "Warung Makan Gresik",
+  "Angkringan MBBK",
+  "Bakso Lek No",
+  "Ezbli IKN",
+  "Gahwa Coffee",
+  "Kedai Dulky",
+  "Kedai Minum",
+  "Nusa Restaurant",
+  "RM Arek Suroboyo",
+  "RM Bakso dan Mie Ayam Dua Saudara",
+  "RM Barokah Denoe",
+  "RM Bintang Jaya",
+  "RM Jember",
+  "RM Makkasau",
+  "RM Nusantara",
+  "RM Prasmanan Zakira",
+  "RM Putibungsu",
+  "RM Saranjana",
+  "Rm. Alam Ikn",
+  "Soto Banjar 21",
+  "Warung Aini",
+  "Warung Bunda Mel",
+  "Warung Hafi",
+  "Warung Kuin",
+  "Warung Makan Lalapan Sederhana",
+  "Warung Makan Mama Yuri",
+  "Warung Makan Rizky",
+  "Warung Makan Uni",
+  "Warung Makan Yuanda",
+  "Warung Makan Zumnaa",
+  "Warung Nasgor Lek Trisno",
+  "Warung Pojok Family",
+  "Warung Rawon Bulek Mul",
+  "Warung Selera Anda"
+ ],
+ "supermarket": [
+  "Fina Mart"
+ ],
+ "gedung_pertemuan": [
+  "Multifunction Hall Kemenko 3",
+  "Multifunction Hall Kemenko 3 Tower 1",
+  "Multifunction Hall Kemenko 4"
+ ],
+ "hub_transportasi": [
+  "Bandar Udara Internasional Nusantara",
+  "Terminal Penajam"
+ ],
+ "pabrik": [
+  "PDAM Unit Maridan",
+  "Jafa Production",
+  "PT Sumber Bunga Sawit Lestari",
+  "PT. Japfa Comfeed Tbk",
+  "STO Telkom Sepaku",
+  "TB. Putri Pandawa"
+ ],
+ "sarana_olahraga": [
+  "Pusat Pelatihan Nasional PSSI",
+  "Stadion Panglima Sentik"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Al-Ikhlas"
+ ]
 }

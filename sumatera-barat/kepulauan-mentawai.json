@@ -259,6 +259,155 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Kepulauan_Mentawai",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Kepulauan_Mentawai",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pertemuan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Bupati",
+  "Kantor Desa Saliguma"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Aloita Resort & Spa",
+  "Umata Village"
+ ],
+ "gedung_pemerintah": [
+  "Dinas Komunikasi dan Informatika",
+  "Badan Keuangan Daerah",
+  "Kantor Bupati",
+  "Kantor Desa Saliguma",
+  "Kantor Camat Siberut Selatan"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Kepulauan Mentawai",
+  "Puskesmas Muara Siberut"
+ ],
+ "klinik": [
+  "Puskesmas Malakopa",
+  "Puskesmas Mapadegat"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SMA Negeri 1 Sipora",
+  "SDN 22 Mapadegat",
+  "Sekolah Yosep",
+  "SMA Negeri 1 Pagai Utara Selatan",
+  "SMA Negeri 1 Siberut Utara",
+  "SMA Negeri 2 Sipora",
+  "SMAN 1 SIBERUT SELATAN",
+  "SMP Yos Sudarso dan SD Santa Maria",
+  "Gedung SMAN 1 SIBERUT SELATAN lama",
+  "SDN 13 Muara Siberut",
+  "SMA Plus Setia",
+  "SMPN 1 SIBERUT SELATAN",
+  "SMPN 2 SIBERUT TENGAH"
+ ],
+ "bank": [
+  "Bank Nagari"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Warung sutan",
+  "Cafe Mumbang",
+  "Nasi Padang",
+  "Nayla cafe",
+  "Warung Nadine",
+  "Warung Nasi",
+  "Warung Ni Juih",
+  "Warung Ni Len",
+  "Warung upik andaram"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [
+  "Komplek Islamic Center"
+ ],
+ "hub_transportasi": [
+  "Bandar Udara Rokot Sipora"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Vaya Mentawai surf camp"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Islamic Center"
+ ]
 }

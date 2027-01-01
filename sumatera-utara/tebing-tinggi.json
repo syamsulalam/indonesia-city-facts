@@ -219,6 +219,157 @@
     "url": "https://id.wikipedia.org/wiki/Kota_Tebing_Tinggi",
     "catatan": ""
    }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Kota_Tebing_Tinggi",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Tebing_Tinggi",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "Ramayana"
+ ],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "Kantor Wali Kota Tebing Tinggi",
+  "Kantor DPRD Kota Tebing Tinggi",
+  "Inspektorat Kota Tebing Tinggi"
+ ],
+ "rumah_sakit": [
+  "RSUD Dr. H. Kumpulan",
+  "RS Bhayangkara Tebing Tinggi",
+  "RS Chevani",
+  "RS Herna Tebing Tinggi",
+  "RS Natama",
+  "RS Sri Pamela",
+  "RS Universitas Prima Indonesia",
+  "Lab. Klinik Gatot Subroto",
+  "Lab. Klinik Prodia, T. Tinggi",
+  "RS Umum, T. Tinggi",
+  "Lab. Klinik Semangat, T. Tinggi",
+  "Rumah Sakit Umum Herna"
+ ],
+ "klinik": [],
+ "kampus": [
+  "STAI Al-Hikmah"
+ ],
+ "sekolah": [
+  "Perg. F.Tandean, Tebing Tinggi",
+  "Perg. Nusantara, Tebing Tinggi",
+  "SMPN 1, Tebing Tinggi",
+  "SMPN 4, Tebing Tinggi"
+ ],
+ "bank": [
+  "Bank BCA",
+  "Bank BNI, T. Tinggi",
+  "Bank BRI - Ahmad Yani, T. Tinggi",
+  "Bank BRI, Tebing Tinggi",
+  "Bank BTN, T. Tinggi",
+  "Bank Danamon, T. Tinggi",
+  "Bank Mandiri, Tebing Tinggi",
+  "Bank Mestika, T. Tinggi",
+  "Bank Muamalat, T. Tinggi",
+  "Bank SUMUT, Tebing Tinggi",
+  "Bank Syariah Mandiri, T. Tinggi",
+  "Bank Syariah Sumut, Tebing Tinggi",
+  "Panin Bank, T. Tinggi"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Resto Bayu Lagoon",
+  "Restoran India, T. Tinggi",
+  "RM Simpang Raya, T. Tinggi",
+  "RM Saiyo, T. Tinggi"
+ ],
+ "supermarket": [
+  "Central Raya, T. Tinggi",
+  "Great Market, T. Tinggi",
+  "Supermarket Irian,Tebing Tinggi"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Tebing Tinggi"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "GOR Tebing Tinggi"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Raya Nur Addin",
+  "Masjid Raya Kota Tebingtinggi"
+ ]
 }

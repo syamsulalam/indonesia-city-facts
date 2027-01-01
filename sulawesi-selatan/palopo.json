@@ -211,6 +211,172 @@
     "url": "https://id.wikipedia.org/wiki/Kota_Palopo",
     "catatan": ""
    }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Palopo",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "City Market"
+ ],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Harapan",
+  "Hotel Mulia Indah",
+  "New Hotel Palopo",
+  "Wisma Paldar"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Lurah Malatunrung",
+  "Balai Kota Palopo",
+  "BAZNAS Kota Palopo",
+  "Badan Pengelola Keuangan Dan Aset Daerah",
+  "Kantor Lurah Takkalala",
+  "Kantor imigrasi"
+ ],
+ "rumah_sakit": [
+  "RSUD Sawerigading",
+  "RS At-Medika",
+  "RS Bintang Laut",
+  "RS Dr. Palammai Tandi",
+  "RS Mega Buana",
+  "RS Mujaisyah",
+  "RS St. Madyang",
+  "RSUD dr. Palemmai Tandi"
+ ],
+ "klinik": [
+  "Puskesmas Wara Selatan"
+ ],
+ "kampus": [
+  "Universitas Muhammadiyah Palopo"
+ ],
+ "sekolah": [
+  "La Sulolipu-English Foundation School",
+  "SMP Negeri 4 Palopo",
+  "SMA Negeri 1 Palopo",
+  "SMA Negeri 2 Palopo",
+  "SMA Negeri 3 Palopo",
+  "SMA Negeri 4 Palopo",
+  "SMA Negeri 6 Palopo",
+  "SMA Negeri 5 Palopo",
+  "Pesantren Modern Datok Sulaiman (PMDS) Bagian Putri",
+  "SD 47 Tompotikka Kota Palopo",
+  "SD Negeri No. 15 Salolo",
+  "SD Negeri No. 26 Pattene",
+  "SD Negeri Pinceppute",
+  "SDN 59 Siguntu",
+  "SMA Frater Palopo",
+  "SMK Negeri 1 Palopo",
+  "SMP Negeri 1 Palopo",
+  "SMP Negeri 2 Palopo",
+  "SMP Negeri 7 Palopo",
+  "SMP-SMK Kristen Palopo",
+  "STIKES Bhakti Pertiwi Palopo",
+  "TK. ISLAH"
+ ],
+ "bank": [
+  "Rumah Aspirasi Amran, SE, Anggota DPR-RI",
+  "Bank Sulselbar Cabang Palopo",
+  "Koperasi Simpan Pinjam \"Manurung\"",
+  "BRI"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "BAKSO DERMAWAN 2",
+  "Lesehan ASRI Masakan Khas Palopo",
+  "Numeric Coffee",
+  "Pallu Bassa",
+  "Raja Buah & Juice",
+  "Rice Cup Beb",
+  "Rumah makan Maelona",
+  "Toc's Wifi Corner",
+  "Warung A2",
+  "Warung Sari",
+  "Kendari",
+  "Panjalu",
+  "Tanta Elis",
+  "Warkop Pojok"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Sirkuit Motor Ratona Palopo",
+  "Stadion Lagaligo"
+ ],
+ "tempat_ibadah_besar": [
+  "Mesjid Agung Palopo"
+ ]
 }

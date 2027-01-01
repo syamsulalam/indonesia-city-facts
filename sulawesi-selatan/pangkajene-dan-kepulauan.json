@@ -235,6 +235,165 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Pangkajene_dan_Kepulauan",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Pangkajene_dan_Kepulauan",
+    "catatan": ""
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kejaksaan Negeri Pangkajene dan Kepulauan",
+  "Tribun Kota Pangkep"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Krama Living Space"
+ ],
+ "gedung_pemerintah": [
+  "Dinas Perpustakaan dan Kearsipan Kabupaten Pangkep",
+  "Kantor Bupati Pangkajene dan Kepulauan",
+  "Kantor Urusan Agama Kec. Labakkang",
+  "Kantor Urusan Agama Kec. Ma'rang",
+  "Balai Penyuluh Pertanian Kec. Labakkang",
+  "Kantor Camat Labakkang",
+  "Kantor Camat Ma'rang",
+  "Kantor Kecamatan Liukang Tangaya",
+  "Kantor Lurah Bonto-bonto",
+  "Kantor Pertanahan Kabupaten Pangkep",
+  "Kantor Urusan Agama Kec. Mandalle",
+  "Balai Penyuluh KB Kec. Labakkang",
+  "Balai Penyuluh KB Kec. Ma'rang",
+  "DJPL UPP Maccini Baji",
+  "Kantor Desa Sailus"
+ ],
+ "rumah_sakit": [
+  "Rumah Sakit Umum Batara Siang Kabupaten Pangkajene dan Kepulauan",
+  "Rumah Sakit Umum Daerah Batiling Kabupaten Pangkajene dan Kepulauan",
+  "RS Kelas D Pratama Sailus Kabupaten Pangkajene dan Kepulauan"
+ ],
+ "klinik": [
+  "Puskesmas Labakkang",
+  "Puskesmas Ma'rang",
+  "Puskesmas Sailus",
+  "Pustu Kabba"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SD Negeri 7 Marang",
+  "SD Negeri 8 Timporongan",
+  "SD Negeri 8/18 Bontowa",
+  "SD, Bonto Birawo",
+  "SDN 10 Bontomangape",
+  "SMA Negeri 1 Labakkang",
+  "SMA Negeri 1 Liukang Kalmas",
+  "SMA Negeri 1 Ma'rang",
+  "SMA Negeri 1 Pangkajene",
+  "SMA Negeri 12 Pangkep",
+  "SMA Negeri 15 Pangkep",
+  "SMA Negeri 16 Pangkep",
+  "SMA Negeri 17 Pangkep",
+  "SMA Negeri 2 Labakkang",
+  "SMA Negeri 2 Pangkajene",
+  "SMA Negeri 2 Pangkep",
+  "SMA Negeri 20 Pangkep",
+  "SMA Negeri 21 Pangkep",
+  "SMA Negeri 23 Pangkep",
+  "SMA Negeri 24 Pangkep",
+  "SMA Negeri 25 Pangkep",
+  "SMA Negeri 6 Pangkep",
+  "SMA Negeri 8 Pangkep",
+  "SMP Negeri 1 Bungoro",
+  "SMP Negeri 1 Labakkang",
+  "SDN 1 Lejang",
+  "SDN 3 Sambung Jawa",
+  "SMP Negeri 1 L. Tupabbiring Pamgkep"
+ ],
+ "bank": [
+  "BRI",
+  "CUA"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "maZZagena Coffee Dan Resto",
+  "Tahu Sumedang Renyah",
+  "Ice Corner Walls",
+  "RM. Bakso Enak",
+  "Cahaya Pangkep 2"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Labakkang",
+  "Ma'rang",
+  "Mandalle",
+  "Mangilu",
+  "Pangkajene",
+  "Terminal Pangkajene",
+  "Terminal lama"
+ ],
+ "pabrik": [
+  "Silo PT Semen Tonasa"
+ ],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

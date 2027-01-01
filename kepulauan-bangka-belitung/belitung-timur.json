@@ -227,6 +227,174 @@
     "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=29&pemda=07",
     "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
    }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Belitung_Timur",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "Puncak"
+ ],
+ "gedung_perkantoran": [
+  "Kantor Desa Tanjung Batu Itam",
+  "Kantor Camat Simpang Pesak",
+  "Kantor Kepala Desa Dukong",
+  "Kantor Kepala Desa Simpang Pesak",
+  "Kantor Kepala Desa Tanjung Kelumpang"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Guest Hotel",
+  "Hotel Simpang Empat"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Desa Baru",
+  "Kantor Desa Tanjung Batu Itam",
+  "Kantor Camat Simpang Pesak",
+  "Kantor Kepala Desa Dukong",
+  "Kantor Kepala Desa Simpang Pesak",
+  "Kantor Kepala Desa Tanjung Kelumpang",
+  "Kantor Bupati Belitung Timur",
+  "Badan Penanggulangan Bencana Daerah",
+  "Bea Cukai Kantor Bantu Manggar",
+  "Dishub Kantor Penyelenggara Pelabuhan",
+  "Kantor Desa Kurnia Jaya",
+  "Kantor Desa Lalang",
+  "Kantor Desa Mekar Jaya",
+  "Kantor Pajak Manggar",
+  "Kemenkes Dirjen Pencegahan dan Pengendalian Penyakit Manggar",
+  "Kompleks Perkantoran Belitung Timur",
+  "KUA Kecamatan Manggar",
+  "Perpustakaan Umum Kecamatan Manggar",
+  "Satuan Pelayanan Pemenuhan Gizi"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Muhammad Zein",
+  "RSUD Belitung Timur"
+ ],
+ "klinik": [
+  "Klinik Allen Medika",
+  "Praktek Dokter Bersama",
+  "Puskesmas Manggar"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SMA Negeri 1 Simpang Pesak",
+  "SMP Negeri 1 Simpang Pesak",
+  "SD Negeri 4 MANGGAR",
+  "SMP Negeri 1 Manggar",
+  "SD Negeri 23 MANGGAR",
+  "SD Negeri 1 Manggar",
+  "SD Baptist Manggar",
+  "TKN Limbongan"
+ ],
+ "bank": [
+  "BRI",
+  "Bank Central Asia",
+  "Bank Sumselbabel",
+  "BNI",
+  "Mandiri"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Fega restauran"
+ ],
+ "supermarket": [
+  "Pasar Lipat Kajang",
+  "Asoka"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Manggar",
+  "Terminal Bus Manggar"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Stadion Belitung Timur Pelangi"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Darussalam"
+ ]
 }

@@ -267,6 +267,208 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Temanggung",
     "catatan": ""
    }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Temanggung",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [
+  "Rusunawa Ngadirejo"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Dieng Kledung Pass",
+  "resto Jambu klutuk and villa sindoro",
+  "Hotel Ardita",
+  "Pemakaman"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Kecamatan Ngadirejo",
+  "Kantor Kelurahan Manggong",
+  "KPP Pratama Temanggung",
+  "Kantor Kecamatan Gemawang",
+  "Kantor Kelurahan Bonjor",
+  "Kantor Kepala Desa Langeng",
+  "Lurah dukuh",
+  "Kantor Kecamatan Bejen",
+  "DPRD Kabupaten Temanggung",
+  "Kantor Kecamatan Kaloran + ATM Bersama Bank Jateng",
+  "Kantor Kecamatan Tlogomulyo",
+  "Kantor Kelurahan Kandangan",
+  "Kantor Kepala Desa Tanjung Sari",
+  "Pengadilan Agama Temanggung"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Kabupaten Temanggung",
+  "RS Umum Gunung Sawo Kabupaten Temanggung",
+  "RS Umum Ngesti Waluyo",
+  "RS PKU Muhammadiyah Temanggung",
+  "Puskesmas Bejen",
+  "RSUD Djojonegoro Temanggung",
+  "Puskesmas Tlogomulyo",
+  "RS Gunung Sawo",
+  "RS PKU Muhamadiyah",
+  "RSK Ngesti Waluyo"
+ ],
+ "klinik": [
+  "Puskesmas Ngadirejo"
+ ],
+ "kampus": [
+  "AKPER Ngesti Waluyo"
+ ],
+ "sekolah": [
+  "SMP Negeri 1 Ngadirejo",
+  "SD Negeri 1 Manggong",
+  "SD Negeri 2 Ngadirejo",
+  "SMK Negeri 2 Temanggung",
+  "SD Negeri 1 Ngadirejo",
+  "Sekolah Dasar Negeri Pare",
+  "SD Negeri Jombor",
+  "SDN Kowangan Temanggung",
+  "SMP Negeri 1 Gemawang",
+  "SMP Negeri 1 Jumo",
+  "SMPN 2 Temanggung",
+  "Pondok Assalam Temanggung",
+  "SD Negeri 1 Gedongsari",
+  "SDN Balerjo",
+  "SMA N 2 Temanggung",
+  "SMA N 3 Temanggung",
+  "SMP N 1Tlogomulyo",
+  "SMP N 3 Temanggung",
+  "SMP Negeri 1 Temanggung",
+  "SMP Negeri 1 Wonoboyo"
+ ],
+ "bank": [
+  "BRI",
+  "Bank BRI Unit Kaloran + ATM Bersama",
+  "BCA",
+  "BNI"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Alam Sindoro Cafe",
+  "Wapitt",
+  "JOJO Bubble",
+  "Bakso Cak Surat cabang alon alon",
+  "Wrg. makan Mbah Joyo",
+  "Dieng Kledung Pass Restaurant",
+  "Kaki Bumi",
+  "Nikki"
+ ],
+ "supermarket": [
+  "Toko Hasil Tani",
+  "Toko Sembako"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Terminal Induk Temanggung",
+  "Airstrip Watu Layang"
+ ],
+ "pabrik": [
+  "Magno Wooden Radio Workshop",
+  "Pabrik Kayu Lapis",
+  "Pabrik Kayu Lapis Kedu",
+  "Perusahaan Air Minum TOTAL",
+  "Peternakan Ayam",
+  "PT Gudang Garam TBK",
+  "Shoenary Javanesia Inc."
+ ],
+ "sarana_olahraga": [
+  "Stadion Bhumi Phala",
+  "GOR Sutodrono",
+  "GOR Bambu Runcing Temanggunhg"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Raya Dusun Pringsewu",
+  "Masjid Agung Darusalam Temanggung"
+ ]
 }

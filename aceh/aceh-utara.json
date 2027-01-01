@@ -251,6 +251,294 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Aceh_Utara",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Aceh_Utara",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Aceh_Utara",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Pupuk Iskandar Muda",
+  "Komplek Genali Permata Indah, Payah Gaboh",
+  "Perumahan Asean Aceh Fertilizer",
+  "Perumahan Kertas Kraft Aceh"
+ ],
+ "mall": [
+  "Indra Bereh Boomerang",
+  "Toko Fika plafon"
+ ],
+ "gedung_perkantoran": [],
+ "apartemen": [
+  "RUSUNAWA - UNIMAL"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Wisma Penginapan Lhoksukon City LSK City",
+  "Wisma Zamzam Landing Lhoksukon"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Bupati Aceh Utara",
+  "Kantor DPRK Aceh Utara",
+  "Balai Desa Tanjong Haji Muda",
+  "Kantor Gampong Teupin Beulangan",
+  "Kejaksaan Negeri Aceh Utara",
+  "Pusat Penyuluh Keluarga berencana",
+  "Gedung U Blang Asan",
+  "Kantor Camat Cot Girek",
+  "KUA GEUREUDONG PASE",
+  "PANWASLU NIBONG",
+  "Subsektor Geuredong pase"
+ ],
+ "rumah_sakit": [
+  "RS Zahra",
+  "RS Umum Daerah dr. Muchtar Hasbi",
+  "RS Umum Prima Inti Medika",
+  "PUSKESMAS TANAH JAMBO AYE",
+  "Puskesmas Simpang tiga",
+  "RSUD Pratama Aceh Utara",
+  "UPTD PUSKESMAS BAKTIYA"
+ ],
+ "klinik": [
+  "PUSTU ULEE GEUDONG",
+  "Puskesmas Muara Batu",
+  "Puskesmas Cot Girek",
+  "Puskesmas Dewantara",
+  "Klinik Cut Meutia II",
+  "KLINIK LANDENG",
+  "Klinik Pratama 24 Jam dr.Samsul Rizal",
+  "Klinik Pratama 24 jam Mandiri Bersama",
+  "Puskesmas Lapang",
+  "Puskesmas Lhoksukon Aceh Utara",
+  "Puskesmas Pembantu Kuta Krueng",
+  "Puskesmas Tanah Luas",
+  "PUSTU Sawang"
+ ],
+ "kampus": [
+  "Rektorat Universitas Malikussaleh",
+  "Universitas Malikussaleh",
+  "Fakultas Keguruan dan Ilmu Pendidikan",
+  "Auditorium Universitas Malikussaleh",
+  "STIKes Getsempena Lhoksukon",
+  "Fakultas Kedokteran",
+  "Fakultas Pertanian"
+ ],
+ "sekolah": [
+  "Dayah Miftahul Huda Al-Aziziyah",
+  "SMAN 1 Syamtalira Bayu",
+  "PKBM Camar Laut",
+  "SD NEGERI 13 SAWANG",
+  "SDN 7 Samudera",
+  "KOMPLEKS SEKOLAH DAN ASRAMA SMA NEGERI 3 PUTRA BANGSA LHOKSUKON",
+  "SMP NEGERI 2 MUARA BARU",
+  "BP. Nurul Fata",
+  "Dayah Darul Munawarah",
+  "Dayah darussadah",
+  "dayah nurul kamal al-aziziyah",
+  "Pondok Pesantren (PP) Darussa'adah",
+  "PP. Nurul Mutaallimin",
+  "SDN Teupin Keubeu",
+  "Sekolah IT Madhani",
+  "SMAN 1 Matangkuli",
+  "SMP Negeri 1 Matangkuli",
+  "Dayah Nurul Iman Cot Girek",
+  "LPI Madinatuddiniyah Darul Fatah",
+  "MAN 4 Aceh Utara",
+  "PKBM Harapan Milenial",
+  "SD Negeri 1 Lhoksukon",
+  "SD Negeri 10 Cot Girek",
+  "SDN 7 PAYA BAKONG",
+  "SMA Negeri 1 Baktiya Barat",
+  "SMA Negeri 1 Banda Baro",
+  "SMA Negeri 1 Dewantara",
+  "SMA Negeri 1 Meurah Mulia",
+  "SMA Negeri 1 Muara Batu",
+  "SMA Negeri 1 Paya Bakong",
+  "SMA Negeri 1 Pirak Timu",
+  "SMA Negeri 1 Samudera",
+  "SMA Negeri 1 Seunuddon",
+  "SMA Negeri 1 Syamtalira Aron",
+  "SMA Negeri 1 Tanah Jambo Aye",
+  "SMA Negeri 1 Tanah Luas",
+  "SMA Negeri 1 Tanah Pasir",
+  "SMA Negeri 2 Nisam",
+  "SMA Negeri 2 Sawang",
+  "SMA Negeri 2 Seunuddon",
+  "SMA Negeri 3 Citra Bangsa Tanah Jamboaye",
+  "SMA NEGERI 3 PUTRA BANGSA LHOKSUKON",
+  "SMP Negeri 1 Baktiya",
+  "SMP Negeri 3 Lhoksukon",
+  "MIN 10 Aceh Utara",
+  "SD NEGERI 1 BAKTIYA",
+  "SD NEGERI 2 BAKTIYA",
+  "SD Negeri 24 Cot Biek Tanah Jambo Aye",
+  "SMP NEGERI 2 BAKTIYA",
+  "SMP NEGERI 6 BAKTIYA",
+  "Yayasan Raudhatul Abrar Sumbok Rayeuk"
+ ],
+ "bank": [
+  "Bank Syariah Indonesia",
+  "Bank Aceh KCP Sampoiniet"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Ahyal Kupi",
+  "ACI AQF KUPI",
+  "PJS PIM",
+  "CoffeHub",
+  "loding caffe",
+  "Pisker (Pisang Keurabee)",
+  "Rizki Kupi",
+  "Taurus Coffee & Resto",
+  "Warkop awak awai puehana katuri",
+  "Warkop Cek Ki",
+  "Ayam Penyet Cek Khalil",
+  "Bakso Super Monas",
+  "Cafe Mulia Rakan (MR)",
+  "Cicep Kupi",
+  "D'Spesialist Doorsmeer & Coffee",
+  "Kantin Bandara",
+  "Kenangan Kopi",
+  "Kios Koffee Nadir Wifi",
+  "Mi Cek Insa.sago Kupi.",
+  "New Cafe",
+  "RM Bula",
+  "Sate Padang & Kacang Pasaman",
+  "ZM COFFEE"
+ ],
+ "supermarket": [
+  "SN OBRAL",
+  "Mitra Pasee Fotocopi",
+  "UD. SAHABAT TANI",
+  "Grosir & Eceran Desa Meuria Seuleumak",
+  "Grosir/Agen Penjual Pinang",
+  "Pengepul Barang Bekas",
+  "UD. BEURKAT TANI",
+  "Sari plastik 2",
+  "TOKO BINTANG NIAGA",
+  "Toko Faizi"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bungkaih",
+  "Krueng Geukueh",
+  "Krueng Mane",
+  "Bandar Udara Malikus Saleh",
+  "Bandar Udara Lhoksukon"
+ ],
+ "pabrik": [
+  "Ketam kayu(pt.cf.bahagia jaya)jembatan seume reudeup",
+  "Pabrik Pasir",
+  "barn"
+ ],
+ "sarana_olahraga": [
+  "Driving Range PT PIM",
+  "Stadion PIM",
+  "Lapangan Golf PIM"
+ ],
+ "tempat_ibadah_besar": [
+  "mesjid raya pase panton labu",
+  "Masjid Raya Nurul Iman",
+  "MASJID RAYA BAITURRAHHIM"
+ ]
 }

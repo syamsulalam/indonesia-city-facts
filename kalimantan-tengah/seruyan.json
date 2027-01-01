@@ -235,6 +235,129 @@
     "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=15&pemda=08",
     "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
    }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "menara_gedung_tinggi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kalimantan_Tengah",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "Ruko 105",
+  "Ruko-ruko PDR"
+ ],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [
+  "Madrasah Darul Mukmin"
+ ],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "Kantor Kelurahan Kuala Pembuang II",
+  "Kantor Desa Persil Raya",
+  "Kantor Desa Sapundu Hantu",
+  "Kantor Desa Selunuk",
+  "Kantor Kecamatan Danau Seluluk",
+  "Kantor Kecamatan Hanau",
+  "Kantor Kecamatan Seruyan Hilir Timur",
+  "Kantor Kecamatan Seruyan Hulu",
+  "Kantor Kecamatan Seruyan Raya",
+  "Kantor Kecamatan Seruyan Tengah",
+  "Kantor Kecamatan Suling Tambun",
+  "Kantor Desa Derangga",
+  "Kantor Rungau Sinarmas",
+  "Kecamatan Danau Seluluk"
+ ],
+ "rumah_sakit": [
+  "RSUD Hanau",
+  "RSUD Kuala Pembuang",
+  "Puskesmas Rantau Pulut I",
+  "UPTD Puskesmas Danau Sembuluh"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "Madrasah Darul Mukmin",
+  "SMP Negeri 1 Seruyan Tengah",
+  "SD Negeri Nusa Tujuh",
+  "SMP NEGERI 1 KUALA PEMBUANG"
+ ],
+ "bank": [
+  "BRI",
+  "Bank Mandiri",
+  "Bank Kalteng"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Warung PDR",
+  "Warung Nasi Goreng Kepsek",
+  "Lesehan Bu Lastri"
+ ],
+ "supermarket": [
+  "MegaMart",
+  "Mitra Seruyan"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Kuala Pembuang",
+  "Terminal Asam Baru"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

@@ -211,6 +211,85 @@
     "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=19&pemda=12",
     "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
    }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Banggai_Laut",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "Kantor Urusan Agama Kecamatan Banggai Selatan",
+  "Kantor Desa Matanga",
+  "Kantor KB Banggai Selatan",
+  "Kantor Kecamatan Banggai Selatan",
+  "Kantor Desa Timpaus"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Banggai",
+  "RSUD Banggai"
+ ],
+ "klinik": [
+  "Puskesmas Matanga",
+  "Posyandu",
+  "Pusat Kesehatan Pembantu Matanga"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SMP Al-Khairaat Matanga",
+  "SMA Negeri Banggai Selatan",
+  "SD Negeri 1 Matanga",
+  "SMP Negeri 2 Banggai Selatan",
+  "SD Negeri 2 Matanga",
+  "Paud AGAFE Pakasua",
+  "SDN Pakasua 1",
+  "SDN Timpaus"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Banggai Laut"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

@@ -267,6 +267,305 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Nganjuk",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_pusat_perbelanjaan_di_Indonesia",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Nganjuk",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Baron Indah Sejahtera",
+  "Dermojoyo Residence",
+  "Perumahan Dermojoyo"
+ ],
+ "mall": [
+  "Grand Olympic Mal",
+  "Mentari Fashion"
+ ],
+ "gedung_perkantoran": [
+  "Polindes Desa Trayang"
+ ],
+ "apartemen": [
+  "Perumahan Baron Indah Sejahtera"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Sederhana",
+  "Istana Hotel & Restauran"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Kecamatan Ngronggot",
+  "Kantor Desa Wates",
+  "Kantor Desa Ngronggot",
+  "Kantor Kecamatan Berbek",
+  "Kantor Kepala Desa Bareng",
+  "Kantor Kepala Desa Candirejo",
+  "Kantor Kepala Desa Ngetos",
+  "BPP Baron",
+  "Kantor Desa Gebangkerep",
+  "Kantor Desa Sambiroto",
+  "Kantor Kecamatan Bagor",
+  "Kantor Kecamatan Baron",
+  "Balai Desa Loceret",
+  "Balai Desa Tanjung Kalang",
+  "BPP Kec Baron/Balai Penyuluhan Pertanian",
+  "Kantor Pemerintahan Desa Baron",
+  "Kantor Pemerintahan Kecamatan Baron",
+  "Kantor Desa Mlilir",
+  "Kantor Kelurahan Kauman"
+ ],
+ "rumah_sakit": [
+  "RS Islam 'Aisyiyah Nganjuk",
+  "RS Umum Daerah Nganjuk",
+  "RS Umum Bhayangkara Tk. III Nganjuk",
+  "RS Daerah Umum Kertosono",
+  "SAKTI MEDIKA NGAJUK",
+  "Rumah sakit Muhammadiyah",
+  "RS. Bhayangkara",
+  "RSUD Kerrtosono",
+  "Rumah Sakit Umum Daerah Nganjuk"
+ ],
+ "klinik": [
+  "Puskesmas Tanjunganom",
+  "Puskesmas Baron",
+  "Klinik Mediska",
+  "Puskesmas Bagor"
+ ],
+ "kampus": [
+  "Pondok Pesantren Putri Al-Maunah Kemaduh"
+ ],
+ "sekolah": [
+  "SMKN 1 Tanjunganom",
+  "SD N Kartoharjo",
+  "SD Negeri Ngronggot 3",
+  "SMA N 1 REJOSO",
+  "SD N Kauman I",
+  "SDN Wates",
+  "SMA N 1 Nganjuk",
+  "SMK Muhammadiyah II",
+  "MTs Negeri 4 Nganjuk",
+  "SD Negeri Tanjunganom 2",
+  "SDN 1 Ploso Nganjuk",
+  "SMA Negeri 2 Nganjuk",
+  "SMK PGRI",
+  "SMP N 3 Nganjuk",
+  "SD Baitul Izza",
+  "SD Negeri Paron",
+  "SMA Muhammadiyah 1 Nganjuk",
+  "SD Negeri Wilangan 1",
+  "SDN 2 Loceret",
+  "SDN Kauman 2",
+  "SDN Plosoharjo I",
+  "SMK Negeri 1 Nganjuk",
+  "SMP Negeri 1 Berbek",
+  "SMP Negeri 1 Nganjuk",
+  "SMP Negeri 1 Prambon",
+  "Gedung Sekolah Diniyah Tanjung Kalang Al-Irsyad",
+  "MAN 2 Nganjuk",
+  "MI Negeri 5 Nganjuk",
+  "MTs Darul Mutaalimin",
+  "MTs Zahrotul Ulum",
+  "SD Negeri 1 Baron",
+  "SD Negeri 1 Sambiroto",
+  "SD Negeri 2 Baron",
+  "SD Negeri 2 Gejagan",
+  "SD Negeri 2 Sambiroto",
+  "SD Negeri 3 Baron",
+  "SD Negeri 5 Baron",
+  "SD negeri Pelem 1",
+  "SDN Candirejo 1 & 2",
+  "SMA N 1 Kertosono",
+  "SMK Kusuma Negara",
+  "SMK Kusuma Negara (Kampus 2)",
+  "SMK Negeri 1 Kertosono",
+  "SMP Negeri 1 Baron",
+  "SMP Negeri 2 Baron",
+  "SMP Negeri 2 Kertosono",
+  "SMP Negeri 5 Nganjuk"
+ ],
+ "bank": [
+  "BRI",
+  "BNI",
+  "Bank Mega",
+  "Bank Syariah Indonesia",
+  "Bank BRI"
+ ],
+ "showroom_kendaraan": [
+  "UD. Karya Usaha Motors"
+ ],
+ "restoran_kafe": [
+  "Cafe Brosis Berbek",
+  "Warung MP",
+  "Resto Barokah",
+  "Warung Pak Setu",
+  "CFC",
+  "Honda",
+  "Warung Pak Bun",
+  "Depot Resto",
+  "RM Padang",
+  "Soto Ayam Mbak Mar",
+  "Warung Kopi Cak Sodik",
+  "Angkringan Juk",
+  "Angkringan Mbah Singo Café and Restaurant",
+  "Baron Bebek Goreng",
+  "Bintang Cafe",
+  "Istimewa Rasa",
+  "Kedai Pendopo",
+  "Mbah Die Padang",
+  "Omah Pandoek",
+  "Resto & Cafe Queen",
+  "RM Uni Ayu",
+  "RS. Bhayangkara TK. III",
+  "Rumah Makan Otak Kanan",
+  "Soto Daging Wawan",
+  "Waroeng Lesehan Among Roso Nasi Pecel Tumpang",
+  "Warung Berkah",
+  "Warung Khas",
+  "Warung Mie Pak Toni",
+  "Warung Pak Kancil",
+  "Warung Sederhana"
+ ],
+ "supermarket": [
+  "Metro Swalayan"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Nganjuk",
+  "Kertosono",
+  "Bagor",
+  "Baron",
+  "Sukomoro",
+  "Terminal Tipe B Anjuk Ladang"
+ ],
+ "pabrik": [
+  "Pabrik",
+  "Pabrik Pakan",
+  "Pabrik Sepatu",
+  "Pabrik suku cadang"
+ ],
+ "sarana_olahraga": [
+  "GOR Bung Karno Begadung Nganjuk",
+  "Stadion Berbek",
+  "Stadion Anjuk Ladang",
+  "Lapangan Cangkringan",
+  "Lapangan Kartoharjo",
+  "Mandora Futsal"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Desa Tanjung Kalang",
+  "Masjid Agung Baitussalam Kabupaten Nganjuk"
+ ]
 }

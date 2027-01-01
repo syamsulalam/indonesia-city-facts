@@ -243,6 +243,315 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Fakfak",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Fakfak",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "CAHAYA TIMUR KONSULTAN",
+  "Zest Fried Chicken"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Tembagapura",
+  "Grand Papua Hotel",
+  "Hotel Fakfak",
+  "Hotel Bumi Salobar Indah",
+  "Hotel Sulinah",
+  "Hotel Surya Teluk",
+  "Kokas Mini Hotel"
+ ],
+ "gedung_pemerintah": [
+  "KANTOR PEMERINTAH DAERAH",
+  "Kantor Pertanahan Kabupaten Fakfak",
+  "DPRD Fakfak",
+  "Dinas Pendidikan Pemuda Dan Olah Raga",
+  "KESATUAN PENGELOLAAN HUTAN UNIT XVI FAKFAK",
+  "PLN",
+  "Badan Pusat Statistik",
+  "DINAS PERDAGANGAN DAN PERINDUTRIAN",
+  "Dinas PERHUBUNGAN",
+  "FARMASI",
+  "RUMAH NEGARA",
+  "Rumah Negara Wakil Bupati",
+  "Dinas SOSIAL",
+  "Kantor BPKAD (Keuangan)",
+  "Perusahaan Air Minum PDAM",
+  "SATUAN KERJA PEKERJAAN UMUM",
+  "Dinas DUKCAPIL",
+  "DINAS KESEHATAN",
+  "DINAS PERIKANAN DAN KELAUTAN",
+  "Dinas PUPR2KP Kab. Fakfak",
+  "Kantor BPPKB",
+  "Kantor DEPNAKER",
+  "Kantor Distrik Fakfak Tengah",
+  "KANTOR DISTRIK KARAS",
+  "Kantor Distrik Fakfak Barat",
+  "Metrologi"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Fakfak",
+  "RSUD Fakfak",
+  "Puskesmas Degen"
+ ],
+ "klinik": [
+  "Puskesmas Wartutin",
+  "Puskesmas Danaweria",
+  "Puskesmas Fakfak",
+  "Puskesmas Sekban",
+  "Puskesmas Werba",
+  "Klinik Pratama Fatima"
+ ],
+ "kampus": [
+  "Politeknik Negeri Fakfak",
+  "STAIS",
+  "STIA",
+  "Kampus Mini Theologia",
+  "POLITEKNIK KESEHATAN",
+  "STIE"
+ ],
+ "sekolah": [
+  "D YPPK St ANDREAS Wargep",
+  "SD YPK KAYAUNI",
+  "SD YPPK",
+  "SD YPPK ST AGUSTINUS Fakfak",
+  "SD INPRES 2 FAKFAK",
+  "SD INPRES Degen",
+  "SD INPRES Offie",
+  "SD INPRES Puar",
+  "SD INPRES Tibatibananam",
+  "SD Negeri Antalisa",
+  "SD NEGERI I Fakkak",
+  "SD Negeri Karas",
+  "SD Negeri Kiaba",
+  "SD NEGERI KOTAM",
+  "SD Negeri Krabelang",
+  "SD Negeri Maas",
+  "SD Negeri Saharey",
+  "SD NEGERI Siboru",
+  "SD Negeri Tarak",
+  "SD Negeri Waremu",
+  "SD NEGERI Werpigan",
+  "SD SUM",
+  "SD Yapis Merapi Fakfak",
+  "SD YPK Danaweria",
+  "SD YPK Karas",
+  "SD YPK Rangkendak 1",
+  "SD YPK SIPATNANAM",
+  "SD YPK WASERAT",
+  "SD YPPK Air Besar",
+  "SD YPPK Brongkendik",
+  "SD YPPK ST LAURENSI US Wayati",
+  "SD YPPK ST LAURENSIUS Mendopma",
+  "SD YPPK ST TITUS TOMAGE",
+  "SD YPPK TRITUNGGAL MAHA KUDUS",
+  "SD. Negeri Kalamanuk",
+  "SD. Yapis",
+  "Sd. YPPK Torea",
+  "SMA Negeri 1 Fakfak",
+  "Madrasah Aliyah Fakfak",
+  "Madrasah Tsanawiyah Fakfak",
+  "MIS AL-MA'ARIF 3",
+  "SD Fatimah",
+  "SD INPRES 2 Wagom",
+  "SD INPRES 6",
+  "SD INPRES FAUKIA",
+  "SD INPRES I Wagom",
+  "SD Inpres Kayu Merah",
+  "SD Inpres Sebrang",
+  "SD INPRES Tunas Gain",
+  "SD INPRES WAMBAR",
+  "SD Negeri Fior",
+  "SD Pasir Putih",
+  "SD PIAHAR",
+  "Sd. Inpres III Dulan Popok",
+  "SD. Inpres Kwama",
+  "SD. IT As-Salam",
+  "SD. Madrasah Ibtidayah",
+  "SMA Negeri 2 Fakfak",
+  "SMA Negeri Karas",
+  "SMA Negeri Kokas",
+  "SMP Negeri 1 Karas",
+  "SMP Negeri 1 Kokas",
+  "SMP Negeri 1 SATAP Kinam",
+  "SMP Negeri 2 Kokas",
+  "SMP Negeri 3 Fakfak",
+  "SMP Negeri 4 Kokas",
+  "SMP Negeri Fakfak Timur",
+  "SMP Negeri SATAP Kiat",
+  "SMA YPK FAKFAK",
+  "SMA YPPK ST DON BOSCO Fakfak",
+  "SMP NEGERI 1 FAKFAK",
+  "SMP Negeri 2 Fakfak",
+  "SMP Negeri 4 Fakfak",
+  "SMP NEGERI 5 SATAP Fakfak",
+  "SMP Negeri Girgir",
+  "SMP PGRI Fakfak",
+  "SMP YAPIS 2 Fakfak",
+  "SMP YPPK",
+  "SMP YPPK SANTO DON BOSCO Fakfak",
+  "SMP. Yapis",
+  "SMP SATU ATAP TAWAR",
+  "SMK NEGERI 1 FAKFAK",
+  "Madrasah Ibtidayah Negeri Fakfak",
+  "SMK. Yapis",
+  "YAPIS",
+  "YPPK DON BOSCO"
+ ],
+ "bank": [
+  "Bank Papua",
+  "Bank Mandiri",
+  "BANK BRI",
+  "Bank Papua KCP Danaweria",
+  "Cabang Bank BRI",
+  "Bank Mega"
+ ],
+ "showroom_kendaraan": [
+  "PT. Sinar Suri"
+ ],
+ "restoran_kafe": [
+  "Cafe Dijiku",
+  "Zest Fried Chicken",
+  "Cafe Kencana",
+  "Mas Ribut",
+  "Restaurant Angelos",
+  "RM. Coto Makassar",
+  "Kafe",
+  "Tifo Karaoke & Cafe",
+  "Warung Nasi Goreng Varia",
+  "Es Doger",
+  "Nasi Goreng SPBU",
+  "RM. Family",
+  "RM. Galilea",
+  "Sri Solo",
+  "Warung Bakso Nuklir",
+  "Warung Bakwan Malang",
+  "Warung Bakwan Morodadi",
+  "Warung Kurnia",
+  "Warung Lamongan",
+  "Warung Makan Baru Muncul",
+  "Warung Makan Jaka Tingkir",
+  "Warung Makan Salsabila",
+  "Warung Makan Sariroso",
+  "Warung Makan Sidoharjo",
+  "Zane Milan Cafe"
+ ],
+ "supermarket": [
+  "Toko Berkat",
+  "Matahari",
+  "matahari mini market",
+  "Senyum Lima Ribu",
+  "Toko Arion",
+  "Toko Mawar"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Torea",
+  "Bandar Udara Siboru",
+  "Terminal Thumburuni",
+  "Dermaga Malakuli",
+  "Terminal Jalan Kokas"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "GOR Kaprangit Gewab",
+  "Gedung Badminton",
+  "Stadion 16 November",
+  "Basket",
+  "Sport Centre"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung (Raya)",
+  "Pura Agung Nirartha Loka"
+ ]
 }

@@ -275,6 +275,618 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Jember",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_pusat_perbelanjaan_di_Indonesia",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Jember",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pertemuan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Grand Kaliurang",
+  "Perumahan Kampus Village",
+  "Perumahan Nadzira Residence",
+  "Perumahan Rengganis Residence",
+  "Amany Residence 2",
+  "Argopuro Residence",
+  "Ataya Residence",
+  "Baratan Residence",
+  "Cendrawasih Green Residence",
+  "Cluster Baratan Permai 2",
+  "Cluster Kaliurang Dreamland",
+  "Cluster Teratai",
+  "Diamond City",
+  "Griya Permata Kampus",
+  "Jawa Asri Regency",
+  "Kaliurang Green Garden",
+  "Keraton Residence",
+  "New Pesona Regency",
+  "Perumahan Kapitan Residen",
+  "Perumahan Sempusari",
+  "Rembangan Hill Residence",
+  "Rich Village",
+  "Sundana Village",
+  "Yasmin Residence"
+ ],
+ "mall": [
+  "Lippo Plaza Jember",
+  "Jember Roxy Square",
+  "Roxy Square Jember",
+  "Dira Kencong Shopping Centre and Waterpark",
+  "ex JTC",
+  "Farida Collection",
+  "Gajahmada Square",
+  "Golden Market",
+  "Johar Plaza",
+  "Matahari Department Store",
+  "Mutiara",
+  "Primadona",
+  "Ruko Sampurna",
+  "Zidan Shoes"
+ ],
+ "gedung_perkantoran": [
+  "Plaza Johor",
+  "Gedung Rektorat",
+  "PDAM JEMBER",
+  "Telkomsel",
+  "BPBD Kab. Jember",
+  "Lembaga Pengabdian Masyarakat UNEJ",
+  "Bank Mandiri",
+  "Kantor Lurah Kebonsari",
+  "KUA Kalisat",
+  "Plasa Telkom",
+  "PMK Jember",
+  "Pusdalops PB BPBD Kab. Jember"
+ ],
+ "apartemen": [
+  "Jember Town Square"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Cempaka Hill Hotel",
+  "ASTON HOTEL",
+  "Hotel Dafam Lotus",
+  "Hotel Kartika",
+  "Hotel Rembangan",
+  "Doho Homestay",
+  "Doho Homestay 2",
+  "Hotel Ardi Chandra",
+  "Hotel Luminor",
+  "Bintang Mulia",
+  "Diki Home",
+  "Dira Hotel Kencong",
+  "Grand Gumuk Mas Hotel",
+  "Home Puger",
+  "Hotel Alam Indah",
+  "Hotel Ambulu",
+  "Hotel Asri",
+  "Hotel Bandung Permai",
+  "Hotel Cendrawasih",
+  "Hotel Green Hill Jember",
+  "Hotel Merdeka",
+  "Hotel Ratna",
+  "Hotel Royal",
+  "Hotel Safari",
+  "Hotel Sulawesi",
+  "Istana",
+  "Karunia",
+  "Leo Sinta Hotel",
+  "Pondok Wisata Flamboyan"
+ ],
+ "gedung_pemerintah": [
+  "Dinas Kesehatan Jember",
+  "Dinas PU Cipta Karya Jember",
+  "Pengadilan Agama Jember",
+  "Wahya Wiba Graha",
+  "Kantor Desa Andongsari",
+  "Kantor Desa Karangrejo",
+  "Kantor Desa Puger Kulon",
+  "Kantor Desa Puger Wetan",
+  "Kantor Dinas Pasar",
+  "Kantor Imigrasi",
+  "Kantor Kecamatan Puger",
+  "Kantor Pegadaian Puger",
+  "Kantor Pelayanan Pajak Pratama",
+  "Pemkab Jember",
+  "Samsat Jember Barat",
+  "Badan Pusat Statistik ( BPS) Jember",
+  "Dinas Penanaman Modal dan Pelayanan Terpadu Jember",
+  "Dinas Pendidikan Jember",
+  "Dinas Tenaga Kerja Jember",
+  "Gedung Kartini",
+  "Kantor Bersama SAMSAT Teratai Jember",
+  "Kantor Camat Ajung",
+  "Kantor Camat Jenggawah",
+  "Kantor Camat Kaliwates",
+  "Kantor Desa Ajung",
+  "Kantor Desa Grenden",
+  "Kantor Desa Jelbuk",
+  "Kantor Desa Kasiyan",
+  "Kantor Desa Kasiyan Timur",
+  "Kantor Desa Kertonegoro",
+  "Kantor Desa Klompangan",
+  "Kantor Desa Menampu",
+  "Kantor Desa Mlokorejo",
+  "Kantor Desa Mojosari",
+  "Kantor Desa Pancakarya",
+  "Kantor Desa Seruni",
+  "Kantor Desa Suger Kidul",
+  "Kantor Desa Waringin Agung",
+  "Kantor Desa Wonojati",
+  "Kantor Kecamatan Balung",
+  "Kantor Kecamatan Patrang",
+  "Kantor Kelurahan Baratan",
+  "Kantor Kelurahan Bintoro",
+  "Kantor Kelurahan Kebonagung",
+  "Kantor Lurah Mangli",
+  "Kantor Lurah Sempusari",
+  "Kantor PDAM Puger",
+  "Kantor Perhutani Puger",
+  "Kantor SAMSAT Soebandi",
+  "Kantor Urusan Agama",
+  "Kantor Urusan Agama Puger",
+  "Kantori Desa Mojomulyo",
+  "KUA Jenggawah"
+ ],
+ "rumah_sakit": [
+  "RS Paru Jember",
+  "RS Bina Sehat Jember",
+  "RS Gigi dan Mulut Universitas Jember",
+  "RS Daerah Balung Jember",
+  "RS Umum Daerah Dr. Soebandi Jember",
+  "RS Siloam Jember",
+  "RS Tk. III Baladhika Husada Jember",
+  "RS Utama Husada Jember",
+  "RS Daerah Kalisat Jember",
+  "RS Kaliwates Jember",
+  "RS Umum Universitas Muhammadiyah Jember",
+  "RS Umum Srikandi IBI Jember",
+  "RS Umum Citra Husada Jember",
+  "RS Perkebunan PTPN X (Persero) Jember",
+  "Puskesmas Silo II",
+  "RUSD Dr. Soebandi Jember",
+  "RS PTP Jember Klinik",
+  "RS Bina Sehat",
+  "Klinik Graha Puger Sehat",
+  "Puskesmas Ajung",
+  "Puskesmas Jenggawah",
+  "Puskesmas Karangduren",
+  "Puskesmas Kemuningsari Kidul",
+  "Puskesmas Pembantu Menampu",
+  "RS Citra Husada",
+  "RS DKT",
+  "RS UTAMA HUSADA",
+  "RSD Kalisat",
+  "RSU Kaliwates",
+  "RSUD Balung",
+  "Siloam Hospitals",
+  "Panti Siwi",
+  "Puskesmas Puger"
+ ],
+ "klinik": [
+  "Puskesmas Arjasa",
+  "Puskesmas Balung",
+  "Puskesmas Kalisat",
+  "Puskesmas Lojejer",
+  "Puskesmas Banjar Sengon",
+  "Puskesmas Jelbuk",
+  "Puskesmas Mangli",
+  "Klinik PMS",
+  "Klinik Pratama Politeknik Negeri Jember"
+ ],
+ "kampus": [
+  "Universitas Muhammadiyah Jember",
+  "Gedung Rektorat",
+  "Lembaga Pengabdian Masyarakat UNEJ",
+  "Institut Teknologi dan Sains Mandala",
+  "Poltekkes Kemenkes Malang Kampus 1",
+  "UIN KHAS Jember",
+  "Universitas dr Soebandi Jember",
+  "Universitas Islam Jember",
+  "Universitas Jember",
+  "Universitas Terbuka"
+ ],
+ "sekolah": [
+  "UAS (Universitas Al-Falah As-Sunniyah) Kencong Jember",
+  "MA Wahid Hasyim Balung",
+  "SMA Negeri 2 Tanggul",
+  "SMA Negeri Rambipuji",
+  "SMK Negeri 1 Jember",
+  "SMA Negeri Pakusari",
+  "SMP Negeri 3 Jember",
+  "SMP Negeri 4 Sumberjambe",
+  "SMPN 1 Mayang",
+  "SD Negeri 2 Gunungmalang",
+  "SMAN Mumbulsari",
+  "SMAN Plus Sukowono",
+  "SMK Negeri 5 Jember",
+  "SMK PGRI 3 TANGGUL",
+  "MI Al Hidayah",
+  "SMA Satya Cendika",
+  "TK ABA IV",
+  "TK Pertiwi",
+  "MTs Raden Fatah",
+  "SD Muhammadiyah 1 Jember",
+  "SDN Ajung 03",
+  "SDN Mangli 01",
+  "SDN Mangli 03",
+  "SDN Pancakarya 01",
+  "SMA Muhammadiyah",
+  "SMK 2 Pancasila",
+  "SMK Negeri 4 Jember",
+  "SMP Negeri 02 Balung",
+  "Cahaya",
+  "IKIP PGRI",
+  "MA. Ibnu Kholdun",
+  "MAN 1 Jember",
+  "MAN 2 Jember",
+  "MTs. Sunan Ampel",
+  "Pondok Pesantren Al Qodiri",
+  "Ponpes Al Munawwaroh",
+  "Ponpes Mambaul Ulum",
+  "RA Darul Muttaqin",
+  "SD Kepatihan Jember",
+  "SDK Maria Fatima",
+  "SDN 01 Grenden",
+  "SDN 01 Mojosari",
+  "SDN 02 Mojosari",
+  "SDN 03 Mojosari",
+  "SDN 04 Mojosari",
+  "SDN 05 Menampu",
+  "SDN Ajung 01",
+  "SDN Ajung 1",
+  "SDN Ajung 2",
+  "SDN Arjasa 1",
+  "SDN Bintoro 1",
+  "SDN Bintoro 2",
+  "SDN Cangkring 02",
+  "SDN Cangkring 03",
+  "SDN Jatian 01",
+  "SDN Jatisari 01",
+  "SDN Jatisari 03",
+  "SDN Jenggawah 01",
+  "SDN Jenggawah 02",
+  "SDN Jenggawah 03",
+  "SDN Jenggawah 04",
+  "SDN Jenggawah 05",
+  "SDN Jenggawah 06",
+  "SDN Jenggawah 07",
+  "SDN Kalisat 1",
+  "SDN Kebonagung 2",
+  "SDN Kebonsari 04",
+  "SDN Kemuningsari Kidul 01",
+  "SDN Kemuningsari Kidul 02",
+  "SDN Kertonegoro 01",
+  "SDN Kertonegoro 03",
+  "SDN Kertonegoro 04",
+  "SDN Klompangan 01",
+  "SDN Mangli 02",
+  "SDN Pancakarya 03",
+  "SDN Patrang 2",
+  "SDN Puger Kulon 01",
+  "SDN Puger Wetan 03",
+  "SDN Sanenrejo 2",
+  "SDN Sempusari 01",
+  "SDN Seruni 02",
+  "SDN Seruni 03",
+  "SDN Sukamakmur 02",
+  "SDN Tegal Besar",
+  "SDN Wonojati 01",
+  "SDN Wonojati 02",
+  "SDNU Karangrejo 01",
+  "SDS IT Al-Furqon",
+  "Sekolah Kristen Aletheia Jember",
+  "SLB Negeri Branjangan",
+  "SMA 10 Nopember",
+  "SMAK St. Paul",
+  "SMAN 01 Jenggawah",
+  "SMAN 1 Jember",
+  "SMAN 2 Jember",
+  "SMAN 5 Jember",
+  "SMAN Arjasa Jember",
+  "SMAN Kalisat",
+  "SMK Analis Kesehatan Jember",
+  "SMK Muhammadiyah 5 Jember",
+  "SMKN 2 Jember",
+  "SMKN 3 Jember",
+  "SMKN PGRI 2 Jember",
+  "SMP Ahmad Yani Puger",
+  "SMP Islam Gumukmas",
+  "SMP Lab Jenggawah",
+  "SMP Muhammadiyah 2",
+  "SMP Negeri 01 Puger",
+  "SMP Negeri 03 Balung",
+  "SMP Negeri 10 Jember",
+  "SMP Negeri 13 Jember",
+  "SMPK Maria Fatima",
+  "SMPN 01 Jenggawah",
+  "SMPN 02 Jenggawah",
+  "SMPN 1 Jember",
+  "SMPN 1 Kalisat",
+  "SMPN 13 Jember",
+  "SMPN 2 Jember",
+  "SMPN 2 Kalisat",
+  "SMPN 4 Jember",
+  "SMPN 7 Jember",
+  "STM Balung",
+  "TK & SD Shinta",
+  "TK Eko Proyo",
+  "TKN Pembina",
+  "TPQ Al HIdayah"
+ ],
+ "bank": [
+  "BTN",
+  "Bank Central Asia",
+  "BRI",
+  "Bank Indonesia",
+  "Bank Muamalat",
+  "Bank Jatim",
+  "Bank Mandiri",
+  "Bank Mandiri KK Kampus Jember",
+  "BCA",
+  "BNI",
+  "Bank Jatim Syariah",
+  "Bank Rakyat Indonesia",
+  "Permata Bank",
+  "Bank BII",
+  "Bank CIMB Niaga",
+  "Bank Danamon",
+  "Bank Mega",
+  "Bank Negara Indonesia",
+  "KUD Trijaya",
+  "Rabobank",
+  "Bank Buana",
+  "BMT UGT Sido Giri",
+  "BPD Jatim Ambulu",
+  "BPR Cinde Wilis",
+  "BPR Jember Lestari",
+  "BRI Unit Sempusari",
+  "BSI KC Jember A Yani"
+ ],
+ "showroom_kendaraan": [
+  "MMM Mobil Showroom",
+  "Mitsubishi Dipo Pahala Otomotif Jember",
+  "Hyundai Motor",
+  "Honda Istana Motor",
+  "Suzuki Indomobil",
+  "Auto 2000",
+  "Honda",
+  "Astra Daihatsu"
+ ],
+ "restoran_kafe": [
+  "Rumah Kafe Jember",
+  "CiX Kitchen",
+  "Campus Resto",
+  "Warung Kopi Arongan",
+  "Cafe Kolong",
+  "Es Teler Pojok Mangli",
+  "Taman Mangli Indah",
+  "Bento Kopi Jember",
+  "Kopi Kampus",
+  "NUansa Coffee",
+  "Warung Kopi Samsul",
+  "Villo Coffee",
+  "Warung Mbak Sri",
+  "Domino",
+  "Firmisu Kopi",
+  "Kopi Boss Jember",
+  "Rembangan",
+  "Sumber Nikmat",
+  "Warung Nasi Pedas Kuburan Bayi Puger Wetan",
+  "50 : 50 coffee",
+  "Bakmi GNI",
+  "Bakso Solo Sampurna",
+  "Bakwan 72",
+  "Bubur Ayam Sundari",
+  "Cak No",
+  "Dapur Coklat",
+  "Depot Anda",
+  "Depot Bu Darum",
+  "Depot Jawa Timur",
+  "Depot Rini Ambulu",
+  "Galavita",
+  "Gudeg Lumintu",
+  "Hooter",
+  "Lestari",
+  "Nasi Semeru Bu Ambra",
+  "Pizza Hut",
+  "RESTO NOG",
+  "RM Padang Murah",
+  "Sate naro",
+  "Stasiunkopi - everyday coffee",
+  "Taman Salero",
+  "Ayam Geprek Pipo",
+  "Ayam Geprek Sa'i",
+  "Ayam Pedas H Hasan",
+  "Bakso Pojok Mangli",
+  "Bebek Mbeling",
+  "C'Bezt Tegal Besar",
+  "Cafe Sawah",
+  "Gmi Coffe Shop",
+  "Mawi Coffe Shop",
+  "NASI PEDAS SARUJI",
+  "Raos",
+  "Renata Cafe & Resto",
+  "Rujaj Pedas Mak Ama",
+  "Smart Cafe",
+  "Sop Ayam Pecok Telu",
+  "Warkop BU AMINAH",
+  "Warkop TO LONDO",
+  "Warung Dinar",
+  "Warung Kembang",
+  "Warung Mbak Lis 2",
+  "Warung POJOK Bu Sutik",
+  "Warung Soto Madura",
+  "Yoshinoya"
+ ],
+ "supermarket": [
+  "Carrefour",
+  "Dira Balung",
+  "Pusat lesehan",
+  "Toko Andika",
+  "TOKO LARISDA",
+  "Golden Market",
+  "Pasar Dusun Sumbersari",
+  "Pasar Ledokan",
+  "Pasar Sukorejo",
+  "Supermarket Roxy Square Jember",
+  "Toko Basmalah",
+  "Toko Murah Putra",
+  "Toko OM Sunar"
+ ],
+ "gedung_pertemuan": [
+  "New Sari Utama",
+  "GOR Garuda Jember"
+ ],
+ "hub_transportasi": [
+  "Jember",
+  "Tanggul",
+  "Kalisat",
+  "Mangli",
+  "Rambipuji",
+  "Arjasa",
+  "Bangsalsari",
+  "Garahan",
+  "Kotok",
+  "Ledokombo",
+  "Mrawan",
+  "Sempolan",
+  "Bandar Udara Noto Hadinegoro",
+  "Terminal Arjasa",
+  "Terminal Tawang Alun",
+  "Terminal Ambulu"
+ ],
+ "pabrik": [
+  "PTPN XII Kotta Blater",
+  "Karisma Indoagro Universal"
+ ],
+ "sarana_olahraga": [
+  "Stadion Universitas Jember",
+  "United Futsal",
+  "Glantangan Golf Course",
+  "GOR PKPSO Kaliwates Jember",
+  "Jember Sport Garden (JSG)"
+ ],
+ "tempat_ibadah_besar": [
+  "Pura Agung Amertha Asri",
+  "Masjid Raya Al-Istiqomah Politeknik Negeri Jember"
+ ]
 }

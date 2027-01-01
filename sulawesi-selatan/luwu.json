@@ -219,6 +219,152 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Luwu",
     "catatan": ""
    }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Luwu",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Subur Belopa",
+  "The Borneo Inn"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Desa Murante",
+  "Badan Pusat Statistik Kab. Luwu",
+  "Kantor Bupati Luwu",
+  "Kantor Camat Bua",
+  "Kantor Lurah Tampumia Radda",
+  "Alun-alun Kota Belopa",
+  "Dinas Kepariwisataan dan Kebudayaan Kab. Luwu",
+  "Dinas Pekerjaan Umum dan Penataan Ruang Kab. Luwu",
+  "Dinas Pemberdayaan Perempuan dan Perlindungan Anak Kab. Luwu",
+  "Dinas Pendidikan dan Kebudayaan Kab. Luwu",
+  "Dinas Perumahan dan Kawasan Permukiman Kab. Luwu",
+  "Dinas Sosial Kab. Luwu",
+  "Gedung Simpursiang",
+  "Inspektorat Daerah Kab. Luwu",
+  "Kantor Bersama SAMSAT Kab. Luwu",
+  "Kantor Lurah Pammanu",
+  "Dinas Kependudukan dan Capil Kab. Luwu",
+  "Dinas Pemadam Kebakaran Kab. Luwu",
+  "Kantor Kementerian Agama Kab. Luwu"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Batara Guru",
+  "RS Hikmah Sejahtera Belopa",
+  "RSUD Batara Guru"
+ ],
+ "klinik": [
+  "Puskesmas Bua",
+  "Puskesmas Belopa",
+  "Pustu To Sarre"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SMA Negeri 1 Bastem",
+  "SMA Negeri 1 Bua",
+  "SMA Negeri 1 Bua Ponrang",
+  "SMA Negeri 1 Kamanre",
+  "SMA Negeri 1 Larompong Selatan",
+  "SMA Negeri 1 Walenrang",
+  "SMA Negeri 16 Luwu",
+  "SMA Negeri 2 Bajo",
+  "SMA Negeri 2 Belopa",
+  "SMA Negeri 2 Bua Ponrang",
+  "SMA Negeri 5 Luwu",
+  "SMA Negeri 6 Luwu",
+  "SMA Negeri 7 Luwu",
+  "SMA Negeri 9 Luwu",
+  "SD Negeri 20 Cimpu",
+  "SDN 105 LAMASI",
+  "SDN 107 SETIAREJO",
+  "SMA Negeri 1 Belopa",
+  "SMAN 11 LUWU",
+  "SMPN 1 LAMASI"
+ ],
+ "bank": [
+  "Bank Sulselbar"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Cafe Coffee Day",
+  "Raja Buah Belopa",
+  "Shezan Dumdum",
+  "Sinaran Coffee"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Bua"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Agung",
+  "Masjid Raya Al Huda Mubarak",
+  "Masjid Raya Al Ishlah",
+  "Mesjid Raya Murante",
+  "Masjid Raya Nurul Jihad"
+ ]
 }

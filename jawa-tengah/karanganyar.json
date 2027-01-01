@@ -227,6 +227,492 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Karanganyar",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_pusat_perbelanjaan_di_Indonesia",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Lorin_Solo_Hotel",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Karanganyar",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pertemuan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Citra Alam Rania 3",
+  "Perum Permata Buana",
+  "Perumahan Graha Jati Indah",
+  "Perumahan Maganda Kahuripan",
+  "Chrysan Regency",
+  "Green Garden Residence",
+  "Perum Permata Plesungan",
+  "Perumahan PG Colomadu"
+ ],
+ "mall": [
+  "Palur Plaza",
+  "Srikoyo Mart",
+  "Palur Shopping"
+ ],
+ "gedung_perkantoran": [
+  "Coca Cola",
+  "Toko Bahan Jahitan Budhe UMI",
+  "Kantin Luar"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Lorin Solo Hotel",
+  "Flamboyan",
+  "Marini 1",
+  "Marini Hotel",
+  "Alana Hotel",
+  "Hotel Taman Sari",
+  "Nava Hotel Tawangmangu",
+  "Narita Hotel",
+  "Allura Azana Resort",
+  "Bintang Hotel",
+  "Edelweis",
+  "Grand Bintang Hotel",
+  "Hortus Inn",
+  "Hotel Ken Dedes 1",
+  "Hotel Kendedes 2",
+  "Hotel Pondok Asri 1",
+  "Hotel Pringgosari",
+  "Hotel Srikandi",
+  "Kemunung Resort and Camp",
+  "River Hill Hotel",
+  "Sukuh Cottage",
+  "Villa Awun Awun",
+  "Villa Batumarta",
+  "Villa Bhatilia 2",
+  "Villa Bougenville",
+  "Villa Bukit Kemuning",
+  "Villa Cemara",
+  "Villa Dimitria Tawangmangu",
+  "Villa Hanif",
+  "Villa Himawan",
+  "Villa Pondok Asri"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Kepala Desa Beruk",
+  "Kelurahan Bolon",
+  "Balaidesa Bolon",
+  "BASARNAS Surakarta",
+  "Kantor Kecamatan Colomadu",
+  "Balai Desa Jatiroyo",
+  "Balai Desa Wonorejo",
+  "Bulog Surakarta",
+  "Kantor Imigrasi Surakarta",
+  "Kantor Kepala Desa Ngringo",
+  "Kecamatan Colomadu",
+  "Balai Desa Alastuwo",
+  "Kantor Kepala Desa Dayu",
+  "Kelurahan Ngasem",
+  "Gedung Serbaguna Kelurahan Gayamdompo",
+  "Kantor Dinas Karanganyar",
+  "Kantor Kelurahan Gayamdompo",
+  "Kantor Kelurahan Ngasem",
+  "Kecamatan Mojogedang",
+  "Rumah Dinas Bupati Karanganyar"
+ ],
+ "rumah_sakit": [
+  "RS Umum Jati Husada Karanganyar",
+  "RS Mangesti Rahayu",
+  "RS Umum Indo Sehat Karanganyar",
+  "RS Umum Daerah Kartini Karanganyar",
+  "RS PKU Muhammadiyah Karanganyar",
+  "RSAU dr. Siswanto Lanud Adi Soemarmo",
+  "RS Umum Jafar Medika Karanganyar",
+  "RS Ibu dan Anak Dian Pertiwi",
+  "RS Umum Mojosongo 2",
+  "RSU INDO SEHAT",
+  "Klinik Usodo",
+  "RS Jati Husada",
+  "PKU Muhammadiyah Karanganyar",
+  "RS TNI AU Siswanto",
+  "RSAU dr Siswanto",
+  "IPAL RSU INDO SEHAT",
+  "Puskemas Colomadu",
+  "Rehabilitation Center",
+  "Puskemas Ngasem",
+  "RSUD Karanganyar"
+ ],
+ "klinik": [
+  "Puskesmas Matesih",
+  "Pustu Sawo Perumnas Palur Ngringo",
+  "PKD Gemantar Jumantono",
+  "PUSKESMAS Colomadu",
+  "Puskesmas Jaten 2",
+  "Posyandu",
+  "Posyandu RW 3",
+  "Klinik BersalinNgudi Saras",
+  "Klinik Saras",
+  "Klinik Jasmine",
+  "Klinik Pratama Rawat Inap Amanah Permata Medika",
+  "Mas Guru",
+  "Mommies Clinic Colomadu",
+  "Najmina Beautycare Colomadu",
+  "Posyandu Ngesti Rahayu 5",
+  "PUSKESMAS 02 Colomadu",
+  "PUSKESMAS Pembantu Ngasem",
+  "Santo",
+  "Sick Gate"
+ ],
+ "kampus": [
+  "SMK Bhina Karya Karanganyar",
+  "ATMI Surakarta",
+  "POLTEKES Surakarta Kampus 02",
+  "TK Aisyiyah Jumok",
+  "UNSA-ASMI"
+ ],
+ "sekolah": [
+  "PAUD Pambudi Luhur",
+  "SDN 03 Beruk",
+  "SD Negeri Bolon 3",
+  "SDN 03 JUMANTORO",
+  "SMP N 04 Jatiyoso",
+  "SDN 01 Beruk",
+  "SMA N Colomadu",
+  "SMP Kebangsaan Bharata",
+  "Aula SMA",
+  "Ponpes Rhoudotul Kholili",
+  "SD Islam Terpadu Majelis Tafsir Al Quran Matesih",
+  "SD Negeri 02 Gemantar",
+  "SD Negeri 03 Matesih",
+  "SD Negeri Ngringo 4",
+  "SDN 01 Tunggulrejo",
+  "SDN 03 Tunggulrejo",
+  "SDN 2 Tunggulrejo",
+  "SDN IV Tunggulrejo",
+  "SMA N KEBAKKRAMAT",
+  "SMP N 1 KEBAKKRAMAT",
+  "SMP N 3 Jumantono",
+  "SMP PGRI 4 Matesih",
+  "TK Aisyah 3",
+  "TK Aisyiyah Beruk",
+  "Pondok Putri PONPES MTA",
+  "SD Negeri 01 Cangakan",
+  "SD Negeri 01 Matesih",
+  "SD Negeri 02 Matesih",
+  "SD Negeri Ngringo 3",
+  "SMA NEGERI KARANGPANDAN",
+  "SMK Negeri Matesih",
+  "SMP Daarul Quran Solo",
+  "SMP Muhammadiyah 9",
+  "Pondok Pesantren MTA",
+  "SD N 01 & 02 Ngringo",
+  "SD N 06 Ngringo",
+  "SD N 11 Ngringo",
+  "SD Negeri 1 Plosorejo",
+  "SD Negeri Ngringo 7",
+  "SDN 01 DAYU",
+  "SDN 03 Pandeyan",
+  "SLB BKI Ngringo",
+  "SMA Muhammadiyah 1 Karanganyar",
+  "SMA N 1 Karanganyar Gedung Selatan",
+  "SMA N 1 Karanganyar Gedung Utara",
+  "SMK Bina Karya",
+  "SMK N 1 Karanganyar",
+  "SMK Wikarya",
+  "SMP N 2 Kebakkramat",
+  "SMP N 2 Mojogedang",
+  "SMP Negeri 1 Jaten",
+  "SMPN 1 Tasikmadu",
+  "IDN Boarding School Solo",
+  "MAN Karanganyar",
+  "MI Ar-Risalah Wonorejo",
+  "MI Muhammadiyah Bolon",
+  "MI Muhammadiyah Gedongan",
+  "MIM Ngasem Colomadu",
+  "MTA 01 Colomadu",
+  "MTSN 5 Karanganyar",
+  "Pondok Pesantren \"Roudhotul Musthofa\"",
+  "PONPES Dewan Dakwah Gawanan",
+  "SD Angkasa",
+  "SD IT Al-Ikhlas",
+  "SD IT Bina Madina",
+  "SD MPU",
+  "SD Muhammadiyah",
+  "SD Muhammadiyah PK Baturan",
+  "SD Muhammadiyah Plus Malangjiwan",
+  "SD N 01 Gawanan",
+  "SD N 01 Gedangan",
+  "SD N 01 Malangjiwan",
+  "SD N 01 Ngasem",
+  "SD N 01 Paulan",
+  "SD N 02 Gawanan",
+  "SD N 02 Gedongan",
+  "SD N 02 Klodran",
+  "SD N 02 Malangjiwan",
+  "SD N 02 Ngasem",
+  "SD N 03 Jatiroyo",
+  "SD N 03 Malangjiwan",
+  "SD N 05 Malangjiwan",
+  "SD N 05 Ngringo",
+  "SD N 06 Malangjiwan",
+  "SD N 09 Ngringo",
+  "SD N Blulukan",
+  "SD N Gajahan",
+  "SD N Jatiroyo 02",
+  "SD N Jatiroyo 1",
+  "SD Negeri 01 Gayamdompo",
+  "SD Negeri 01 Wonorejo",
+  "SD Negeri 03 Wonorejo",
+  "SD Negeri 2 Wonorejo",
+  "SD Negeri Wonorejo 4",
+  "SDN 01 Buran",
+  "SDN 03 Kalijirak",
+  "SDN 1 Mojogedang",
+  "SDN 1 Ngijo",
+  "SDN 1 Papahan",
+  "SDN 1 Suruh",
+  "SDN 1 Wonolopo",
+  "SDN 2 Papahan",
+  "SDN 2 Wonolopo",
+  "SDN 3 Kaling",
+  "SDN 3 Mojogedang",
+  "SDN 4 ALASTUWO",
+  "SDN 4 Mojogedang",
+  "SDN Bolon 1",
+  "SLB Anugerah",
+  "SMK Adi Sumarmo",
+  "SMK Karya Teknika",
+  "SMK Negeri 2 Karanganyar",
+  "SMK Penerbangan Bina Dhirgantara",
+  "SMK Tunas Muda Karanganyar",
+  "SMK Widya Taruna",
+  "SMP Angkasa",
+  "SMP Muhammadiyah 2",
+  "SMP N 01 Colomadu",
+  "SMP N 02 Colomadu",
+  "SMP N 03 Colomadu",
+  "SMP N 4 Karanganyar",
+  "SMP Penda Mojogedang",
+  "SMPN 1 Jaten",
+  "SMPN 2 Tasikmadu",
+  "SMPN 3 Kebakkramat",
+  "TK 01 Kaling",
+  "TK Widya Putra"
+ ],
+ "bank": [
+  "BTN",
+  "BRI",
+  "ATM BCA",
+  "ATM BNI",
+  "ATM Mandiri",
+  "Bank BRI",
+  "ATM",
+  "BANK BRI Unit Matesih",
+  "Bank Syariah Indonesia",
+  "BNI",
+  "Panin Bank",
+  "ATM BRI",
+  "BMT",
+  "BMT Center Kube"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Cold ‘n Brew",
+  "Fremilt Gedongan",
+  "Blumbang Resto",
+  "Vaviva Dewatu",
+  "Kopi Pasir Bengawan - Klodran (Coffee and Resto)",
+  "Mie Langgeng Barokah",
+  "KFC",
+  "Par3 Restaurant",
+  "Almaz Fried Chicken",
+  "Angkringan Plataran",
+  "Mie Gacoan",
+  "Tahu Kupat Sido Mampir",
+  "TOMORO COFFEE",
+  "Boga-Bogi Restaurant",
+  "Es Teler & Aneka Jus",
+  "Kare Ayam Pak Nardi",
+  "Lalala Coffee",
+  "Ndoro Doker",
+  "Solo Kopi",
+  "Bakso Mie Ayam Qenan",
+  "Bali Deso",
+  "Mie Ayam & Bakso Tunggal Rasa Pak Wito",
+  "Pecel bu Ugie",
+  "SFA Steak & Resto Karanganyar",
+  "Sijarwo Resto",
+  "Warung Soto Bu Katinah",
+  "Warung Soto Yu Sri",
+  "Bakso & Mie Ayam \"Pak Gepeng\"",
+  "Bakso Santai",
+  "Banaran Cafe",
+  "Mbak Ning",
+  "My Go Back Klodran",
+  "Soto Ayam Srikoyo",
+  "Warung Soto Panti",
+  "ARJA",
+  "Bakso Intermilan",
+  "Bakso Super Jumbo",
+  "Hik 26",
+  "Kayangan Resto & Cafe",
+  "Mie Ayam Bang Sum",
+  "Mie Ayam Lek Tugi",
+  "Mie Lombok AA",
+  "Nasi Goreng Mas Faiz",
+  "Pecel Solo Mbak Dewi",
+  "RM Mbak Dwi",
+  "Rocket Chicken",
+  "Sate Kambing Barokhah",
+  "Sate Kambing Putro Solo",
+  "Selera Jawa Sunda",
+  "SOTOkoe",
+  "The Apic",
+  "Bakmi Ring Road",
+  "Bakso & Mie Ayam Sant Sant Gerdu",
+  "Bale Branti",
+  "Bandha",
+  "Cafe Jokolangan",
+  "Grandis Barn",
+  "Griya Puncak Paralayang Indah",
+  "Rosin Resto",
+  "Sekutu Rumah Karya",
+  "Soliz Coffee & Kitchen"
+ ],
+ "supermarket": [
+  "Super Indo",
+  "Indomart Banaran 6B",
+  "Indomart Kahuripan",
+  "Indomart Ngringo",
+  "Indomart Pakel",
+  "Pasar Kalioso"
+ ],
+ "gedung_pertemuan": [
+  "Gedung Dakwah Muhammadiyah"
+ ],
+ "hub_transportasi": [
+  "Palur",
+  "Kemiri",
+  "Terminal Bus Palur",
+  "Terminal Jungke",
+  "Terminal Karangpandan",
+  "Terminal Tegalgede",
+  "Tawangmanggu"
+ ],
+ "pabrik": [
+  "Indo Jati",
+  "Panca Hotmix",
+  "Solo Es"
+ ],
+ "sarana_olahraga": [
+  "Dayu Soccer",
+  "Gor Badminton Dayu",
+  "Pendem"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Madaniyah Karanganyar",
+  "Masjid Islamic Center Kranganyar",
+  "Masjid Raya Hj. Ismail"
+ ]
 }

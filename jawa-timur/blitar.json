@@ -437,6 +437,444 @@
     "url": "https://id.wikipedia.org/wiki/Kota_Blitar",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_pusat_perbelanjaan_di_Indonesia",
+    "catatan": ""
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Kota_Blitar",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Blitar",
+    "catatan": ""
+   },
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Blitar",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Astia Puri Residence",
+  "Perumahan Griya Karya Raharja",
+  "Perumahan Durian Permai",
+  "Perumahan Kenari Asri Kota Blitar"
+ ],
+ "mall": [
+  "Blitar Square"
+ ],
+ "gedung_perkantoran": [
+  "Kantor Desa Maron",
+  "Warnet IcomNet",
+  "Kantor Desa Kawedusan",
+  "Kantor Desa Ponggok"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Tugu Sri Lestari",
+  "Patria Plaza Hotel",
+  "Hotel Puri Perdana",
+  "Cabin15-Syariah Hotel",
+  "Patria Garden Hotel",
+  "Hotel Santika Blitar",
+  "Hotel Maerokoco",
+  "Hotel Saptra Mandala",
+  "Hotel Blitar Indah",
+  "Hotel Gita Puri",
+  "Hotel Grand Mansion",
+  "Hotel Herlingga Jaya",
+  "Hotel Patria Palace",
+  "BKMS",
+  "Hotel Sri Rejeki"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Pusat STIEKEN",
+  "Polsek Lodoyo Barat",
+  "Dinas Pendidikan Kota Blitar",
+  "Kantor Kecamatan Kademangan",
+  "Balai Desa Tumpakkepuh",
+  "Kantor Wali Kota Blitar",
+  "Kantor Kejaksaan Negeri Kabupaten Blitar",
+  "Dinas Perpustakaan dan Kearsipan Kota Blitar",
+  "Kantor Desa Sumberasri",
+  "PMB STIEKEN Blitar",
+  "Bea Cukai Blitar",
+  "Dinas Kesehatan Kabupaten Blitar",
+  "Dinas Komunikasi, Informatika, dan Statistik Kota Blitar",
+  "Kantor Kecamatan Kepanjenkidul",
+  "Kejaksaan Negeri Blitar",
+  "Kantor Desa Jimbe",
+  "Kantor Desa Kademangan",
+  "Kantor Desa Modangan",
+  "Kantor Kelurahan Sentul",
+  "Balai Kota Kusuma Wicitra",
+  "Dinas Ketahanan Pangan dan Pertanian Kabupaten Blitar",
+  "Kantor Bersama Samsat Kota Blitar",
+  "Kantor Desa Maron",
+  "Kantor Kelurahan Sananwetan",
+  "Pendapa Ronggo Hadinegoro Kabupaten Blitar",
+  "Kantor Kelurahan Kepanjenlor",
+  "Chief Village Office Jabung",
+  "Dinas Kebudayaan dan Pariwisata Kota Blitar",
+  "DPRD Kota Blitar",
+  "KANTOR DESA PANDANARUM",
+  "Kantor Imigrasi Srengat",
+  "Kantor Kementerian Agama Kabupaten Blitar",
+  "Kantor Kementerian Agama Kota Blitar",
+  "Dinas Pekerjaan Umum dan Penataan Ruang Kota Blitar",
+  "Dinas Pendidikan Kabupaten Blitar",
+  "Kantor Desa Kawedusan",
+  "Kantor Desa Maliran",
+  "Kantor Pemkab Blitar (BPKAD, Kominfo, Inspektorat, Dinas Perpustakaan & Arsip)",
+  "Camat Srengat",
+  "Dinas Perhubungan Srengat",
+  "Gedung Graha Patria",
+  "kantor desa Suruhwadang",
+  "Kantor Desa Tawangrejo",
+  "KANTOR DETASEMEN TNI-AU",
+  "Kantor Kecamatan Ponggok",
+  "Kecamatan Wlingi",
+  "Kelurahan Kepanjen Kidul",
+  "PT. PLN (Persero) Rayon Srengat",
+  "SAMSAT Kabupaten Blitar"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Ngudi Waluyo Wlingi",
+  "RS Umum Aulia Blitar",
+  "RS Umum Al-Ittihad",
+  "RS Umum Medika Utama",
+  "RS Umum Daerah Srengat Kabupaten Blitar",
+  "RS Umum Wava Husada Kesamben",
+  "RS Umum Ananda",
+  "RS Umum An-Nisaa",
+  "RS Umum Aminah Blitar",
+  "RSUD Mardi Waluyo",
+  "RS Islam Aminah Blitar",
+  "RS Katolik Budi Rahayu",
+  "RS Syuhada Haji",
+  "RSIA Tanjungsari",
+  "Puskesmas Suruhwadang",
+  "Puskesmas Wonotirto Blitar",
+  "Puskesmas Kademangan",
+  "RS Medika Utama",
+  "RSU Aminah",
+  "RSU Ibu & Anak Aminah",
+  "RSUD Ngudi Waluyo",
+  "RSUD Srengat Kabupaten Blitar",
+  "puskesmas karangsari",
+  "Puskesmas Srengat",
+  "RSI Aminah Blitar",
+  "RS Budi Mulyo",
+  "RS Syuhada Haji Blitar"
+ ],
+ "klinik": [
+  "Klinik Pratama Dawuhan",
+  "Puskesmas Kepanjenkidul",
+  "Puskesmas Pembantu Sentul Pariwisata",
+  "Puskesmas Ponggok",
+  "Klinik Ramdani Husada",
+  "POLINDES SEMEN"
+ ],
+ "kampus": [
+  "STIE Kesuma Negara",
+  "Akademi Komunitas Negeri Putra Sang Fajar",
+  "Kampus III UM",
+  "STKIP",
+  "Unisba"
+ ],
+ "sekolah": [
+  "SMK & SMP Islam Anharul Ulum",
+  "SDN 02 Tumpakkepuh",
+  "SMKN 1 Blitar",
+  "SDN 1 Bendogerit",
+  "SMPN3 Nglegok",
+  "STKIP PGRI Blitar",
+  "Unu Blitar",
+  "SMAN 1 Srengat",
+  "SD Kepanjen Kidul III",
+  "SDN 02 Maliran",
+  "STM Islam",
+  "Kampus III Universitas Negeri Malang",
+  "MA/SMA Mandiri Darussalam",
+  "MAN Wlingi",
+  "MTS/SMP Darussalam",
+  "MTSn Srengat",
+  "Pondok Pesantren Mambaul Hisan",
+  "SD Negeri Modangan 02",
+  "SDI Lukmanul Hakim",
+  "SDK Santa Maria",
+  "SDN 05 Kademangan",
+  "SDN Bendosewu 02",
+  "SDN Jugo 02",
+  "SDN karangsari 2",
+  "SDN Maron",
+  "SDN Ngembul 01",
+  "SDN Ngembul 03",
+  "SDN1 Kademangan",
+  "SMA AL MUHAFIZHOH",
+  "SMAK Diponegoro",
+  "SMAN 1 Talun",
+  "SMAN 2 BLITAR",
+  "SMAN 3 Blitar",
+  "SMAN1 Kademangan",
+  "SMAS Muhammadiyah Blitar",
+  "SMK Dr.Ismangil",
+  "SMK Indonesia Putera",
+  "SMK Kademangan",
+  "SMK Muhammadiyah 1 Blitar",
+  "SMK Negeri 1 Blitar",
+  "SMK Negeri 2 Blitar",
+  "SMK PGRI 2 Kota Blitar",
+  "SMK PGRI Wlingi",
+  "SMK TELKOM BRAWIJAYA",
+  "SMKS PGRI 3 Kota Blitar",
+  "SMP 1 Wlingi",
+  "SMP 2 Wlingi",
+  "SMP Negeri 1 Kanigoro",
+  "SMP Negeri 6 Blitar",
+  "SMP Negeri 8 Kota Blitar",
+  "SMPN 1 Kademangan",
+  "SMPN 1 Srengat",
+  "SMPN 1 Wlingi",
+  "SMPN 2 Blitar",
+  "SMPN 2 Srengat",
+  "SMPN 7 Kota Blitar"
+ ],
+ "bank": [
+  "Bank BRI",
+  "Bank Syariah Indonesia",
+  "BRI",
+  "BTN",
+  "BTPN",
+  "Bank Mandiri",
+  "Bank Muamalat",
+  "CIMB Niaga",
+  "Maybank",
+  "Bank Danamon",
+  "Bank Jatim",
+  "Panin Bank",
+  "BNI",
+  "Bank Central Asia",
+  "Bank Mega",
+  "BCA Wlingi",
+  "BRI Ponggok",
+  "Security",
+  "Bank BNI",
+  "BCA Unit Srengat",
+  "BNI Wlingi",
+  "BRI Wlingi",
+  "Mandiri Wlingi"
+ ],
+ "showroom_kendaraan": [
+  "Mitsubishi",
+  "Suzuki",
+  "Daihatsu"
+ ],
+ "restoran_kafe": [
+  "Ramen Master",
+  "Kopi Rakjat 1961",
+  "Soto Bok Ireng",
+  "Point Coffee",
+  "Depot Blitar Indah",
+  "Hana Fresh Fruit",
+  "Depot Es Mini",
+  "Kopi Begeack",
+  "Soto Pak Tukimin",
+  "Soto Mbah Bari",
+  "wijaya coffe",
+  "Soto Kudus",
+  "Doyan Ayam Wonodadi, Blitar",
+  "Rumah Makan Padang Sari Bundo",
+  "TOMORO Coffee",
+  "Warung mie ayam solo",
+  "Sam Bistro",
+  "EXO Café",
+  "Rumah Makan Padang",
+  "Sweet Pea Cafe",
+  "Dawet Ayu",
+  "Kafe BokAmpuh",
+  "Kantin",
+  "KenTea Cafe & Resto",
+  "Lesehan d'Dadoz",
+  "Mi Ayam putra solo",
+  "Peyek Uceng",
+  "President Lesehan 2",
+  "Wisata Jamur",
+  "Ayam Bakar Bu mamik",
+  "Bakso gangsar",
+  "Bakso Mini",
+  "Bakso radja",
+  "dita rohana",
+  "Es Degan",
+  "Kadupul 24 Cozy Cafe",
+  "Koffie Time Cafe Resto",
+  "Luweng Lempung Heritage Resto & Community Space",
+  "Nasi Pecel Mbok Bari",
+  "Omaku",
+  "RM. Pacific",
+  "Tahu Lontong Mbok Rondho",
+  "Warung Cemara",
+  "Warung Mak Nyak"
+ ],
+ "supermarket": [
+  "Joy Swalayan",
+  "Hayyamart",
+  "MDR mart",
+  "Sinar Makmur I",
+  "Sinar Makmur II",
+  "Toko SMJ",
+  "haymart",
+  "haymart baby shop",
+  "Pasar Legi",
+  "CV. Mustika Swalayan",
+  "Indomaret Kesamben Barat",
+  "Indomaret Ponggok",
+  "JMart",
+  "Nice So",
+  "Pasar Bringin",
+  "Pasar Ikan Hias Blitar Kota",
+  "Pasar Wates",
+  "Ruko Jl.Kalimantan 1",
+  "ruko Jl.Kalimantan 2",
+  "Ruko Niaga",
+  "Sinar Makmur Kanigoro"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Blitar",
+  "Garum",
+  "Kesamben",
+  "Pogajih",
+  "Talun",
+  "Wlingi",
+  "Terminal Patria",
+  "Terminal kesamben",
+  "AURI"
+ ],
+ "pabrik": [
+  "beras kopi telur"
+ ],
+ "sarana_olahraga": [
+  "Stadion Srengat",
+  "Stadion Gelora Penataran",
+  "GOR Soekarno-Hatta",
+  "Lapangan Sukorejo",
+  "Raya Futsal",
+  "KenTea Futsal",
+  "Lapangan Jl.Kenari Kota Blitar",
+  "Lapangan SMAN 1 Blitar",
+  "Pusat Olah Raga",
+  "Sport Center Griya Melati Indah II",
+  "Sport Center Kota Blitar",
+  "Stadion",
+  "Stadion Gelora Supriadi",
+  "winner gym"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Kepanjen Kidul",
+  "Masjid Agung Kota Blitar",
+  "Masjid Raya Miftahul Jannah",
+  "Pura penataran agung Prabha Buana"
+ ]
 }

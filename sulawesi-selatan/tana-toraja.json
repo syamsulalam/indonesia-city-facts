@@ -235,6 +235,186 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Tana_Toraja",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Tana_Toraja",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pertemuan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Lembang Kolesawangan",
+  "Sinar Uston"
+ ],
+ "apartemen": [
+  "SDN Pali"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "METRO",
+  "Pantan Toraja Hotel",
+  "Gosyen",
+  "Puri Artha",
+  "Villa Manggasa",
+  "Wisma Yani Randanan"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Bupati Tana Toraja",
+  "Kantor DPRD Tana Toraja",
+  "UPT Wilayah II Tana Toraja Dinas Bina Marga dan Bina Konstruksi Prov. Sulawesi Selatan",
+  "Kantor kelurahan Malimbong"
+ ],
+ "rumah_sakit": [
+  "Rumah Sakit Umum Daerah Lakipadada",
+  "RS Fatima Makale",
+  "Rumah Sakit Sinar Kasih Toraja",
+  "RS Lakipadada",
+  "RS SINAR KASIH"
+ ],
+ "klinik": [
+  "PUSKESMAS LEKKE"
+ ],
+ "kampus": [
+  "Universitas Kristen Indonesia Toraja"
+ ],
+ "sekolah": [
+  "SMA Negeri 1 Makale",
+  "SMA Negeri 1 Masanda",
+  "SMA Negeri 1 Rantetayo",
+  "SMA Negeri 2 Makale",
+  "SMA Negeri 3 Mengkendek",
+  "SMA Negeri 3 Tana Toraja",
+  "SMA Negeri 4 Tana Toraja",
+  "SMA Negeri 5 Tana Toraja",
+  "SMA Negeri 7 Tana Toraja",
+  "SMA Negeri 8 Tana Toraja",
+  "MIN 2 Tana Toraja",
+  "MTs Negeri 2 Tana Toraja",
+  "SD Negeri 4 Gandangbatu Sillanan",
+  "SDN 168 Tapparan II",
+  "SMP Negeri 1 Gandangbatu Sillanan",
+  "Natsir's Nature School",
+  "SDN 189 Malimbong"
+ ],
+ "bank": [
+  "Bank Sulsel",
+  "Bank BPD Makale",
+  "Bank BRI Pantan"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Kedai YuANK 2020",
+  "Bambu",
+  "Gandrial Coffeeshop",
+  "Buli Buli",
+  "Burake Hils",
+  "Kedai Mam Mik",
+  "KFC (krispy fried chicken) cafe",
+  "Kios Winu",
+  "Panorama Restaurant",
+  "Warung"
+ ],
+ "supermarket": [
+  "Tandung Minimarket"
+ ],
+ "gedung_pertemuan": [
+  "Gedung Tammuan Mali"
+ ],
+ "hub_transportasi": [
+  "Bandar Udara Buntu Kunik",
+  "Bandar Udara Pongtiku",
+  "Bus terminal Makale",
+  "Terminal Bus Makale"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Raya Makale"
+ ]
 }

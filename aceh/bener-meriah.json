@@ -227,6 +227,121 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Bener_Meriah",
     "catatan": ""
    }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Bener_Meriah",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "Kantor Desa Bale Redelong",
+  "Kantor Desa Babussalam",
+  "Kantor Geuchik",
+  "Dinas Kearsipan dan Perpustakaan"
+ ],
+ "rumah_sakit": [
+  "RS Ibu dan Anak Azalia",
+  "RS Umum Daerah Muyang Kute Redelong Bener Meriah",
+  "Puskesmas Bandar"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "MIN 13 BENER MERIAH",
+  "MIN 06 BENER MERIAH",
+  "MAN 2 BENER MERIAH",
+  "SDN Dirgantara",
+  "MTsN 1 BENER MERIAH",
+  "Lab Biologi",
+  "Perpustakaan",
+  "Ruang Kelas",
+  "Ruang kelas Unggul",
+  "SMA Negeri 1 Bandar",
+  "SMA Negeri 1 Bukit",
+  "SMA Negeri 1 Permata",
+  "SMA Negeri 2 Bandar",
+  "SMA Negeri 2 Bukit",
+  "SMA Negeri 2 Permata",
+  "SMA Negeri 3 Bukit",
+  "SMA Negeri Unggul Binaan",
+  "Ruang Guru",
+  "SLBN Pembina Bener Meriah",
+  "SMP N 1 Wih Pesam"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Mie Ayam & Bakso Mantab",
+  "Warung"
+ ],
+ "supermarket": [
+  "Pasar Inpres"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Rembele"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Pacuan Kuda Sengeda"
+ ],
+ "tempat_ibadah_besar": [
+  "MASJID AGUNG BABUSSALAM",
+  "Mesjid Raya pante Raya"
+ ]
 }

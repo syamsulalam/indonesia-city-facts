@@ -235,6 +235,299 @@
     "url": "https://jambi.bps.go.id/id/statistics-table/2/MjE2NiMy/x.html",
     "catatan": "BPS table: Jumlah Perjalanan Wisatawan Nusantara Menurut Kabupaten/Kota Tujuan (Perjalanan); jumlah 12 bulan (Januari-Desember)"
    }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Tebo",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "TOKO PAK DUL"
+ ],
+ "gedung_perkantoran": [
+  "Badan Perencanaan Pembangunan Daerah",
+  "DPRD Kabupaten Tebo",
+  "Kantor Camat Tebo Ulu",
+  "Kantor Kelurahan Muara Tebo",
+  "Kantor Pelayanan Terpadu Satu Pintu",
+  "Kejaksaan Negeri Tebo",
+  "Kantor Bupati Tebo",
+  "Kantor Camat Serai Serumpun",
+  "Kantor Camat Sumay",
+  "Kantor Desa Aur Cino",
+  "Kantor Desa Desa Tabun",
+  "Kantor Desa Perintis",
+  "Kantor Desa Sungai Abang",
+  "Kantor Desa Tanjung Aur",
+  "Kantor Desa Tanjung Pucuk Jambi",
+  "Kantor Desa Teluk Kembang Jambu",
+  "Kantor Desa Teluk Pandan Rambahan",
+  "Kantor Kepala Desa Cermin Alam",
+  "Kantor Kepala Desa Punti Kalo",
+  "Kantor Kepala Desa Sungai Jernih",
+  "Kantor Kepala Desa Suo-Suo",
+  "KPHP X Tebo Timur",
+  "Manggala Agni (MTB)",
+  "Pasar Tanggo Rajo",
+  "Pengadilan Agama",
+  "RM Pusako",
+  "Kantor Camat VII Koto Ilir",
+  "Kantor Lurah",
+  "Rumah Sakit Swasta Rimbo Bujang"
+ ],
+ "apartemen": [
+  "Bedeng Singgalang"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Melissa",
+  "GN Hotel",
+  "Hotel Alya",
+  "HOTEL Linda"
+ ],
+ "gedung_pemerintah": [
+  "Dinas Perpustakaan dan Kearsipan Kabupaten Tebo",
+  "Badan Perencanaan Pembangunan Daerah",
+  "DPRD Kabupaten Tebo",
+  "Kantor Camat Tebo Ulu",
+  "Kantor Kelurahan Muara Tebo",
+  "Kantor Pelayanan Terpadu Satu Pintu",
+  "Kejaksaan Negeri Tebo",
+  "Kantor Bupati Tebo",
+  "Kantor Camat Serai Serumpun",
+  "Kantor Camat Sumay",
+  "Kantor Desa Aur Cino",
+  "Kantor Desa Desa Tabun",
+  "Kantor Desa Perintis",
+  "Kantor Desa Sungai Abang",
+  "Kantor Desa Tanjung Aur",
+  "Kantor Desa Tanjung Pucuk Jambi",
+  "Kantor Desa Teluk Kembang Jambu",
+  "Kantor Desa Teluk Pandan Rambahan",
+  "Kantor Kepala Desa Cermin Alam",
+  "Kantor Kepala Desa Punti Kalo",
+  "Kantor Kepala Desa Sungai Jernih",
+  "Kantor Kepala Desa Suo-Suo",
+  "Kantor Kepala Desa Wanareja",
+  "KPHP X Tebo Timur",
+  "Balai Penyuluhan Pertanian",
+  "Kantor Camat Rimbo Ilir",
+  "Kantor Camat Tebo Ilir",
+  "Kantor Camat Tebo Tengah",
+  "Kantor Camat Tengah Hilir",
+  "Kantor Camat VII Koto",
+  "Kantor Desa",
+  "Kantor Desa Lubuk Mandarsah",
+  "Kantor Desa Sungai Keruh",
+  "Kantor Kecamatan VII Koto Ilir",
+  "Resort Taman Nasional Bukit Tigapuluh",
+  "Sekdes",
+  "Kantor Camat Rimbo Bujang"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Sultan Thaha Saifuddin",
+  "RS Umum Setia Budi",
+  "RSUD Sultan Thaha Syaifuddin",
+  "Gandi MEDIKA",
+  "KLINIK SETIA BUDI",
+  "POSYANDU PUTIH MELATI",
+  "PUSKESMAS RIMBO BUJANG",
+  "BIDAN ROSLAINI",
+  "DR. RIANA"
+ ],
+ "klinik": [
+  "Puskesmas Bangun Seranten",
+  "Puskesmas Teluk Kembang Jambu",
+  "Puskesmas Lubuk Mandarsah",
+  "Puskesmas Mengupeh",
+  "Puskesmas Teluk Rendah"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SMAN 10 TEBO",
+  "SD Negeri 198 Tegal Arum",
+  "SD Negeri 199 Tegal Arum",
+  "SD Negeri 45/VIII Rantau Langkap",
+  "SD Negeri 82 Wirotho Agung",
+  "SD Negeri 85 Tegal Arum",
+  "SD Negeri 93 Tegal Arum",
+  "SMP Negeri 15 Tebo",
+  "SMP Negeri 20 Tebo",
+  "SMP Negeri 27 Tebo",
+  "SMP Negeri 33 Tebo",
+  "SMP Negeri 34 Tebo",
+  "SD Negeri 100 Muara Niro",
+  "SD Negeri 104 Sumber Sari",
+  "SD Negeri 116 Pemayungan",
+  "SD Negeri 129/VIII Semambu",
+  "SD Negeri 143 Teluk Kembang Jambu",
+  "SD Negeri 147 Bogo Rejo",
+  "SD Negeri 152 Bukit Sari",
+  "SD Negeri 158 Rimbo Mulyo",
+  "SD Negeri 171 Tambak Sari",
+  "SD Negeri 20 Sungai Abang",
+  "SD Negeri 218 Cermin Alam",
+  "SD Negeri 22 Teluk Kasai Rambahan",
+  "SD Negeri 26 Kuamang",
+  "SD Negeri 40 Tabun",
+  "SD Negeri 43 Malako Intan",
+  "SD Negeri 58 Tanjung Pucuk Jambi",
+  "SD Negeri 62 Teluk Pandan Rambahan",
+  "SD Negeri 66 Ulak Banjir Rambahan",
+  "SD Negeri 81 Wanareja",
+  "SD Negeri 88/VIII Suo-Suo",
+  "SMA Negeri 11 Tebo",
+  "SMA Negeri 15 Tebo",
+  "SMA Negeri 16 Tebo",
+  "SMK Negeri 7 Tebo",
+  "SMP IT Nurul Falah",
+  "SMP Negeri 10 Tebo",
+  "SMP Negeri 11 Tebo",
+  "SMP Negeri 22 Tebo",
+  "SMP Negeri 25 Tebo",
+  "SMP Negeri 3 Tebo",
+  "SMP Negeri 36 Tebo",
+  "SMP Negeri 5 Tebo",
+  "SMP Negeri 8 Tebo",
+  "SMA Negeri 2 Tebo",
+  "SMA Negeri 3 Tebo",
+  "SMA Negeri 4 Tebo",
+  "SMA Negeri 8 Tebo",
+  "SMK Negeri 1 Tebo",
+  "SMK Negeri 2 Tebo",
+  "SMK Negeri 3 Tebo",
+  "SMK Nurul Falah",
+  "SMP Negeri 16 Kabupaten Tebo",
+  "SMA Bakti Wasita",
+  "SMP Negeri 32 Tebo",
+  "SDN 24 Muara Tebo",
+  "MAS An Nizomiyah",
+  "MTsS Annizomiyah",
+  "SD 115 Sungai Alai",
+  "SD 209 Simpang Pelayang",
+  "SDN 142",
+  "SMA 5",
+  "TK Melati"
+ ],
+ "bank": [
+  "Bank BNI",
+  "PT PNM Persero Cab Jambi (ULaMM Rimbo Bujang)",
+  "Bank Jambi Cabang Muara Tebo",
+  "Bank Mandiri",
+  "Teras BRI",
+  "BRI",
+  "BTPN"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "kedai mie ayam",
+  "RM Pusako",
+  "SATE WULAN",
+  "Sederhana® - Masakan Padang",
+  "MAMA DELLA",
+  "RM Bima",
+  "Pecel Lele KUMIS",
+  "RM 3 Putri Batu Sangka",
+  "RM Ampera Jaya",
+  "RM Joglo Jawa Jepara",
+  "RM Marola",
+  "RM Riak Danau",
+  "RM Serasan Sekundang",
+  "RM Sinar Padang",
+  "RM. Mauros Bayang",
+  "rumah edi"
+ ],
+ "supermarket": [
+  "Q-MART",
+  "TOKO MARDHIYAH"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "TERMINAL BUS UNIT 2"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Futsal"
+ ],
+ "tempat_ibadah_besar": []
 }

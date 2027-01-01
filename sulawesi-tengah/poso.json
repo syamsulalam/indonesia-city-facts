@@ -235,6 +235,165 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Poso",
     "catatan": ""
    }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Poso",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "Poso City Mall"
+ ],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Natuna Hotel",
+  "Nusantara",
+  "Victory hotel",
+  "Dolidi Ndano",
+  "Horison Homestay",
+  "Hotel Swasta",
+  "Intim Danau Poso",
+  "Kartika Beach hotel",
+  "Losmen 88",
+  "Losmen Dolidi",
+  "Losmen Tropicana",
+  "Mulia",
+  "Pamona Indah"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Bupati Poso"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Poso",
+  "RS TK 4 Dr. Yanto, Sp.OT",
+  "RS GKST Tentena",
+  "Rumah Sakit Umum Daerah Poso"
+ ],
+ "klinik": [],
+ "kampus": [
+  "Universitas Sintuwu Maroso",
+  "Universitas Kristen Tentena"
+ ],
+ "sekolah": [
+  "SMA Negeri 3 Poso",
+  "SDN Bomba",
+  "ruang kelas",
+  "halaman sekolah",
+  "PAUD Yayasan Kemala Bhayangkari",
+  "SMP Negeri 1 Poso",
+  "SMP Negeri 2 Poso"
+ ],
+ "bank": [
+  "Bank Sulteng"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Mie Gacoan Poso",
+  "kayuku foodshop",
+  "Bukit",
+  "Bukit Pamona",
+  "Atalambu",
+  "Cheap and real good local food (e.g. gado-gado)",
+  "D'Brosit",
+  "Kafe Pelabuhan Lama",
+  "Momoyo",
+  "Ongga bale",
+  "Rumah Makan",
+  "Rumah Makan \"Gracia\"",
+  "Warung",
+  "Warung banyuwangi",
+  "Warung Barokah",
+  "Warung Kios Malei",
+  "Warung Mas Petruk",
+  "Warung rasa sayang",
+  "Warung, best in town"
+ ],
+ "supermarket": [
+  "Alfamidi",
+  "Fresh Mart",
+  "Indomaret kasiguncu"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Kasiguncu",
+  "Bus Terminal",
+  "Tentena Airport",
+  "Terminal Poso"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Stadion Kasintuwu",
+  "GOR Poso"
+ ],
+ "tempat_ibadah_besar": []
 }

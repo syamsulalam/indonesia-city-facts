@@ -211,6 +211,207 @@
     "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=19&pemda=10",
     "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
    }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Tojo_Una-Una",
+    "catatan": ""
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "Pa Arul, Toko Tani dan Tukang"
+ ],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Reconnect Private Island Resort & Dive Center",
+  "Fadhila Cottages",
+  "Marina Cottages",
+  "Island Retreat",
+  "Poya Lisa",
+  "The Cliff Dive Resort",
+  "Lestari",
+  "Malenge Dive Resort",
+  "Sandy Bay Resort",
+  "Sera Beach Dive Resort",
+  "Grand Pink",
+  "Hotel Melinda",
+  "Losmen Irama",
+  "Napoleon",
+  "Oasis Hotel"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Bupati Tojo Una-Una",
+  "Kantor Desa Salinggoha",
+  "Kantor Kecamatan Walea Besar",
+  "Kantor Urusan Agama Kec. Walea Besar",
+  "Balai Penyuluhan KB Kec. Walea Besar",
+  "Kantor Urusan Agama Kecamatan Tojo"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Ampana",
+  "RS Umum Daerah Pratama Togean",
+  "RS Umum Daerah Wakai"
+ ],
+ "klinik": [
+  "Puskesmas Pasokan",
+  "Poskesdes Salinggoha"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "TK Kartika XI Ampana",
+  "SDN 2 Ampana",
+  "SMAN 1 Ampana Kota",
+  "SMKN 1 Ampana Kota",
+  "MTSN Ampana Kota",
+  "SDN 1 Pusungi",
+  "SDN 1 Tete",
+  "SDN 13 Ampana Kota",
+  "SDN 16 Ampana Kota",
+  "SDN 19 Ampana",
+  "SDN 22 Ampana Kota",
+  "SDN 4 Ampana Kota",
+  "SDN 6 Ampana Kota",
+  "SMKN 3 Ampana Kota",
+  "SMP 8 Ampana Kota",
+  "SMP AL- khaerat Marowo",
+  "SMPN 1 Ampana Tete",
+  "SD Malenge",
+  "SDN 1 Uebone",
+  "SDN 16 Ampana",
+  "SDN 2 Tete",
+  "SDN 2 Uebone",
+  "SDN 4 Ampana",
+  "SDN Balanggala",
+  "SDN Bantuga",
+  "SDN Cempa",
+  "SDN Matangisi",
+  "SDN Rompi",
+  "SDN Sabo",
+  "SDN Tapanombo Ulu Bongka",
+  "SDN Uekambuno",
+  "SDN Uetoli",
+  "SDN Yapi",
+  "SLB Negeri Kab.Touna",
+  "SMK 4 (Pariwisata)",
+  "SMKN 1 Ampana Tete",
+  "SMKN 2 Ampana Kota",
+  "SMP 1 Ampana Kota",
+  "SMP 3 Ampana Tete",
+  "SMP 4 Ampana Kota",
+  "SMP Alkhaerat Tete",
+  "SMPN 5 Ampana Kota",
+  "SMPN 7 Ampana Kota",
+  "SMPN Bongkakoy",
+  "MA AL Ikhlas Sabulira Toba",
+  "MIN Paladondo",
+  "SDN 3 Pusungi",
+  "SDN Borone Ampana Tete",
+  "SDN Linte",
+  "SDN Padauloyo",
+  "SDN Sansarino",
+  "SDN Sumoli",
+  "SMPN 2 Ampana Tete",
+  "SMPN 2 Watusongu",
+  "Lapangan Bongka Makmur",
+  "SDN 1 Wakai",
+  "SDN 5 Ampana",
+  "SMA Negeri 1 Una-Una",
+  "SMP NEGERI 3 ULUBONGKA"
+ ],
+ "bank": [
+  "BNI",
+  "Bank Sulteng Cabang Wakai",
+  "Bri"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Warung Mas Bro",
+  "Rumah Sanjaya",
+  "Kedai Kita",
+  "Roadside stall",
+  "Rumah Makan Pancuran",
+  "Rumah makan Rizcy",
+  "Rumah makan Tanjung Karang",
+  "Rumah makan Yumna",
+  "Serendipity Coffee",
+  "Warung",
+  "Warung Arumi",
+  "Warung Ave Uwa Aga",
+  "Warung makan Hamza",
+  "Warung Makan Pin Irma Jaya",
+  "Warung makan Ta'aruf",
+  "Warung Pantai Berkah"
+ ],
+ "supermarket": [
+  "Alfamidi"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Tanjung Api Ampana",
+  "Travel agency to Rantepao (shared taxi)",
+  "Araya",
+  "Ferry Port"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

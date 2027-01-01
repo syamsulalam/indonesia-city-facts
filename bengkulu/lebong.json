@@ -227,6 +227,142 @@
     "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=07&pemda=08",
     "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Lebong",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Camat Lebong Selatan",
+  "Kantor Bupati Lebong",
+  "Kantor Camat Lebong Atas",
+  "Kantor Camat Lebong Sakti",
+  "Kantor Camat Rimbo Pengadang",
+  "Kantor Desa Bioa Sengok",
+  "Kantor Desa Suka Damai",
+  "Kantor Desa Sukau Datang I",
+  "Kantor Kepala Desa Sukau Datang",
+  "Kantor Kepala Desa Tabeak Blau I",
+  "Kantor Lurah Mubai",
+  "Kantor Lurah Tanjung Agung",
+  "Kantor Lurah Pasar Muara Aman",
+  "Kantor Camat Lebong Utara",
+  "Kantor Desa",
+  "Kantor Desa Kota Donok"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "Kantor Camat Lebong Selatan",
+  "Kantor Bupati Lebong",
+  "Kantor Camat Lebong Atas",
+  "Kantor Camat Lebong Sakti",
+  "Kantor Camat Rimbo Pengadang",
+  "Kantor Desa Bioa Sengok",
+  "Kantor Desa Suka Damai",
+  "Kantor Desa Sukau Datang I",
+  "Kantor Kepala Desa Sukau Datang",
+  "Kantor Kepala Desa Tabeak Blau I",
+  "Kantor Lurah Mubai",
+  "Kantor Lurah Tanjung Agung",
+  "Balai Desa Ujung Tanjung I",
+  "DPRD Kabupaten Lebong",
+  "Kejaksaan Negeri Lebong",
+  "KPU Kabupaten Lebong"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Lebong",
+  "RSUD Lebong"
+ ],
+ "klinik": [
+  "Puskesmas Rimbo Pengadang"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SD Negeri 3 Lebong",
+  "SD Negeri 37 Lebong",
+  "SD Negeri 5 Lebong",
+  "SD Negeri 8 Lebong",
+  "MIN 2 Lebong",
+  "SD Negeri 11 Lebong",
+  "SD Negeri 6 Lebong",
+  "SD Negeri 70 Lebong",
+  "SD Negeri 85 Lebong",
+  "SMP Negeri 2 Lebong",
+  "SMP Negeri 7 Lebong",
+  "SMP Negeri 8 Lebong",
+  "SMP Negeri 9 Lebong",
+  "MAN 1 Lebong",
+  "SD Negeri 18 Lebong",
+  "SD Negeri 45 Lebong",
+  "SD Negeri 87 Lebong",
+  "SMA Negeri 2 Lebong",
+  "SMA Negeri 4 Lebong",
+  "SMA Negeri 5 Lebong",
+  "SMK Negeri 1 Lebong",
+  "SMK Negeri 3 Lebong",
+  "SMP Negeri 20 Lebong",
+  "SMP Negeri 3 Lebong",
+  "SD Negeri 69 Lebong"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Tenis Indoor Kejaksaan Negeri Lebong"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Sultan Abdullah"
+ ]
 }

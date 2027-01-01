@@ -259,6 +259,346 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Manokwari",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Manokwari",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Otoritas Bandara"
+ ],
+ "mall": [
+  "Berkah",
+  "RUKO SURI",
+  "suara agung"
+ ],
+ "gedung_perkantoran": [
+  "Pesantren Jannatullah",
+  "BPJS Manokwari",
+  "KONI",
+  "Airline Office",
+  "Balai Penelitian Obat dan Makanan",
+  "Kantor Bank Indonesia Cabang Manokwari",
+  "Kantor BPKP",
+  "Mimo Office",
+  "PT. Pulau Biru",
+  "Rendani Tower"
+ ],
+ "apartemen": [
+  "Panti Asuhan",
+  "Rusunawa Kodim 1703",
+  "asrama mahasiswa mansinam"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "mansinam Mart",
+  "Billy Jaya",
+  "Hotel Arfak",
+  "Hotel Mokwam",
+  "Permata",
+  "HOTEL METRO",
+  "Oriestom Bay",
+  "Swiss Belhotel Manokwari",
+  "bandara",
+  "HOTEL FAJAR ROON",
+  "Hotel Triton",
+  "HOTEL VALDOS",
+  "Lin Hotel",
+  "mansinam beach",
+  "Hotel Aston",
+  "Hotel Beringin"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Pelayanan Pajak Pratama Manokwari",
+  "Balai Penelitian dan Pengembangan Kehutanan",
+  "Kantor Bandara Rendani",
+  "Kantor Distrik Manokwari Timur",
+  "Auditorium Manokwari",
+  "Balai Kampung Aipiri",
+  "Balai Kampung Pasirido",
+  "BPM/ASKES/APOTIK FARMA",
+  "Dewan Perwakilan Rakyat manokwari",
+  "Kantor BPS Provinsi Papua Barat",
+  "Kantor Bupati Manokwari",
+  "Kantor Distrik Prafi",
+  "Kantor Gubernur Papua Barat",
+  "Kantor Kelurahan Padarni",
+  "Kantor Kelurahan Reremi",
+  "KANTOR KELURAHAN WOSI",
+  "kantor lurah",
+  "Kantor SAR",
+  "Ruang Tunggu Pelabuhan Marampa",
+  "Balai DPU",
+  "Balai Taman Nasional Teluk Cenderawasih Propinsi Papua Barat",
+  "BNN KABUPATEN MANOKWARI",
+  "Bumi Perkemahan Pramukan",
+  "Dinas Perikanan dan Kelautan",
+  "Kantor BPKAD Provinsi Papua Barat",
+  "Kantor Dinas Pekerjaan Umum Kb. Manokwari",
+  "Kantor Dinas Perumahan Rakyat",
+  "Kantor Kelurahan Sowi",
+  "Kantor Kominfo Prov. Papua Barat",
+  "Kantor Perindagkop",
+  "Kantor Perpustakaan dan Arsip Daerah Prov. Papua Barat",
+  "Kantor Satpol PP Prov. Papua Barat",
+  "KLK",
+  "Perpustakaan Daerah",
+  "Balai Penamtau Pemanfaatan Hutan produksi Wilayah XVIII Propinsi Papua Barat",
+  "Kanto Kejaksaan Negri Manokwari",
+  "Kantor Dinas Dukcapil",
+  "Kantor Dinas Pendidikan dan Kebudayaan",
+  "Kantor Karantina Hewan",
+  "Kantor Perkumpulan Adat Papua Kabupaten Manokwari",
+  "Kantor Radio Antar Penduduk",
+  "Markas Kepolisian daerah",
+  "Pusdalops BPBD Prov. Papua Barat",
+  "BALAI PEMBIBITAN IKAN KAB. MANOKWARI",
+  "Gakkum Maluku Papua",
+  "Dinas Pendidkan",
+  "Dinas Perhubungan",
+  "Kantor KONI Provinsi Papua Barat",
+  "Kantor Pajak Pratama Manokwari",
+  "KORPRI",
+  "PKK",
+  "BPKHTL Wilayah XVII",
+  "kantor perhubungan DAMRI",
+  "Dermaga SAR BPBD",
+  "Kantor Observasi BMKG Manokwari",
+  "Kantor Pengujian Kendaraan DLLAJR Kab.Manokwari",
+  "Kantor Pertamina",
+  "Pelabuhan Manokwari",
+  "Perum Damri"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Manokwari",
+  "RS AL dr. Azhar Zahir Manokwari",
+  "RS Tk. IV 18.07.02 J. A. Dimara",
+  "RS Bhayangkara Lodewijk Mandatjan",
+  "RS Umum Daerah Provinsi Papua Barat",
+  "RS Divari Medical Center",
+  "RS Pratama Warmare",
+  "Rumah Sakit Umum Daerah Manokwari",
+  "Puskesmas Prafi",
+  "RSUD Provinsi Papua Barat",
+  "Rumah Sakit Angkatan Laut Dr. Azhar Zahir",
+  "Balai Pengobatan Santa Maria",
+  "Puskesmas Sanggeng",
+  "Pustu"
+ ],
+ "klinik": [
+  "Puskesmas Wosi",
+  "Puskesmas Sowi",
+  "Klinik Santa Elizabeth"
+ ],
+ "kampus": [
+  "Fakultas Sastra",
+  "Akademi Keperawatan Manokwari",
+  "STIE MAHESA",
+  "STIH",
+  "Pasca Sarjana",
+  "STT Eriksontreet",
+  "Fak. Perikanan dan Ilmu Kelautan",
+  "Gedung Matematika",
+  "Gedung Kuliah, Fakulas Kehutanan",
+  "Akper Manokwari",
+  "UKM UNIPA",
+  "Universitas Papua"
+ ],
+ "sekolah": [
+  "SD INPRES 35 NUNI",
+  "SMA Negeri 2 Manokwari",
+  "SD Inpres 41 Wosi Dalam",
+  "SD Inpres Bakaro",
+  "SD PADMA I",
+  "SD PADMA II",
+  "SD Pasir Putih",
+  "SMP Negeri 11",
+  "SD Inpres Pasirido",
+  "SD Negeri 07 Sowi I",
+  "SD Negri 1 Manokwari",
+  "SD.YPK ELIM",
+  "SMA/SMP Vilanova",
+  "SMP Katolik",
+  "SMP N",
+  "SMP N 5 Pasir Putih",
+  "ADVENT",
+  "SD Impres Aipiri",
+  "SD Negeri 58",
+  "SMAN 1 Masni",
+  "YAPIS",
+  "sd negeri",
+  "SD Negeri 02 Amban",
+  "SMA Negeri 1 Manokwari",
+  "SMA Negeri 1 Prafi",
+  "SMA Negeri 3 Manokwari",
+  "SMAN 1 Warmare",
+  "SMP NEGERI 1 MANOKWARI",
+  "paud",
+  "SD 4",
+  "SD Inpres 25 Prafi",
+  "SD2",
+  "Sdy Makmur",
+  "SMK Neg. 4 Prafi",
+  "SMP2",
+  "Kuncup Melati",
+  "SD Inpres 66 Taman Ria",
+  "SD Maripi"
+ ],
+ "bank": [
+  "BANK BCA",
+  "BANK MUAMALAT",
+  "Bank Papua Unit Prafi",
+  "BRI",
+  "BANK BNI",
+  "Bank BRI Unit SP3",
+  "Bank Mandiri",
+  "pegadaian",
+  "Bank Papua",
+  "BNI",
+  "MANDIRI"
+ ],
+ "showroom_kendaraan": [
+  "KAWASAKI"
+ ],
+ "restoran_kafe": [
+  "Seven O'clock Cafe & Eatery",
+  "Sido Muncul",
+  "aneka batik papua",
+  "Bebek Goreng Harissa & Soto Madura Wawan",
+  "Oriestom Harbour",
+  "SALAM MANIS",
+  "Surf & Cafe Amban",
+  "abresso",
+  "Klaten Indah",
+  "Warung Pondok Bambu"
+ ],
+ "supermarket": [
+  "Orchid Swalayan",
+  "HADI Supermaket",
+  "Jaya Mandiri",
+  "ruko"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Rendani",
+  "Ruang Tunggu Pelabuhan Marampa",
+  "Terminal Wosi",
+  "Terminal Prafi"
+ ],
+ "pabrik": [
+  "Kantor Golkar",
+  "Pabrik Pengolahan Ikan",
+  "PT.Pulau biru"
+ ],
+ "sarana_olahraga": [
+  "GOR Sanggeng",
+  "Lapangan Telkom",
+  "Lapangan Prafi",
+  "Stadion Sanggeng"
+ ],
+ "tempat_ibadah_besar": []
 }

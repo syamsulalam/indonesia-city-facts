@@ -267,6 +267,358 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Wonogiri",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Wonogiri",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan"
+ ],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Merista Raya",
+  "Adem Ayem Hotel",
+  "Hotel Melati II Sun Rise",
+  "Hotel Melati SIDO DADI",
+  "Hotel Aji Mantoro",
+  "Hotel Ayi Mulya",
+  "Hotel Bukit Mulia",
+  "Hotel Dadi Sido Melati",
+  "Hotel Diafan"
+ ],
+ "gedung_pemerintah": [
+  "Dinas Perhubungan Kabupaten Wonogiri",
+  "Kantor Kecamatan Girimarto",
+  "Kantor UPT Dinas Pendidikan Girimarto",
+  "Kantor Kepala Desa Kepyar",
+  "Kantor Urusan Agama Kecamatan Girimarto",
+  "Kantor Kelurahan Kopen",
+  "Kantor Kepala Desa Girimarto",
+  "Gedung Ketahanan Pangan Desa Giriwarno",
+  "Kantor Desa Giriwarno",
+  "ATR/BPN Kabupaten Wonogiri",
+  "BALAI masyarakat",
+  "Bkk jateng cab wonogiri kas wuryantoro",
+  "DPU Wonogiri",
+  "GRIYA KEPRABON",
+  "Griya Mijan",
+  "Kantor Desa Rejosari",
+  "Nesa Makeover",
+  "Balai Desa Baturetno",
+  "Balai Desa Jaten",
+  "Balai Desa Ngelo",
+  "Balai Desa Wonodadi",
+  "Balai dusun Pringwatang Kulon",
+  "Balai dusun Pringwatang Wetan",
+  "Bappeda dan Litbang Kabupaten Wonogiri",
+  "Dinas Tenaga Kerja dan Transmigrasi Kabupaten Wonogiri",
+  "Kantor Desa Kepatihan",
+  "Balai Desa Jendi",
+  "Kantor Bupati Wonogiri",
+  "Kantor Kecamatan Wonogiri",
+  "Koramil 18 / Girimarto",
+  "KUA Jatisrono"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Dr. Soediran Mangun Sumarso Wonogiri",
+  "RS Hermina Wonogiri",
+  "RS Umum Maguan Husada",
+  "RS Umum Muhammadiyah Selogiri",
+  "RS Umum Mulia Hati Wonogiri",
+  "RS Umum Amal Sehat",
+  "RS PKU Muhammadiyah Wonogiri",
+  "RS Umum Astrini",
+  "RS Fitri Candra",
+  "Klinik Pratama Cipto Waluyo",
+  "RSUD dr. Soediran Mangun Sumarso Wonogiri",
+  "RS PKU Muhammadiyah Selogiri",
+  "RS Dr. Marmadhi",
+  "Klinik Sabrina",
+  "Puskesmas Jatisrono 1",
+  "Puskesmas Jatisrono 2",
+  "RS Marga Husada Wonogiri",
+  "RS Medika Husada Wonogiri",
+  "RS. Amal Sehat Slogohimo",
+  "RSU Maguan Husada Pracimantoro"
+ ],
+ "klinik": [
+  "Klinik Medika Insani",
+  "Laboratorium Klinik Giri Sehat",
+  "PUSKESMAS WURYANTORO",
+  "Puskesmas Pracimantoro 1"
+ ],
+ "kampus": [
+  "STAK BMW Wonogiri"
+ ],
+ "sekolah": [
+  "SDN 1 Girimarto",
+  "SDN 2 Jatirejo",
+  "SDN 1 Selorejo",
+  "MA Al-Barokah",
+  "MI Al-Barokah",
+  "MTS Negeri 3 Wonogiri",
+  "SDN 1 Pule",
+  "SMP Negeri 2 Selogiri",
+  "MTs Sudirman Pracimantoro",
+  "SD Negeri 1 Nambangan",
+  "SD Negeri 2 Nambangan",
+  "SD Negeri 3 Giriwarno",
+  "SDN 2 Waleng",
+  "SDN Bendosari",
+  "SMP Negeri 1 Selogiri",
+  "AKBID Wonogiri",
+  "SD Negeri 1 Jatisrono",
+  "SD Negeri 2 Tanjungsari",
+  "SD Negeri 3 Jatisrono",
+  "SD Negeri 5 Jatisrono",
+  "SD Negeri 6 Jatisrono",
+  "SDN 2 Jatisrono",
+  "Sekolah Dasar Negeri 2 Bakalan",
+  "SMA Negeri 1 Jatisrono",
+  "SMA Pancasila",
+  "SMK Muhammadiyah 2 Wuryantoro",
+  "SMK Negeri 1 Wonogiri",
+  "SMK Pancasila 2 Jatisrono",
+  "SMK Pancasila 5 Wonogiri",
+  "SMK Pancasila 6 Jatisrono",
+  "SMP Negeri 1 Jatisrono",
+  "SMP Negeri 2 Jatisrono",
+  "SMP Negeri 2 Wonogiri",
+  "SMP Negeri 3 Selogiri",
+  "SMP Pancasila 10 Jatisrono",
+  "Mushala SMP N 2 Eromoko",
+  "SD N 2 Joho",
+  "SD N 2 Pasekan",
+  "SD Negeri 1 Joho",
+  "SD Negeri 1 Ngelo",
+  "SD Negeri 2 Wonokarto",
+  "SMA Negeri 1 Wonogiri",
+  "SMA Negeri 2 Wonogiri",
+  "SMA Negeri 3 Wonogiri",
+  "SMK 1 PRACIMANTORO",
+  "SMK Bhakti Mulia Wonogiri",
+  "SMK Gajah Mungkur Wonogiri",
+  "SMK Negeri 2 Wonogiri",
+  "SMK Pancasila 1 Wonogiri",
+  "SMK Yayasan Ibu Soemoharmanto",
+  "SMP N 1 Purwantoro",
+  "SMP N 2 Eromoko",
+  "SMP Negeri 1 Wonogiri",
+  "SMP Negeri 4 Purwantoro",
+  "SMP Yayasan Ibu Soemoharmanto",
+  "TK Cempaka",
+  "Bahtera Kasih",
+  "SD Kanisius Wonogiri",
+  "SD N 4 Temboro",
+  "SD Negeri 1 Kepatihan",
+  "SD Negeri 1 Purwantoro",
+  "SD Negeri 2 Baturetno",
+  "SD Negeri 3",
+  "SD Negeri 6 Wonogiri",
+  "SMA Kristen Wonogiri",
+  "SMP N 1 Manyaran",
+  "SMP Negeri 1 Giritontro"
+ ],
+ "bank": [
+  "BKK Cabang Girimarto",
+  "BNI",
+  "BRI Unit Girimarto",
+  "Bank BRI Syariah Jatisrono",
+  "Bank BRI Unit 2 Jatisrono",
+  "BMT Muamalah Mandiri Pracimantoro",
+  "BRI Wuryantoro",
+  "Bank BRI Unit 1 Jatisrono",
+  "Bank BRI Unit 3 Jatisrono",
+  "Bank Jateng",
+  "Bank Mandiri KCP Jatisrono",
+  "BRI"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Kastara",
+  "Bakso Dan Mie Ayam Raos Eco",
+  "RM. Pawon Uti",
+  "Sambel Layah",
+  "Bakso dan Mie Ayam Jempol",
+  "Brem NUSANTARA",
+  "Brem Pak Slamet",
+  "Brem Pak yanto",
+  "Brem Sundari",
+  "Kedai JEA",
+  "Mbong Caffee",
+  "Pabrik brem pak bendot",
+  "Pakde Simul & Bu Wahyuni Homestay",
+  "RM Manunggal",
+  "Rumah Makan Bu Tri 2 (Pak Pon)",
+  "RUMAH MAKAN Nila Kencana",
+  "Rumah Makan Sari Raras 1",
+  "Sate Kambin Pak Jaman",
+  "Warung AGUNG Special Nasgor Miegor",
+  "Warung Mbah Minul",
+  "Angkringan",
+  "Angkringan 115",
+  "Angkringan D'Tio",
+  "Ayam Bakar Bu Ari",
+  "Bakso Iga Balungan Mas Rizal",
+  "Bakso Kembar",
+  "Bakso Malang",
+  "Bakso Mie Ayam",
+  "Bakso Mie Ayam Mbak Asih",
+  "Bakso Slamet 02",
+  "Batuwarno",
+  "Cafe Kadery",
+  "Kedai Sedia Jus",
+  "Kroso Nikmat",
+  "Mie Ayam Bakso Langgeng",
+  "Mie Ayam Bakso Lumintu",
+  "Mie Ayam Bakso Mas IBNU",
+  "Nasi Pecel dan Soto Kwali",
+  "Pondok Degan dan Tiwul",
+  "Pondok Makan Tebing Grenjengan",
+  "Rocket Chicken",
+  "Rumah Makan Khaira Minang",
+  "Rumah Makan Ojo Lali",
+  "Sido Makmur",
+  "Soto Gerabah",
+  "Wagencafe",
+  "Warung Makan",
+  "Warung Makan Pak Narso",
+  "Warung Mas Ipank"
+ ],
+ "supermarket": [
+  "Depo Ikan Segar",
+  "HARI LELE",
+  "Maju Baru Swalayan",
+  "Sinar Keduang Swalayan",
+  "Toserba Sakat Jatisrono",
+  "Jakarta Bandung",
+  "tokoMu",
+  "Warung Mbah Sami"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Wonogiri",
+  "Terminal Giri Adipura",
+  "POS",
+  "Terminal Bus Purwantoro",
+  "Terminal Bus Baturetno",
+  "Terminal Tipe C Wonogiri",
+  "Terminal Non Bus Baturetno",
+  "Terminal & Pasar Jatisrono"
+ ],
+ "pabrik": [
+  "IOVIS Farm",
+  "joso betal",
+  "mandiri berkah (lek karim) jual beli hewan ternak",
+  "Mbah Midi farm",
+  "Pabrik Deltomed",
+  "Peternakan Ayam Petelur",
+  "PT. Liebra Permana"
+ ],
+ "sarana_olahraga": [
+  "Gedung Giri Mandala",
+  "Lapangan Tennis Indoor Giri Mandala",
+  "GOR Giri Wahana",
+  "Kolam Renang Gaguk Tirta Sari",
+  "Lapangan Jatisrono",
+  "Lapangan Panggil Jatipurno",
+  "Lapangan Sidoharjo",
+  "Lapangan Sukorejo Wonogiri",
+  "Lapangan Tengklik Tanjungsari",
+  "Stadion Pringgondani Wonogiri",
+  "Komplek GOR Wonogiri"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Wonogiri"
+ ]
 }

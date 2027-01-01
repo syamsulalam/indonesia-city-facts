@@ -259,6 +259,569 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Rembang",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Rembang",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Graha Kartini",
+  "Perumahan Bhayangkara",
+  "Perumahan Daffa Regency",
+  "Perumahan Griya Alam Sejahtera",
+  "Perumahan Griya citra Santoso II",
+  "Perumahan Griya Ndalem Asri",
+  "Perumahan Griya Permata Landoh",
+  "Perumahan Griya Utama Permai",
+  "Perumahan Harmoni Terralestari",
+  "Perumahan Kartika Bayangkara",
+  "Perumahan Landoh Residence",
+  "Perumahan Mutiara Megah Asri",
+  "Perumahan Palem View Estate",
+  "Perumahan PEPABRI Ngotet",
+  "Perumahan Permata Hijau",
+  "Perumahan pondok Permata",
+  "Perumahan Pondok Pesona",
+  "Perumahan RSS Mondokteko",
+  "Perumahan SINERGI Griya Rembang",
+  "Perumahan Turus Gede"
+ ],
+ "mall": [
+  "Supermarket",
+  "PANTES Swalayan"
+ ],
+ "gedung_perkantoran": [
+  "Dinas Kebudayaan & Pariwisata Kab. Rembang",
+  "Balai Kartini",
+  "DPRD",
+  "Kantor Bupati",
+  "Perusahaan",
+  "gedung serbaguna 1"
+ ],
+ "apartemen": [
+  "Sport Center"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Fave Hotel",
+  "Hotel",
+  "Hotel Pantura",
+  "Hotel Rantina",
+  "Penginapan",
+  "Amanda Guest House Syariah",
+  "RedDoorz Syariah near Rumah Sakit Bhina Bhakti Husada"
+ ],
+ "gedung_pemerintah": [
+  "Kantor BPBD Rembang",
+  "Dinas Kesehatan Kabupaten Rembang",
+  "Kantor Desa Johogunung",
+  "Kantor Desa Grawan",
+  "Balai Desa Mlawat",
+  "Balai Desa Tlogotunggal",
+  "Dinas Kebudayaan & Pariwisata Kab. Rembang",
+  "Kantor Kelurahan Gedongmulyo",
+  "Kantor Kepala Desa Pamotan",
+  "Dinas Komunikasi & Informatika Kab. Rembang",
+  "Dinas Perhubungan Kabupaten Rembang",
+  "Kantor",
+  "Kantor Desa Sluke",
+  "Kantor Kelurahan Ngemplak",
+  "Kantor Kelurahan Soditan",
+  "Kantor RW",
+  "Kantor SATPOL PP Rembang",
+  "DPRD",
+  "Gedung",
+  "Kantor Bupati",
+  "Inspektorat Rembang",
+  "Kantor Desa Babadan",
+  "Kantor Desa Banyudono",
+  "Kantor Desa Bogoharjo",
+  "Kantor Desa Bogorame",
+  "Kantor Desa Gedangan",
+  "Kantor Desa Gunungsari",
+  "Kantor Desa Karangsari",
+  "Kantor Desa Karangsekar",
+  "Kantor Desa Kasreman",
+  "Kantor Desa Kebonagung",
+  "Kantor Desa Kuangsan",
+  "Kantor Desa Kumendung",
+  "Kantor Desa Ngadem",
+  "Kantor Desa Padaran",
+  "Kantor Desa Pasar Banggi",
+  "Kantor Desa Pengkol",
+  "Kantor Desa Pragu",
+  "Kantor Desa Pranti",
+  "Kantor Desa Punjulharjo",
+  "Kantor Desa Sendangagung",
+  "Kantor Desa Seren",
+  "Kantor Desa Sukorejo",
+  "Kantor Desa Tlogomojo",
+  "Kantor Desa Tritunggal",
+  "Kantor Desa Turus Gede",
+  "Kantor Desa Weton"
+ ],
+ "rumah_sakit": [
+  "RS Bhina Bhakti Husada",
+  "RS Umum Islam Arafah",
+  "RS Umum Daerah dr. R. Soetrasno Rembang",
+  "RS PKU Muhammadiyah Pamotan",
+  "Rumah Sakit Umum Daerah dr. R Soetrasno",
+  "Pukesmas Kragan 1",
+  "Pukesmas Kragan 2",
+  "Pukesmas Sale",
+  "RSI Arafah Rembang",
+  "Pukesmas Bulu",
+  "Pukesmas Kaliori",
+  "Pukesmas Rembang 1",
+  "Pukesmas Sluke",
+  "Pukesmas Sumber",
+  "Puskesmas Lasem",
+  "Puskesmas Rembang 2",
+  "Bangunan 1",
+  "RS Keluarga Sehat Rembang"
+ ],
+ "klinik": [
+  "Griya Bekam dan Fasdhu Hadi Al Hajjam",
+  "Klinik",
+  "Klinik Gigi Drg. Rita Murniyati",
+  "Klinik Perawatan Luka Bang Asep"
+ ],
+ "kampus": [
+  "Kampus AKSI",
+  "Universitas YPPI Rembang"
+ ],
+ "sekolah": [
+  "SD Al Jannah",
+  "SMA Negeri 1 Rembang",
+  "SMA Negeri 3 Rembang",
+  "SMK Negeri 1 Rembang",
+  "SMK Yos Sudarso Rembang",
+  "SMK YPI Rembang",
+  "MADRASAH ALIYAH ASSATHI’ SEDAN",
+  "SMA Negeri 2 Rembang",
+  "SMK AL Mubarok Rembang",
+  "SMK Muhammadiyah Rembang",
+  "SMK Negeri 1 Sale",
+  "MA Mu'allimin Mu'allimat Rembang",
+  "MAN 1 Rembang",
+  "MAN 2 Rembang",
+  "MTS-MA Walisongo Rembang",
+  "SLB Negeri Rembang",
+  "SMA Kartini Rembang",
+  "SMK Avicenna Lasem",
+  "SMK Muhammadiyah Lasem",
+  "SMK Negeri 2 Rembang",
+  "SMK Umar Fatah Rembang",
+  "SMKN 1 Sedan Rembang",
+  "MA Al Anwar Sarang",
+  "MA Binnur",
+  "MA MIFTAHUL HUDA",
+  "SMA AL YAQIN SLUKE",
+  "SMA MUHAMMADIYAH LASEM",
+  "SMA Negeri 1 PAMOTAN",
+  "SMA Negeri 1 Sulang",
+  "SMA Santa Maria Rembang",
+  "SMK Hidayatul Muslimin Sedan",
+  "SMK Kehutanan Rimba Taruna",
+  "SMK Negeri 1 Sumber",
+  "SMK Taruna Bulu",
+  "MA Al Hidayat",
+  "MA As-Saadah",
+  "MA ASHIDDIQ BOARDING SCHOOL",
+  "MA RIYADLOTUT THALABAH",
+  "MA YSPIS Gandrirojo",
+  "Madrasah Aliyah Nahjatus Sholihin",
+  "MAS MAMBAUL ULUM",
+  "SLB Negeri Lasem",
+  "SMA Islam Al-Kamal Sarang",
+  "SMA N 1 Lasem",
+  "SMA Negeri 1 Sale",
+  "SMA Negeri 1 Sumber",
+  "SMA PP AL ANFAL SARANG",
+  "SMK Annuroniyah Sulang",
+  "SMK Cendekia Lasem",
+  "SMK Muhammadiyah Gunem",
+  "SMK Muhammadiyah Pamotan",
+  "SMK Negeri 1 Gunem",
+  "SMK NU PAMOTAN",
+  "MA Al-Azhar",
+  "MA DARUL HUDA PAMOTAN",
+  "MA Nurussalam Mubarok",
+  "MA SMK NU Lasem",
+  "SMK Al Anwar Sarang",
+  "SMK Arrohmaniyah Pamotan",
+  "Madrasah Diniyyah Miftahul Ulum",
+  "SMA Negeri 1 Kragan",
+  "TK/SD Wijayakusuma",
+  "SD Syahdu 1",
+  "Madrasah Diniyyah Maslakul Huda Sluke",
+  "SD N Selopuro 2",
+  "SD Negeri 1 Sluke",
+  "SD NEGERI PENGKOL",
+  "SDN Mlawat",
+  "SMP",
+  "SMP N 1 Lasem",
+  "SMP Negeri 1 Sluke",
+  "Madrasah Diniyah",
+  "SD N 1 Gedongmulyo",
+  "SD NEGERI DEMAAN",
+  "Bimbingan Belajar Mafiska",
+  "Griya Sakinah",
+  "Madrasah Diniyah Roudlotul Ulum",
+  "MTs Negeri 1 Rembang",
+  "PAUD Pelita Bangsa",
+  "PSDKU UNDIP Rembang",
+  "SD N Soditan 1",
+  "SD Negeri 1 Pasar Banggi",
+  "SD Negeri 2 Pasar Banggi",
+  "SD Negeri Bogorame",
+  "SD Negeri Gedangan",
+  "SD Negeri Kasreman",
+  "SD Negeri Kebonagung",
+  "SD Negeri Kedungrejo",
+  "SD Negeri Ketanggi",
+  "SD Negeri Kumendung",
+  "SD Negeri Mondokteko",
+  "SD Negeri Ngotet",
+  "SD Negeri Padaran",
+  "SD Negeri Pedak",
+  "SD Negeri Pragu",
+  "SD Negeri Pranti",
+  "SD Negeri Punjulharjo",
+  "SD Negeri Tireman",
+  "SD Negeri Tlogomojo",
+  "SD Negeri Tritunggal",
+  "SD Negeri Turus Gede",
+  "SD Negeri Weton",
+  "Sekolah Dasar Negeri Jukung",
+  "Sekolah Kristen Dorkas",
+  "Sekolah Menengah Pertama Negeri 1 Bulu",
+  "SMP N 2 Lasem",
+  "SMP N 2 Rembang",
+  "SMP N 3 Lasem",
+  "SMP Negeri 2 Sulang",
+  "SMP Negeri 4 Rembang",
+  "SMPIT AL KAHFI",
+  "SMPN 6 Rembang",
+  "Taman Pendidikan Al-Quran Dk.Trejo",
+  "TK Handayani Pedak",
+  "TK Mardi Putra",
+  "TK Putra Bahari Tritunggal",
+  "TPQ AL-FIKRI"
+ ],
+ "bank": [
+  "BRI",
+  "Bank Central Asia",
+  "Bank Mandiri",
+  "BNI",
+  "ATM BANK BNI",
+  "ATM Bank Jateng",
+  "ATM Bank Mega Syariah",
+  "ATM BNI",
+  "ATM BNI Karangmangu",
+  "ATM BNI PLTU REMBANG",
+  "ATM BPD Jateng",
+  "ATM BRI",
+  "ATM BRI Karangmangu",
+  "ATM BRI KK Wahidin",
+  "ATM BRI Sedan",
+  "ATM Danamon",
+  "ATM Mandiri",
+  "ATM Mandiri RBG AM PAMOTAN",
+  "ATM Mandiri RBG CB REMBANG CRM",
+  "ATM Mandiri RBG CB SEDAN",
+  "ATM Mandiri RBG CB SULANG",
+  "ATM Mandiri RBG IM Rembang",
+  "ATM Mandiri RBG SM PANTES",
+  "Bank BRI",
+  "Bank BRI ATM - UNIT BRI REMBANG KOTA",
+  "Bank BRI ATM - UNIT BRI SLUKE",
+  "Bank BRI CRM - UNIT Sulang",
+  "Bank Jateng",
+  "BNI ATM",
+  "BPR BKK Lasem",
+  "Mandiri",
+  "ATM BRI Unit Kota 2",
+  "ATM Mandiri RBG CB Rembang",
+  "ATM Mandiri RBG PB GAJAHMADA REMBANG",
+  "Bank BRI ATM - UNIT BRI SUMBER REMBANG",
+  "Kantor",
+  "KSP Bhina Raharja"
+ ],
+ "showroom_kendaraan": [
+  "IPUNK CAR",
+  "PT. Karya Zirang Utama - Isuzu Rembang"
+ ],
+ "restoran_kafe": [
+  "Soerja Koffehuis",
+  "Kedai Kopi 99",
+  "Rumah Makan Hien",
+  "Kedai Kopi 1001 Malam",
+  "Kopi Klothok Jaya",
+  "Kopi Klotok Rembang",
+  "Warung Kopi Pak Kardi",
+  "Kopi Kenangan",
+  "Nasi Tahu dan Sate Ayam Srepeh Bu Slamet",
+  "Warung P. Yuli",
+  "warung makan pertanian",
+  "Doyan Ayam Kragan, Rembang",
+  "John Kopi Lasem",
+  "Ayam Sako Rembang",
+  "Bakso Sreman",
+  "Barix Coffe",
+  "D'PW Rembang",
+  "Dapur Lasem Cafe & Resto",
+  "Fix Mie",
+  "Golden Donut and Cafe",
+  "Javaloca Angkringan Kopi",
+  "Kedai kopi djleg",
+  "Kedai Kopi Gayeng",
+  "Lokcan Kopitiam",
+  "Mas Bro Coffe",
+  "Mie Ayam Pantura",
+  "Nahkoda Kopi dan Resto",
+  "Nasi Goreng Langgeng",
+  "Ngisor Jamboe Coffee",
+  "Orso Gelato & Cafe",
+  "PPC Putra Pandawa Cafe",
+  "Ranu Coffe & Eatery",
+  "Restaurant Hokki Lasem",
+  "Reunique Cafe",
+  "RM Padang Sadang Elok",
+  "RM Pondok Asri",
+  "RM.bebek kartosuro",
+  "Rumah Makan Cemoro Sewu",
+  "Saung Tirta Wening",
+  "Seblak Kawula Muda",
+  "Seblak Uty Gunem",
+  "Teras Kota Resto",
+  "Warkop Bambu",
+  "Warung Kopi Kresen",
+  "Warung Kopi Paijo",
+  "Warung Makan Kepala Manyung Mbak Iyah",
+  "Warung Makan Mina",
+  "Warung Makan Rawon Pak Brengos",
+  "Warung Makan RIca - Rica dan Asem - Asem",
+  "Warung Sawah Meteseh",
+  "Zero Cafe",
+  "Adem Ati Jus",
+  "CM Universe",
+  "de'U MIE BoX",
+  "Kedai Kopi Bu Siti",
+  "Kedai Kopi Bu Surti",
+  "Kedai Kopi Mbah Gendhong",
+  "Kedai Kopi Mbah Kromo",
+  "Kedai Kopi Mbah Kromodong",
+  "Kedai Kopi Mbah Samin",
+  "Kedai Kopi Mbak Lastri",
+  "Kedai Kopi Mbak Yanti",
+  "Kedai Kopi Mbak Yuli",
+  "Kedai Kopi Pesisir",
+  "Kedai Kopi Pesisir Utara",
+  "Kedai Kopi Purnama",
+  "Kedai Kopi Sulang",
+  "Kedai Kopi Tiga Negeri",
+  "Kedai Kopi Tiga Warna",
+  "Kedai Kopi Tjangkir",
+  "Kopi Alam Sluke",
+  "Kopi Batik Lasem",
+  "Kopi Batik Mbak Sri",
+  "Kopi Jadoel Lasem",
+  "Kopi Klotok Kragan",
+  "Kopi Klotok Lasem",
+  "Kopi Kragan Asli",
+  "Kopi Kragan Jaya",
+  "Kopi Pancur Asri",
+  "Kopi Pancur Jaya",
+  "Kopi Pesisir Sluke",
+  "Kopi Pucuk Pancur",
+  "Kopi Pucuk Sulang",
+  "Kopi Rame-Rame",
+  "Kopi Remang-Remang",
+  "Kopi Remis",
+  "Kopi Remis Lasem",
+  "Kopi Santai Rembang",
+  "Kopi Santuy Rembang",
+  "Kopi Sarang",
+  "Kopi Sarang Asli",
+  "Kopi Sarang Mantap",
+  "Kopi Sluke Jaya",
+  "Kopi Sulang Asli",
+  "Kopi Tenggo Rembang",
+  "Kopi Tjina Lasem",
+  "Resto Sarinah",
+  "Rumah Ismail Udzma/ Rochmad House",
+  "Sallimna Coffee",
+  "Saung Matoh",
+  "Warung Kopi Bu Darmi",
+  "Warung Kopi Bu Darmo",
+  "Warung Kopi Bu Juminten",
+  "Warung Kopi Bu Rumini",
+  "Warung Kopi Bu Surti",
+  "Warung Kopi Mbah Karto",
+  "Warung Kopi Mbah Poniran",
+  "Warung Kopi Mbah Sarnen",
+  "Warung Kopi Mbah Sastro",
+  "Warung Kopi Mbah Sikin",
+  "Warung Kopi Mbah Suro",
+  "Warung Kopi Mbak Sri",
+  "Warung Kopi Pak Dhe",
+  "Warung Kopi Pak Dul",
+  "Warung Kopi Pak Jenggot",
+  "Warung Kopi Pak Joko",
+  "Warung Kopi Pak Jono",
+  "Warung Kopi Pak Kades",
+  "Warung Kopi Pak Slamet",
+  "Warung Kopi Pakde Karso",
+  "Warung Kopi Sluke"
+ ],
+ "supermarket": [
+  "Sarang ID",
+  "Supermarket",
+  "Toko"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Terminal Rembang",
+  "Terminal Lasem",
+  "Perusahaan"
+ ],
+ "pabrik": [
+  "Karya Mina Putra Wood Division",
+  "PT HENG XUAN INTERNATIONAL",
+  "PT. Indo Seafood",
+  "PT. Syakira Fatisha Karya Mandiri",
+  "Charoen Pokphand Indonesia",
+  "PT. Djarum Rembang",
+  "PT. Puspita Barutama Teknik",
+  "Kibar mandiri produksi pakan ternak silase",
+  "PT. Handal Sukses Karya ( HSK )",
+  "Perusahaan",
+  "PT. HOLI MINA JAYA 2tepung",
+  "PT. Parkland World of Rembang",
+  "Omya Tuder",
+  "Pabrik Bata Jogoboyo",
+  "Pabrik Bata Merah, Lik Sakijan",
+  "PT. HOLI MINA JAYA, FACTORY",
+  "Rice mill UD. Karya Makmur",
+  "PT Sumber Alfaria Trijaya, Tbk"
+ ],
+ "sarana_olahraga": [
+  "Lez Blues Futsal Stadium"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Grawan",
+  "Masjid Agung Rembang",
+  "Masjid Al Mubaroq Kebonagung"
+ ]
 }

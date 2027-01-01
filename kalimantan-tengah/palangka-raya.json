@@ -235,6 +235,586 @@
     "url": "https://id.wikipedia.org/wiki/Kota_Palangka_Raya",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Duta_Mall_Palangka_Raya",
+    "catatan": ""
+   },
+   {
+    "url": "https://id.wikipedia.org/wiki/Lippo_Plaza_Palangka_Raya",
+    "catatan": ""
+   },
+   {
+    "url": "https://id.wikipedia.org/wiki/Palangkaraya_Mall",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Palangka_Raya",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pertemuan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Villa Tirta Mas, Palangka Raya",
+  "Green Borneo Residence",
+  "Perumahan Amaco",
+  "Perumahan Bank Indonesia",
+  "Perumahan Caritma",
+  "Perumahan Citra Garden Rsidence",
+  "Perumahan Citra Kencana",
+  "Perumahan Citra Regency",
+  "Perumahan Dosen Unpar",
+  "Perumahan Eka Harap",
+  "Perumahan Ghina Housing II",
+  "Perumahan indomandiri permai kereng",
+  "Perumahan Kalibata III",
+  "Perumahan Kalingu I UNKRIP",
+  "Perumahan Kingland Blok A",
+  "Perumahan Kingland Blok C",
+  "Perumahan Luwansa",
+  "Perumahan Pararawen",
+  "Perumahan Pemda",
+  "Perumahan Reddison Residence",
+  "Perumahan Syariah As Sallam",
+  "Perumahan Trimitra"
+ ],
+ "mall": [
+  "Duta Mall Palangka Raya",
+  "Lippo Plaza Palangka Raya",
+  "Palangkaraya Mall",
+  "Palangka Raya Mall (PALMA)"
+ ],
+ "gedung_perkantoran": [
+  "Kantor Kecamatan Pahandut",
+  "Badan Pengembangan Sumber Daya Manusia Provinsi Kalimantan Tengah",
+  "Badan Pengawasan Keuangan Pembangunan",
+  "Kantor Dewan Pimpinan Wilayah Partai Nasdem",
+  "Kantor Dewan Pimpinan Wilayah Partai Perindo",
+  "Kantor Imigrasi Kelas I",
+  "Pasar Rakyat Kita",
+  "TK Darun Nahfis",
+  "Kantor Akademik"
+ ],
+ "apartemen": [
+  "Rusun BPKP Kalteng"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Amaris Hotel Palangkaraya",
+  "M Bahalap Hotel",
+  "Alltrue Hotel",
+  "Best Western Batang Garing Hotel",
+  "Dandang Tingang Hotel",
+  "Hotel Mahkota",
+  "Hotel Putir Sinta",
+  "Hotel Mina",
+  "Bukit Raya Guesthouse",
+  "Swiss-Belhotel",
+  "Hotel Serasi",
+  "FUGO Hotel Palangka Raya",
+  "Hotel Batu Suli Internasional",
+  "Hotel Lampung",
+  "Ando Raya Hotel",
+  "D'KOEMAI Hotel",
+  "Hotel Aquarius",
+  "Hotel Sakura",
+  "Loca Hotel",
+  "Luwansa Hotel Palangka Raya",
+  "Hotel Banana Tingang",
+  "Hotel NEO",
+  "Rungan Sari Meeting Center & Resort"
+ ],
+ "gedung_pemerintah": [
+  "BKPSDM",
+  "Dinas Kependudukan dan Pencatatan Sipil",
+  "Dinas Lingkungan Hidup",
+  "Dinas Pengedalian penduduk, KB, PPPA, dan PM",
+  "Dinas Perumahan Rakyat, Kawasan Permukiman dan Pertanahan",
+  "Kantor Wilayah Badan Pertanahan Nasional",
+  "BADAN KESATUAN BANGSA DAN POLITIK KOTA PALANGKA RAYA",
+  "Dinas kesehatan",
+  "Dinas Pendidikan Kota",
+  "Dinas Perhubungan",
+  "Dinas Perpustakaan dan Kearsipan Kota Palangka Raya",
+  "Dinas Pertanian dan Ketahanan Pangan",
+  "Dinas Sosial",
+  "Gedung DPRD Kota Palangka Raya",
+  "Bapperida Kota Palangka Raya",
+  "Dinas Kelautan & Perikanan Provinsi Kalimantan Tengah",
+  "Dinas Penataan Umum dan Penataaan Ruang",
+  "Kantor Kecamatan Pahandut",
+  "Kantor Pelayanan Perbendaharaan Negara (KPPN) Palangka Raya",
+  "Kantor Wilayah Kementerian Agama Provinsi Kalimantan Tengah",
+  "Sekretariat Daerah Pemerintah Provinsi Kalimantan Tengah",
+  "Badan Pengembangan Sumber Daya Manusia Provinsi Kalimantan Tengah",
+  "Bawaslu Provinsi Kalimantan Tengah",
+  "Kantor Kecamatan Bukit Batu",
+  "Kantor Kelurahan Palangkaraya",
+  "Kantor Pelayanan Kekayaan Negara dan Lelang (KPKNL) Palangkaraya",
+  "KPU Kota Palangka Raya",
+  "Dinas Perhubungan Provinsi Kalimantan Tengah",
+  "Kantor BPK RI Perwakilan Prov. Kalimantan Tengah",
+  "Kantor Gubernur Kalimantan Tengah",
+  "Kementerian Pekerjaan Umum Direktorat Jenderal Bina Marga Balai Pelaksanaan Jalan Nasional Kalimantan Tengah",
+  "Badan Kepegawaian Daerah Provinsi Kalteng",
+  "Badan Kesatuan Bangsa dan Politik Provinsi Kalimantan Tengah",
+  "Badan Narkotika Nasional Kota Palangka Raya",
+  "Badan Pengawasan Keuangan Pembangunan",
+  "Bagian Pengadaan Barang dan Jasa Sekda Pemko Palangka Raya",
+  "Balai Prasarana Permukiman Wilayah Kalimantan Tengah",
+  "BPJS KESEHATAN CABANG PALANGKARAYA",
+  "BPJS Ketenagakerjaan Palangkaraya",
+  "BPS Provinsi Kalimantan Tengah",
+  "Dinas Ketahanan Pangan",
+  "Dinas Koperasi, Usaha Kecil dan Menengah Provinsi Kalimantan Tengah",
+  "Dinas Lingkungan Hidup Provinsi Kalimantan Tengah",
+  "Dinas Pemberdayaan Perempuan dan Perlindungan Anak, Pengendalian Penduduk dan Keluarga Berencana Provinsi Kalimantan Tengah",
+  "Kantor Badan Pendapatan Daerah Provinsi Kalimantan Tengah",
+  "Kantor Kelurahan Mungku Baru",
+  "Kantor Samsat Kota Palangka Raya",
+  "Layanan Pengadaan Secara Elektronik (LPSE) Provinsi Kalimantan Tengah",
+  "Ombudsman RI Perwakilan Provinsi Kalimantan Tengah",
+  "Pengadilan Agama Palangkaraya",
+  "Perwakilan BKKBN Kalimantan Tengah",
+  "Rektorat IAHN Tampung Penyang Palangka Raya",
+  "Rupatama Endra Dharmalaksana Polresta Palangka Raya",
+  "Aula Serba Guna IAHN Tampung Penyang Palangka Raya",
+  "Badan Keuangan dan Aset Daerah",
+  "Badan Pengelola Pajak dan Retribusi Daerah",
+  "Balai Besar Pengawas Obat dan Makanan di Palangka Raya (BBPOM)",
+  "Biro Administrasi Pimpinan Setda Prov. Kalteng",
+  "Biro Pengadaan Barang dan Jasa Setda Provinsi Kalimantan Tengah",
+  "Dinas Tanaman Pangan, Hortikultura dan Peternakan Provinsi Kalimantan Tengah",
+  "Inspektorat Provinsi Kalimantan Tengah",
+  "Kantor Imigrasi Kelas I",
+  "Kantor Kecamatan Rakumpit",
+  "Kantor Kelurahan Bukit Sua",
+  "Kantor Kelurahan Bukit Tunggal",
+  "Kantor Kelurahan Menteng",
+  "Kantor Kelurahan Pahandut",
+  "Kantor Kelurahan Petuk Barunai",
+  "Kantor Kelurahan Sabaru",
+  "Kementrian Agama Kota Palangka Raya",
+  "Komisi Pemilihan Umum Provinsi Kalimantan Tengah",
+  "Lab Komputer IAHN Tampung Penyang Palangka Raya",
+  "UPTD Balai Pelatihan Koperasi & UKM Povinsi Kalimantan Tengah",
+  "Balai Pelatihan Kesehatan Kalimantan Tengah",
+  "Kantor Kecamatan Jekan Raya",
+  "Kantor Kecamatan Sabangau",
+  "Kantor Kelurahan Kalampangan",
+  "Kantor Kelurahan Kameloh Baru",
+  "Kantor Kelurahan Petuk Katimpun",
+  "Kantor Kelurahan Tanjung Pinang",
+  "SATPOL PP PROVINSI KALIMANTAN TENGAH",
+  "Dinas Kesehatan Provinsi Kalimantan Tengah",
+  "Dinas Perindustrian Dan Perdagangan Prov. Kalteng",
+  "Dinas Pertanian Kota Palangka Raya",
+  "Dinas Perumahan, Kawasan Permukiman Dan Pertanahan Provinsi Kalimantan Tengah",
+  "DPRD Kalimantan Tengah",
+  "Kantor Kelurahan Bereng Bengkel",
+  "Kantor Kelurahan Kereng Bangkirai",
+  "Kantor Kelurahan Langkai",
+  "Kantor Kelurahan Pahandut Seberang",
+  "Kantor Kelurahan Panarung",
+  "Kantor Kelurahan Tumbang Rungan",
+  "Kantor Otoritas Jasa Keuangan Provinsi Kalimantan Tengah",
+  "Kantor Pelayanan Pajak Pratama Palangka Raya",
+  "Kantor Pengawasan Dan Pelayanan Bea Dan Cukai",
+  "Social Service of Central Kalimantan Province",
+  "Balai Pengujian dan Sertfikasi Mutu Barang",
+  "Dinas Komunikasi Informatika Persandian dan Statisti Provinsi Kalimantan Tengah",
+  "Dinas Perkebunan Provinsi Kalteng",
+  "Dispora Kalteng",
+  "Kantor Kelurahan Danau Tundai",
+  "Kantor Wali Kota Palangka Raya",
+  "POS",
+  "Bada Perpustakaan Dan Arsip Daerah",
+  "Badan Pertanahan Nasional",
+  "Betang MADN",
+  "Biro Kesra Provinsi Kalimantan Tengah",
+  "BPS Kota Palangka Raya",
+  "Central Kalimantan Province Agency for Local Development Planning",
+  "Dinas Pendidikan Kalimantan Tengah",
+  "Dinas PMD Kalimantan Tengah",
+  "Gedung PKK",
+  "Kantor Balai Taman Nasional Sebangau",
+  "Kantor Kesehatan Pelabuhan Kelas III Palangka Raya",
+  "Kejaksaan Negeri Palangka Raya",
+  "KPID Kalimantan Tengah",
+  "PLUT-KUMKM Kalimantan Tengah",
+  "Balai Laboratorium Kesehatan, Provinsi Kalimantan Tengah",
+  "Dinas Pekerjaan Umum dan Penataan Ruang Provinsi Kalimantan Tengah",
+  "Rumah Kemasan Palangkaraya"
+ ],
+ "rumah_sakit": [
+  "RSUD Kota Palangka Raya",
+  "RSUD Dr. Doris Sylvanus",
+  "RS Betang Pambelum",
+  "RS Bhayangkara Palangka Raya",
+  "RS Islam Muhammadiyah",
+  "RS Tingkat IV Palangka Raya",
+  "RSIA Yasmin",
+  "RS Awal Bros Palangka Raya",
+  "Rumah Sakit Advent Palangkaraya",
+  "Rumah Sakit Siloam Palangka Raya",
+  "RSI PKU Muhammadiyah Palangka Raya",
+  "Rumah Sakit Bhayangkara Palangka Raya",
+  "Rumah Sakit Ibu dan Anak Yasmin",
+  "Puskesmas Pahandut",
+  "RSUD Kelas D Palangka Raya",
+  "Rumah Sakit TNI AD Palangka Raya"
+ ],
+ "klinik": [
+  "Puskesmas Bukit Hindu",
+  "Poliklinik Univ. Palangka Raya",
+  "KLINIK POLRESTA PALANGKA RAYA",
+  "Puskesmas Pembantu Pahandut Seberang",
+  "Puskesmas Pembantu Tumbang Rungan",
+  "Klinik Hasanka"
+ ],
+ "kampus": [
+  "Institut Agama Islam Negeri Palangka Raya",
+  "University of Palangka Raya",
+  "Universitas Kristen Palangka Raya",
+  "Universitas Muhammadiyah Palangkaraya",
+  "Pasca Sarjana IAHN Tampung Penyang Palangka Raya",
+  "STAKN Palangka Raya",
+  "IAHN-TP Palangka Raya",
+  "Universitas PGRI Palangka Raya",
+  "Universitas Kristen Palangka Raya (Unkrip)",
+  "Universitas Terbuka Palangka Raya",
+  "Kampus II Universitas Muhammadiyah Palangka Raya (UMPR)",
+  "Sekolah Tinggi Ilmu Hukum Tambun Bungai",
+  "Universitas Kristen Palangkaraya (Kampus B)",
+  "Fakultas Teknik UPR",
+  "STMIK PALANGKARAYA"
+ ],
+ "sekolah": [
+  "SMK Negeri 3 Palangka Raya",
+  "MTsN 1 Kota Palangka Raya",
+  "SMAN 1 Palangka Raya",
+  "SMAN 2 Palangka Raya",
+  "SMKN 2 Palangka Raya",
+  "SMK Negeri 1 Palangka Raya",
+  "SMPN 1 Palangka Raya",
+  "SD Negeri 11 Langkai",
+  "SMA Negeri 3 Palangka Raya",
+  "SD Negeri 5 Langkai",
+  "SMP Negeri 2 Palangka Raya",
+  "MIN 1 Kota Palangka Raya",
+  "SD Negeri 4 Palangka",
+  "SD Negeri 1 Kereng Bangkirai",
+  "SD Negeri 2 Palangka",
+  "SD Negeri 4 Panarung",
+  "SD Negeri 6 Pahandut",
+  "SMA Negeri 5 Palangka Raya",
+  "SMP Negeri 16 Palangka Raya",
+  "SMP Negeri 6 Palangka Raya",
+  "Kampus 3 - Universitas Muhammadiyah Palangkaraya",
+  "SD Negeri 1 Kalampangan",
+  "Peat Techno Park (PTP) UPR",
+  "SMA Negeri 4 Palangka Raya",
+  "MI Negeri Bereng Bengkel",
+  "SDN 8 Menteng",
+  "SD Negeri 1 Kameloh Baru",
+  "SD Negeri 1 Pahandut",
+  "SD Santo Don Bosco Palangkaraya",
+  "SDN 6 PalangkaRaya",
+  "SDN 7 Palangka Raya",
+  "SDS - 1 Kristen",
+  "SMA Katholik Santo Petrus",
+  "SMP Katolik Santo Paulus",
+  "SMP Negeri 3 Palangkaraya",
+  "SMP Negeri 7 Palangka Raya",
+  "SMP Negeri Satu Atap3",
+  "TK Islam Aqidah",
+  "Golden Christian School",
+  "Hasanka Boarding School Palangka Raya",
+  "Madrasah Ibtidaiyah Miftahul Huda 1",
+  "MTs An Nur",
+  "Politeknik Kesehatan Kemenkes Palangka Raya",
+  "SD 2 Kristen",
+  "SD Negeri 1 Langkai",
+  "SD Negeri 1 Menteng",
+  "SD Negeri 1 Sei Gohong",
+  "SD Negeri 2 Menteng",
+  "SD Negeri 6 Panarung",
+  "SD Negeri 7 Langkai",
+  "SD Negeri 7 Panarung",
+  "SD Negeri 8 Langkai",
+  "SD Negeri Danau Tundai",
+  "SDN 1 TUMBANG RUNGAN",
+  "SDN 4 Pahandut Palangkaraya",
+  "SLB Negeri 1 Palangkaraya",
+  "SMA Kristen Palangka Raya",
+  "SMA Negeri 10 Palangkaraya",
+  "SMA Negeri 8",
+  "SMA Nusantara Palangka Raya",
+  "SMK Kesehatan Muhammadiyah Palangka Raya",
+  "SMK YPSEI Palangka Raya",
+  "SMP Kristen Palangka Raya",
+  "SMP Negeri 8 Palangka Raya",
+  "SMP Negeri Satu Atap 7 Palangka Raya",
+  "STIE Palangka Raya",
+  "MIN 3 Kereng Bangkirai Palangkaraya",
+  "SD NEGERI 1 BUKIT SUA",
+  "SD NEGERI 1 GAUNG BARU",
+  "SD NEGERI 1 MUNGKU BARU",
+  "SD NEGERI 1 PAGER JAYA",
+  "SD NEGERI 1 PANJEHANG",
+  "SD NEGERI 1 PETUK BARUNAI",
+  "SD NEGERI 1 PETUK BUKIT",
+  "SD NEGERI 2 PETUK BARUNAI",
+  "SD NEGERI 2 PETUK BUKIT",
+  "SKB Kota Palangka Raya",
+  "SMAN 7 PALANGKARAYA",
+  "SMAN 9 PALANGKA RAYA",
+  "SMK NEGERI 6 PALANGKARAYA",
+  "SMP NEGERI 10 PALANGKA RAYA",
+  "SMP NEGERI SATU ATAP 1 PALANGKA RAYA",
+  "SMP NEGERI SATU ATAP 2",
+  "SMP NEGERI SATU ATAP 4 PALANGKARAYA",
+  "SMP NEGERI SATU ATAP 5",
+  "TK Beringin 3 Kereng Bangkirai"
+ ],
+ "bank": [
+  "Bank Indonesia",
+  "ATM BRI",
+  "BRI",
+  "BTN",
+  "Bank Syariah Indonesia",
+  "BNI",
+  "Bank Central Asia",
+  "Bank Mandiri",
+  "Bank Mega",
+  "Bank Muamalat",
+  "ATM BNI & BTN"
+ ],
+ "showroom_kendaraan": [
+  "Honda",
+  "DFSK Palangka Raya",
+  "Central Indo Motor Viar Motor Indonesia"
+ ],
+ "restoran_kafe": [
+  "Pizza House Palangkaraya",
+  "Mie Gacoan",
+  "Ayam Penyet Surabaya",
+  "Bakso Mas Bejo",
+  "Bakso XL 3SAUDARA - Cabang 2",
+  "Kantin IAHN-TP Palangka Raya",
+  "STEAKY STEAK",
+  "Warung Soto Bu Siwi",
+  "Depot Bakso Pondok Arema",
+  "RM. SINGKAWANG 99",
+  "Seafood & Station Coffee 031 Surabaya 031",
+  "Sunda Prasmanan Palangka Raya",
+  "Warung Makan Al-firdaus",
+  "Warung Makan Sari Bundo Masakan Padang",
+  "Warung Soto Lamongan",
+  "Rumah Makan Palangka",
+  "Warung Makan Hikmah Estu",
+  "Ayam Penyet Sambal Ijo & Lalapan Mentari",
+  "Pizza Hut",
+  "RM.Marajaki Pky",
+  "Se'i Sapiku Palangkaraya",
+  "Seafood campur sari",
+  "Warung Jawa",
+  "Starbucks",
+  "TOMORO Coffee",
+  "Doyan Ayam Pahandut, Palangka Raya",
+  "Fore Coffee",
+  "Nordu Coffee",
+  "Rumah Makan Cianjur",
+  "Rumah Tjilik Riwut Gallery & Resto",
+  "Kampung Lauk Restaurant",
+  "Kantin Kampus STMIK PALANGKARAYA",
+  "Nanika Coffee",
+  "Rumah Makan Singkawang",
+  "Rumah Makan Batak - Sihombing",
+  "SAMUDRA RASA 3",
+  "Sate Kambing Omega",
+  "Sate Tegal Kambing Muda - H. Suharto",
+  "Soto Banjar Hikmat 1",
+  "Take Udon",
+  "Utama Cafe & Roastery",
+  "Wahyu Cafee",
+  "Aroma Steak",
+  "GARISBATAS KOPI",
+  "GOFFEÈ Doughnuts & Coffee",
+  "Kampoeng Seberang Cafe & Resto",
+  "Kantin Teknik",
+  "Koffie Brik",
+  "Kopi Gerobak",
+  "Kum Kum",
+  "Nakaya Cafe",
+  "Nat2.Space",
+  "RM Family",
+  "RM Parawei",
+  "RM. Palangka Sehat",
+  "Rona Nona Palangka Raya",
+  "Saung Rindu Telaga",
+  "TB Coffee - Tambun Bungai Coffee",
+  "Vokocoffee",
+  "Aeter by Loca Café",
+  "Kala Rindu",
+  "Kedai Lia",
+  "Petite Palangka Raya",
+  "RM Wong Cilik",
+  "SS Cake Pky",
+  "Sylva Cafe",
+  "Toko Alokasi",
+  "Warung",
+  "Warung Bu Alin",
+  "Warung Elma",
+  "Warung Many"
+ ],
+ "supermarket": [
+  "Hypermart",
+  "SENDY'S SWALAYAN G.OBOS",
+  "Sendy's",
+  "Hicermart Superstore"
+ ],
+ "gedung_pertemuan": [
+  "GPU Tambun Bungai",
+  "Graha Bhayangkara",
+  "Aula Palangka, Universitas Palangka Raya (UPR)",
+  "Gedung Saiyo Sakato",
+  "Kalawa Convention Hall",
+  "Sangkuwong Hall"
+ ],
+ "hub_transportasi": [
+  "Bandar Udara Tjilik Riwut",
+  "Terminal Tipe A W.A.GARA",
+  "PO. Yessoe - to Pangkalanbun"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Stadion Tuah Pahoe",
+  "Stadion Sanaman Mantikei",
+  "Green Sport Center (GOR GREEN)",
+  "Isen Mulang Golf"
+ ],
+ "tempat_ibadah_besar": [
+  "Catholic Center - Diocese of Palangka Raya",
+  "Balai Basarah Tampung Penyang IAHN-TP Palangka Raya",
+  "Gereja Tiberias Palangkaraya",
+  "GKE Samaria Palangkaraya",
+  "St. Mary's Cathedral Palangkaraya",
+  "Gereja Pantekosta di Indonesia Kota Palangka Raya",
+  "Pura Penataran Agung Dalem Prajapati",
+  "Balai Basarah Universitas Palangka Raya",
+  "GBI Rock Palangkaraya",
+  "GKE Nazaret Palangkaraya",
+  "Masjid Agung Kubah Kecubung",
+  "Masjid IAIN Palangka Raya",
+  "Masjid Raya Nurul Islam"
+ ]
 }

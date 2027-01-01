@@ -243,6 +243,167 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Pamekasan",
     "catatan": ""
    }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Pamekasan",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Ramayana",
+  "Front one pakekasan"
+ ],
+ "gedung_pemerintah": [
+  "Balai Pemasyarakatan Kelas II Pamekasan",
+  "Kantor Desa Palengaan Daja",
+  "Kantor Kecamatan Palengaan",
+  "Dispenduk Capil Pamekasan",
+  "Islamic Center Pamekasan",
+  "Karesidenan Pamekasan"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Mohammad Noer Pamekasan",
+  "RS Umum Daerah Dr. H. Slamet Martodirdjo Pamekasan",
+  "RS Ibu dan Anak Siti Aisyah Pamekasan",
+  "RS Umum Kusuma Hospital",
+  "RS Umum Daerah Waru Pamekasan",
+  "RS Umum Larasati Pamekasan",
+  "RS Ibu dan Anak Mukti Husada",
+  "RS Ibu dan Anak Puri Bunda Madura",
+  "RS Umum Asyifa Husada Pamekasan",
+  "Puskesmas Palengaan",
+  "Rumah Sakit Larasati",
+  "Rumah Sakit Umum Pamekasan"
+ ],
+ "klinik": [
+  "AKJ Aesthetic Center Pamekasan"
+ ],
+ "kampus": [
+  "auditorium STAIN pamekasan",
+  "kantor pusat STAIN Pamekasan",
+  "SEKRETARIAT MASTAPALA",
+  "Universitas Islam Madura",
+  "Universitas Madura",
+  "D3 Keperawatan Asyifa Husada Pamekasan",
+  "Sekolah Tinggi Agama Islam Pamekasan"
+ ],
+ "sekolah": [
+  "Ponpes KH.Muqoddas",
+  "SD SMP Madulang 3",
+  "SDI Al Munawwarah Pamekasan",
+  "MD NURUL JANNAH",
+  "TK NURUL ISLAM",
+  "Lembaga Pendidikan Islam Raudlatul Jannah",
+  "SMA Negeri 1 Pamekasan",
+  "Madrasah Ibtidaiyah Muhammadiyah Seddur",
+  "SMK Negeri 1 Pakong",
+  "Pondok Pesantrean Taman Sari",
+  "Pondok Pesantren Karang Tengah",
+  "Pondok Pesantren Bata-Bata",
+  "SMA NOUN Palengaan",
+  "SMPN 5 Pamekasan",
+  "SDN I Palengaan Daja",
+  "SMK Batik",
+  "SMP N 2 Palengaan",
+  "Pondok Pesantren Banyu Anyar",
+  "SDN I Palengaan Laok",
+  "SDN II Palengaan Laok",
+  "SMK N 2 Pamekasan",
+  "SMKN 3 Pamekasan",
+  "SMP Negeri 7 Pamekasan",
+  "SMPN 1 Pamekasan",
+  "TK Wali Shongo"
+ ],
+ "bank": [
+  "BRI",
+  "Bank Mandiri",
+  "Bank Mandiri Syariah",
+  "Pegadaian Pamekasan"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [],
+ "supermarket": [
+  "SABA STORE",
+  "ABC Swalayan",
+  "Pasar Palengaan",
+  "Toko Al Mahbub",
+  "Campur Bazar",
+  "Kompma UIM"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Terminal Ronggosukowati",
+  "Sub Terminal Lawangan Daya"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Stadion Gelora Ratu Pamelingan"
+ ],
+ "tempat_ibadah_besar": []
 }

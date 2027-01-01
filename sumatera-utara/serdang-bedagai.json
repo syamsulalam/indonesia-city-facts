@@ -211,6 +211,250 @@
     "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=02&pemda=24",
     "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
    }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Serdang_Bedagai",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Serdang_Bedagai",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "Kantor Bupati Serdang Bedagai",
+  "Kantor DPRD Kabupaten Serdang Bedagai",
+  "Kantor Camat Perbaungan"
+ ],
+ "rumah_sakit": [
+  "RS Umum Melati Desa Pon",
+  "RS Umum Daerah Sultan Sulaiman Syariful Alamsyah",
+  "RS Umum Pabatu",
+  "RS Umum Melati",
+  "RS Umum Trianda",
+  "RS Umum Sawit Indah Perbaungan",
+  "RSU Sawit Indah"
+ ],
+ "klinik": [
+  "Klinik Kusuma Bangsa"
+ ],
+ "kampus": [
+  "Yayasan Perguruan Setia Budi Abadi"
+ ],
+ "sekolah": [
+  "Raudhatul Aftal Al Ikhlas Tembung",
+  "SDN No 105376 Seijenggi",
+  "SMAN 1 Perbaungan",
+  "SMK nusantara Angkasa Maritim",
+  "SMKN 1 Perbaungan",
+  "SMP Negeri 1 Perbaungan",
+  "Raudhatul Aftal Al Ihsan",
+  "Raudhatul Aftal An Nisa",
+  "Raudhatul Aftal Fauzan Al Islamiyah",
+  "Raudhatul Aftal Fitria Rahma",
+  "SMA Negeri 1 Pegajahan",
+  "SMP Negeri 1 Pegajahan"
+ ],
+ "bank": [
+  "BRI",
+  "Bank BRI Teras",
+  "Bank BRI",
+  "Bank Mandiri",
+  "Bank Sumut",
+  "BCA KCP Perbaungan"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Simpang Tiga",
+  "ALA COffee",
+  "Alamsyah Family",
+  "Ampera Telago bundo",
+  "Ayam Bakar Afrizal",
+  "Ayam Geprek AI",
+  "Ayam Geprek Soimah",
+  "Ayam Jontor Mbak Rumi",
+  "Ayam Penyet Barokah",
+  "Bakso Anugrah Mas Dzaky",
+  "Bakso Artomoro Pak Bondan",
+  "Bakso Asan",
+  "Bakso dan Mie Ayam mas Min Wonogiri",
+  "bakso Muryanto",
+  "Bakso Putra Jaya",
+  "Bandrek Wak Kopong",
+  "Belut Perbaungan",
+  "Blend Coco",
+  "Bobabow",
+  "Cafe Cucu Atok",
+  "Cafe Rooftop",
+  "D&D Coffee",
+  "dapoerkita26",
+  "Desa Bengkel Kuliner",
+  "Gilak Cafe",
+  "Hobi Nongkrong",
+  "Hyis Coffee",
+  "Java on Cafe",
+  "Kampoeng Perindo",
+  "Kantin Rumah Sakit Melati",
+  "Kedai Awak Rens",
+  "Kedai Pak Untung",
+  "Kedai Twins",
+  "Kita Teh",
+  "Kopita Perbaungan",
+  "Mie Aceh Syedara",
+  "Mie Ayam Bakso Bang Zeg",
+  "Mie Ayam Bakso Margo Joyo",
+  "Mieso Bascok Mas Anto",
+  "Miss One Coffee",
+  "Murah Jaya",
+  "Nabila Cafe",
+  "Nasi Bakar Al Fatqih",
+  "Nasi Goreng Bukit Tinggi",
+  "Nasi Goreng Cabe Rawit",
+  "Nasi Uduk Dan ayam Penyet",
+  "Nasi Uduk Lamongan",
+  "Nasi Uduk Mas Aryo",
+  "Pecel Lele Seafood Ficla",
+  "Pecel Uleg Gito",
+  "Pondok Lesehan",
+  "R2D Cafe",
+  "Restoran Bahagia",
+  "RM Akbar",
+  "RM Bagindo Masakan",
+  "RM Bambu Sp.Fortun",
+  "RM Ingah Seafood",
+  "RM mariam",
+  "RM Minang Sakato",
+  "RM Nabila Minang",
+  "RM Ranah Minang",
+  "RM sabriana",
+  "RM Sadewa Padang",
+  "RM Seafood Mas Timin",
+  "RM Sederhana",
+  "RM Suka Damai",
+  "RM. Abang Ajo",
+  "RM. Adiak Ajo Padang",
+  "RM. Anda",
+  "RM. Binjai",
+  "RM. Julia",
+  "RM. Kasih Ibu",
+  "RM. Kotaraja Feat",
+  "RM. Minang Asli",
+  "RM. Pak Slamet",
+  "RM. Purnama",
+  "RM. Putra Minang",
+  "RM. Putri tanjung",
+  "RM. Saiyo Sakato",
+  "RM. Saudara",
+  "RM. Sinar Minang",
+  "RM. Tapsel Madina",
+  "Royale Cafe",
+  "Ryan's Bakso",
+  "Ryan's Cafe",
+  "Sarapan Pagi Bu Ebit",
+  "Singgala",
+  "Sirgui Cafe",
+  "Sonia Cafe",
+  "Soto Ayam Kampung",
+  "Studio Band",
+  "Suka Damai",
+  "Takoyaki Deli",
+  "Titik temu Sergai",
+  "Warkop M. Nasib",
+  "Warung Abel",
+  "Warung Bakso Kaila",
+  "Warung Bang Toyib",
+  "Warung Barokah",
+  "Warung bu Tin Sarapan Pagi",
+  "warung bukde Nunuik",
+  "Warung Bunda Puteh",
+  "Warung Diryluna",
+  "Warung Edik Emma",
+  "Warung Es Fajar",
+  "Warung Gaul",
+  "Warung Keluarga",
+  "Warung Mamak Ateng",
+  "Warung Mas Sigit",
+  "Warung Mbak Mila",
+  "Warung Naza",
+  "Warung Pak M",
+  "WiFi Botaxx",
+  "Wong Solo Bebek Presto",
+  "Wr Yoes"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Rampah",
+  "Bajalinggei",
+  "Bamban",
+  "Perbaungan",
+  "Lidah Tanah",
+  "Teluk Mengkudu"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Raya Serdang berdagai"
+ ]
 }

@@ -235,6 +235,190 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Pinrang",
     "catatan": ""
    }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Pinrang",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "Mall of Pinrang Sejahtera"
+ ],
+ "gedung_perkantoran": [
+  "KANTOR DESA",
+  "Pos Polisi Lalu Lintas",
+  "Bank BRI Cabang Pinrang",
+  "SD 261 LASAPE"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "My home (Acpm)",
+  "Hotel Fatir"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Bupati Pinrang",
+  "I3OPT Wil. V Pinrang",
+  "Kantor Camat Lembang",
+  "Kantor Desa Barugae",
+  "Kantor Desa Binanga Karaeng",
+  "Kantor Desa Suppirang",
+  "Kantor Lurah Data",
+  "UPTD Dinas Pengelolaan Sumber Daya Air Prov. Sulawesi Selatan Wil. Sungai Sadang",
+  "DPRD Kabupaten Pinrang"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Lasinrang Pinrang",
+  "RS Umum Aisyiyah St. Khadijah",
+  "RS Umum Daerah Madising",
+  "PUSKESDES",
+  "RSUD Madising Pinrang",
+  "puskesmas salo"
+ ],
+ "klinik": [
+  "Puskesmas Bungi",
+  "Puskesmas Tuppu"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SMA Negeri 4 Pinrang",
+  "Junior High School 1 Pinrang",
+  "SD Negeri 134 Duampanua",
+  "SD Negeri 291 Tiroang",
+  "SDN 1 Pinrang",
+  "SMA DDI PINRANG",
+  "SMA Negeri 1 Gempa",
+  "SMA Negeri 1 Lembang",
+  "SMA Negeri 1 Pinrang",
+  "SMA Negeri 10 Pinrang",
+  "SMA Negeri 11 Pinrang",
+  "SMA Negeri 2 Pinrang",
+  "SMA Negeri 3 Pinrang",
+  "SMA Negeri 5 Pinrang",
+  "SMA Negeri 6 Pinrang",
+  "SMA Negeri 7 Pinrang",
+  "SMP Negeri 10 Pinrang",
+  "SMP Negeri 5 Duampanua",
+  "SD inpres bertingkat pinrang",
+  "SD Negeri 104 Tanahmilie Pinrang",
+  "SDN 24 Pinrang",
+  "SMKN 1 Pinrang",
+  "SMP NEGERI 2 PINRANG",
+  "DDI",
+  "SD Negeri 123 Pinrang",
+  "SDN 192",
+  "SDN 232",
+  "SDN 52/51",
+  "SDN 54",
+  "SMAN 5 Pinrang",
+  "SMP NEG 1 MAT.SOMPE"
+ ],
+ "bank": [
+  "Bank BRI Cabang Pinrang",
+  "BRI"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "KFC Pinrang",
+  "Kantin SMA Negeri 1 Pinrang",
+  "Mie Gacoan Ulutedong Pinrang"
+ ],
+ "supermarket": [
+  "Pasar Kampoeng Djaja",
+  "Pasar Paleteang",
+  "pasar sentral pinrang"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Pangkalan Detasemen TNI AU Pinrang"
+ ],
+ "pabrik": [
+  "CV. AFDHOL KARRANG"
+ ],
+ "sarana_olahraga": [
+  "Gedung Olahraga (GOR) Pinrang",
+  "Lapangan Pancasila",
+  "Gedung Andi Makkolaoe"
+ ],
+ "tempat_ibadah_besar": []
 }

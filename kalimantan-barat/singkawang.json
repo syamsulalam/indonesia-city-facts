@@ -259,6 +259,453 @@
     "url": "https://id.wikipedia.org/wiki/Kota_Singkawang",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Singkawang_Grand_Mall",
+    "catatan": ""
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "menara_gedung_tinggi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Singkawang",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Gang Hawai Residence"
+ ],
+ "mall": [
+  "Singkawang Grand Mall"
+ ],
+ "gedung_perkantoran": [
+  "Bank Mandiri"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [
+  "Hotel Mahkota"
+ ],
+ "hotel": [
+  "Hotel Hong Kong Inn",
+  "Swiss-Belinn Singkawang",
+  "Hotel Khatulistiwa",
+  "Hotel Sinar Khatulistiwa",
+  "Hotel 210",
+  "Hotel Kalbar",
+  "Hotel Sentosa",
+  "Hotel Sun Star",
+  "Hotel Watampone",
+  "Mitra Tanjung",
+  "My Room",
+  "RedDoorz Near Tugu Naga Singkawang",
+  "Hongkong Inn",
+  "Century Hotel",
+  "Hotel Paseban",
+  "Hotel Restu",
+  "OYO 3098 Hotel Sahabat Baru"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Konsultan Pajak",
+  "Kantor Konsultan Pajak Terdaftar",
+  "Dinas Pertanian Ketahanan Pangan dan Perikanan",
+  "Rumah Dinas Wakil Wali Kota Singkawang",
+  "Badan Pendapatan Daerah Kota Singkawang",
+  "Dinas Lingkungan Hidup Kota Singkawang",
+  "Dinas Perumahan, Permukiman dan Pertanahan",
+  "Kantor Kelurahan Pasiran",
+  "Badan Pusat Stasistik",
+  "Dinas Komunikasi dan Informatika",
+  "Kantor DPRD Kota Singkawang",
+  "Kantor Kesyahbandaran dan Otoritas Pelabuhan Sintete Wilayah Kerja Singkawang",
+  "Kantor Walikota Singkawang"
+ ],
+ "rumah_sakit": [
+  "RSUD dr. Abdul Aziz",
+  "RS Alverno Singkawang",
+  "RSU Harapan Bersama",
+  "RSU Santo Vincentius",
+  "RS Tingkat IV Singkawang",
+  "RSIA Wempe",
+  "RSU Saadah",
+  "Rumah Sakit Santo Vincentius"
+ ],
+ "klinik": [
+  "Puskesmas Singkawang Utara 1",
+  "Elshetic Clinic",
+  "klinik dan Apotik Insan Citra Madanj",
+  "Klinik Amira",
+  "Praktek Umum",
+  "Rehabilitasi Medik Singkawang",
+  "Harapan Bersama General Hospital",
+  "RS. Abdul Azis"
+ ],
+ "kampus": [
+  "STIH Tsafioddin"
+ ],
+ "sekolah": [
+  "SMP 3 SINGKAWANG",
+  "SD Negeri 17 Singkawang",
+  "SD Negeri 22 Singkawang Barat",
+  "SD Suster",
+  "SMA. St, Ignasius",
+  "SMP Pengabdi",
+  "PONPES USHULUDDIN",
+  "SD Bruder",
+  "SMP Bruder",
+  "TK Epiphania",
+  "TK Pelita Kasih",
+  "SD N 27 Singkawang",
+  "SD Negeri 30 Singkawang",
+  "SD Negeri 31 Singkawang",
+  "SD Negeri 8 Singkawang",
+  "SD. Cahaya/Tk Flora",
+  "Sekolah Cinta Kasih Tzu Chi Singkawang",
+  "Sekolah Kristen kasih Yobel",
+  "SMA. Negeri 1",
+  "SMK Negeri 1 Singkawang",
+  "SMK Negeri 2 Singkawang",
+  "SMP / SMA Talenta",
+  "SMP 5 Singkawang",
+  "SMP Negeri 1 Singkawang",
+  "SMP Negeri 4 Singkawang",
+  "SMP PGRI 2",
+  "SMP. PGRI 1",
+  "Taman Kanak-Kanak Maria Singkawang",
+  "Yayasan Dharma Buddha Maitreya"
+ ],
+ "bank": [
+  "BCA",
+  "Bank Syariah Indonesia",
+  "BNI",
+  "BRI",
+  "Bank Kalbar Singkawang",
+  "Mybank",
+  "Bank BRI",
+  "bank btn",
+  "Bank Danamon",
+  "Bank Kalbar",
+  "Bank Kalbar Syariah",
+  "Bank Mandiri",
+  "CIMB Niaga"
+ ],
+ "showroom_kendaraan": [
+  "Suzuki"
+ ],
+ "restoran_kafe": [
+  "Warung Laut by Condong Square",
+  "Aming Coffe",
+  "CW Coffe",
+  "Khonen Coffee",
+  "Luckin Coffee",
+  "ShiFoods",
+  "Coffee Te",
+  "Es Teh",
+  "Masshita",
+  "Q-Cafe",
+  "Satu Wat",
+  "Bakmie 123",
+  "Bakmie Aku",
+  "Bakso Maju",
+  "BBQ Nasi Campur Jawai",
+  "BOK 2",
+  "Cawan Coffe",
+  "Leon Cafe",
+  "RM 988 Afen",
+  "RM Ajung",
+  "RM Jun-Jun",
+  "RM Sui Ho",
+  "RM Yudhy Jaya",
+  "RM. Aphin 889",
+  "RM. Sandy",
+  "Simpang Tsjafiodin",
+  "Aneka Gorengan",
+  "Bakmi 21",
+  "Bakmi Alam",
+  "Bakmi Asen",
+  "Bakmi Bulon Singkawang",
+  "Bakmi OK",
+  "Bakmi Pangsit 09",
+  "Bakmi Pangsit 27",
+  "Bakmie 11",
+  "Bakmie 36",
+  "Bakmie Achoi",
+  "Bakso Joko Solo",
+  "Bakso Pak Kumis",
+  "Bakso Sapi Bakmi Ayam 68",
+  "Bell's Coffe x Singkawang Dimsum Cuisine",
+  "CW Coffee",
+  "Dapur Gita",
+  "Food Fest",
+  "Jelly Potter",
+  "King Coffe",
+  "Lauk Kampoeng",
+  "Mixue",
+  "Nasi Campur",
+  "Nasi Campur Alin 91",
+  "Nasi Campur Hallo",
+  "Pak Lau",
+  "Pempek Palembang Lestari",
+  "Pondok Aling Diponegoro",
+  "Pondok Hasanah",
+  "Pondok Hermanysah",
+  "Pondok Lezat",
+  "Rice n Shine",
+  "Rindu Rasa 2",
+  "Rio Coffe",
+  "RM A'oi 22",
+  "RM Ahuat",
+  "RM AMEN KAI FON",
+  "RM Bulai",
+  "RM Hinthong",
+  "RM Simpang 28",
+  "RM Vegetariant Diet Sehat",
+  "Roda Beringin",
+  "Rumah Makan Akong",
+  "Rumah Makan Harapan 2",
+  "Sariwangi",
+  "Sate GM Situt",
+  "Sate Kambing",
+  "Sate Singkawang",
+  "Setara",
+  "Warkop Afung",
+  "Warkop Asang",
+  "Warkop Susi",
+  "Waroeng MST",
+  "Warpay",
+  "Warung Bendahre",
+  "Warung Es Fahmi",
+  "Warung Rafa",
+  "WK Akhim",
+  "Yuca Banana",
+  "Acuk Sate",
+  "Alila",
+  "Angkasa",
+  "Ato Bubur",
+  "Ayam Aki Ali",
+  "Ayam Gepuk Pak Gembus",
+  "Ayam Panggang Pecel Botak",
+  "Bakso Sapi 21",
+  "Bakso Sapi 88",
+  "Bebek Sinka",
+  "Bermuda",
+  "Bubur Ayam Jaga Rasa",
+  "Bubur Bakar Borneo",
+  "Bubur Daging Babi A'jie",
+  "Bubur Depan Pekong",
+  "Bubur Ikan Fa Jie",
+  "Bubur Jieku",
+  "Bye-Bye Laper",
+  "Coffe Time",
+  "Cozie",
+  "Es Krim Niang",
+  "Garuda Minang",
+  "H and J",
+  "Han's Kopitiam",
+  "Harum",
+  "Helen",
+  "Jaga Rasa",
+  "Kantin Bunda",
+  "Kedai Ucu",
+  "Mamage",
+  "Mie Ashuk",
+  "Mie Bossman",
+  "Moshi moshi",
+  "Mr. Crispy",
+  "Nasi Campur Afuk",
+  "Nasi Campur AHU 339",
+  "Nasi Campur Anyiap",
+  "Nasi Campur Pauling",
+  "Nasi Goreng Mas Eko",
+  "Nasi Goreng Rempah Aroma",
+  "Naskun dan Sop SL",
+  "Pangan Sari",
+  "Pentagon Kopitiam",
+  "Pondok Akhiong",
+  "Restaurant Hengky",
+  "RM 168",
+  "RM ACC",
+  "RM Acin",
+  "RM Ahin 89",
+  "RM Ala Thai",
+  "RM Awam",
+  "RM Bui Min",
+  "RM Cita Rasa",
+  "RM Lina",
+  "RM Malay Food",
+  "RM. Aliung",
+  "RM. Aroma",
+  "RM. Vegetarian Berkah Kita",
+  "RM. Yumi 88",
+  "RM.189",
+  "Rumah Makan 929",
+  "Rumah Makan Afong",
+  "Rumah Makan Ajung",
+  "Rumah Makan Along",
+  "Rumah Makan Kui Hiong",
+  "Rumah Makan Simpang Tigo",
+  "Rumah Makan Umy Lestari",
+  "Rumah Makan Vegetarian MAITREYA",
+  "Sambal Bakar Arang",
+  "Sari Indah",
+  "Si Jantung Hati",
+  "Sop Ikan",
+  "Sup Ikan 168",
+  "Warkop GM",
+  "Warkop Ka Khiong",
+  "Warmindo",
+  "Warong Ong",
+  "Warung Makan Sederhana",
+  "Warung Nasi Ana",
+  "Wk 76",
+  "YES COFFE",
+  "Angkringan Senja",
+  "Bandar Singkawang",
+  "Kopi Tiam Rusen",
+  "Pondok Afan",
+  "Soto Semar",
+  "Weng Coffee",
+  "Choi Pan",
+  "de SATE",
+  "Ina Bakso Singkawang",
+  "MAITREYA",
+  "Nasi Goreng Kambing",
+  "pentol kuah",
+  "RM Tambuah",
+  "RM. Abun Seafood",
+  "Rumah Makan Ayam Ulekan",
+  "Rumah Makan Sabana",
+  "Sari Kopitiam",
+  "Bebek boedjang singkawang"
+ ],
+ "supermarket": [
+  "New Fasihon",
+  "Sinar Usaha Jaya PD",
+  "Pasar Cu Nyuk",
+  "PD.SS",
+  "Toko Kok Min"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Singkawang",
+  "Bandar Udara Smart Semelagi",
+  "Damri Singkawang - Bus to Kuching",
+  "Terminal",
+  "Terminal BKY"
+ ],
+ "pabrik": [
+  "kwetiaw",
+  "Perusahaan Limun Cap Elang"
+ ],
+ "sarana_olahraga": [
+  "Stadium Kridasana"
+ ],
+ "tempat_ibadah_besar": [
+  "Vihara Tri Dharma Bumi Raya",
+  "Cetiya Bumi Raya Pasar Turi",
+  "Masjid Agung Nurul Islam Singkawang",
+  "Cetia Tri Dharma Bumi Raya Dewi Samudra",
+  "Kelenteng Tri Dharma Bumi Raya"
+ ]
 }

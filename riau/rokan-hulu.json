@@ -235,6 +235,210 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Rokan_Hulu",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Rokan_Hulu",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Camat Bonai Darussalam",
+  "Kantor Camat Tandun",
+  "Polsek Bonai Darussalam"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Sapadia Rokan hulu",
+  "Hotel Bahagia",
+  "Hotel Gelora Bakti"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Kemenag Rokan Hulu",
+  "Kantor Bupati Rokan Hulu",
+  "Kantor Camat Bonai Darussalam",
+  "Kantor Camat Tandun",
+  "Dinas Lingkungan Hidup Rohul",
+  "Dinas Sosial dan Pemberdayaan Perempuan",
+  "Kantor Pengadilan Negeri Pasir Pengaraian",
+  "Bappeda Kab. Rokan Hulu",
+  "BKPP Kab. Rokan Hulu",
+  "BPKAD Kab. Rokan Hulu",
+  "Dinas Kebudayaan dan Pariwisata Rokan Hulu",
+  "Dinas Kependudukan Dan Pencatatan Sipil Kab. Rokan Hulu",
+  "DInas Kesehatan Kab. Rokan Hulu",
+  "Dinas Pelayanan Terpadu Satu Pintu (DPMPTSP) Rohul",
+  "Dinas Pemberdayaan Masyarakat dan Pemerintah Desa (DPMPD)",
+  "Dinas Pendidikan Pemuda dan Olah Raga (Disdikpora)",
+  "Dinas PUPR Kab. Rokan Hulu",
+  "Dinas Sosial dan PPA",
+  "Diskominfo Kab. Rokan Hulu",
+  "Gedung Daerah",
+  "Inspektorat Daerah Rokan Hulu",
+  "Kantor Badan Pertanahan Nasional",
+  "Kantor BPBD Rokan Hulu",
+  "Kantor Desa Langkitin",
+  "Kantor Desa Pematang Berangan",
+  "Kantor DPRD Rokan Hulu",
+  "Kantor Kepala desa Puo Raya",
+  "Kantor Pustaka dan Arsip",
+  "Kantor Satpol PP Rohul",
+  "Kejari Pasir Pengaraian",
+  "Samsat Pasir Pengaraian"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Rokan Hulu",
+  "RS Ibu dan Anak Harapan Medika",
+  "RS Doa Ibunda",
+  "RS Umum Surya Insani",
+  "RS Umum Awal Bros Ujung Batu",
+  "RS Umum Azzahra",
+  "RSUD Rokan Hulu",
+  "RS. Surya Insani",
+  "RS.Awal Bros"
+ ],
+ "klinik": [
+  "Puskesmas Rokan IV Koto II",
+  "Klinik As Syifa"
+ ],
+ "kampus": [
+  "Universitas Pasir Pengaraian (UPP)"
+ ],
+ "sekolah": [
+  "SMA Negeri 2 Rokan IV Koto",
+  "SMA Negeri 1 Bangun Purba",
+  "SMA Negeri 1 Kunto Darussalam",
+  "SMA Negeri 1 Rambah",
+  "SMA Negeri 1 Rambah Hilir",
+  "SMA Negeri 1 Rambah Samo",
+  "SMA Negeri 1 Rokan IV Koto",
+  "SMA Negeri 1 Tambusai",
+  "SMA Negeri 1 Tandun",
+  "SMA Negeri 2 Rambah",
+  "SMA Negeri 2 Tambusai Utara",
+  "SMA Negeri 2 Tandun",
+  "SMA Negeri 2 Ujung Batu",
+  "SMA Negeri 3 Tambusai",
+  "SMA Negeri 5 Tambusai Utara",
+  "Pesantren Khalid Bin Walid",
+  "SMP Tahfizh",
+  "SD IT Rabbani",
+  "Madrasah Aliyah Negeri Pasir Pengaraian",
+  "MTS Negri 1 Tandun",
+  "MTsN Pasir Pengarain",
+  "SDN 007 TAMBUSAI",
+  "SMA Negeri 2 Rambah Hilir",
+  "SMKN 1 Rambah",
+  "SMP Lentera",
+  "SMP Negeri 5 Rambah Hilir",
+  "SMPN 2 TAMBUSAI",
+  "SMPN 4 Rambah",
+  "SMPN 7 Tandun"
+ ],
+ "bank": [
+  "Bank Mandiri Pasir Pengaraian",
+  "Bank Riau Kepri Pasir Pengaraian",
+  "ATM Bank Riau Kepri",
+  "Bank BNI Pasir Pengaraian"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Oemah Kopi",
+  "Daycino Cafe",
+  "Qailla Kafe dan Resto",
+  "Nasi Goreng Tanbaro",
+  "Rumah Makan Singgalang",
+  "Miso Rini",
+  "Warkop Nek Lubuk"
+ ],
+ "supermarket": [
+  "Karya Maju"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Tuanku Tambusai"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Islamic Centre Rokan Hulu",
+  "Masjid Raya Darul Hikmah",
+  "MESJID RAYA UJUNG BATU",
+  "Masjid Raya Sultan Zainak Abidinsyah"
+ ]
 }

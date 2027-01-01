@@ -235,6 +235,279 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Malinau",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kalimantan_Utara",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Dewan"
+ ],
+ "mall": [],
+ "gedung_perkantoran": [
+  "kantor xx"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Hanura",
+  "Hotel Herlis",
+  "Hotel Pelita River View",
+  "Hokiwa"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Bupati Malinau",
+  "Kantor Kecamatan Pujungan",
+  "Kantor Desa Long Bisai",
+  "Kantor Desa Long Gafid",
+  "Kantor Desa Long Kenipe",
+  "Kantor Desa Pelita Kanaan",
+  "Kantor Desa Pulau Sapi",
+  "Kantor Desa Sempayang",
+  "Kantor Desa Sesua",
+  "Kantor Kecamatan Bahau Hulu",
+  "Kantor Kecamatan Mentarang",
+  "Kantor Camat Mentarang Hulu",
+  "Kantor Desa Apau Ping",
+  "Kantor Desa Batu Lidung",
+  "Kantor Desa Belayan",
+  "Kantor Desa Kaliamok",
+  "Kantor Desa Kelapis",
+  "Kantor Desa Kuala Lapang",
+  "Kantor Desa Lidung Kemenci",
+  "Kantor Desa Long Bila",
+  "Kantor Desa Long Liku",
+  "Kantor Desa Lubak Manis",
+  "Kantor Desa Luso",
+  "Kantor Desa Malinau Hilir",
+  "Kantor Desa Malinau Hulu",
+  "Kantor Desa Malinau Kota",
+  "Kantor Desa Malinau Seberang",
+  "Kantor Desa Putat",
+  "Kantor Desa Respen Tubu",
+  "Kantor Desa Salap",
+  "Kantor Desa Sembuak Warod",
+  "Kantor Desa Semengaris",
+  "Kantor Desa Sentaban",
+  "Kantor Desa Seruyung",
+  "Kantor Desa Setulang",
+  "Kantor Desa Tanjung Keranjang",
+  "Kantor Desa Tanjung Lapang",
+  "Kantor Desa Taras",
+  "Kantor Desa Temalang",
+  "Kantor Kecamatan Kayan Hulu",
+  "Kantor Kecamatan Malinau Barat",
+  "Kantor Kecamatan Malinau Kota",
+  "Kantor Kecamatan Malinau Utara",
+  "Kantor Camat Kayan Hilir",
+  "Kantor Desa Long Nawang",
+  "KANTOR KECAMATAN KAYAN SELATAN",
+  "Kantor Urusan Agama Kec. Malinau Kota",
+  "Kantor Camat Malinau Kota"
+ ],
+ "rumah_sakit": [
+  "RSUD Malinau",
+  "RS Pratama Long Ampung",
+  "RS Pratama Langap",
+  "Puskesmas Long Alango"
+ ],
+ "klinik": [
+  "Puskesmas",
+  "PKM Malinau Utara",
+  "Puskesmas Pembantu Sempayang",
+  "PKM KAYAN SELATAN",
+  "Puskesmas Kayan Hulu",
+  "Puskesmas Long Sule",
+  "Pustu Pelita",
+  "Pustu Singai Terang",
+  "Puskesmas Pulau Sapi",
+  "PKM Malinau Kota",
+  "Puskesmas Pembantu Kelapis",
+  "Puskesmas Pembantu Salap",
+  "Puskesmas Pembantu Tajan",
+  "Puskesmas Setulang",
+  "Apotek Malinau II",
+  "Puskesmas Sesua"
+ ],
+ "kampus": [
+  "Politeknik Malinau"
+ ],
+ "sekolah": [
+  "SD Negeri 001 Malinau Kota",
+  "SD Negeri 007 Malinau Barat",
+  "SD Negeri 012 Malinau Utara",
+  "SMP Negeri 3 Malinau Kota",
+  "SD Negeri 002 Malinau Kota",
+  "SD Negeri 004 Malinau Kota",
+  "SD Negeri 006 Malinau Kota",
+  "SD Negeri 006 Malinau Utara",
+  "SD Negeri 009 Malinau Kota",
+  "SD Negeri 010 Malinau Kota",
+  "SD Negeri 011 Malinau Utara",
+  "SMA Darma Bakti Malinau",
+  "SMP 1 MALINAU",
+  "SD Negeri 007 Malinau Kota",
+  "SMA Negeri 1 Malinau",
+  "Pondok Pesantren Al Khairaat Putera",
+  "SDN",
+  "SDN 004 Mentarang",
+  "Sekolah Dasar Negeri",
+  "Sekolah Lanjutan Tingkat Pertama Negeri",
+  "SLB Negeri Malinau",
+  "SMA Pembangunan Malinau",
+  "SD 005 Malinau",
+  "SD Katholik",
+  "SD Negeri",
+  "SD Negeri 005 Malinau Barat",
+  "SD Negeri 011 Malinau Kota",
+  "SDN Tj.Lapang",
+  "Sekolah Islam Terpadu Insan Cendikia",
+  "SMA 8",
+  "SMA Katholik",
+  "SMK 2",
+  "SMK Tj.Lapang",
+  "SMP",
+  "SMP 2 MALINAU",
+  "SMP 3",
+  "SMP DATA DIAN",
+  "SMP MALINAU UTARA",
+  "SMP UNGGULAN",
+  "SPP Malinau Utara"
+ ],
+ "bank": [
+  "BNI",
+  "BRI",
+  "ATM",
+  "ATM BNI & BPDKALTIM",
+  "Bank Mandiri",
+  "BANK BPD KALTIMTARA",
+  "BANK KALTIMTARA"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "KULINER ALUN-ALUN MALINAU KOTA",
+  "Pusat Kuliner Pelangi",
+  "Sari Enak",
+  "Warung Faras",
+  "Warung Lamongan Cak Akif",
+  "Ayam Geprek",
+  "Bakso",
+  "Bakso Kepala Sapi",
+  "Bakso Rindu Rasa",
+  "Coto Makassar",
+  "Idung Merah",
+  "Mie Ayam",
+  "Mie Ayam Tenda Biru",
+  "Nasi Kuning",
+  "Rumah Makan Padang",
+  "Warung Makan",
+  "Warung Makan Blitar"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Kol. RA. Bessing",
+  "Bandar Udara Long Apung",
+  "PELABUHAN SPEEDBOAT MALINAU",
+  "Long Nawang Airstrip",
+  "Terminal Malinau Kota",
+  "PELABUHAN BONGKAR-MUAT BARANG KELAPIS",
+  "Lapangan Terbang Long Pala",
+  "Lapangan Terbang Long Pujungan",
+  "Lapangan Terbang Long Sule",
+  "Bandara Mahak Baru",
+  "Lapangan Perintis Data Dian",
+  "Lapangan Perintis Long Alango",
+  "Lapangan Perintis Long Metut",
+  "Lapangan Terbang Long Lebusan"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "AREA PELANGI INTIMUNG",
+  "Stadion Mini Kec. Mentarang"
+ ],
+ "tempat_ibadah_besar": [
+  "Islamic Center Malinau",
+  "Masjid Agung"
+ ]
 }

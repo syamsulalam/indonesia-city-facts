@@ -219,6 +219,143 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Kepulauan_Anambas",
     "catatan": ""
    }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Kepulauan_Anambas",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Mie Goreng Tarempa",
+  "Kusuma Resort Anambas",
+  "Piugus Resort",
+  "Terempak Beach"
+ ],
+ "gedung_pemerintah": [
+  "Badan Kepegawaian Dan Pengembagan Sumber Daya Manusia",
+  "Inspektorat",
+  "Dharma Wanita Persatuan",
+  "Kantor Badan Meteorologi, Klimatologi, dan Geofisika Tempa",
+  "Kantor Bea Cukai",
+  "Kantor Bupati",
+  "Kantor Dinas Kependudukan Dan Pencatatan Sipil",
+  "Kantor Kelurahan Tarempa",
+  "Kantor Telkom Tarempa",
+  "Puskesmas Tarempa",
+  "Sekretariat DPRD Kebupaten Kepulauan Anambas"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Tarempa",
+  "RS Umum Daerah Bergerak Jemaja",
+  "RS Umum Daerah Palmatak",
+  "RSUD Palmatak",
+  "RSUD TAREMPA (EKS PKM)",
+  "Puskesmas",
+  "RSUD Tarempa"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "YAMAPEFA",
+  "Junior High School 2 Siantan",
+  "SD BAtu berapit",
+  "SDN 001 LETUNG",
+  "sdn 002 tarempa",
+  "SMAN 1 JEMAJA",
+  "SD Negeri 001 Tarempa",
+  "SD Negeri 003 Tarempa",
+  "SD Negeri 007 Lembah Rewak",
+  "SMP Negeri I Siantan"
+ ],
+ "bank": [
+  "BRI",
+  "Mandiri",
+  "Bank Mandiri",
+  "BNI",
+  "BRI Tarempa"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Rumah Makan Pak Iwan",
+  "Mie Goreng Tarempa",
+  "Cafe Coffee Day",
+  "berhala",
+  "La Luna",
+  "Coffee Sunday",
+  "Rumah Shafira",
+  "Gonggong Beach Cafe"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Letung",
+  "Bandar Udara Matak"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "olahraga pejabat"
+ ],
+ "tempat_ibadah_besar": [
+  "masjid raya"
+ ]
 }

@@ -195,6 +195,265 @@
     "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=37&pemda=02",
     "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Yahukimo",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "PERUM LPPNPI KANTOR UNIT NOP GOLIAT DEKAI"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Yahukimo 1"
+ ],
+ "gedung_pemerintah": [
+  "BPKAD Yahukimo",
+  "Kantor Bupati Yahukimo",
+  "DUKCAPIL",
+  "BPD YAHUKIMO",
+  "Dinas Perpustakaan dan Kearsipan Daerah",
+  "Dinas Kesehatan Yahukimo",
+  "DUKCAPIL YAHUKIMO",
+  "Kantor Distrik Dekai",
+  "Kantor Kampung Soba"
+ ],
+ "rumah_sakit": [
+  "RS GKI Efata Angguruk",
+  "RS Umum Daerah Dekai",
+  "RSUD Dekai",
+  "UGD - RSUD Dekai"
+ ],
+ "klinik": [
+  "Puskesmas Dekai Kota",
+  "Puskesmas Soba",
+  "VCT RSUD Dekai",
+  "Puskesmas Kebamus",
+  "Pustu Kokamo",
+  "Puskesmas",
+  "Rumah Dukunan Bayi",
+  "Rumah Tamu Doctor"
+ ],
+ "kampus": [
+  "OKMC - Otto Kobak Mission Center"
+ ],
+ "sekolah": [
+  "SD Hemer Helenga",
+  "SD Hirin Ibelak",
+  "SD Inpres Ninia",
+  "SD Inpres Soba",
+  "SD Inpres Yamin",
+  "SD YPK Panggema",
+  "SD YPPGI Ninia",
+  "SDN Banga",
+  "SDN Mugi",
+  "SMP Soba",
+  "YPMK - Sekolah Orin Kidd",
+  "SD YPK Metanoia",
+  "SMA Negeri 1 Dekai",
+  "SMA Negeri 2 Dekai",
+  "SMP Negeri 1 Dekai",
+  "Sekolah Menengah Teologi Kristen Imanuel Soba",
+  "SD Negeri Dekai",
+  "SD Impres Soba",
+  "SD Negeri Maruku",
+  "SD Negeri Massi",
+  "Selah Dasar Inpres Lolat",
+  "SLTP Neri Lolat",
+  "SMA Kurima",
+  "SMP Yakpesmi Maranatha Dekai",
+  "SMU"
+ ],
+ "bank": [
+  "Bank Papua"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Rumah Makan Ojo Lali",
+  "Bakso Super Joss",
+  "Cafe PinDe'x",
+  "RM Tunas Jember",
+  "Warung Makan Lamongan",
+  "Espresso Cafe",
+  "Warung Sri Rejeki",
+  "Super Penyet",
+  "WR Mawar Indah"
+ ],
+ "supermarket": [
+  "Pasar baru dekai yahukimo",
+  "Cahaya Yahukimo"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Nop Goliat Dekai",
+  "Bunde",
+  "Aniek",
+  "Bandar Udara Anggruk",
+  "Lidikmo",
+  "Sarumugai",
+  "Uam",
+  "Bandar Udara Dagi",
+  "Bandar Udara Gilika",
+  "Bandar Udara Obio",
+  "Bandar Udara Sela",
+  "Bisik",
+  "Hogio",
+  "Langda",
+  "Lapangan Terbang Perintis Swadaya Masyarakat Wenput",
+  "Lapangan Udara Yalisoro",
+  "Musaik",
+  "Samenage",
+  "Sinokla",
+  "Supugi",
+  "Suru-Suru",
+  "Volmimpi",
+  "Werima",
+  "Wipon",
+  "Yalmabi",
+  "Yobesorum",
+  "Bandar Udara Duram",
+  "Bandar Udara Kosarek",
+  "Bandar Udara Lolat",
+  "Bandar Udara Puldamat",
+  "Bangga",
+  "Helariki",
+  "Kono",
+  "Liligan",
+  "Megum",
+  "Pronggoli",
+  "Salema",
+  "Silimo",
+  "Trison",
+  "Weawen",
+  "Bandar Udara Kwelamdua",
+  "Bandar Udara Nipsan",
+  "Bandar Udara Panggema/Hasan",
+  "Bandar Udara Sumo",
+  "Batani",
+  "Kenkeni",
+  "Kerabuk",
+  "Lapangan Terbang Eipomek",
+  "Lapangan Terbang Misi Polima",
+  "Lapangan Terbang Nalca",
+  "Lapangan Terbang Ngergen",
+  "Lelambo",
+  "Meine",
+  "Muhumu",
+  "Nisikni",
+  "Ploik",
+  "Samboka",
+  "Sobaham",
+  "Wakbisik",
+  "Bandar Udara Seradala",
+  "Denema",
+  "Eyub",
+  "Hutkimo",
+  "Ibdeheik",
+  "Koropun",
+  "Lapangan Terbang Tangma",
+  "Ninia",
+  "Panal",
+  "Pasema",
+  "Sali",
+  "Tokuni",
+  "Unggulpalek",
+  "Walma",
+  "Waniyok",
+  "Yalar",
+  "Yeimu",
+  "Yogosem",
+  "Bomela",
+  "Degitme",
+  "Dungobo",
+  "Holuwon",
+  "Kalbok Airport",
+  "Lapangan Terbang Aksal",
+  "Lapangan Udara Wakidam",
+  "Paima",
+  "Soba",
+  "Soholuna",
+  "Tomboki Airstrip"
+ ],
+ "pabrik": [
+  "PLN"
+ ],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

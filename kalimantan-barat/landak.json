@@ -235,6 +235,149 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Landak",
     "catatan": ""
    }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Landak",
+    "catatan": ""
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Dangau Landak",
+  "Grand Landak Hotel",
+  "Hotel Ceria 2",
+  "Longhouse homestay"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Kecamatan Sengah Temila",
+  "Kantor Kecamatan Sompak",
+  "Gedung Balai Nikah",
+  "Kantor Desa",
+  "Kantor Kecamatan Air Besar",
+  "Kantor Kecamatan Banyuke Hulu",
+  "Kantor Kecamatan Jelimpo",
+  "Kantor Kecamatan Kuala Behe",
+  "Kantor Kecamatan Mempawah Hulu",
+  "Kantor Kecamatan Menjalin",
+  "Kantor Kecamatan Menyuke",
+  "Kantor Kecamatan Meranti",
+  "Kantor Kecamatan Sebangki",
+  "Dinas Pendapatan Daerah Ngabang",
+  "Kantor Bersama Samsat Ngabang",
+  "Kantor Bupati",
+  "Kantor Camat Ngabang",
+  "Dinas Kebudayaan Pemuda Dan Olahraga Pariwisata Landak",
+  "Dinas Kependudukan",
+  "Dinas Pendapatan Daerah",
+  "Dinas Pendidikan",
+  "Kantor Desa Hilir Tengah",
+  "Kantor Kebersihan Dan Pertamanan"
+ ],
+ "rumah_sakit": [
+  "RSUD Landak"
+ ],
+ "klinik": [
+  "Dokter Praktek Umum Somora Simbolon",
+  "Bidan Nurhassanah",
+  "Bidan Rita"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SD Negeri 02 Mandor 1",
+  "SD Negeri 30 Jelau Belangiran",
+  "SD Negeri 16 Ngabang",
+  "Sd Negeri 20 Mandor1",
+  "Smp 2 Ngabang"
+ ],
+ "bank": [
+  "BRI",
+  "Bank Kalbar Ngabang"
+ ],
+ "showroom_kendaraan": [
+  "Honda",
+  "Suzuki"
+ ],
+ "restoran_kafe": [
+  "Rumah Makan Barokah",
+  "Kafe Rajawali",
+  "Restoran Pinten1",
+  "Rm Setia Kawan",
+  "Rumah Makan Hoki",
+  "Cafe Khelis",
+  "RM Salero",
+  "SOGO Gym & Coffee",
+  "Warkop Sinar Pagi"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Terminal Bus Ngabang"
+ ],
+ "pabrik": [
+  "Gunung Rijuan Sejahtera",
+  "Ngabang - Perkebunan Nusantara XIII"
+ ],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

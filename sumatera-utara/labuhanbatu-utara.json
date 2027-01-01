@@ -227,6 +227,117 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Labuhanbatu_Utara",
     "catatan": ""
    }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Labuhanbatu_Utara",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Labuhanbatu_Utara",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Aek Kanopan"
+ ],
+ "gedung_pemerintah": [
+  "Kantor DPRD Kabupaten Labuhanbatu Utara",
+  "Kantor DPRD Labuhanbatu Utara",
+  "Kantor Bupati Kabupaten Labuhanbatu Utara"
+ ],
+ "rumah_sakit": [
+  "RS Tiga Bersaudara",
+  "RS Umum Daerah Aek Kanopan",
+  "RS Sri Pamela Membang Muda",
+  "RS Ibu dan Anak Arraudah",
+  "RS Umum Flora",
+  "Rumah Sakit Umum FLORA",
+  "RSU Avicenna",
+  "RSUD Kabupaten LABURA"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "SDN 114368 Pulo Jantan",
+  "Pondok Pesantren Darul Ma'arif Labura",
+  "SMA N 1 Kualuh Selatan",
+  "SMA Negeri 1 Aek Natas",
+  "SMP Negeri 1 Aek Natas"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "LUBUAK SINAR PADANG"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Mambang Muda",
+  "Pamingke",
+  "Marbau",
+  "Padang Halaban",
+  "Situngir",
+  "Terminal Bus Angkutan Umum (Aek Kanopan)"
+ ],
+ "pabrik": [
+  "PKS PT. Merbaujaya Indahraya"
+ ],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Raya Al-Akmal Kampung Pajak"
+ ]
 }

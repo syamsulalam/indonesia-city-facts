@@ -227,6 +227,143 @@
     "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=27&pemda=05",
     "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
    }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Halmahera_Selatan",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Sali Bay Resort"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Desa Wayamiga",
+  "Kantor Desa Kampung Makian",
+  "Kantor Bupati Halmahera Selatan",
+  "Kantor Kepala Desa Ngokomalako",
+  "Kantor Pelayanan Penyuluhan dan Konsultasi Pajak Labuha",
+  "Kantor Desa Sum",
+  "PDAM Halmahera Selatan"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Labuha",
+  "RS Pratama Bisui Kabupaten Halmahera Selatan",
+  "RS Umum Obi",
+  "Puskesmas Desa Pelita",
+  "Rumah Sakit Marabose"
+ ],
+ "klinik": [
+  "Puskesmas Desa Pelita",
+  "Posyandu"
+ ],
+ "kampus": [
+  "Sekolah Tinggi Pertanian Labuna"
+ ],
+ "sekolah": [
+  "SDIT Insan Kamil",
+  "SDN 73 Halmahera Selatan",
+  "SMAN 7 Halmahera Selatan",
+  "SMPIT Insan Kamil",
+  "SMPN 6 Halmahera Selatan",
+  "SD Negeri Ambatu/Pelita",
+  "SDIT Al-Mujaddid",
+  "Sekolah Alhairat",
+  "SMA Negeri 11 Halmahera Selatan",
+  "SMA Negeri 13 Halmahera Selatan",
+  "SMA Negeri 14 Halmahera Selatan",
+  "SMA Negeri 15 Halmahera Selatan",
+  "SMA Negeri 16 Halmahera Selatan",
+  "SMA Negeri 17 Halmahera Selatan",
+  "SMA Negeri 19 Halmahera Selatan",
+  "SMA Negeri 2 Halmahera Selatan",
+  "SMA Negeri 21 Halmahera Selatan",
+  "SMA Negeri 25 Halmahera Selatan",
+  "SMA Negeri 28 Halmahera Selatan",
+  "SMA Negeri 3 Halmahera Selatan",
+  "SMA Negeri 4 Halmahera Selatan",
+  "SMA Negeri 5 Halmahera Selatan",
+  "SMA Negeri 6 Halmahera Selatan",
+  "SMA Negeri 7 Halmahera Selatan",
+  "SMA Negeri 8 Halmahera Selatan",
+  "SD Impres Labuha",
+  "SD Negeri 115 Halmahera Selatan",
+  "SD Negeri 68 Halmahera Selatan",
+  "SD Negeri 8 Halmahera Selatan",
+  "SMA Negeri 1 Halmahera Selatan",
+  "SMP Negeri 1 Halmahera Selatan",
+  "SMP Negeri 22 Halmahera Selatan",
+  "SMP Negeri 6 Halmahera Selatan"
+ ],
+ "bank": [
+  "Bank BRI KCP Labuha",
+  "Bank Muamalat KCP Ternate",
+  "Bank Saruma",
+  "BPD Maluku",
+  "KCP BRI"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Oesman Sadik",
+  "Kupal"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

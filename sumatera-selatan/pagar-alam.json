@@ -259,6 +259,219 @@
     "url": "https://id.wikipedia.org/wiki/Kota_Pagar_Alam",
     "catatan": ""
    }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_pusat_perbelanjaan_di_Indonesia",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Kota_Pagar_Alam",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Pagar_Alam",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "Pagar Alam Square",
+  "Mini Market Stars Talang Jawa",
+  "Indomaret Talang Jawa"
+ ],
+ "gedung_perkantoran": [
+  "Kantor Lurah Jokoh",
+  "Kantor Lurah Padang Temu",
+  "Kantor Camat Dempo Tengah"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Villa besemah",
+  "Villa Gunung Gare",
+  "Villa seganti setungguhan gunung dempo",
+  "Villa Dempo Flower",
+  "Villa Sriwijaya"
+ ],
+ "gedung_pemerintah": [
+  "Gedung DPRD Kota Pagar Alam",
+  "Kantor Lurah Jokoh",
+  "Kantor Lurah Padang Temu",
+  "Balai kota"
+ ],
+ "rumah_sakit": [
+  "RSUD Basemah",
+  "RS DKT Pagar Alam",
+  "Rumah Sakit Besemah Pagar Alam"
+ ],
+ "klinik": [],
+ "kampus": [
+  "Sekolah tinggi teknologi pagar alam",
+  "STIE Lembah Dempo Pagar Alam",
+  "Sekolah Tinggi Ilmu Tarbiyah Pagar Alam"
+ ],
+ "sekolah": [
+  "SD Negeri 52 Pagar Alam",
+  "Smp negeri 6 pagar alam",
+  "MAN Pagara alam",
+  "SD Negeri 33 Pagar Alam",
+  "SD Negeri 34 Pagar Alam",
+  "SDN 31 Pagar Alam",
+  "sdn 43 pagar alam",
+  "Sma Negeri 1 Pagar Alam",
+  "Sma negeri 3 bumi agung",
+  "Smk negeri 2 pagar alam",
+  "SMP N 2 Pagar Alam",
+  "SMP Negeri 3 Pagar Alam",
+  "SMP Negeri 5 Pagar Alam",
+  "SD Muhammadyah Gunung Agung",
+  "SD Negeri 28 Pagar Alam",
+  "SDN 41",
+  "Sdn janang",
+  "Sekolah Muhammadiyah pagar alam",
+  "SMA Negeri 4 Pagar Alam",
+  "Sman 2 pagar alam",
+  "Smp Negeri 1 Pagar Alam",
+  "SMPN 3",
+  "Smpn 4 pagar alam",
+  "SMPN 8"
+ ],
+ "bank": [
+  "Bank Bri",
+  "BRI",
+  "Bank Mandiri",
+  "Bank BCA Pagar alam",
+  "Bank BNI Ranting Pagar Alam",
+  "Bank sumsel babel",
+  "Bank BTPN",
+  "Bank Sumsel"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Pawon Kakang",
+  "Pindang Akor",
+  "Resto 88",
+  "16.20 Coffee Shop",
+  "Ayam Bakar MS",
+  "Ayam Geprek",
+  "Bakso Ceker Ayam",
+  "Bakso Oshin 889",
+  "Bakso Riski",
+  "Bakso Sari rasa",
+  "Bakso Shinta",
+  "Bakso Sidomulyo",
+  "Bakso Solo 1",
+  "Bakso TKP",
+  "Bubur Ayam Berlima",
+  "CAk AMir",
+  "Cek Erna",
+  "Ci Cupcake",
+  "Dapur Bebek Irfan",
+  "Dapur Mamak",
+  "Gorengan Amir",
+  "Homie",
+  "Kedai Kopi Nongkrong",
+  "Kedai Nongkrong",
+  "Mai Cafe",
+  "Mie Ayam Bakso Dempo",
+  "MIe Ayam Mitro 88",
+  "Mie Pangsit Alsa",
+  "Pempek dan Tekwan",
+  "Pempek Dika",
+  "Pisang Goreng Pontianak",
+  "Pondok Teteh Resto",
+  "Restoran Pondok Boeleh",
+  "RM Indah MS",
+  "Rumah Makan Ridwan",
+  "Sarapan Pagi Mang Tejok",
+  "Seblak Semangi",
+  "Warkop & Lotek Shinta",
+  "WArkop Sanak",
+  "Warung Asep",
+  "WArung Family",
+  "Warung Lontong Mak Leha",
+  "Warung Mbak Kus",
+  "Warung Raden",
+  "Warung Sasa",
+  "Warung Sate Epek Epek",
+  "Warung Tnda Alun Alun"
+ ],
+ "supermarket": [
+  "Indomaret"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Atung Bungsu",
+  "Terminal Nendagung"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

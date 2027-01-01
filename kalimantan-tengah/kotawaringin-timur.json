@@ -227,6 +227,293 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Kotawaringin_Timur",
     "catatan": ""
    }
+  ],
+  "mall": [
+   {
+    "url": "https://www.nwpproperty.com/citimall-bontang/?lang=id",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kalimantan_Tengah",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "Citimall Sampit",
+  "Sampit Citimall"
+ ],
+ "gedung_perkantoran": [
+  "Apotik Indah Farma",
+  "Toko Sahabat",
+  "Kita Computer",
+  "Anggur Futsal",
+  "MY DIGITAL",
+  "Pasar Keramat Sampit",
+  "Pelita Futsal",
+  "RUKO HARMONI",
+  "Bappeda Kab. Kotim",
+  "Fajar Futsal",
+  "GEDUNG BANGUNAN",
+  "Nada 2"
+ ],
+ "apartemen": [
+  "Murah Computer",
+  "Hotel Wella",
+  "Rumah Susun Sewa Sampit"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Aquarius Hotel",
+  "Hotel Midtown",
+  "Werra Hotel",
+  "Hotel Sultan",
+  "Hotel Borneo Putra 1",
+  "Hotel Fairus",
+  "Werra Resort Hotel",
+  "Hotel Berkat Mitra",
+  "Hotel Gold Inn",
+  "Hotel Merkury",
+  "Hotel Permata Indah"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Bupati Kotawaringin Timur",
+  "Kantor Kelurahan Desa Jaya Kelapa",
+  "Kantor Pelayanan Perizinan dan Penanaman Modal",
+  "Desa Sungai Hanya",
+  "Gedung Serba Guna",
+  "Kantor Desa Penyang",
+  "KPP Pratama Sampit",
+  "BPJS Kesehatan",
+  "BPJS Ketenagakerjaan",
+  "PT. BFI Finance",
+  "PT. Sawitmas Nugraha Perdana",
+  "Dinas PU",
+  "Gedung Bidang Kesejahteraan Rakyat",
+  "Gedung Wanita",
+  "KANTOR DESA LUWUK BUNTER",
+  "Kantor Kecamatan Mentawa Baru Ketapang",
+  "Kantor Kecamatan Telaga Antang",
+  "Kantor Kecamatan Telawang",
+  "Kantor Kecamatan Tualan Hulu",
+  "Kantor Polisi Sektor Mentaya",
+  "KSOP Kelas III Sampit",
+  "Pos Polisi Taman",
+  "Badan Keuangan dan Aset Daerah Kabupaten Kotawaringin Timur",
+  "Gedung Wanita Kabupaten Kotawaringin Timur",
+  "Polsek Mentaya",
+  "SAMSAT",
+  "SHARP SERVICE CENTER",
+  "Dinas Pendapatan Daerah Kabupaten Kotawaringin Timur",
+  "Dinas Pendidikan Kotim",
+  "Kantor Bupati Kabupaten Kotawaringin Timur",
+  "Kantor Pelindo III Sampit",
+  "Kantor Pemberdayaan Perempuan dan KB",
+  "Kantor PGRI Kabupaten Kotawaringin Timur",
+  "Telkom Indonesia Kuayan"
+ ],
+ "rumah_sakit": [
+  "RSUD dr. Murjani Sampit",
+  "RS Kelas D Pratama Parenggean",
+  "RSUD dr. Murjani",
+  "RSUD dr. Murdjani"
+ ],
+ "klinik": [
+  "Balai Kekarantinaan Kesehatan Kelas II Sampit",
+  "Bidan Setiawati",
+  "Klinik BSTE"
+ ],
+ "kampus": [
+  "Universitas Darwan Ali",
+  "FIKES Universitas Muhammadiyah Sampit (FIKES UMSA)",
+  "Kampus STIE Sampit",
+  "Gedung FIKES UMSA"
+ ],
+ "sekolah": [
+  "SMPN 5 Mentaya Hulu",
+  "SD Negeri 1 Tangar",
+  "Sekolah Global Nusantara",
+  "SMKN 1 SAMPIT",
+  "MTS N 2 KOTAWARINGIN TIMUR",
+  "SDN 2 Mentawa Baru Hulu",
+  "SMP NEGERI 1 MENTAYA HILIR SELATAN",
+  "SMAN 1 Cempaga Hulu",
+  "SMPS Eka Tjipta Kuayan",
+  "SDN 3 Mentawa Baru Hulu",
+  "SMAN 2 SAMPIT",
+  "SD Eka Tjipta Bukit Santuai",
+  "SD IT Arafah",
+  "SMAN 4 Sampit",
+  "SMK N 4 Sampit",
+  "SMP Negeri 9 Sampit"
+ ],
+ "bank": [
+  "BTPN",
+  "BNI",
+  "Bank Mandiri",
+  "Bank Central Asia",
+  "Bank Indonesia",
+  "BRI Kuayan"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "RM Sari Bundo",
+  "Glacio Cafe",
+  "Rumah Makan Citra Lamongan",
+  "Batu Mandi",
+  "Doyan Ayam Baamang, Kotawaringin Timur",
+  "Jalodong",
+  "Kampoeng Ulin",
+  "RM. Wong Solo",
+  "Warung Ayam Panggang Martapura",
+  "CFC",
+  "Citra Fried Chicken",
+  "D'Star Chicken",
+  "Mie Ayam 28 - Eko",
+  "Mie Ayam Pak Mul",
+  "Mie Ayam Transport",
+  "Republik Hammer",
+  "Rumah Makan Cianjur",
+  "Rumah Makan Kayu Manis",
+  "Kantin Sekolah",
+  "Rumah Makan Wong Cilik",
+  "Cafe Racer",
+  "Depot Bunga",
+  "Depot Sate Solo",
+  "Mie Ayam BRI",
+  "RM. Pelangi",
+  "Rumah Makan Sate Nina",
+  "Rumah Makan SeaFood \"Doa Ibu\"",
+  "Warung Bu Harni",
+  "Lontong Medan Ummi El",
+  "Rumah Makan Magetan",
+  "Urban Forest SPT"
+ ],
+ "supermarket": [
+  "Hypermart",
+  "Pasar H. Umar Hasyim",
+  "Mentari Swalayan",
+  "PASAR KERAMAT",
+  "BINTANG Swalayan",
+  "Rejeki Swalayan",
+  "CV EKA SO'OGY",
+  "Pasar"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara H. Asan",
+  "Halte Bus Anak Sekolah Pondok 2 BSTE"
+ ],
+ "pabrik": [
+  "Toko Bangunan Karya Jaya",
+  "Farm",
+  "Gudang Gembor"
+ ],
+ "sarana_olahraga": [
+  "Futsal",
+  "Mini Stadiun",
+  "Kolam Renang Kun"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Al Falah",
+  "Masjid islamic center wahyu alhadi",
+  "Pura Tri Bhuwana Agung",
+  "Masjid Agung Wahyu Al Hadi"
+ ]
 }

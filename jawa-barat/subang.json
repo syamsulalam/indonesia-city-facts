@@ -259,6 +259,338 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Subang",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Subang",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Desa Jalancagak",
+  "BUMDes Sejahtera",
+  "Kantor Camat Jalancagak",
+  "Pos Pemantauan GTP",
+  "KONTARAKAN",
+  "Office TRG"
+ ],
+ "apartemen": [
+  "Pondok Pesantren Al-Qur'an Ma'rifatussalaam"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Villa SASKY CIATER HIGHLAND",
+  "Lembah Ciater Resort by SAHID",
+  "Hotel Puspasari",
+  "RedDoorz Syariah near DPRD Kabupaten Subang",
+  "Fave Subang",
+  "Lembah Gunung Kujang",
+  "Sari Ater Hotel & Resort"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Kepala Desa Manyeti",
+  "KANTOR DESA SUMURGINTUNG",
+  "Kantor BPP Cibogo",
+  "Kantor Kecamatan Cibogo",
+  "Kantor Desa Sagalaherang Kaler",
+  "Kantor Desa Sagalaherang Kidul",
+  "Kementrian Agama KUA Kecamatan Cibogo",
+  "Kantor Desa Jalancagak",
+  "Kantor Desa Sukasari",
+  "Kantor Kepala Desa Nanggerang",
+  "Kantor Kepala Desa Sumbersari",
+  "BPN Kabupaten Subang",
+  "Dinas Pendidikan Kabupaten Subang",
+  "Disperindag Kabupaten Subang",
+  "Kantor Camat Jalancagak",
+  "Kantor Desa Mayang",
+  "Bappeda Kabupaten Subang",
+  "BKD Kabupaten Subang",
+  "BPMKB Kabupaten Subang",
+  "BPMP Kabupaten Subang",
+  "BPS Kabupaten Subang",
+  "Desa Pusakaratu",
+  "Dinas Kesehatan Subang",
+  "Dinas Pemadam Kebakaran dan Bencana",
+  "Dinas PU Kabupaten Subang",
+  "Diskominfo Subang",
+  "Dispora Kabupaten Subang",
+  "DPRD Kabupaten Subang",
+  "Inspektorat Kabupaten Subang",
+  "Kantor Camat Kasomalang",
+  "Kantor Camat Sagalaherang",
+  "Kantor Desa Cibuluh",
+  "Kantor Desa Cicadas",
+  "Kantor Desa Cikawung",
+  "Kantor Desa Ciruluk",
+  "Kantor desa Kalijati Barat",
+  "Kantor Desa Kebondanas",
+  "Kantor desa Wanakerta",
+  "Kecamatan Cisalak",
+  "Kecamatan Pusakajaya",
+  "Pengadilan Agama Kabupaten Subang",
+  "Disdukcapil Kabupaten Subang",
+  "Dishutbun Kabupaten Subang",
+  "Kantor Bupati Subang",
+  "Kantor Desa Tanjungsiang",
+  "Kantor Kepala Desa Ciater",
+  "Kantor Kepala Desa Tambakan",
+  "KPP Pratama Subang"
+ ],
+ "rumah_sakit": [
+  "RS Hamori",
+  "RS Karisma",
+  "RS Rayhan",
+  "RS Umum Daerah Subang",
+  "RS Umum Mutiara Hati",
+  "RSAU dr. Hoediyono Lanud Suryadarma",
+  "RS Indosehat 2003",
+  "RS Umum Pamanukan Medical Center",
+  "RS Umum Haji Syaiful Anwar",
+  "RS Khusus Ibu dan Anak Grha Mutiara",
+  "RS Umum PTPN VIII",
+  "RSUD Kabupaten Subang",
+  "Rumah Sakit Hamori"
+ ],
+ "klinik": [
+  "Klinik Jantung Hasna Medika Subang",
+  "UMESYAH MEDICAL CLINIC",
+  "UPTD Puskesmas Patokbeusi",
+  "Bidan Marni",
+  "Puskesmas Pembantu Desa Nanggerang",
+  "Puskesmas Cibogo",
+  "Puskesmas Sukarahayu",
+  "Medical Center Ciater SPA Resort",
+  "Puskesmas Tanjungsiang",
+  "Dewi Syailendra",
+  "Herlina",
+  "Sadawira",
+  "UPTD Puskesmas Ciasem"
+ ],
+ "kampus": [
+  "STIE Sutaatmaja",
+  "STT Texmaco",
+  "Universitas Subang"
+ ],
+ "sekolah": [
+  "SMK Bina Kusumah Kasomalang",
+  "Madrasah Aliyah Negeri (MAN) 1 Subang",
+  "MTs Negeri 1 Subang",
+  "SMP Negeri 1 Cibogo",
+  "SD Budiharti",
+  "SMP Negeri 1 Sagalaherang",
+  "SMP dan SMK RIdyahthul Jannah Cibogo",
+  "Pondok Pesantren Sabilul Ilmi",
+  "SD Negeri 1 Manyeti",
+  "SDN Tanjung IV",
+  "SMP Negeri 2 Pabuaran",
+  "SD, SMP Yos Sudarso",
+  "SDN 1 Purwadadi",
+  "SDN 2 Purwadadi",
+  "SDN Hegarmanah",
+  "SDN Mekarjaya",
+  "SMP Negeri 1 Pagaden Barat",
+  "SMPN 3 Cipunagara",
+  "As -Syfa Bording Shool",
+  "Madrasah Nurul Ihsan",
+  "SD Negeri Jalancagak",
+  "SDN Manyeti II",
+  "SDN Sukasari 1",
+  "SMK Yaba Nusantara",
+  "Bimba AIUEO unit kalijati",
+  "MA Al Ishlah",
+  "Madrasah Diniyah Alirsyad",
+  "MARIFATUSSALAM",
+  "MI Al Hikmah",
+  "MTsN Kasomalang",
+  "Pesantren Yafata Marengmang",
+  "Pondok Pesantren Rahmatika AlAtsari",
+  "SDN Ciater",
+  "SDN Giri Aji",
+  "SDN Karang Tengah",
+  "SDN Kasomalang 2",
+  "SDN Mekarwangi",
+  "SDN Panaruban",
+  "SDN Pasirkareumbi",
+  "SDN Perumnas 1",
+  "SDN Sagalaherang 1",
+  "SDN Sagalaherang 2",
+  "SDN Sukamenak",
+  "SDN Sukarahayu",
+  "SDN Sukasari I",
+  "SDN Tambakan 1",
+  "SDN Tenggeragung",
+  "SDN Tresnasetra",
+  "SDN Tunas Harapan",
+  "SMA PGRI Subang",
+  "SMAN 3 Subang",
+  "SMAN Sagalaherang",
+  "SMK Angkasa 1",
+  "SMK Angkasa 2",
+  "SMK Nurul Huda",
+  "Smk Yadika",
+  "SMPN 1 Jalancagak",
+  "SMPN 2 Jalancagak",
+  "SMPN 2 Subang",
+  "SMPN 3 Subang",
+  "SMPN 5 Subang",
+  "SMPN 6 Subang"
+ ],
+ "bank": [
+  "BRI",
+  "Bank Jabar",
+  "BRI Ciater",
+  "Bank BJB",
+  "Bank BRI"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Kopiyantea",
+  "Waroeng Iga Bakar & Jus Kaisar",
+  "Tamansari Kopi",
+  "Ayan Geprek Ronsu'",
+  "MIXUE DINAS KESEHATAN SUBANG",
+  "Rumah Makan Hegar",
+  "Rumah Makan Lesehan Lebak Gunung",
+  "Rumah Makan Saung Punclut",
+  "Fem 35 Culinary Station",
+  "Rampes’99",
+  "Bah Oman",
+  "Cupumanik Coffee",
+  "Foodcourt 38",
+  "RM Bale Endah",
+  "RM Padang Sederhana",
+  "RM. Mang YEYE",
+  "Telor Gurih",
+  "Waroeng Eurad Bodypack",
+  "Saung Katineung Warung",
+  "Warung",
+  "Warung Timik-timik"
+ ],
+ "supermarket": [
+  "Toko Besi Prisma",
+  "Toko Gemilang",
+  "PASAR KALIJATI",
+  "Yogya Departement Store",
+  "Toserba Yogya Pamanukan"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Cikaum",
+  "Cipunegara",
+  "Pabuaran",
+  "Pegaden Baru",
+  "Pringkasap",
+  "Tanjungrasa",
+  "Pangkalan Udara TNI AU Suryadarma",
+  "Pasirbungur",
+  "Terminal Jalancagak",
+  "Pool Bus Keramat Jati",
+  "Terminal Subang",
+  "Terminal Pagaden"
+ ],
+ "pabrik": [
+  "Oude Waterkrachtcentrale",
+  "Pabrik Teh Bukanagara",
+  "Pabrik Teh Tambaksari",
+  "PT. ENERGY SUBANG ABADI"
+ ],
+ "sarana_olahraga": [
+  "GOR Lurah Suhim"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Subang"
+ ]
 }

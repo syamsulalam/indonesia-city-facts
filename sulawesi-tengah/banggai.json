@@ -235,6 +235,156 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Banggai",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Banggai",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor",
+  "Lab",
+  "Production"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Cakrawala",
+  "Hotel Grand City",
+  "Hotel Santika Luwuk",
+  "Swiss Belinn Hotel Luwuk"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Desa Rusa Kencana",
+  "BKPSDM Kab. Banggai",
+  "Dinas Pariwisata",
+  "Lapas Kelas II B Luwuk"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Kabupaten Banggai",
+  "RS Claire Medika",
+  "RS Pratama dr. Abdul Chalik Masulili",
+  "RSUD KAB BANGGAI LUWUK",
+  "Polindes Desa",
+  "Puskesmas Batui",
+  "RSUD Kab. Banggal Luwuk"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "SD Inpres Bollo",
+  "SMK Negeri 1 Luwuk",
+  "TK Al-Hikmah",
+  "SD INPRES BONEBALANTAK",
+  "SMA NEGERI 1 BATUI",
+  "SMP NEGERI 2 BATUI SELATAN",
+  "SMK NEGERI 1 BATUI SELATAN",
+  "Madrasah Aliyah Negeri Luwuk",
+  "Pondok Pesantren Dharul Khair Masing",
+  "SD INP KAYOWA",
+  "SD INP MASING",
+  "SD INP NONONG",
+  "SDN 2 BATUI",
+  "SDN 3 LUWUK",
+  "SDN 4 LUWUK",
+  "SDN 5 BATUI",
+  "SDN INP 4 BATUI",
+  "SDN PEMBINA BATUI",
+  "SDN Pembina Luwuk",
+  "SMAN 1 LUWUK",
+  "SMAN 3 LUWUK",
+  "SMPN 1 BATUI",
+  "SMPN 2 LUWUK",
+  "SMPN 3 LUWUK",
+  "SMPN 4 BATUI",
+  "TK Matindok Jaya",
+  "Universitas Tompotika"
+ ],
+ "bank": [
+  "BANK BNI BATUI",
+  "BANK BRI BATUI"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Cafe Falentine",
+  "Cafe Luwuk"
+ ],
+ "supermarket": [
+  "Pasar Tani Tradisional",
+  "PRIMA Tailor"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Syukuran Aminuddin Amir",
+  "Boalang Airport",
+  "Terminal Batui"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Luwuk"
+ ]
 }

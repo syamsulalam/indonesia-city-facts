@@ -251,6 +251,328 @@
     "url": "https://jambi.bps.go.id/id/statistics-table/2/MjE2NiMy/x.html",
     "catatan": "BPS table: Jumlah Perjalanan Wisatawan Nusantara Menurut Kabupaten/Kota Tujuan (Perjalanan); jumlah 12 bulan (Januari-Desember)"
    }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_pusat_perbelanjaan_di_Indonesia",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Bungo",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "Permata Bungo Plaza",
+  "Wiltop"
+ ],
+ "gedung_perkantoran": [
+  "DPRD Bungo",
+  "Kantor Imigrasi",
+  "Balai Desa",
+  "Dinas PMD",
+  "Kantin Elok",
+  "Kantor Bupati Bungo",
+  "Kantor Camat Bungo Dani",
+  "Kantor Camat Pasar Muara Bungo",
+  "Kantor Camat Pelepat Ilir",
+  "Kantor Camat Rimbo Tengah",
+  "Kantor Lurah Bungo Timur",
+  "Kantor Lurah Cadika",
+  "Kantor Lurah Jaya Setia",
+  "Kantor Lurah Pasir Putih",
+  "Kantor Lurah Sungai Kerjan",
+  "Kantor Lurah Tanjung Gedang",
+  "Kantor Rio Datar",
+  "Kantor Rio Dusun Empelu",
+  "Kantor Rio Dusun Pelayang",
+  "Kantor Rio Dusun Peninjau",
+  "Kantor Rio Dusun Tanah Tumbuh",
+  "Kantor Rio Lubuk Tenam",
+  "Kantor Rio Sungai Buluh",
+  "Kantor Rio Sungai Mengkuang",
+  "Kantor Rio Sungai Tembang",
+  "Kantor Rio Talang Pantai",
+  "PKK Kabupaten Bungo",
+  "Polsek Muara Bungo",
+  "Kantor",
+  "Kantor Camat Pelepat",
+  "Kantor Desa Tirta Mulya",
+  "Kantor Rio",
+  "Kantor Rio Tanjung Belit",
+  "Pegadaian",
+  "Ruko"
+ ],
+ "apartemen": [
+  "BTN Sei Mengkuang"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "RedDoorz Syariah @ Sungai Pinang Muara Bungo",
+  "Swarna Bumi",
+  "Amaris Hotel",
+  "Hotel ANDA",
+  "Hotel Ayudia Pala",
+  "Hotel Bintang",
+  "Hotel Bunda",
+  "Hotel Indepdence",
+  "Hotel Marlin Mini",
+  "Hotel ONE",
+  "Hotel Pelangi"
+ ],
+ "gedung_pemerintah": [
+  "DPRD Bungo",
+  "Kantor Imigrasi",
+  "Gedung Darmawanita",
+  "Balai Desa",
+  "Dinas PMD",
+  "Kantor Bupati Bungo",
+  "Kantor Camat Bungo Dani",
+  "Kantor Camat Pasar Muara Bungo",
+  "Kantor Camat Pelepat Ilir",
+  "Kantor Camat Rimbo Tengah",
+  "Kantor Kecamatan Tanah Tumbuh",
+  "Kantor Lurah Bungo Timur",
+  "Kantor Lurah Cadika",
+  "Kantor Lurah Jaya Setia",
+  "Kantor Lurah Pasir Putih",
+  "Kantor Lurah Sungai Kerjan",
+  "Kantor Lurah Tanjung Gedang",
+  "Kantor Rio Datar",
+  "Kantor Rio Dusun Empelu",
+  "Kantor Rio Dusun Pelayang",
+  "Kantor Rio Dusun Peninjau",
+  "Kantor Rio Dusun Tanah Tumbuh",
+  "Kantor Rio Lubuk Tenam",
+  "Kantor Rio Sungai Buluh",
+  "Kantor Rio Sungai Mengkuang",
+  "Kantor Rio Sungai Tembang",
+  "Kantor Rio Talang Pantai",
+  "KPHP Bungo",
+  "BPN Muara Bungo",
+  "Kantor Camat Batin II",
+  "Kantor Camat Jujuhan",
+  "Kantor Kecamatan Jujuhan Ilir",
+  "Kantor Rio Dusun Candi",
+  "Kantor Rio Dusun Talang Silungko",
+  "Kantor Rio Sungai Arang",
+  "Kejaksaan Negeri Bungo",
+  "Kementrian Agama",
+  "Camat bathin III",
+  "Kantor Rio Senamat",
+  "KPUD Bungo",
+  "Rio DS Babeko",
+  "SAMSAT Bungo"
+ ],
+ "rumah_sakit": [
+  "RS Kuamang Kuning",
+  "RS Umum Daerah Rantau Ikil",
+  "RS Jabal Rahmah Medika",
+  "RS Umum Permata Hati",
+  "RS Umum Daerah H. Hanafie",
+  "RS Ibu dan Anak Moelia",
+  "RS Permata Hati",
+  "RS Bersaudara",
+  "RSUD H. Hanafie",
+  "Jabal Rahmah Medika",
+  "Pusat Kesehatan Masyarakat Bungo"
+ ],
+ "klinik": [
+  "PUSKESMAS BUNGO",
+  "Puskesmas Rantau Ikil",
+  "Puskesmas Rimbo Tengah",
+  "Puskesmas Pembantu Desa Senamat"
+ ],
+ "kampus": [
+  "IAI Yasni",
+  "Universitas Muara Bungo",
+  "Universitas Muhammadiyah Bungo"
+ ],
+ "sekolah": [
+  "SD Negeri 102 Sungai Kerjan",
+  "SD Negeri 2 Senamat",
+  "SD Negeri 159 Datar",
+  "SD Negeri 160 Dusun Baru",
+  "SD Negeri 165 Lingga Kuamang",
+  "SD Negeri 191 Bukit Kemang",
+  "SMP Negeri 4 Muara Bungo",
+  "SD Negeri 100 Muara Bungo",
+  "SD Negeri 101 Muara Bungo",
+  "SD Negeri 114 Rantau Pandan",
+  "SD Negeri 137 Lubuk Tenam",
+  "SD Negeri 189 Sari Mulya",
+  "SD Negeri 192 Sungai Buluh",
+  "SD Negeri 204 Kuamang",
+  "SD Negeri 23 Pulau Batu",
+  "SD Negeri 28 Tanah Periuk",
+  "SD Negeri 43 Tanjung Belit",
+  "SD Negeri 46 Sirih Sekapur",
+  "SD Negeri 77 Aur Gading",
+  "SD Negeri 90 Talang Pantai",
+  "SD Negeri 96 Ujung Tanjung",
+  "SMA Negeri 8 Bungo",
+  "SMP Negeri 3 Pelepat",
+  "SDN 31 Mangun Jayo",
+  "SMA Negeri 12 Bungo",
+  "SMK Negeri 7 Bungo",
+  "SMK Setih Setio 1",
+  "SMP Negeri 2 Muko-Muko Bathin VII",
+  "SMP Negeri 3 Muara Bungo",
+  "MIS Tarbiyah Islamiyah",
+  "SMP 1 Babeko",
+  "SMP Negeri 3 Pelepat Ilir",
+  "TK Pertiwi II",
+  "Pondok Pesantren Darussalam",
+  "AKPER",
+  "Pesantren As-Sunnah",
+  "SD 133 Rejosari",
+  "SDN 107",
+  "SMKN Titian Teras",
+  "Xaverius SD SMP"
+ ],
+ "bank": [
+  "Bank BTN",
+  "BCA",
+  "Bank Bii",
+  "Bank BRI",
+  "Bank Jambi",
+  "BRI",
+  "Bank BNI",
+  "Bank MANDIRI",
+  "Bank Panin",
+  "Sinarmas"
+ ],
+ "showroom_kendaraan": [
+  "MITSUBISHI",
+  "SUZUKI"
+ ],
+ "restoran_kafe": [
+  "Pisang Goreng Bunting",
+  "RM Saiyo Muaro",
+  "RM. Jawara",
+  "Uni Eva Nasi Padang",
+  "Antrix lounge",
+  "Ayam Geprek",
+  "Ayam Surabaya",
+  "Ikan Bakar",
+  "Olivia Pempek",
+  "RM Doa Basamo",
+  "RM Sederhana",
+  "Salero Bundo",
+  "Sate Padang Buyung",
+  "Tomorow"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Muara Bungo",
+  "TERMINAL"
+ ],
+ "pabrik": [
+  "Mess PT. SKU",
+  "Pabrik"
+ ],
+ "sarana_olahraga": [
+  "G O R"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Raya Baiturrahman"
+ ]
 }

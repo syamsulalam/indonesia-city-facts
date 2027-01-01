@@ -259,6 +259,201 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Flores_Timur",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Flores_Timur",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "kompleks perumahan tentara",
+  "Perumahan Batu Ata Indah",
+  "Perumahan Lestari"
+ ],
+ "mall": [],
+ "gedung_perkantoran": [
+  "BRI",
+  "Ktr. Bank NTT (BPD)",
+  "Kplks. Pertokoan"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Rulies",
+  "Hotel Asri",
+  "Asa",
+  "Hotel Kartika",
+  "Lestari",
+  "Rulies",
+  "Tresna"
+ ],
+ "gedung_pemerintah": [
+  "Dinas Ketahanan Pangan Kabupaten Flores Timur",
+  "Dinas Pertanian Kabupaten Flores Timur",
+  "Kantor Pelayanan Umum",
+  "Kantor Desa Tiwatobi",
+  "Kantor Desa Bukit Seburi i",
+  "Kantor Desa Lewotobi",
+  "Kantor Desa Oringbele",
+  "Kantor KSOP Kelas II Larantuka",
+  "Kontor Desa Konga",
+  "Kantor Bupati"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah dr. Hendrikus Fernandez Larantuka",
+  "RS Pratama Adonara",
+  "RSUD Larantuka",
+  "Rumah Sakit Umum Daerah dr. Hendrikus Fernandez Larantuka",
+  "Puskesmas Lamakera"
+ ],
+ "klinik": [
+  "Puskesmas Nagi",
+  "Puskesmas Lamkera",
+  "Poskesdes Riangbaring",
+  "Puskesmas Boru",
+  "Puskesmas Ile Bura",
+  "Puskesmas Lato",
+  "Puskesmas Lewolaga"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SD INPRES BILAL",
+  "SMA PGRI Gelekat Lewo",
+  "SMAS Seminari San Dominggo Hokeng",
+  "MTsN Lamakera",
+  "SD Inpres Beloaja",
+  "SD Inpres Laka",
+  "SD Inpres Lamanabi",
+  "SD Inpres Lamaojan",
+  "SD Inpres Laton Liwo",
+  "SD Inpres Lewokoli",
+  "SD Inpres Muleng",
+  "SD Inpres Ratulodong",
+  "SD Inpres Riangkroko",
+  "SD Inpres Tone",
+  "SD Katolik Karawutung",
+  "SD Katolik Kolidatang",
+  "SD Katolik Nubuntawa",
+  "SD Katolik Tanabelen",
+  "SD Katolik Waiklibang",
+  "SD Negeri Ebak Tanjung",
+  "SD Negeri Riangkoli",
+  "SD NegeriI Lebao Tanjung",
+  "SDK I Donbosco",
+  "SDN WATOBUKU",
+  "TKK Leticya",
+  "MIS LAMAKERA",
+  "SD Katolik Lamaniat",
+  "SD Sarotari",
+  "SDI Lewolere",
+  "SDI Watobuku",
+  "SMA 'Ftr Podor'",
+  "SMKN 1 Wulanggitang",
+  "SMP Negeri 1 Wotan Ulumado",
+  "STM Bina Karya Larantuka"
+ ],
+ "bank": [
+  "BRI",
+  "Bank BRI",
+  "Bank NTT",
+  "Ktr. Bank NTT (BPD)"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Cahaya Indra Baroqah",
+  "Warkop bambou kuning",
+  "Warung",
+  "Warung stevania",
+  "Warung. Indonesian food."
+ ],
+ "supermarket": [
+  "AlleMart",
+  "Toko Matahari"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Gewayantana",
+  "Terminal Lamawalang",
+  "Terminal Weri",
+  "Terminal Penumpang Pelabuhan Larantuka"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Lap. bola Ikutubo Lewolere",
+  "Lap. bola kaki Jongkudi Waibalun"
+ ],
+ "tempat_ibadah_besar": []
 }

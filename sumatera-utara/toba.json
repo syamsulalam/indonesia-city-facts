@@ -235,6 +235,99 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Toba",
     "catatan": ""
    }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Toba",
+    "catatan": ""
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Sopo Almonsari",
+  "Horatio Guesthouse",
+  "Ompu Herti",
+  "Parrona Indah Hotel"
+ ],
+ "gedung_pemerintah": [],
+ "rumah_sakit": [
+  "RS Umum HKBP Balige",
+  "RS Umum Daerah Porsea"
+ ],
+ "klinik": [],
+ "kampus": [
+  "Soposurung Foundation Dormitory"
+ ],
+ "sekolah": [
+  "Institut Teknologi DEL"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Bunga Mawar",
+  "Hello Hello Toba",
+  "Kedai Bakmi Sukaria",
+  "Bakso Babi",
+  "Rodabaru"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Sibisa"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Lapangan Golf Inalum"
+ ],
+ "tempat_ibadah_besar": [
+  "Mesjid Raya Al-Hidayah"
+ ]
 }

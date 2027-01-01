@@ -227,6 +227,106 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Melawi",
     "catatan": ""
    }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Melawi",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "Kantor Desa Manggala",
+  "Kantor Kecamatan Pinoh Selatan",
+  "Kantor Kecamatan Sayan",
+  "Kantor Kecamatan Sokan",
+  "Kantor Kecamatan Tanah Pinoh",
+  "Kantor Kecamatan Tanah Pinoh Barat",
+  "Kantor Desa Batu Buil",
+  "Kantor Desa Batu Nanta",
+  "Kantor Kecamatan Belimbing",
+  "Desa Jabai",
+  "Desa Karangan Kora",
+  "Desa Kempangai",
+  "KP2KP Nanga Pinoh"
+ ],
+ "rumah_sakit": [
+  "RSUD Melawi",
+  "RSU Citra Husada Nanga Pinoh",
+  "RSU Kasih Bunda Jaya Nanga Pinoh",
+  "RSUD Pratama Batu Buil"
+ ],
+ "klinik": [
+  "Puskesmas Pemuar",
+  "Puskesmas Manggala"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SD Negeri 27 Batu Build",
+  "SD Negeri 3 Nanga Pinoh"
+ ],
+ "bank": [
+  "Bank Kalbar"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [],
+ "supermarket": [
+  "Indomaret Batu Buil",
+  "Indomaret Pemuar"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Nangapinoh",
+  "Terminal Sidomulyo"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

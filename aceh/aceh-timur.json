@@ -243,6 +243,87 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Aceh_Timur",
     "catatan": ""
    }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Aceh_Timur",
+    "catatan": ""
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "The Royal Idi Hotel"
+ ],
+ "gedung_pemerintah": [
+  "Dinas Perpustakaan dan Kearsipan Kabupaten Aceh Timur",
+  "Disdukcapil Aceh Timur",
+  "Kantor Pertanahan Kabupaten Aceh Timur",
+  "Bappeda Aceh Timur",
+  "Kantor Camat Simpang Jernih"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Sultan Abdul Aziz Syah Peureulak",
+  "RS Umum Daerah dr. Zubir Mahmud",
+  "RS Umum Graha Bunda",
+  "RS Mulia Raya"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "SMA Negeri 1 Simpang Ulim",
+  "SMA Negeri 1 Darul Aman",
+  "SMA Negeri 1 Idi Rayeuk",
+  "SMA Negeri 1 Julok",
+  "SMA Negeri 1 Madat",
+  "SMA Negeri 1 Nurussalam",
+  "SMA Negeri 1 Peudawa",
+  "SMA Negeri 1 Peunaron",
+  "SMA Negeri 1 Ranto Peureulak",
+  "SMA Negeri 2 Madat",
+  "SMA Negeri 2 Pante Bidari",
+  "SMA Negeri 2 Rantau Selamat",
+  "SMA Negeri 3 Birem Bayeun",
+  "SMA Negeri Unggul Aceh Timur"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Darusshalihin"
+ ]
 }

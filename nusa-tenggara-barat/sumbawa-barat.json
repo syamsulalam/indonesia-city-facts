@@ -227,6 +227,178 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Sumbawa_Barat",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Sumbawa_Barat",
+    "catatan": ""
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Toko Mebel"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Whales & Waves. Beach Resort",
+  "Bukit Samudra",
+  "Hotel",
+  "Kenawa Beach Villages",
+  "Yo Yo's",
+  "Hôtel Mawis 130k per night",
+  "Jelenga",
+  "Lia"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Desa",
+  "Kantor Desa Benete",
+  "Wilayah Kantor Camat Maluk",
+  "Kantor Camat Maluk",
+  "Kantor Bupati",
+  "Kantor Desa Labuan Kertasari"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Asy-Syifa Sumbawa Barat"
+ ],
+ "klinik": [
+  "Pos Kesehatan Pembant dan Posyandu Kamboja",
+  "Puskesmas Pembantu Benete",
+  "PUSTU"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SDN 1 Benete",
+  "SMA Negeri 1 Brang Rea",
+  "SMA Negeri 1 Jereweh",
+  "SMA Negeri 1 Poto Tano",
+  "SMA Negeri 1 Sekongkang",
+  "SMA Negeri 1 Seteluk",
+  "SMA Negeri 1 Taliwang",
+  "SMA Negeri 2 Taliwang",
+  "SDN",
+  "SMPN 1 Maluk",
+  "MIN Lamunga",
+  "MTS Taliwang",
+  "SDN 02",
+  "SDN 14 Taliwang",
+  "SDN 2 Kertasari",
+  "SLTP Jereweh",
+  "SMKN 1 Maluk",
+  "SMPN 8 Taliwang"
+ ],
+ "bank": [
+  "BNI"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "IRAS Coffee",
+  "The Northernright by Bukit Samudra",
+  "Mutiaran by Mocean",
+  "Basai Ate",
+  "Pawon D'nila",
+  "Cinnamon",
+  "Ex-Ex",
+  "Happy",
+  "Shëng Ká",
+  "Bar Pantai Benete",
+  "Gado gado, street food",
+  "Kartasari Lodge",
+  "Titian Café",
+  "Tropical",
+  "Warung Nasi Campur",
+  "Warung Taufik",
+  "YoYo's"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Sumbawa Barat",
+  "Poto Tano Pelabuhan",
+  "Amman Batu Hijau Seaport",
+  "Benete"
+ ],
+ "pabrik": [
+  "Comdev Centre",
+  "Kantor Sah bandar Benete",
+  "PT BA",
+  "PT Lintech",
+  "Gedung Kosong",
+  "LAB CENTER BENETE",
+  "PT Husny Leemining",
+  "PT Surya Indah",
+  "PT Surya jaya perkasa",
+  "PT. GUM",
+  "PT. Haltruck",
+  "PT. Lang Lebo",
+  "PT. NASA",
+  "UD Sasaka Mandiri"
+ ],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Darussalam"
+ ]
 }

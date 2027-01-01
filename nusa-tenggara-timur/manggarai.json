@@ -227,6 +227,350 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Manggarai",
     "catatan": ""
    }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Manggarai",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "Gudang PT Wings"
+ ],
+ "gedung_perkantoran": [
+  "Kantor DPRD Manggarai",
+  "Dahlia",
+  "Ruko Ruteng"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "MJR ticketing Guesthouse",
+  "FX72",
+  "Hotel Paradiso",
+  "Hotel",
+  "Sky Flores",
+  "Victory Hotel Ruteng",
+  "Alam Damai",
+  "Dahlia",
+  "SpringHill Restaurant",
+  "Hotel Paradiso Reo",
+  "Nisang Nai",
+  "Penginapan Alam Damai"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Lurah Reo",
+  "Kantor DPRD Manggarai",
+  "Kantor Desa Salama",
+  "Kantor Desa Wae Rii",
+  "Kantor Lurah Baru",
+  "Kantor Lurah Mata Air",
+  "BULOG Reo",
+  "Kantor Desa Gara",
+  "Kantor Kejaksaan",
+  "Kantor Kelurahan Wangkung",
+  "Kantor Urusan Agama",
+  "Pusat Kesehatan Hewan",
+  "UPTD Dinas Pendidikan Pemudan dan Olahraga",
+  "Aula KSDA",
+  "Balai Karantina Hewan, Ikan dan Tumbuhan NTT Satuan Pelayanan Reo",
+  "BPD",
+  "Bumdes",
+  "KANTOR CAMAT REOK",
+  "Kantor Desa Gapong",
+  "Kantor Desa Golo Muntas",
+  "Kantor Desa Lemarang",
+  "Kantor Desa Ndehes",
+  "Kantor Desa paralando",
+  "Kantor Desa Robek",
+  "Kantor UPP Kelas II Reo",
+  "PKK",
+  "Balai Desa (BKKBN) Cambir Leca",
+  "Jembatan Timbang",
+  "Kantor Bupati Manggarai",
+  "Kantor Desa Cambir Leca",
+  "Kantor Desa Hilihintir",
+  "Kantor Desa Ranaka",
+  "Kantor Kecamatan Satarmese Barat",
+  "Kantor KSDA Robo",
+  "Rumah Dinas Camat"
+ ],
+ "rumah_sakit": [
+  "RS ST Rafael Cancar",
+  "RS Umum Daerah Ruteng",
+  "RS Pratama Reo",
+  "Puskesmas Pembantu Taga",
+  "RSUD Ruteng",
+  "Rumah Sakit Pratama Reo",
+  "Puskesmas",
+  "Pusat Kesehatan Hewan Narang",
+  "Puskesmas Narang"
+ ],
+ "klinik": [
+  "Puskesmas Reo",
+  "Puskesmas Poco",
+  "Puskesmas Wae Kajong",
+  "Poskesdes Wangkung",
+  "Pustu Salama",
+  "Poskesdes",
+  "Posyandu Poco",
+  "Posyandu",
+  "Pustu Wetok",
+  "Poskesdes Mawar Reo",
+  "Pos Pelayanan Posyandu",
+  "Pos posyandu",
+  "Postu Bajak",
+  "Praktek Dokter Umum",
+  "Puskesmas Langke Majok",
+  "Balai Pengobatan Bunda",
+  "Polindes",
+  "POS POSIANDU DSN MBR",
+  "POSKESDES Gapong",
+  "Poskesdes Mahima",
+  "Posnyandu wela wangkung",
+  "Puskesmas Pembantu",
+  "Puskesmas Watu Alo",
+  "PUSTU ROBO"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SMPN2 Reok",
+  "SDK Wae Kajong",
+  "SD Negeri Ojang",
+  "MTs Negeri 1",
+  "SDK Langke Majok",
+  "SMU Katolik St. Fransiskus Ruteng",
+  "STKIP St. Paulus Ruteng",
+  "MA Negeri 1",
+  "MI Negeri 1",
+  "PAUD",
+  "Paud Salama",
+  "PAUD St. Pio Langke Majok",
+  "Pesantren Muslim Pancasila Reo",
+  "SD Inpres Jati",
+  "SD Katolik Reo III",
+  "SD Negeri 1 Reo",
+  "SD Negeri 2",
+  "SDI Bangka Keli",
+  "SDI Dantar",
+  "SDI KACA SCHOOL",
+  "SDI Pong Meleng Elementary School",
+  "SDI Rapas School",
+  "SDK Gapong",
+  "SDK Kendidi",
+  "SDK Poco",
+  "SDN Jong",
+  "SDN Konggang",
+  "SDN Ojang",
+  "SDN Wetok",
+  "SMA",
+  "SMA Katolik St. Gregorius",
+  "SMA Negeri 2 Satarmese Langke Majok",
+  "SMA/SMK Karya Ruteng",
+  "SMK Mutiara Bangsa Reo",
+  "SMK Negeri 1 Reok",
+  "SMP",
+  "SMP Katolik Tri Bakti",
+  "SMP Negeri 1",
+  "SMP Negeri 6 Satarmese",
+  "SMP Negeri Satu Atap",
+  "SMPN 11 Satarmese School",
+  "SMPN 12 Satarmese School",
+  "SMPN 12 Satarmese Secondary School",
+  "SMPN Statap Pongmeleng Midde School",
+  "SMUN 1 Ruteng",
+  "TK Paut Tunas Kita School Center",
+  "paud permata kasih",
+  "paud ST. Paulus",
+  "Paud st.Natalia Gincu",
+  "Paud St.Rafael Mahima",
+  "SD Kristen Sante",
+  "SD Ruteng 5",
+  "SD Satar legang",
+  "SDI LIANG WAKAL",
+  "SDI LOKOM",
+  "SDI PongPahar",
+  "SDI Wae Cepang",
+  "SDI Watu Alo",
+  "SDK Ka Redong",
+  "SDK KEDINDI",
+  "SDK Robek",
+  "SDN I REO",
+  "SDN Jengkalang",
+  "SDN Rabo",
+  "Sekolah Dasar INPRES Mahima",
+  "Sekolah Dasar Robo",
+  "SMKN 1 Satar Mese",
+  "SMP Bina Kusuma",
+  "SMP Imaculata",
+  "SMP N 1 Ruteng",
+  "SMP N 13 Satarmese",
+  "SMP NEGERI 7 REOK",
+  "SMP Negeri Reok 3",
+  "SMP NEGERI SATU ATAP MAHIMA",
+  "SMU Aquinas Ruteng",
+  "SMU Bina Kusuma",
+  "SMU Karya Ruteng",
+  "SMU Katolik, Setia Bakti",
+  "SMU Widya Bakti",
+  "STM Bina Kusuma",
+  "TK Negeri GoloJambu",
+  "TK Sta. Clara",
+  "TK/PAUD",
+  "TKK Santa Clara KA Redong"
+ ],
+ "bank": [
+  "BRI",
+  "Bank NTT",
+  "Bank BRI",
+  "Bank BRI Reo",
+  "Koperasi",
+  "KUD",
+  "Agen BRI Link",
+  "ATM",
+  "BNi & ATM",
+  "BRI Link",
+  "KIOS BRI LINK",
+  "Kopdit Ayo Mandiri",
+  "KUD Ndehes"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Alline Cafe House",
+  "NABAS \"Keptong Pung\" Ruteng",
+  "Cafe Agape",
+  "Hotel",
+  "Kopi Mane",
+  "Pastoran",
+  "SDK Ruteng 2",
+  "Warung Atmojo",
+  "ELEANOR'S CAKE",
+  "Warung Cenggo Lomping",
+  "Agape Cafe",
+  "Cafe with view",
+  "Chacha",
+  "Dua Tiga (Chinese Indonesian Food)",
+  "Gado-gado Pecel",
+  "Ikan Bakar Spesial",
+  "La Nusa Homestay",
+  "Minang Lalapan",
+  "Pasketa Coffee",
+  "Pondok Bamboo Masakan Padang",
+  "Restaurant",
+  "RM Setia Minang",
+  "RM. Arum (Indonesian Food)",
+  "RM. Ranaminang Duo (Indonesian Food)",
+  "Rumah makan jawa lamongan",
+  "Sambal Bakar Lamongan",
+  "Sinar Minang",
+  "Warung Manteb (Indonesian Food)",
+  "Warung Sate (Indonesian Food)",
+  "Warung Tirta Mas (Indonesian Food)",
+  "Warung. Good food.",
+  "Wulang Pari Coffee",
+  "Zona Drinks"
+ ],
+ "supermarket": [
+  "Nirwana Pasaraya",
+  "Big supermarket",
+  "Supermarket"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Frans Sales Lega",
+  "Terminal Mena",
+  "Terminal Reo",
+  "Chareb terminal (East-bound buses)",
+  "Gunung Mas",
+  "Minibuses to Mena",
+  "TERMÍNAL REÖ 01"
+ ],
+ "pabrik": [
+  "Rumah Produksi Tenun",
+  "Pabrik Kopi NTC Flores"
+ ],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Gereja Katedral Santo Yosef dan Santa Maria Diangkat ke Surga Ruteng",
+  "Gereja Katedral Lama"
+ ]
 }

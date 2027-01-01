@@ -235,6 +235,144 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Aceh_Singkil",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Aceh_Singkil",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan BRR"
+ ],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Camat Pulau Banyak"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Tailana Island Resort",
+  "Indah Sari",
+  "Palambak Dream Resort",
+  "Sabo balin"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Camat Pulau Banyak",
+  "Kantor Desa Pulau Balai",
+  "Balai Kekarantinaan Kelas 1",
+  "Bappeda Aceh Singkil",
+  "Dinas Pendidikan",
+  "Dinas PUPR Aceh Singkil",
+  "Kantor Bupati Aceh Singkil",
+  "Kantor Camat Singkil",
+  "Kantor Desa Pulo Sarok",
+  "Pendopo Bupati",
+  "Pendopo Wakil Bupati",
+  "Syahbandar Pulau Banyak"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Kabupaten Aceh Singkil",
+  "Puskesmas Pulau Banyak"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "SMP Negeri 1 Pulau Banyak",
+  "SD Negeri Pulau Baguk",
+  "SD Negeri Pulau Balai",
+  "SMA Negeri 1 Pulau Banyak",
+  "SMA Negeri 1 Singkil",
+  "MIS Pulau Banyak",
+  "SDN Teluk nibung",
+  "SMA Negeri 1 Gunung Meriah",
+  "SMA Negeri 1 Pulau Banyak Barat",
+  "SMA Negeri 1 Simpang Kanan",
+  "SMA Negeri 1 Singkil Utara",
+  "SMA Negeri 1 Suro",
+  "SMA Negeri 2 Gunung Meriah",
+  "SMPN Teluk Nibung",
+  "SD Negeri Selok Aceh"
+ ],
+ "bank": [
+  "Bank Aceh",
+  "BRI"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "rumah makan"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Syekh Hamzah Fansyuri",
+  "Pelabuhan Laut Singkil",
+  "Terminal Singkil",
+  "local boats to Pulau Balai"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Nurul Makmur"
+ ]
 }

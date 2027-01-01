@@ -219,6 +219,312 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Pesawaran",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Pesawaran",
+    "catatan": ""
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Desa Cilimus",
+  "Kantor Desa Hanura",
+  "Kantor Desa Bawang",
+  "Kantor Desa Sukarame",
+  "Kantor POS Hanura",
+  "Kantor BPPD Hanura",
+  "Kantor Desa Bunut",
+  "Kantor PLN Hanura"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Lampung Marriott Resort & Spa",
+  "Andreas Resort"
+ ],
+ "gedung_pemerintah": [
+  "Satpol PP Kabupaten Pesawaran",
+  "kantor Desa Sidodadi Kecamatan Way Lima Kabupaten Pesawaran Lampung",
+  "Badan Pendapatan Daerah Kab. Pesawaran",
+  "BKPSDM Kabupaten Pesawaran",
+  "Pemerintah Kabupaten Pesawaran",
+  "Dinas Dukcapil Kab Pesawaran",
+  "Kecamatan Kedondong",
+  "Kantor Desa Cilimus",
+  "Kantor Desa Hanura",
+  "Balai Desa Cilimus",
+  "Kantor Desa Bawang",
+  "Kantor Desa Sukarame"
+ ],
+ "rumah_sakit": [
+  "RS Umum Gladish Medical Center",
+  "RS Jiwa Daerah Provinsi Lampung",
+  "RS Umum Daerah Pesawaran"
+ ],
+ "klinik": [
+  "Puskesmas Bernung",
+  "Assoffa Medical",
+  "Klinik Ridho Husada"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SD Negeri 3 Hanura",
+  "Madrasah Aliyah Al Irsyad Hanura",
+  "SD Negeri 1 Teluk Pandan (Hanura)",
+  "SD Negeri 2 Teluk Pandan",
+  "SMA Negeri 1 Padangcermin",
+  "SMP Negeri 2 Pesawaran",
+  "TK Dharma Wanita Hanura"
+ ],
+ "bank": [
+  "BNI",
+  "BRI",
+  "Bank Mandiri",
+  "Bank BRI Hanura",
+  "Bank Lampung Hanura"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Circle Coffee Shop",
+  "Point Coffee",
+  "Bakso Mekar Bude Asih",
+  "Dapur Mr Boek",
+  "Kopi Panginten",
+  "Kopi Pelangi 2",
+  "Kopi Publik",
+  "Nasi Uduk Warti",
+  "Om Johan Kopi",
+  "RM Farid",
+  "RM Sinar Minang",
+  "Warkop",
+  "Warkop Ibu Mumu",
+  "Warung Pecel",
+  "Wr Rustam",
+  "Yayang Coffee",
+  "Angkringan Baraya",
+  "Angkringan Ms Heru",
+  "Ayam Geprek Pedas Unjunan",
+  "Ayam Geprek Sadis",
+  "Ayam Kremes Ibu Tinah",
+  "Ayam Penyet Lili",
+  "Bakso & Mie Ayam HRV 87 KM 10",
+  "Bakso Awahita",
+  "Bakso dan Mie Ayam NUR",
+  "Bakso Fathan",
+  "Bakso Genta",
+  "Bakso Kita",
+  "Bakso Klenger",
+  "Bakso M Ali",
+  "Bakso Mie Ayam Sederhana",
+  "Bakso Nia Kurnia",
+  "Bakso Pakde Adam",
+  "Bakso Solo Baru",
+  "Bakso Sony",
+  "Bakso Wahyu",
+  "Bella Broker",
+  "Cafe Bu Iin",
+  "Cafe Komca",
+  "Cafe Mamox 25",
+  "Dapoer Amih",
+  "Dapoer Among",
+  "Dapoer Sikop Resto",
+  "Dapur Ataya",
+  "Dapur Bunda Tara",
+  "Dapur Jeleduk",
+  "Dapur Mbak Ana",
+  "Dapur Mita",
+  "Desta",
+  "Doi Kitchen",
+  "Drink Up",
+  "Gabin Fla",
+  "Geprex Gobyos",
+  "Jajanan Paksu",
+  "Jenggot Cafe",
+  "K'ULINer",
+  "K. D-Major",
+  "Kafe Ara",
+  "Kedai Bakoel",
+  "Kedai FLO",
+  "Kedai Hijau Cafe",
+  "Kedai Kokiku",
+  "Kedai Nasi Uduk",
+  "Kedai Warung 21",
+  "Kedaiku 21",
+  "King Thai Tea",
+  "Kubu Genteng",
+  "Lamban Hasbi",
+  "Mama Yuliana Kichen",
+  "Mayang Sari",
+  "Mi Ayam Kaliawie",
+  "Mie Ayam Bakso Dapoer Raya",
+  "Mie Ayam Tektek 88",
+  "Mie Tek tek Pak De",
+  "Nasi Goreng Kita",
+  "Nasi Uduk Ibu Indah",
+  "Nasi Udul Mbak Yuni",
+  "Naya Kichen",
+  "NGelag",
+  "Oji Gerage",
+  "Pangsit Alfaridzi",
+  "Pangsit Blok M",
+  "Pecel Bude Las",
+  "Pecel Lele 3 Putra",
+  "Pecel Lele Meriah Jaya",
+  "Pecel Lele Mulya Sakti",
+  "Pecel Lele Roby",
+  "Pecel Lele Sultan",
+  "Pecel Lele Teteh",
+  "Pecel Lele Wts",
+  "Pempek Ferza",
+  "Pempek Wong Kito",
+  "Pindang Yai Herman",
+  "Pondok Santap",
+  "Puti Minang Pesawaran",
+  "Rafins Cafe",
+  "Raja Bebek Markobi",
+  "Resto Enam Saudara",
+  "RM 4 Lawang",
+  "RM Agus Perkut",
+  "RM Beringin Dua",
+  "RM Beringin Jaya",
+  "RM Bu Sally",
+  "RM Doa Mandeh",
+  "RM H. Rozali",
+  "RM Ibu Ijah",
+  "RM Ilham 3",
+  "RM Indah Pesawaran",
+  "RM Mbak Sri",
+  "RM Pucuk Daun",
+  "RM Rizky",
+  "RM Saiyo",
+  "RM Say Umpu",
+  "RM Sederhana",
+  "RM Sidototo",
+  "RM Singgah Pai",
+  "Rumah Makan Balerong",
+  "Rumah Makan Ibu Luwes",
+  "Rumah Makan Junjungan",
+  "Rumah Makan Kedai Bunda",
+  "Rumah Makan Pindang Ika",
+  "Rumah Makan Sejati",
+  "Sat Story",
+  "Sate Aa Dede",
+  "Sate Jaseng",
+  "Sate Obong",
+  "Seblak Mama Yura",
+  "Seblak Nyinnyir",
+  "Selero Minang",
+  "Shofa Pecel Lele",
+  "Singgah Ngupi",
+  "Sop Ayam Pak Wo",
+  "Soto Tangkar Wak Eco",
+  "Tahu Sumedang",
+  "TMSR Craft",
+  "Tori Resto",
+  "Uduk Teh Nung",
+  "Vapelussion",
+  "Waroeng 21",
+  "Waroenk Teh Mini",
+  "Warung Bakso Agus",
+  "Warung Bakso Argy",
+  "Warung Herlina",
+  "Warung Makan Bunda Lia",
+  "Warung Makan Bung Heri",
+  "Warung Makan Ibu Har",
+  "Warung Makan Mbak Yanti",
+  "Warung Makan Sederhana",
+  "Warung Makan Teh Alit",
+  "WArung Mang Boy",
+  "Warung Pojok 21",
+  "Warung Reyhan",
+  "Warung Sangkot",
+  "Wr Cahya Perca",
+  "Wr Hanbali",
+  "Wr. Suratih 1405",
+  "Zero 0"
+ ],
+ "supermarket": [
+  "Indomart Hanura"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [],
+ "pabrik": [
+  "Bengkel To'Smart"
+ ],
+ "sarana_olahraga": [
+  "Frans Futsal"
+ ],
+ "tempat_ibadah_besar": [
+  "Islamic Center Pesawaran"
+ ]
 }

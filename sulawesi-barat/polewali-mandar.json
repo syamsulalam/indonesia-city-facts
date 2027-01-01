@@ -243,6 +243,175 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Polewali_Mandar",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Polewali_Mandar",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pertemuan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Balanipa Residence",
+  "Perumahan Dokter",
+  "Perumahan Guru SD"
+ ],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Gajamada Collage",
+  "Ruko"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "hotel perdana"
+ ],
+ "gedung_pemerintah": [
+  "Kantor BKPP Polewali Mandar",
+  "Kantor Bupati Polewali Mandar",
+  "Dep. Agama Kab Polman",
+  "Gedung DPRD Polewali Mandar",
+  "samsat kab polman"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Hajjah Andi Depu",
+  "RS Bhakti Kasih",
+  "RS Ibu dan Anak Mifta",
+  "RS Umum Daerah Wonomulyo",
+  "Puskesmas Tinambung",
+  "Apotik Al-Farma",
+  "puskesmas kebunsari",
+  "RSUD Hajjah Andi Depu",
+  "Puskesmas",
+  "Puskesmas Palece",
+  "Puskesmas Paropo"
+ ],
+ "klinik": [],
+ "kampus": [
+  "UNASMAN"
+ ],
+ "sekolah": [
+  "MIS DDI Silopo",
+  "SDN Teppo'",
+  "SMP 4 POLEWALI",
+  "MTsN Tinambung",
+  "SD 019 Manding",
+  "SD 066 pekkabata",
+  "SD Palece",
+  "SDN Banu-banua",
+  "SDN Renggeang",
+  "SDN Sepang",
+  "SMA",
+  "SMA Layonga",
+  "SMA Negeri 2 Polewali",
+  "SMA Negeri 3 Polewali",
+  "SMK",
+  "SMKN Tinambung",
+  "SMPN 1 Tinambung",
+  "SMPN 3 Tinambung",
+  "SMPN Peto'osang"
+ ],
+ "bank": [
+  "Bank Rakyat Indonesia (BRI)",
+  "BRI",
+  "Bank Syariah Indonesia",
+  "Bank BRI Kantor Cabang Pambusuang",
+  "Bank Sulselbar Polewali",
+  "bank BRI"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "rejo mulyo",
+  "RM Surya",
+  "cafe liberty",
+  "masakan padang",
+  "pisang goreng nanda",
+  "rumah makan idola",
+  "Rumah makan padang",
+  "Warung Solo Pambusuang"
+ ],
+ "supermarket": [
+  "Minipreço",
+  "Pasar Campalagian"
+ ],
+ "gedung_pertemuan": [
+  "Mandar Convention Center"
+ ],
+ "hub_transportasi": [],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Mesjid agung syuhada"
+ ]
 }

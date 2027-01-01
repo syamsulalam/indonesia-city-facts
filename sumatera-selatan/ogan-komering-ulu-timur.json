@@ -235,6 +235,172 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Ogan_Komering_Ulu_Timur",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Ogan_Komering_Ulu_Timur",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Ogan_Komering_Ulu_Timur",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Desa Sumber Agung",
+  "pasar impres",
+  "Gedung Serbaguna",
+  "Pasar Tradisional Pagi (Templek)"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel DEWI I",
+  "Hotel Puri tani mpa"
+ ],
+ "gedung_pemerintah": [
+  "Gedung DPRD Kabupaten Ogan Komering Ulu Timur",
+  "Kantor Desa Sumber Agung",
+  "Kantor PLN Mpa",
+  "Kantor Baznas",
+  "Kantor DPMPTSP",
+  "Kantor kejaksaan",
+  "Kantor kementerian agama",
+  "Kantor KPU",
+  "Kantor pengadilan agama",
+  "Kantor pertanahan",
+  "Kantor pusat statistik",
+  "Kantor Samsat",
+  "Rumah Dinas Bupati"
+ ],
+ "rumah_sakit": [
+  "Charitas Hospital Belitang",
+  "RS Islam At-Taqwa Gumawang",
+  "RS Umum Daerah Ogan Komering Ulu Timur",
+  "RS Umum Daerah Martapura",
+  "Klinik Enggal Waras",
+  "RSUD Martapura"
+ ],
+ "klinik": [
+  "Puskesmas Pembantu Sidomulyo",
+  "Klinik Faria"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "MTs Negeri 3 Ogan Komering Ulu Timur",
+  "SD Negeri Sp. Kota Negara",
+  "SD Negeri 1 Kota Negara",
+  "SD Negeri 19 Martapura",
+  "SD Negeri 2 Martapura",
+  "SMA Negeri 1 Madang Suku II",
+  "SD Negeri 18 Martapura",
+  "SDN 1 Sido Mulyo",
+  "SMPN 1 Belitang Jaya",
+  "SD Negeri 2 Sidomulyo",
+  "SMK/MTs Istiqlal",
+  "TK Negeri Sidomulyo",
+  "SDN 20 Martapura",
+  "TK N Pembina Martapura"
+ ],
+ "bank": [
+  "Bank BCA mpa",
+  "Bank BNI",
+  "Bank Syariah Indonesia"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Bakso blankon",
+  "Bakso rudal mpa",
+  "Bakso Tafrikh",
+  "Pondok Lesehan Antok",
+  "Pondok Lesehan Nadya",
+  "Pondok Lesehan Shafa",
+  "RM. Gubuk istana (Doyok)",
+  "RM. YS Jaya",
+  "Warung Joglo",
+  "Warung Sate Rahmat"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Gilas",
+  "Martapura",
+  "Sungai Tuha",
+  "Terminal Oku Timur"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "KONI Martapura"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid agung Martapura"
+ ]
 }

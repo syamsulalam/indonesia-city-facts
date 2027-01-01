@@ -243,6 +243,145 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Malaka",
     "catatan": ""
    }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Malaka",
+    "catatan": ""
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Cinta Damai",
+  "Hotel Ramayana"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Kepala Desa Rabasa Hainn",
+  "Kantor Kepala Desa Raimataus",
+  "Kantor Kepala Desa Umalor",
+  "Kantor Kepala Desa Umatoos",
+  "Balai Penyuluhan Pertanian Kec. Malaka Barat",
+  "Kantor Camat Malaka Barat",
+  "Kantor Desa Fafoe",
+  "Kantor Desa Forek Modok",
+  "Kantor Desa Lamudur",
+  "Kantor Desa Lasaen",
+  "Kantor Desa Sikun",
+  "Kantor Desa Waederok",
+  "Lembaga Pusat Kegiatan Belajar Masyarakat",
+  "Kantor Desa Webriamata",
+  "Dinas Perpustakaan dan Kearsipan"
+ ],
+ "rumah_sakit": [
+  "RS Umum Penyangga Perbatasan Betun"
+ ],
+ "klinik": [
+  "Puskesmas Besikama",
+  "Puskesmas Rabasa",
+  "Posyandu Desa Fafoe",
+  "Posyandu Oan Mane",
+  "Puskesmas Forek Modok",
+  "Puskesmas Waederok"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SD Inpres Kaberanrai",
+  "SD Katolik Besikama II",
+  "SD Ktolik Umatoos",
+  "SD Rabasa",
+  "SD Katolik Besikama I",
+  "SDK Wetulan",
+  "Bakeruk",
+  "Santa Maria Ratu Rosari",
+  "SD dan SLTP Negeri Satu Atap Wamean",
+  "SD GMIT Maktihan",
+  "SD Impress Katara",
+  "SD Katolik Sikun",
+  "SDK Maroirai",
+  "SMA Negeri 1 Malaka Tengah",
+  "SMK Pertanian Leseleon",
+  "SMP Kristen Malaka",
+  "SMP Negeri 1 Malaka Barat",
+  "SMP Terbuka Katara",
+  "St. Isidorus",
+  "Harewe",
+  "PAUD Immanuel",
+  "PAUD Putera Murira",
+  "SD GMIT Leumaten",
+  "SD Impres Nailera",
+  "SD Katolik Fahiluka",
+  "SD Katolik Thelawa",
+  "SD Katolik Waederok",
+  "SD Neferi Leseleon",
+  "SD Uma Suker",
+  "Lembaga Pusat Kegiatan Belajar Masyarakat",
+  "SD Katolik Fafoe",
+  "SDK Harewerw",
+  "SMA Fajar Haitimuk",
+  "SMP Katolik St. Isidorus Sukabilulik"
+ ],
+ "bank": [
+  "Bank NTT Cabang Betun"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Rumah Makan padang",
+  "Warung sari"
+ ],
+ "supermarket": [
+  "Cinta Damai Market"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

@@ -243,6 +243,242 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Padang_Pariaman",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Padang_Pariaman",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Padang_Pariaman",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Area Perumahan",
+  "Batang Anai City Residence"
+ ],
+ "mall": [
+  "Grosir Ayun",
+  "Pasar/Balai Padang Sago"
+ ],
+ "gedung_perkantoran": [
+  "Kantor Wali Nagari AIA TAJUN"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "Kantor Bupati Padang Pariaman",
+  "KANTOR WALI NAGARI PAUH KAMBAR",
+  "Kantor Nagari Lubuak Aluang",
+  "Ktr Wali Korong Pasa Mudiak (Ktr Perwakilan Nagari)",
+  "Ktr. Korong Surantiah (Perwakilan Nagari Lubuak Aluang)",
+  "Ktr. Wali Korong Padang Baru",
+  "NAGARI PAUH KAMBAR",
+  "Kantor Kecamatan Batang Anai",
+  "Kantor Nagari Seulayat Ulakan",
+  "Kantor Nagari Sungai Gimba Ulakan",
+  "Kantor Wali Nagari Kampuang Galapuang Ulakan",
+  "Kantor Wali Nagari Padang Toboh Ulakan",
+  "UPTD PSAABR BUDI UTAMA",
+  "Kantor Kecamatan 2x11 Enam Lingkung"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Padang Pariaman",
+  "RS Paru Sumatera Barat",
+  "Puskesmas Lubuk Alung",
+  "RSUD Padang Pariaman",
+  "Posko kesehatan"
+ ],
+ "klinik": [
+  "Puskesmas Padang Sago",
+  "Bidan Desa",
+  "Klinik Ibu dan Anak"
+ ],
+ "kampus": [
+  "STIE YDB \"Yayasan Dharma Bakti\""
+ ],
+ "sekolah": [
+  "SMA Negeri 1 2x11 Enam Lingkung",
+  "SMA Negeri 1 V Koto Kampung Dalam",
+  "SD Negeri 24",
+  "SDN 08 Sintuk Toboh Gadang",
+  "Pesantren Prof Hamka",
+  "SDN 17 VII Koto Sungai Sariak",
+  "SDN Kosong Satu Batang Anai",
+  "SLB DWINATA",
+  "SMP Negeri 1",
+  "SD (Darurat)",
+  "SDN 02 Padang Sago",
+  "SMA Negeri 1 2x11 Enam Kayu Tanam",
+  "SMA Negeri 1 Batang Anai",
+  "SMA Negeri 1 Batang Gasan",
+  "SMA Negeri 1 IV Koto Aur Malintang",
+  "SMA Negeri 1 Sungai Limau",
+  "SMA Negeri 1 Ulakan Tapakis",
+  "SMA Negeri 1 V Koto Timur",
+  "SMA Negeri 1 VII Koto Sungai Sarik",
+  "SMA Negeri 2 Batang Anai",
+  "SMA Negeri 2 Lubuk Alung",
+  "MTsN Padang Sago",
+  "SD Negeri 09 Sintuk Toboh Gadang",
+  "SD Padang Bungo",
+  "SDN 01 Ulakan",
+  "SDN 02 Lubuak Aluang",
+  "SDN 1 Lubuk Alung",
+  "SDN 14",
+  "SDN 2 VII Koto Sungai Sariak",
+  "SDN 23 Lubuak Aluang",
+  "SDN 36 Punco Ruyung",
+  "SDN Ambalau",
+  "SDN Lapau Cubadak",
+  "SMA N 1 Lubuk Alung",
+  "SMAN 1 Padang Sago",
+  "SMK YPP Lubuk Alung",
+  "SMP N 1 Lubuk Alung",
+  "SMP Negeri 2 Sintuk Toboh Gadang",
+  "SMPN 1 Ulakan",
+  "TK Punco Ruyung"
+ ],
+ "bank": [
+  "BRI",
+  "Bank Nagari",
+  "Bank Mandiri"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "CFC",
+  "Roti'O",
+  "Freskaton",
+  "Lumintu",
+  "Restoran Tunas Aras",
+  "Rumah Makan Amak",
+  "Martabak Kubang Hayuda Kamanakan",
+  "Pondok Baselo Lubuk Idai",
+  "Rumah Makan Denai Saiyo",
+  "Rumah Makan Lamun Ombak"
+ ],
+ "supermarket": [
+  "Toko WENNI"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Internasional Minangkabau",
+  "Duku",
+  "Bandara Internasional Minangkabau",
+  "Pauh Kambar",
+  "Kayu Tanam",
+  "Lubuk Alung",
+  "Pasar Usang",
+  "Sicincin"
+ ],
+ "pabrik": [
+  "UKD Pabrik Es"
+ ],
+ "sarana_olahraga": [
+  "Lapangan Bola Ambung Kapur",
+  "Lapangan Sepak Bola Palito"
+ ],
+ "tempat_ibadah_besar": [
+  "Mesjid Raya Sungai Limau",
+  "Mesjid Raya Ismail",
+  "Mesjid Raya Kampung Tanjung",
+  "Masjid Raya Mujahidin",
+  "Mesjid Raya Punggung Kasik",
+  "MESJID RAYA TOBOH GADANG",
+  "Masjid Raya Nagari Limau Purut",
+  "Masjid Raya Nurul Falah",
+  "Mesjid Raya Koto Dalam"
+ ]
 }

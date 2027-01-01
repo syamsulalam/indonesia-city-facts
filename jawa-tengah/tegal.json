@@ -423,6 +423,288 @@
     "url": "https://id.wikipedia.org/wiki/Kota_Tegal",
     "catatan": ""
    }
+  ],
+  "perumahan_elit": [
+   {
+    "url": "https://ciputradevelopment.com/properties/residential/",
+    "catatan": ""
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_pusat_perbelanjaan_di_Indonesia",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_gedung_tertinggi_di_Jawa_Tengah",
+    "catatan": ""
+   },
+   {
+    "url": "https://id.wikipedia.org/wiki/Karlita_International_Hotel",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Tegal",
+    "catatan": ""
+   },
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Tegal",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [
+  "CitraLand Tegal"
+ ],
+ "perumahan": [],
+ "mall": [
+  "Pacific Mall Tegal",
+  "Rita Supermall Tegal",
+  "Tegal Plaza",
+  "INFORMA TEGAL",
+  "BJ Home"
+ ],
+ "gedung_perkantoran": [
+  "PT PLN (Persero) UP3 Tegal",
+  "Warung Sate Kambing Hj Rohmah",
+  "Gedung Birao",
+  "Kantor Desa Pacul",
+  "Kantor Desa Tembok Luwung",
+  "Lapangan Green Futsal"
+ ],
+ "apartemen": [
+  "RusunNawa",
+  "SMK NU Hasyim Asy'ari Tarub",
+  "Apartment"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Horison Ultima",
+  "Pesona Hotel",
+  "Karlita International Hotel",
+  "Hotel Solaris Tegal",
+  "Hotel Bahari Inn",
+  "Hotel Plaza"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Kelurahan Margasari",
+  "Kantor Desa Jatinegara",
+  "Kantor Kecamatan Jatinegara",
+  "Kantor Kecamatan Kramat",
+  "Kantor Kecamatan Warureja",
+  "Kantor PDAM Kec, Jatinegara",
+  "Kantor Puskesos Talang",
+  "Kantor Urusan Agama Jatinegara",
+  "Kantor Urusan Agama Kecamatan Talang",
+  "Pemerintah Kecamatan Talang",
+  "Rumah Dinas Camat Jatnegara",
+  "Kantor Desa Pacul",
+  "Kantor Desa Tembok Luwung",
+  "Kantor Kecamatan Tarub",
+  "Wanarata Town Hall",
+  "Wotgalih Town Hall",
+  "Balai desa kesuben",
+  "Kantah BPN Kab Tegal"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah dr. Soeselo Slawi Kabupaten Tegal",
+  "RS Umum Adella",
+  "RS Hawari Essa",
+  "RS Ibu dan Anak Pala Raya",
+  "RS Umum Tk. IV Tegal",
+  "RS Mitra Siaga Tarub",
+  "RS Mitra Keluarga Slawi",
+  "RS Umum Mitra Siaga",
+  "RS Umum Daerah Suradadi",
+  "RS Harapan Sehat Slawi",
+  "RSI PKU Muhammadiyah Tegal",
+  "RSUD Kardinah",
+  "RS Islam Harapan Anda",
+  "RS Mitra Keluarga Tegal",
+  "RSIA Kasih Ibu Tegal",
+  "RSUD H.R.M Dr. Soeselo",
+  "RSIA Pala Raya",
+  "RSUD Kardinah Tegal",
+  "Rumah Sakit Islam PKU Muhammadiyah Tegal",
+  "RSU Islam Harapan Anda",
+  "Rumah Sakit Jatinegara",
+  "RS Kardinah"
+ ],
+ "klinik": [],
+ "kampus": [
+  "Insitut Teknologi dan Bisnis Itessa",
+  "Universitas Pancasakti Tegal",
+  "PGSD UPP4 UNNES Tegal"
+ ],
+ "sekolah": [
+  "SMK Negeri 1 Bumijawa",
+  "SD N Jatinegara 1",
+  "SD N Kedungjati 02 (Impres)",
+  "Sekolah THHK Tegal",
+  "MI Islamiyah Khoeriyah DK Bandung",
+  "SD N Jatinegara 2",
+  "TPQ MNU Al- Falah",
+  "Madrasah Al-Huda",
+  "SD N Kedungjati 04",
+  "SD N Kendayakan 02",
+  "SMA Ma'arif NU Jatinegara",
+  "SMP Muhammadiyah Jatinegara",
+  "SMP N 1 Jatinegara",
+  "MDA Al Huda",
+  "Mi nurul ulum kesuben negeri",
+  "Min nurul ulum kesuben",
+  "Mts kesuben",
+  "SD N Plumbungan",
+  "SDN Kendayakan 03",
+  "SDN Wotgalih 2",
+  "Sekolah Pius",
+  "SMA N 1 Kramat",
+  "SMA Negeri 1 Tegal",
+  "SMAN 1 Slawi",
+  "SMP Muhammadiyah",
+  "SMPN 1 Slawi",
+  "SMPN 1 Tegal",
+  "SMPN 2 Tegal"
+ ],
+ "bank": [
+  "BRI",
+  "Bank BKK Jatinegara",
+  "Bank Jateng KCP Kemantran",
+  "BNI"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "ASUKA DRINK KESUBEN",
+  "Ragnis Food",
+  "Mie Gacoan",
+  "Wr.Diamond",
+  "Kirana Satay Taichan & Yakitori",
+  "RM Bu Manis",
+  "kepiting koprol",
+  "Warung Sate Kambing Hj Rohmah",
+  "Hotel Solaris",
+  "MOZINET",
+  "Warung Mkan",
+  "Pringsewu Express",
+  "Sate Kambing Sabar Menanti Bang Toyib",
+  "Sedepan Lela",
+  "WIZZMIE KOTA TEGAL"
+ ],
+ "supermarket": [
+  "Tri Manis Mart",
+  "SUPERINDO",
+  "Toko Muda Bojong",
+  "Ceria Baby Shop"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Prupuk",
+  "Slawi",
+  "Tegal",
+  "Larangan",
+  "Surodadi",
+  "Terminal Tegal",
+  "Terminal Slawi"
+ ],
+ "pabrik": [
+  "PT. Tri Lestari Sandang Industri",
+  "Pabrik Gula Pangkah"
+ ],
+ "sarana_olahraga": [
+  "GOR Wisanggeni",
+  "Stadion Slerok"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Kota Tegal",
+  "Masjid raya bumijawa",
+  "Masjid Agung Baiturrahman"
+ ]
 }

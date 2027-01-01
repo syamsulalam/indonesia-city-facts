@@ -227,6 +227,159 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Minahasa_Tenggara",
     "catatan": ""
    }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Minahasa_Tenggara",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Mbr Minanga Beach Resort",
+  "Penginapan Filadelfia Ratahan",
+  "Green garden penginapan & resto"
+ ],
+ "gedung_pemerintah": [
+  "Badan Keuangan Daerah Minahasa Tenggara",
+  "Dinas PU Minahasa Tenggara Kompleks Perkantoran Kabupaten Minahasa Tenggara",
+  "Kantor Camat Belang",
+  "Kantor Hukum Tua Desa Tababo",
+  "Kantor Hukum Tua Desa Tababo Selatan",
+  "Kantor Pertanahan Kabupaten Minahasa Tenggara",
+  "Kompleks Perkantoran Kabupaten Minahasa Tenggara",
+  "KUA Belang",
+  "LPMD Desa Liwutung",
+  "Kantor Desa Watuliney Tengah"
+ ],
+ "rumah_sakit": [
+  "RS Umum Pusat Ratatotok - Buyat",
+  "RS Umum Daerah Mitra Sehat",
+  "RS Prof. Dr. Josef Tuda Tombatu",
+  "RSUP Ratatotok Buyat"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "SD Cokroaminoto Ratatotok",
+  "SD Inpres Ratatotok",
+  "SD Negeri 1 Belang",
+  "SD Negeri 1 Ratahan",
+  "SD Negeri 2 Belang",
+  "SD Negeri 2 Ratahan",
+  "SD Negeri Minanga",
+  "SD Negeri Tababo",
+  "SDN 1 Liwutung",
+  "SDN 2 Liwutung",
+  "SDN 3 Liwutung",
+  "SDN Inpres 2 Watuliney",
+  "SMA Negeri 1 Belang",
+  "SMA Negeri 1 Pusomaen",
+  "SMA Negeri 1 Ratahan",
+  "SMP Kristen Ratatotok",
+  "SMP Negeri 1 Ratahan"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "PC BOIS Cafe & Resto",
+  "Eceesso' RIBS and BAR",
+  "Villa Brave Ratahan",
+  "Rumah Makan",
+  "Vase Coffee"
+ ],
+ "supermarket": [
+  "Toko Ekeng",
+  "Toko JS",
+  "Toko Tesalonika",
+  "Kios Jhosua, wawali",
+  "Toko Anggie",
+  "Toko Berkat",
+  "Toko Daktos",
+  "Toko David",
+  "Toko Ekel",
+  "Toko Eng",
+  "Toko Fadly Billy",
+  "Toko Ferggie",
+  "Toko Gembira",
+  "Toko Heti",
+  "Toko Hismar",
+  "Toko Jhon",
+  "Toko JM Linda",
+  "Toko Keisan",
+  "Toko Kenny",
+  "Toko Mikha",
+  "Toko Rahel",
+  "Toko Reidy (Pangu)",
+  "Toko Restu",
+  "Toko Reza",
+  "Toko Robby",
+  "Toko Ronny",
+  "Toko Sederhana",
+  "Toko Stive",
+  "Toko Sukaria",
+  "Toko Toondey",
+  "Toko Vin"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Halte Js Arah Molompar Satu"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Al Ikhlas Buku Raya"
+ ]
 }

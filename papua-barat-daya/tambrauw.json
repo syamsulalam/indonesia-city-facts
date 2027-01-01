@@ -219,6 +219,91 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Tambrauw",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Tambrauw",
+    "catatan": ""
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Bupati Tambrauw",
+  "Badan Keuangan dan Aset Daerah Kabupaten Tambrauw"
+ ],
+ "apartemen": [
+  "Rusunawa Fef"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "Kantor Bupati Tambrauw",
+  "Kantor Distrik Selemkai",
+  "Badan Keuangan dan Aset Daerah Kabupaten Tambrauw"
+ ],
+ "rumah_sakit": [
+  "RS Umum Kelas D Pratama Kab. Tambrauw"
+ ],
+ "klinik": [
+  "Puskesman Selemkai"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SD Negeri Selemkai",
+  "SMA Negeri 3 Kebar",
+  "SMA Negeri Amberbaken",
+  "SMP Negeri Sausapor",
+  "ina school"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Werur",
+  "Bandar Udara Kebar"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

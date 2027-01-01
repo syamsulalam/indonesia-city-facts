@@ -251,6 +251,339 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Lebak",
     "catatan": ""
    }
+  ],
+  "perumahan_elit": [
+   {
+    "url": "https://www.ciputra.com/en/portfolio/citra-maja-city/",
+    "catatan": ""
+   }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Lebak",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pertemuan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [
+  "Citra Maja City"
+ ],
+ "perumahan": [
+  "Citra Maja City",
+  "Grand Sudirman Hill",
+  "Green Cove",
+  "Green Land",
+  "Green Ville",
+  "Park Hill",
+  "Park Lane",
+  "Park Street",
+  "Park Ville",
+  "Park Way",
+  "Green Vista",
+  "Aweh Residence",
+  "Ayani Residence",
+  "Blessing Cluster",
+  "Cempa Residence",
+  "Cibadak Residence 1",
+  "Graha Beka Residence",
+  "Green Jatimulya Residence",
+  "Mabu Park",
+  "New Rangkas City",
+  "Nuansa Citra Lestari",
+  "Ona Regency",
+  "Padjadjaran Residence",
+  "Permata Mutiara Maja",
+  "Ranau Estate",
+  "Ranau Estate 2",
+  "Ranau Estate 3",
+  "Royal Garden",
+  "Royal Greenland",
+  "Sharia Green Valley",
+  "Tiara Cluster Regency",
+  "Tulip Rangkas Residence"
+ ],
+ "mall": [
+  "Rangkasbitung Indah Plaza"
+ ],
+ "gedung_perkantoran": [
+  "Kantor Bupati Lebak",
+  "DPRD Lebak",
+  "Pasar Rangkasbitung",
+  "Pasar Segar Citra Maja City"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Widi Homestay",
+  "Hotel Kharisma",
+  "Panorama Beach Resort",
+  "Wisma Sugri"
+ ],
+ "gedung_pemerintah": [
+  "DPMPTS",
+  "Dinas Kebudayaan dan Pariwisata",
+  "Dinas Koperasi dan UKM",
+  "Kantor Bupati Lebak",
+  "Kantor Desa Sukaresmi",
+  "Kejaksaan Negeri Lebak",
+  "Badan Penjaminan Mutu Pendidikan Banten",
+  "Kodim 0603 Lebak, koramil 03013",
+  "Badan Pengelolaan Keuangan dan Aset Daerah",
+  "Balai Pelatihan Koperasi & UMKM Banten",
+  "DPRD Lebak",
+  "Kantor Desa Lebaksangka",
+  "Kantor Desa Warung Banten",
+  "Kantor Kecamatan Cibeber",
+  "Badan Pendapatan Daerah Lebak",
+  "Badan Pusat Statistik Lebak",
+  "Dinas Kependudukan dan Pencatatan Sipil",
+  "Dinas Perhubungan Lebak",
+  "Dinas Pertanian Lebak",
+  "Dinas Perumahan, Kawasan Permukiman, dan Pertanahan Lebak",
+  "Dinas Sosial Lebak",
+  "Kantor Desa Banjarsari Lebakgedong",
+  "Kantor Desa Mekarsari",
+  "Kantor Kecamatan Lebakgedong",
+  "Kantor Kecamatan Maja",
+  "Kantor Kementerian Agama Lebak",
+  "Kantor Pertanahan Lebak",
+  "Pusat Layanan Haji dan Umrah Terpadu",
+  "Samsat Rangkasbitung",
+  "Kantor Desa Sukamulya"
+ ],
+ "rumah_sakit": [
+  "RS Kartini",
+  "RS Umum Daerah Dr. Adjidarmo",
+  "RS Misi Lebak",
+  "RS Umum Daerah Malingping",
+  "RSUD Dr. Adjidarmo",
+  "Puskesmas Cisimeut",
+  "RSUD Malingping"
+ ],
+ "klinik": [
+  "Klinik Himmah Husada Karya Utama"
+ ],
+ "kampus": [
+  "Polkesten Kebidanan",
+  "Universitas La Tansa Mashiro",
+  "Akademi Keperawatan Yatna Yuana"
+ ],
+ "sekolah": [
+  "Madrasah Ibtidaiyah Nurul Falah 2",
+  "SD Negeri 1 Mekarsari",
+  "SD Negeri 02 Haurgajrug",
+  "SD Negeri 1 Rangkasbitung Barat",
+  "SMP Negeri 4 Rangkasbitung",
+  "SMP Negeri 1 Lebakgedong",
+  "SMP Negeri 3 Cibeber",
+  "SMAN 1 Rangkasbitung",
+  "SMP Negeri 10 Cibeber",
+  "SMP Negeri 2 Rangkasbitung",
+  "Saint Alfa School",
+  "SD Negeri 1 Girijagabaya",
+  "SD Negeri 1 Sukamulya",
+  "SD Negeri 2 Warung Banten",
+  "SD Negeri 3 Citorek Tengah",
+  "SD Negeri Warung Banten",
+  "SDN 1-2 Narimbang Mulia",
+  "SDN Bojongmenteng 2",
+  "SMAN 3 Rangkasbitung",
+  "SMK Setiabudhi Rangkasbitung",
+  "TK-SD-SMP Mardi Yuana",
+  "KB.BUNDA CANTIKA",
+  "MTsN 1 Lebak",
+  "Pondok Pesantren Modern Al-Mizan",
+  "Pondok Pesantren Modern Darel Azhar",
+  "Pondok Pesantren Modern Darul Haq",
+  "PPM Darel Azhar Kampus B",
+  "SD Negeri 2 Sinarjaya",
+  "SDN 1 Muara Ciujung Timur",
+  "SDN 2 Muara Ciujung Timur",
+  "SDN 3 Muara Ciujung Timur",
+  "SDN 4 Muara Ciujung Timur",
+  "SDN 5 Muara Ciujung Timur",
+  "Sekolah Mutiara Bangsa 7",
+  "SIT Al-Furqan",
+  "SMAN 2 Rangkasbitung",
+  "SMK PGRI Rangkasbitung",
+  "SMK PU Lebak",
+  "SMKN 1 Lebak",
+  "SMKN 2 Rangkasbitung",
+  "SMPN 2 Rangkasbitung",
+  "SMPN 3 Rangkasbitung",
+  "SMPN 4 Kalanganyar",
+  "SMPN 6 Maja",
+  "Pondok Pesantren Al-Furqon",
+  "Pondok Pesantren Al-Futuhiyah",
+  "Pondok Pesantren La Tansa",
+  "Sekolah Terpadu Al-Qudwah",
+  "SIT Muslim Cendekia",
+  "SKHN 02 Lebak",
+  "SKHN 1 Lebak",
+  "SMKN 1 Lebakgedong",
+  "SMP Negeri 5 Cibeber",
+  "TK Ibu Sri"
+ ],
+ "bank": [
+  "BRI",
+  "BNI",
+  "Bank BJB"
+ ],
+ "showroom_kendaraan": [
+  "Honda",
+  "Toyota"
+ ],
+ "restoran_kafe": [
+  "Kedai Kualitatif",
+  "RM Bahagia",
+  "Doyan Ayam Rangkasbitung, Lebak",
+  "Wartreg",
+  "D'Vara Cafe",
+  "Dialogue Kopi",
+  "Kawan Cafe"
+ ],
+ "supermarket": [
+  "Niceso Rangkasbitung",
+  "Toko Rengganis Putri",
+  "Alfamidi",
+  "Pasar Segar Citra Maja City",
+  "Alfamart",
+  "Grand Almon"
+ ],
+ "gedung_pertemuan": [
+  "Gedung Florence Nightingale",
+  "KPRI Tekad Waras"
+ ],
+ "hub_transportasi": [
+  "Maja",
+  "Citeras",
+  "Rangkasbitung",
+  "Terminal Ciboleger",
+  "Terminal Mandala",
+  "Terminal CIleuweung",
+  "Terminal Rangkasbitung"
+ ],
+ "pabrik": [
+  "Daihatsu",
+  "Main Crusher 2 PT. Cemindo Gemilang",
+  "Main Crusher PT. Cemindo Gemilang",
+  "Clay Storage PT. Cemindo Gemilang",
+  "Lower Workshop"
+ ],
+ "sarana_olahraga": [
+  "Darel Azhar Swimming Pool",
+  "Stadion Uwes Qorny",
+  "Alun-alun Binuangeun",
+  "Gelanggang Olahraga Ona"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Nanggerang",
+  "Masjid Agung Al-A'raf"
+ ]
 }

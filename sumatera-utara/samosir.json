@@ -235,6 +235,213 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Samosir",
     "catatan": ""
    }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Samosir",
+    "catatan": ""
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Samosir",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Toledo Inn",
+  "Sibigo Guest House",
+  "Hotel Sitio Tio",
+  "Hotel Silington",
+  "RedDoors",
+  "Ambaroba Resort Hotel",
+  "AmbarobaRessort",
+  "Anju",
+  "Antonys Homestay",
+  "Hotel Dainang",
+  "Samosir Cottages",
+  "Tabo Cottages",
+  "Anju Cottages",
+  "Barbara Hotel",
+  "Bernard's Guesthouse",
+  "Carolina Hotel",
+  "Duma Sari",
+  "Duramasi",
+  "Endy's",
+  "Hadorassa",
+  "Horas Family Home",
+  "Hotel Sumber Pulomas",
+  "Judita",
+  "Kennedy's",
+  "Lekjon Cottage",
+  "Lekjon Cottage & restaurant",
+  "Lilis",
+  "Linda's",
+  "Marianna Hotel Ressort",
+  "Marroan",
+  "Marroan 2",
+  "Mas Cottages & Restaurant",
+  "Matahari",
+  "Merlyn Guesthouse",
+  "Pandu Lakeside",
+  "Prima Hotel",
+  "RedDorz",
+  "Rosita",
+  "Sahatma",
+  "Samosir Villas",
+  "Smiley's",
+  "Tamado Cottages",
+  "Timbul Bungalows",
+  "Toledo Inn 2",
+  "Tuktuk View Inn",
+  "Zoé's Paradise Guesthouse"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Bupati Samosir"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Dr. Hadrianus Sinaga",
+  "RSUD Hadrianus Sinaga"
+ ],
+ "klinik": [
+  "PUSKESMAS SALAON TOBA",
+  "Police clinic",
+  "Clinic"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SD Negeri 33 Tanjung Bunga",
+  "School Number 4",
+  "SD Negeri 18 Parhorasan",
+  "SMP N 2 Ronggurnihuta"
+ ],
+ "bank": [
+  "BRI"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Widya",
+  "Vegan Cafe",
+  "TUK-TUK SARAPAN Guesthouse & resto",
+  "Buddha’s Cafe",
+  "Coffee2go",
+  "El Tona Coffee House (Real cappucino)",
+  "Joe’s restaurant",
+  "Radero cafe. Couchsurfing place.",
+  "The Orani Restaurant",
+  "Lomak",
+  "Pizzeria Tuktuk",
+  "Rahmat",
+  "Samuel’s Restaurant",
+  "Tataring Coffee & Resto",
+  "Alissa",
+  "Andria Rumah Makan national",
+  "Arian",
+  "BPK",
+  "Donny's Rst & Homestay",
+  "Family Restaurant - Chinese",
+  "Horas restaurant",
+  "Jenny's",
+  "Jenny's Restaurant",
+  "Juwita Cafe",
+  "Maruba",
+  "Pansit Frensin",
+  "Rohana's",
+  "Rosalie Beer Garden",
+  "Rumah Makan Khas Batak Hasian 2",
+  "small Streetfoodrestaurant",
+  "Usaha Kita",
+  "BPK Emiya",
+  "Brando's Bar & Resto",
+  "Casa di Manurung",
+  "Corner Cuisine Tuk Tuk",
+  "Domu restaurant",
+  "Elios",
+  "Franky Restaurant",
+  "good view good food good price restaurant",
+  "Holong Di Dainang",
+  "Hot chilli",
+  "Ibunda",
+  "Karaoke & coffee shop",
+  "Kedai Alex Sijabat",
+  "KopiH",
+  "Léo's Resto",
+  "Marco Polo",
+  "Marissa coffee shop",
+  "Muslim warung",
+  "New Tomok restaurant",
+  "Rehandy Coffe Shop",
+  "restaParhallow restaurant with beautiful viewpoint",
+  "Rohanna's",
+  "Rumah Makan Anggita",
+  "Rumba Pizza",
+  "Sekapur Sirih",
+  "Smiley restaurant",
+  "Tnang",
+  "Today's Cafe",
+  "Warmindo \"Jo & Jo\"",
+  "warung",
+  "Warung Ginger",
+  "Warung Grace",
+  "Warung Monggo",
+  "Warung Pecel Lele",
+  "Warung Warkop martin",
+  "Yogis",
+  "Yolanda"
+ ],
+ "supermarket": [
+  "traditional market"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

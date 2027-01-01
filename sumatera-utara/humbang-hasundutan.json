@@ -235,6 +235,87 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Humbang_Hasundutan",
     "catatan": ""
    }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Humbang_Hasundutan",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Humbang_Hasundutan",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "Kantor Bupati Humbang Hasundutan",
+  "Badan Kepegawaian dan Pengembangan Sumber Daya Manusia (BKPSDM)",
+  "Badan Pengelolaan Keuangan dan Pendapatan Daerah",
+  "Dinas Pendidikan",
+  "Sekretariat DPRD Humbang Hasundutan",
+  "Dinas Kesehatan",
+  "Dinas Perumahan dan Kawasan Permukiman",
+  "Dinas Peternakan dan Perikanan",
+  "Dinas Sosial",
+  "DISDUKCATPIL",
+  "DISKOMINFO"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Dolok Sanggul",
+  "RSUD Dolok Sanggul"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "SMP Negeri 1 Doloksanggul",
+  "SMP Negeri 2 Doloksanggul"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Rumah Makan"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [],
+ "pabrik": [
+  "PT.TOGU"
+ ],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

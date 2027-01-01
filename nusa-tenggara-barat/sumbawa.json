@@ -219,6 +219,380 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Sumbawa",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Amanwana",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Sumbawa",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Bidang Geologi dan Sumberdaya Mineral, Dinas Pertambangan dan Energi",
+  "Kantor PLN Sumbawa Besar"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Amanwana",
+  "Sunset Moyo Bungalow",
+  "Hotel Tambora",
+  "Hotel Dewi",
+  "Bala kemar",
+  "Kencana Beach Cottages",
+  "Alffiah Hotel",
+  "Aura penginapan",
+  "Hotel Lina",
+  "Penginapan Homestay",
+  "ANDAH",
+  "Garuda Hotel",
+  "Homestay",
+  "Hotel 99",
+  "Hotel Anda",
+  "Hotel Citra",
+  "Hotel Janaya",
+  "Hotel Mekarsari",
+  "Hotel Suci",
+  "Hotel Transit 2",
+  "Laguna Biru",
+  "Nio Garden Hotel Sumbawa",
+  "Parahiagan",
+  "Samawa Seaside Cottages",
+  "Sumbawa Grand Hotel",
+  "Telaga hotel",
+  "Transit Hotel"
+ ],
+ "gedung_pemerintah": [
+  "Kantor UPBU Sultan Muhammad Kaharuddin",
+  "Dinas Perpustakaan dan Kearsipan Kabupaten Sumbawa",
+  "Kantor Badan Pertanahan Nasional Kabupaten Sumbawa",
+  "Kantor Desa Penyaring",
+  "Kantor KUA Empang",
+  "Balai Penyuluhan Pertanian Peternakan dan Kehutanan Kecamatan Empang",
+  "UPT. Pengamatan Pengairan Empang",
+  "Balai Desa Kereke",
+  "Kantor Camat Kecamatan Empang",
+  "UPT. PAUD & SD Kecamatan Empang",
+  "UPT. Pengendalian Hama dan Penyakit Kecamatan Empang",
+  "UPT. Peningkatan Produksi Penyuluhan dan Pengembangan Sumber Daya Pertanian Kecamatan Empang",
+  "UPT. Produksi & Kesehatan Hewan",
+  "UPT. Pusat Informasi Agribisnis Kecamatan Empang",
+  "Balai Banjar Desa Sukamaju",
+  "Kantor Kepala Desa Gapit",
+  "Kantor Kepala Desa Teluk Santong",
+  "UPT. Pusat Informasi Sumberdaya Kelautan Dan Perikanan Kecamatan Plampang",
+  "Balai Benih Dinas Pertanian",
+  "Balai Penyuluhan KB Empang",
+  "BAPPEDA Sumbawa",
+  "BULOG",
+  "Bupati Sumbawa",
+  "Dinas Perhubungan",
+  "Kantor Camat Sumbawa",
+  "Kantor Camat Tarano",
+  "Kantor Camat Unter Iwis",
+  "Kantor Desa Nijang",
+  "Kantor Desa Uma Beringin",
+  "Koramil 1607-02",
+  "Perpustakaan Daerah",
+  "UPT. Kesatuan Pengelolaan Hutan Lindung (KPHL) Ampang Sili",
+  "UPT. Pusat Informasi Sumberdaya Kelautan Dan Perikanan Empang",
+  "Badan Kepegawaian Daerah Kabutaen Sumbawa",
+  "Balai Pertemuan Dusun Talwa A Desa Leseng",
+  "Kantor Desa",
+  "Kantor Desa Kerekeh",
+  "Kantor Lurah Brangbara",
+  "Stasiun Meteorologi Sumbawa",
+  "Wisma Daerah",
+  "Balai Pertemuan Dusun Talwa B Desa Leseng",
+  "Dapur Umum RSUD",
+  "Kantor Camat Alas",
+  "Kantor Camat Alas Barat",
+  "Kantor Camat Ropang",
+  "Kantor Kecamatan Lape",
+  "Poli Umum RSUD",
+  "Ruang ICU",
+  "Ruang Operasi",
+  "Ruang Penyakit Dalam",
+  "Ruang Sal Anak",
+  "Ruang Sal Kandungan",
+  "Ruang Sal Umum",
+  "Ruang Sekretariat RSUD",
+  "Ruang UGD",
+  "Ruang Vip",
+  "Sekretariat DPRD II Sumbawa"
+ ],
+ "rumah_sakit": [
+  "RS H. L. Manambai Abdulkadir",
+  "RS Umum Daerah Kabupaten Sumbawa",
+  "RS Surya Medika PKU Muhammadiyah Sumbawa",
+  "Klinik Lawang Gali",
+  "Puskesmas Empang",
+  "Puskesmas Unit II Sumbawa Besar",
+  "RSUD Sumbawa",
+  "Bekas Puskesmas Empang",
+  "Puskesmas Tarano",
+  "Rumah Sakit Umum Rujukan Provinsi NTB"
+ ],
+ "klinik": [
+  "Pusat Kesehatam Pembantu Desa Boak",
+  "Postu Desa Kereke",
+  "Puskesmas Seketeng",
+  "Pustu Desa Kerekeh",
+  "POLINDES",
+  "Posyandu Semangat Baru",
+  "Unter Iwis",
+  "Puskesmas Alas Barat",
+  "Puskesmas Buer",
+  "Puskesmas Darurat Alas"
+ ],
+ "kampus": [
+  "STKIP Paracendekia NW Sumbawa",
+  "Akademi Ilmu Komputer Mataram Kampus Sumbawa",
+  "Universitas Samawa"
+ ],
+ "sekolah": [
+  "SMPN 3 Labuan Mapin",
+  "SD Negeri Semangat Baru",
+  "SDN Patedong",
+  "Paud Al-Risdausseba",
+  "SMPN 2 Labuhan Badas",
+  "MAN 3 Sumbawa",
+  "MTsN 2 Sumbawa",
+  "Pondok Al Ihklas",
+  "SDN 1 Empang",
+  "SDN Bao Desa",
+  "SMA Negeri 1 Sumbawa Besar",
+  "SMA Negeri 2 Sumbawa Besar",
+  "SMA Negeri 4 Sumbawa Besar",
+  "SMPN 1 Empang",
+  "Al Mutaqin",
+  "MIN 3 Sumbawa",
+  "SD Negeri 1 Boak",
+  "SDN 12",
+  "SMA Negeri 1 Alas",
+  "SMA Negeri 1 Alas Barat",
+  "SMA Negeri 1 Labangka",
+  "SMA Negeri 1 Lape",
+  "SMA Negeri 1 Lunyuk",
+  "SMA Negeri 1 Moyo Hulu",
+  "SMA Negeri 1 Moyo Utara",
+  "SMA Negeri 1 Plampang",
+  "SMA Negeri 1 Utan",
+  "SMA Negeri 3 Sumbawa Besar",
+  "SMAN 1 Empang",
+  "SMK Negeri 3 Sumbawa Besar",
+  "MA Negeri 1 Sumbawa",
+  "PAUD PADASETURU",
+  "SD Negeri 2 Sumbawa",
+  "SD Negeri Jorok",
+  "SD Negeri Kerato",
+  "SD Negeri Nijang",
+  "SDN 1 Labuan Mapin",
+  "SDN 1 Perung",
+  "SDN 1 sampa",
+  "SDN 12 Sumbawa",
+  "SDN 2 Labuan Mapin",
+  "SDN 8 Sumbawa",
+  "SDN Bukit Permai",
+  "SLTP",
+  "SMAK St. Gregorius",
+  "SMK 2",
+  "SMP 2 Unter Iwes",
+  "SMP Katolik Diponegoro Sumbawa",
+  "SMP Negeri 1 Unter Iwis",
+  "SMP Negeri 5",
+  "Yayasan Tk Aba",
+  "Pondok Pesantren Darul Muttaqin",
+  "Ruang Kelas SD N Boak B",
+  "SD Negeri 7 Sumbawa",
+  "SD Negeri Boak Dalam",
+  "SD Negeri Talwa",
+  "SDN",
+  "SDN 1 Gapit",
+  "SDN 1 Jotang",
+  "SDN 1 Labuhan Badas",
+  "SDN 1 Potosiso",
+  "SDN 10 Sumbawa",
+  "SDN 14 Sumbawa",
+  "SDN 2 Empang",
+  "SDN 2 Gapit",
+  "SDN 2 Jotang",
+  "SDN 2 Mapin Kebak",
+  "SDN 3 Empang",
+  "SDN 4 Empang",
+  "SDN 5 Empang",
+  "SDN 7 Sumbawa",
+  "SDN Ai Boro",
+  "SDN Bonto",
+  "SDN LANTUNG PADESA",
+  "SDN Nyarinying",
+  "SDN Sepayung",
+  "SDN Tangkam Pulit",
+  "Sekolah Badas",
+  "Sekolah Banjar Suka Duka",
+  "SMKN 1 Tarano",
+  "SMP Negeri 1 Lape",
+  "SMP Negeri 1 Sumbawa",
+  "SMP Negeri 3 Moyo Hulu",
+  "SMPN 1 Labuhan Badas",
+  "SMPN 1 Tarano",
+  "SMPN 2 Plampang",
+  "TK Ceria",
+  "TK Harapan Gapit"
+ ],
+ "bank": [
+  "BPR NTB",
+  "BNI 46",
+  "Bank NTB",
+  "BRI",
+  "BRI Bank"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "RM Mas Joni",
+  "Padak talas Sea food",
+  "Parahiangan",
+  "Rumah Makan 99",
+  "Rumah Makan Dirgahayu",
+  "The Front Pulau Bungin House of Seafood",
+  "Aneka Rasa Jaya",
+  "Goa Ikan Bakar",
+  "Lapark",
+  "Le Buse",
+  "Oase",
+  "Omah Kawa",
+  "Warung Arto Moro",
+  "Alifa Resto",
+  "Amanwana Resort",
+  "ARL Resto & Cafe",
+  "Hotel kencana restaurant",
+  "Puncak Raya",
+  "Rini restaurant",
+  "Warung Makan",
+  "Warung Nasi Bali Mbok Manik",
+  "Warung Taliwang Lombok"
+ ],
+ "supermarket": [
+  "Simply Market",
+  "UD. OKA JAYA",
+  "Elimart"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Sultan Muhammad Kaharuddin",
+  "Bandar Udara Lunyuk",
+  "Terminal Empang",
+  "Lunyuk Airport",
+  "Terminal Alas",
+  "Sumer Payung",
+  "Terminal"
+ ],
+ "pabrik": [
+  "Heler",
+  "Pabrik Beras Dua Dara",
+  "PERUMDAM Batulanteh",
+  "Heler/Pabrik Beras Dua Dara"
+ ],
+ "sarana_olahraga": [
+  "Fulsal JM",
+  "Lapangan Bola",
+  "Sirkuit La Pote",
+  "LAPANGAN",
+  "Sport Center",
+  "Stadion Pragas"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Baturotok",
+  "Masjid Agung Tangkam Pulit",
+  "Pura Agung Giri Natha Sumbawa Besar"
+ ]
 }

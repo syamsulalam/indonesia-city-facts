@@ -243,6 +243,164 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Pesisir_Barat",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Pesisir_Barat",
+    "catatan": ""
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Balai Pekon Penggawa Lima",
+  "Kantor Peratin Pekon Pagar Bukit",
+  "Kantor Peratin Pekon Penyandingan",
+  "Kantor Peratin Pekon Tanjung Rejo",
+  "Kantor Urusan Agama Way Krui"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Amy’s Place Sumatra"
+ ],
+ "gedung_pemerintah": [
+  "Balai Pekon Penggawa Lima",
+  "Kantor Peratin Pekon Pagar Bukit",
+  "Kantor Peratin Pekon Penyandingan",
+  "Kantor Peratin Pekon Tanjung Rejo",
+  "Kantor Urusan Agama Way Krui",
+  "Samsat Kabupaten Pesisir Barat"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah KH. Muhammad Thohir KRUI"
+ ],
+ "klinik": [
+  "Puskesmas Krui Selatan",
+  "Klinik Krui Medika & QR Aestetic Clinic",
+  "Praktek Dokter Umum Dr. Evi Emilia"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SDN 1 Cahaya Negeri, Lemong"
+ ],
+ "bank": [
+  "BNI",
+  "BRI"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Rumah Makan Ajo",
+  "Rumah Makan Pintau Raya",
+  "A3 Coffeehouse",
+  "RM Pak Raden",
+  "RM Uni Den",
+  "Ayam Geprek Arumi",
+  "Ayam Geprek Harina",
+  "Bakso Ikan 2 Samudra",
+  "Bakso Pakde Ngatno",
+  "Bakso Tumpeng",
+  "Bebek Ambyar Az Zahra",
+  "Bubur Ayam Pasar Pagi",
+  "Cafe Yuda",
+  "CLub Sehat Duadara",
+  "Jualan Kue Ibu Yeni",
+  "Kuliner Pasar Krui",
+  "Lamban Tuha",
+  "Lestari Cafe",
+  "May Cheestea",
+  "Mie Ayam Bakso Son Melamis",
+  "Mie Ayam Mayah",
+  "Mie Pangsit Umi Silalahi",
+  "Miso Telaga Jaya",
+  "Nasi Uduk Tugu Lapis",
+  "Pecel lele Cak Yon",
+  "Pondok Dugan 301",
+  "Pondok Salero",
+  "Restoran Alfazijah",
+  "RM Ayam Bakar Pak Min",
+  "RM Ceria Padang",
+  "RM Krui Ceria",
+  "RM Minang Raso",
+  "RM Pak De Kumis",
+  "RM Pondok Kuring",
+  "RM Uni Yanti",
+  "RM. Laras Rasa",
+  "Rumah Makan Bunda Eva",
+  "Rumah Makan Sakato Raya",
+  "Rumah Makan Uncu Rina",
+  "Rumah Pempek",
+  "Sate Tugu Tuhu",
+  "Soto Betawi Babeh",
+  "Soto Bude Tun",
+  "Tata Area Krui",
+  "Tersayang Coffee dan Vaping",
+  "Warung Affn Hidayat",
+  "Warung Cantik",
+  "Warung Enjya",
+  "Warung Makan Haikal",
+  "Warung Makan Qiana",
+  "Warung Mie Ayam Nayla",
+  "Warung Miso Mak Chika",
+  "Warung Solo"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Muhammad Taufiq Kiemas",
+  "Bandar Udara Tambling"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

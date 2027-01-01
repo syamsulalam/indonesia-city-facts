@@ -203,6 +203,137 @@
     "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=27&pemda=09",
     "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
    }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Pulau_Morotai",
+    "catatan": ""
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "Morotai mall"
+ ],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Moloka’i Morotai bySahid",
+  "Pasific Inn",
+  "Bintang Homestay",
+  "Studio Falila Loft Studio"
+ ],
+ "gedung_pemerintah": [
+  "Gedung Pemerintah"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Ir. Soekarno Kabupaten Pulau Morotai",
+  "RS Umum Daerah Sultan H. Mudaffar Sjah"
+ ],
+ "klinik": [
+  "Puskesmas Tiley",
+  "PUSKESMAS MORODADI",
+  "Puskesmas Perawatan Wayabula"
+ ],
+ "kampus": [
+  "Universitas Pasifik Morotai"
+ ],
+ "sekolah": [
+  "SMA Negeri 1 Pulau Morotai",
+  "SMA Negeri 2 Pulau Morotai",
+  "SMA Negeri 3 Pulau Morotai",
+  "SMA Negeri 5 Pulau Morotai",
+  "SMP 7 Pulau Morotai",
+  "SD Inpres Momojiu",
+  "SD Inpres wawama",
+  "SD Negeri Unggulan 2 Morotai",
+  "SMA Muhammadiyah 2",
+  "Smp N 2 P. Morotai"
+ ],
+ "bank": [
+  "Bank BRI & ATM",
+  "Bank Malukumalut"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Rumah makan Blessing Raja",
+  "Bakulu Warung",
+  "Kendio Cafe"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Pitu Morotai",
+  "Rao",
+  "Terminal Morotai",
+  "Terminal Penumpang Pelabuhan Daruba",
+  "Daruba Ferry Terminal"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Baiturrahman"
+ ]
 }

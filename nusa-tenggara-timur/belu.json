@@ -259,6 +259,333 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Belu",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "menara_gedung_tinggi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Belu",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Belu",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Trans"
+ ],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [
+  "Poskesdes Desa Sisi fatuberai"
+ ],
+ "hotel": [
+  "Hotel Matahari",
+  "Hotel King Star",
+  "Hotel Timor",
+  "Hotel Nusantara",
+  "Hotel Liurai",
+  "Hotel Paradiso",
+  "Hotel Permata",
+  "Hotel Setia"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Desa Fohoeka",
+  "Kantor Desa Rafae",
+  "Kantor Desa Raimanus",
+  "Kantor Desa Sadi",
+  "Kantor Desa Tulakadi",
+  "Kantor Desa Umaklaran",
+  "Balai Penyuluh Pertanian",
+  "Dinas Peternakan Bidang Kesehatan Hewan",
+  "Kantor Desa Silawan",
+  "Kantor Kecamatan Kota Atambua",
+  "Kantor Kecamatan Tasifeto Barat",
+  "Kantor Kelurahan Fatubenao",
+  "Kantor Kelurahan Tenukiik",
+  "Kantor Lurah Atambua",
+  "Badan Karantina Pertanian Kementerian Pertanian",
+  "Kantor Desa Derokfaturene",
+  "Kantor Kecamatan Wedomu",
+  "Kantor Camat Kakuluk Mesak",
+  "Kantor Camat Lamaknen",
+  "Kantor Camat Lasiolat",
+  "Kantor Desa Lamaksenulu",
+  "Kantor Desa Loonuna",
+  "Kantor Desa Nualain",
+  "Kantor Kepala Desa Duorato",
+  "Kantor Kepala Desa Sisi Fatuberal",
+  "Kantor Desa Kenebibi",
+  "Dinas Perpustakaan dan Kearsipan",
+  "Kantor Camat Raimanuk",
+  "Kantor Desa Faturika",
+  "Kantor Lurah Manuaman",
+  "Kantor Bupati Atambua",
+  "Kantor Camat Raihat",
+  "Kantor Desa Mahuitas",
+  "Kantor Desa Makir",
+  "Kantor Desa Sarabau",
+  "Kantor Seksi Konservasi Wilayah I BBKSDA NTT",
+  "PLBN Terpadu Montaain",
+  "Pos Batas RI - RDTL",
+  "Pos Lintas Batas Negara Motaain",
+  "Dinas Lingkungan Hidup",
+  "Bea Cukai Atambua",
+  "Kantor Desa Dua laus"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah MGR Gabriel Manek",
+  "RS Sito Husada",
+  "RS Tk. IV 09.07.04 Atambua",
+  "RS Katholik Marianum Halilulik",
+  "RSUD Mgr. Gabriel Manek Atambua",
+  "Rumah Sakit Tentara Atambua",
+  "Rumah Sakit Katolik Marianum Halilulik"
+ ],
+ "klinik": [
+  "Poskesdes Faturika",
+  "Puskesmas Haekesak",
+  "Posyandu Kelurahan Atambua Kota",
+  "Poli Kesehatan Ibu dan Anak",
+  "Puskesmas Silawan",
+  "Klinik Pratama ST. Rafael Lahurus",
+  "Polindes Bakustulama",
+  "Polindes Desa Mandeu Labur",
+  "Polindes Umaklaran",
+  "Poskesdes Desa Sisi fatuberai",
+  "Posyandu Dinleo",
+  "Posyandu Ekin Siribauk",
+  "Posyandu Fatuatis",
+  "Posyandu Flamboyan",
+  "Posyandu Kelurahan Manumutin",
+  "Posyandu Kodim",
+  "Posyandu Purlolo",
+  "Posyandu Rinbesihat",
+  "Posyandu Sehati",
+  "Posyandu Sirani",
+  "Puskemas Halilulik",
+  "Puskesmas Kecamatan Atambua Selatan",
+  "Puskesmas Laktutus",
+  "Puskesmas Pembantu Sadi",
+  "Puskesmas Rafae",
+  "Puskesmas Webora",
+  "Puskesmas Wedomu",
+  "Puskesmas Weluli",
+  "Poskesdes Silala",
+  "Posyandu Webusa Desa Derok Faturene",
+  "Puskesmas Aululik",
+  "Uma Posyandu Desa Duakoran",
+  "Posyandu Busabere",
+  "Posyandu Poti",
+  "Posandu Baumauk",
+  "Poskesdes lonis",
+  "Posyandu Dusun Obokin",
+  "Posyandu Dusun Rotiklot",
+  "Posyandu Weto",
+  "Puskesmas Atapupu",
+  "Puskesmas Haliwen",
+  "Puskesmas Nualain",
+  "Posyandu",
+  "Posyandu Asulait",
+  "Posyandu Manekiik",
+  "Puskesmas Ainiba",
+  "Posyandu Nanaet Dubesi",
+  "Puskesmas Lamak Senulu",
+  "Posyandu Atapupu"
+ ],
+ "kampus": [
+  "Politeknik Pertahanan Ben Mboi",
+  "Akademi Keperawatan"
+ ],
+ "sekolah": [
+  "SMA Negeri 1 Atambua",
+  "SD Lahurus",
+  "SMP Katolik Tunas Harapan Santo Petrus",
+  "SD Katolik Webora",
+  "SD Negeri Sekutren",
+  "SMP Negeri Ainiba",
+  "SMPN Nualain",
+  "SD Katolik Laktutus",
+  "SD Katolik Nanaeklot",
+  "SMA N 2 Tasifeto Barat",
+  "SMP Negeri Silawan",
+  "SDK Welilan",
+  "SD Inpres Wedomu",
+  "SMKN 2 Belu",
+  "SD GMIT Atambua 3",
+  "SD Inpres Ainiba",
+  "SD Inpres Duarato",
+  "SD Inpres Ekin",
+  "SD inpres Fatuatis",
+  "SD Inpres Halikelen",
+  "SD Inpres Kimbana",
+  "SD Inpres Susuk",
+  "SD Inpres Tenukiik",
+  "SD Katolik Atapupu",
+  "SD Katolik Lakafehan",
+  "SD Katolik Sadi",
+  "SD Katolik Silala",
+  "SD Negeri Nokarwek",
+  "SDI Nusikun",
+  "SDI Tini",
+  "SDI Wekatimun",
+  "SDK Nualain 1",
+  "SDK Nualain II",
+  "SDK Nuawain 1",
+  "Sekolah Dasar Katolik St. Fransiskus Xaverius Sesekoe",
+  "Sekolah Dasar Negeri Onaboi",
+  "SMA Hati Tersuci Maria",
+  "SMA Negeri 1 Tasifeto Barat",
+  "SMK Kesehatan Yayasan Cartintes Atambua",
+  "SMP N 1 Atambua",
+  "SMP Negeri 2 Atambua",
+  "SMP Negeri Kimbana",
+  "SMP Negeri Lasiolat",
+  "SMP Negeri Umanen",
+  "SMP SWASTA Nela",
+  "SMPK St. Petrus Dualilu Atapupu",
+  "SMPN Rinbesihat",
+  "SD Hati Tersuci Maria",
+  "SD Negeri Turiskain",
+  "SDI Asulait",
+  "SDI Derok",
+  "SDI Halibesin",
+  "SDK Fatubenao",
+  "SDK Nela",
+  "SDK Obokin",
+  "SMK Negeri Raihat",
+  "SMP Hati Tersuci Maria",
+  "SMP Negeri 1 Turiskan",
+  "SMP Negeri Raimanuk",
+  "SD Katolik Vabera",
+  "SD Wehor",
+  "SDK Motabuik",
+  "SMA Katolik Surya Atambua",
+  "SMP Don Bosco"
+ ],
+ "bank": [
+  "BTPN",
+  "BRI",
+  "Bank Rakyat Indonesia",
+  "Bank NTT",
+  "Bank BRI"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Kopi/Kelapa muda/Jus buah",
+  "Pelita Bakery",
+  "Solusi cafe"
+ ],
+ "supermarket": [
+  "Atambua Plaza"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara A. A. Bere Tallo",
+  "Buses to Kupang",
+  "Terminal Naresa",
+  "Terminal Penumpang Pelabuhan Teluk Gurita",
+  "Pelabuhan Pendaratan Ikan Atap",
+  "Terminal Pembantu Fatubenao"
+ ],
+ "pabrik": [
+  "PLN Sesekoe"
+ ],
+ "sarana_olahraga": [
+  "Gor Rai Belu"
+ ],
+ "tempat_ibadah_besar": [
+  "Gereja Katedral Atambua",
+  "Masjid Raya Al-Mujahidin"
+ ]
 }

@@ -251,6 +251,108 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Tapanuli_Selatan",
     "catatan": ""
    }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Tapanuli_Selatan",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Torsibohinai"
+ ],
+ "gedung_pemerintah": [
+  "DINAS PERTANIAN DAERAH",
+  "Kantor Urusan Agama Kecamatan Sayurmatinggi",
+  "Kantor Lurah Baringin"
+ ],
+ "rumah_sakit": [
+  "RS Bhayangkara Tk. IV Batangtoru",
+  "RS Umum Daerah Tapanuli Selatan",
+  "RS Umum Daerah Pintu Padang",
+  "Puskesmas Huraba"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "MTsN 4 Tapanuli Selatan",
+  "SD Negeri 10031 Palsabolas",
+  "SD Negeri 101102 Sipange",
+  "SD Negeri 101116 Bange",
+  "SD Negeri 101239 Hutaimbaru",
+  "SDN 100109 Panobasan",
+  "SMP Negeri 1 Angkola Timur",
+  "SMP Negeri 4 Sipirok",
+  "SD Negeri 100102 Panobasan",
+  "SD Negeri 101104 Silaiya",
+  "SDN 101105 Sayurmatinggi",
+  "Pondok Pesantren Adawiyah Al Baqi",
+  "SDN 100714 Huta Godang",
+  "SDN 100716 Batuhoring"
+ ],
+ "bank": [
+  "Bank Sumut"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Roda Baru",
+  "rumah makan",
+  "Rumah Makan Berlian",
+  "Rumah Makan Keluarga Pargarutan"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Raya ar-Rahman"
+ ]
 }

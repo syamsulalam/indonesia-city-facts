@@ -251,6 +251,410 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Batang",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_gedung_tertinggi_di_Jawa_Tengah",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "menara_gedung_tinggi": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_gedung_tertinggi_di_Jawa_Tengah",
+    "catatan": ""
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_gedung_tertinggi_di_Jawa_Tengah",
+    "catatan": ""
+   },
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Batang",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pertemuan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Bukit Tentrem Surodadi"
+ ],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Pusat Rifa'iyah",
+  "Gedung Wanita Kabupaten Batang",
+  "Kantor Pemasaran KIT Batang",
+  "Warung"
+ ],
+ "apartemen": [
+  "Tower 1",
+  "Tower 10",
+  "Tower 2",
+  "Tower 3",
+  "Tower 4",
+  "Tower 5",
+  "Tower 6",
+  "Tower 7",
+  "Tower 8",
+  "Tower 9"
+ ],
+ "menara_gedung_tinggi": [
+  "Menara Sembung"
+ ],
+ "hotel": [
+  "Hotel Sendang Sari",
+  "Hotel Arowana"
+ ],
+ "gedung_pemerintah": [
+  "Balai Desa Subah",
+  "Kantor Kecamatan Banyuputih",
+  "Kecamatan Limpung",
+  "Badan Penanggulangan Bencana Daerah Kab. Batang",
+  "Kantor Kecamatan Bandar",
+  "Kantor Pelayanan Pajak Pratama Batang",
+  "Pendopo Kabupaten Batang",
+  "Badan Kepegawaian Daerah Kabupaten Batang",
+  "Badan Pengelolaan Keuangan Pendapatan Dan Aset Daerah Kabupaten Batang",
+  "Badan Perencanaan Pembangunan Riset Dan Inovasi Daerah Kabupaten Batang",
+  "Balai Desa Kedawung",
+  "Balai Desa Kemiri Timur",
+  "Balai Desa Kuripan",
+  "Dinas Kelautan Perikanan Dan Peternakan Kabupaten Batang",
+  "Dinas Kependudukan Dan Pencatatan Sipil Kabupaten Batang",
+  "Dinas Kesehatan Kabupaten Batang",
+  "Dinas Ketenagakerjaan Kabupaten Batang",
+  "Dinas Komunikasi Dan Informatika Kabupaten Batang",
+  "Dinas Lingkungan Hidup Kabupaten Batang",
+  "Dinas Pangan Dan Pertanian Kabupaten Batang",
+  "Dinas Pariwisata Kepemudaan Dan Olahraga Kabupaten Batang",
+  "Dinas Pekerjaan Umum Dan Penataan Ruang Kabupaten Batang",
+  "Dinas Pemberdayaan Masyarakat Dan Desa Kabupaten Batang",
+  "Dinas Pemberdayaan Perempuan Dan Perlindungan Anak Pengendalian Penduduk Dan Keluarga Berencana Kabupaten Batang",
+  "Dinas Penanaman Modal Dan Pelayanan Terpadu Satu Pintu Kabupaten Batang",
+  "Dinas Pendidikan Dan Kebudayaan Kabupaten Batang",
+  "Dinas Perindustrian Perdagangan Koperasi Dan UKM",
+  "Dinas Perpustakaan Dan Kearsipan Kabupaten Batang",
+  "Dinas Perumahan Rakyat Dan Kawasan Pemukiman Kabupaten Batang",
+  "Gedung Arsip Kabupaten Batang",
+  "Inspektorat Daerah Kabupaten Batang",
+  "Kantor Bupati Batang",
+  "Kantor Kecamatan Pecalungan",
+  "Kantor Kecamatan Subah",
+  "Kantor Pertanahan Kabupaten Batang",
+  "Komisi Pemilihan Umum Kabupaten Batang",
+  "Protokol Dan Komunikasi Pimpinan Kabupaten Batang",
+  "Unit Pengelolaan Pendapatan Daerah Kabupaten Batang",
+  "Balai Desa Gondang",
+  "Balai Desa Kemiri Barat",
+  "Gedung DPRD Kab. Batang",
+  "Kantor Kecamatan Batang",
+  "Kantor Kemeterian Agama Batang",
+  "KUA Batang",
+  "PDAM Batang",
+  "Pemadam Kebakaran"
+ ],
+ "rumah_sakit": [
+  "RS Umum Qim",
+  "RS Umum Daerah Batang",
+  "RS Umum Daerah Limpung",
+  "RS QIM",
+  "Klinik Kesehatan Pak Ansorin",
+  "Puskesmas Gringsing 2",
+  "RSUD Batang",
+  "RSUD Limpung"
+ ],
+ "klinik": [
+  "Puskesmas Banyuputih",
+  "Puskesmas Subah"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SMAN 1 Bandar",
+  "MA NU 01 Banyuputih",
+  "MI Islamiyah Surodadi",
+  "MTs NU 01 Banyuputih",
+  "SMA NU Al-Munawwir Gringsing",
+  "MTs NU 01 Gringsing",
+  "MTs Nurul Huda Banyuputih",
+  "RA Masyitoh Surodadi",
+  "SMK Sekar Bumi Nusantara Gringsing",
+  "TK Mardi Siwi Surodadi",
+  "SMP N 3 Limpung",
+  "SMP Negeri 1 Subah",
+  "SMP Negeri 2 Subah",
+  "SMP Negeri 3 Subah",
+  "MTs Nur Anom Gringsing",
+  "SMK Al-Sya'iriyah Limpung",
+  "SMP NU 01 Limpung",
+  "SMP NU Al-Munawwir Gringsing",
+  "Ponpes An-Nur Surodadi",
+  "SD Negeri Surodadi",
+  "SMK Diponegoro Banyuputih",
+  "SMK Negeri 1 Warungasem ꦱꦩꦏꦤꦼꦒꦼꦫꦶ꧇꧑꧇ꦮꦫꦸꦁꦄꦱꦼꦩ꧀",
+  "SMP Negeri 1 Limpung",
+  "SMP Negeri 2 Gringsing",
+  "MA Darussalam",
+  "MA NU 01 Limpung",
+  "MAN Batang",
+  "MTs Darussalam Kampus 1",
+  "MTs Darussalam Kampus 2",
+  "PAUD Az-Zahra Surodadi",
+  "Paud KB Bina Ceria",
+  "Pondok Pesantren Darussalam Subah",
+  "Ponpes Tahfidzul Quran Darussalam Putri",
+  "PPTQ Putra Darussalam",
+  "SD N Kuripan",
+  "Sd negeri 01 menguneng",
+  "SD Negeri Kalimanggis",
+  "SD Negeri Kauman 03",
+  "SD Negeri Keborangan",
+  "SD Negeri Kedawung 02",
+  "SD Negeri Kedawung 04",
+  "SD Negeri Kemiri 01",
+  "SD Negeri Kemiri 03",
+  "SD Negeri Kemiri 06",
+  "SD Negeri Limpung 02",
+  "SD Negeri Luwung 01",
+  "SD Negeri Proyonanggan 05",
+  "SD Negeri Proyonanggan 09",
+  "SD Negeri Proyonanggan 11",
+  "SD Negeri Proyonanggan 13",
+  "SD Negeri Subah 02",
+  "SD Negeri Subah 04",
+  "SD Negeri Tenggulangharjo",
+  "SDN Kauman 07 Batang",
+  "SMA Bhakti Praja Batang",
+  "SMA Negeri 1 Batang",
+  "SMA Negeri 1 Gringsing",
+  "SMA Negeri 2 Batang",
+  "SMK Bhakti Kencana Subah",
+  "SMK Bhakti Praja 2 Batang",
+  "SMK Darussalam",
+  "SMK Negeri 1 Batang",
+  "SMK Negeri 1 Kandeman",
+  "SMP Islam Subhanah Subah",
+  "SMP Negeri 1 Banyuputih",
+  "SMP Negeri 1 Batang",
+  "SMP Negeri 1 Gringsing",
+  "SMP Negeri 1 Kandeman",
+  "SMP Negeri 1 Tulis",
+  "SMP Negeri 2 Batang",
+  "SMP Negeri 3 Batang",
+  "SMP Negeri 3 Gringsing",
+  "SMP Negeri 4 Batang",
+  "SMP Negeri 5 Batang",
+  "SMP Negeri 6 Batang",
+  "SMP Negeri 7 Batang",
+  "SMP Negeri 8 Batang",
+  "SMP Negeri 9 Batang",
+  "SMP Negeri1 Pecalungan",
+  "TK Cempaka 01 Subah",
+  "TK Negeri Pembina Subah",
+  "TK Pelita 01",
+  "MI Darul Ulum Batang",
+  "SD N Gondang 01",
+  "SD N Gondang 02",
+  "SD N Gondang 03",
+  "SD Negeri Subah 01",
+  "SMA Negeri 1 Subah",
+  "SMP Negeri 4 Satap Reban"
+ ],
+ "bank": [
+  "Bank Negara Indonesia Batang",
+  "Bank Rakyat Indonesia Batang",
+  "Bank Rakyat Indonesia Subah",
+  "Bank Central Asia Batang",
+  "Bank Mandiri Batang"
+ ],
+ "showroom_kendaraan": [
+  "MITDI Subah"
+ ],
+ "restoran_kafe": [
+  "Resto SATE RAJA ENAK 2",
+  "RM Sendang Wungu",
+  "Kopi Kenangan - Batang",
+  "TOMORO Coffee - Batang",
+  "FILLOS Food & Drink",
+  "Spesial Soto Boyolali (SSB) Hj. Hesti - Batang",
+  "Warmindo & Seblak Prasmanan Tugu Desa",
+  "Warung Sate Kelinci & Biawak Pak Nardi"
+ ],
+ "supermarket": [
+  "Indomaret Fresh - Alun Batang",
+  "Swalayan Aneka Jaya Batang"
+ ],
+ "gedung_pertemuan": [
+  "Yuan Adam Center"
+ ],
+ "hub_transportasi": [
+  "Kuripan",
+  "Ujungnegoro",
+  "Batang",
+  "Krengseng",
+  "Plabuan",
+  "Terminal Bus Banyuputih"
+ ],
+ "pabrik": [
+  "PT. Sengon Indah Mas",
+  "CV. Berkah Alam Lestari",
+  "PT Wanho Industries Indonesia",
+  "PT. Cagar Mutu Pratama",
+  "PT. Java Wood Pellet",
+  "PT. Jingxing Weiss Indonesia",
+  "PT. Satyamitra Kemas Lestari. Tbk",
+  "PT. Simone Batang Indonesia",
+  "PT. Surya Jaya Mulya",
+  "PT. CJ Feed and Care Indonesia",
+  "PT. Tawada Healthcare",
+  "PT. Window Shutters Indonesia",
+  "BG 2",
+  "CV. Albasia Karunia Abadi",
+  "Dept Persiapan",
+  "Finishing",
+  "Greyroom",
+  "Gudang Warna",
+  "Merak Jaya Beton",
+  "Packaging",
+  "PT Elecmetal Longteng Indonesia",
+  "PT Rumah Keramik Indonesia",
+  "PT Wavin Manufacturing Indonesia",
+  "PT Yih Quan Footwear Indonesia",
+  "PT. Abadi Jaya Indo Utama",
+  "PT. Ace Medical Products Indonesia",
+  "PT. ADN Wood Batang",
+  "PT. Albasia Batang Sejahtera",
+  "PT. Bahana Bhumiphala Persada",
+  "PT. Crecimiento Industry Indonesia",
+  "PT. Green Wood Perkasa Energy",
+  "PT. Java Wood Industri",
+  "PT. Jayamas Medica Industri, Tbk.",
+  "PT. JJD Outdoor Products Indonesia",
+  "PT. LBM Energi Baru Indonesia Batang",
+  "PT. Musika Purbantara Utama",
+  "PT. Satyamitra Yisong Indonesia",
+  "PT. SEG Solar Manufacturing Indonesia",
+  "PT. Simba Indosnack Makmur",
+  "PT. Sumber Graha Sejahtera Banyuputih (KMD)",
+  "PT. Trax Sumbiri Indo",
+  "PT. Victory Utama Beton - Batching Plant Ready Mix Batang",
+  "Weaving",
+  "PT Bowron Footwear Industry",
+  "PT Indonesia Fullcare Medical",
+  "PT Jaya Sentosa Berkat",
+  "PT Menking New Material Technology Indonesia",
+  "PT Wanxinda Group Indonesia",
+  "PT Widehero Toy Indonesia",
+  "PT Xingxun New Material Technology Indonesia",
+  "PT. Cipta Panel Buana",
+  "PT. Dio Fikar Sejahtera",
+  "PT. Indo Prowell Lestari",
+  "PT. Samator Indo Gas, Tbk.",
+  "PT. Tri Cahaya Purnama Batang",
+  "PT. Unipack Plasindo",
+  "PT.Fondfashion Seamless Garment"
+ ],
+ "sarana_olahraga": [
+  "Stadion Moh. Sarengat"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Darul Muttaqin Batang"
+ ]
 }

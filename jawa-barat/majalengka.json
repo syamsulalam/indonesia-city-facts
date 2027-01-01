@@ -251,6 +251,324 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Majalengka",
     "catatan": ""
    }
+  ],
+  "perumahan_elit": [
+   {
+    "url": "https://metropolitanland.com/en/residential",
+    "catatan": ""
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Majalengka",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [
+  "Metland Kertajati"
+ ],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Stasiun Karantina Ikan Cirebon",
+  "Kantor Pengelola Bendung Rentang",
+  "AL- FAZZA",
+  "Apotek Ambunsari",
+  "Apotek Siti Armilah",
+  "Bhuya Wood Craft",
+  "Blue Cell",
+  "BMCK Kab. Majalengka",
+  "BMKG Stasiun Meteorologi Kelas III Kertajati Majalengka",
+  "Dinas Perdagangan",
+  "Dr. BUdi sp. TB (spesialis tambal ban",
+  "duta sarana",
+  "Gudang Farmasi Dinas Kesehatan",
+  "Home Azhar Kontrakan",
+  "Ika Motor Seection Accu",
+  "Islamic Centre Majalengka",
+  "JNE cabang majalengka",
+  "Kantor DP3AKB",
+  "kaulo potong rambut",
+  "Penyelenggara Bimbingan Urusan Haji",
+  "pin stuff",
+  "PT PLN ( Persero) ULP Majalengka",
+  "Putra Jaya Cafe dan Resto",
+  "Rereongan Sarupi",
+  "Rumah Tahfidz Tanziilul Karim",
+  "saung kuring cell",
+  "Sekretariat Daerah Majalengka",
+  "sinar media",
+  "Toko Online Reni Jaya Majalengka",
+  "warung Al- Mira",
+  "Warung dan bensin nek mimin"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Puri Elsas",
+  "Kolonial Guest House",
+  "Hotel Horison",
+  "hotel putrajaya",
+  "Noni Hotel Syariah"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Kepala Desa Palasah",
+  "KANTOR DESA GELOK MULYA",
+  "KANTOR DESA SINDANGHAJI",
+  "Pemerintah Desa Banjaran",
+  "Kantor Desa Sinargalih",
+  "Balai Desa Jatiwangi",
+  "Stasiun Karantina Ikan Cirebon",
+  "Balai Desa Jatisura",
+  "Kantor Kepala Desa Wangkelang",
+  "Kantor Camat Dawuan",
+  "Kantorr Kepala Desa Ciranjeng",
+  "Desa Cisambeng",
+  "Kantor DPRD Majalengka"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Cideres",
+  "RS Umum Livasya",
+  "RS Umum Daerah Talaga",
+  "RS Umum Daerah Majalengka",
+  "RS Bedah Budi Kasih",
+  "RS Mitra Plumbon Majalengka",
+  "cideres",
+  "RSUD Cideres",
+  "RSUD Talaga"
+ ],
+ "klinik": [
+  "pustu",
+  "klinik pustu",
+  "Posyandu",
+  "Posyandu Mawar 5",
+  "Posyandu Mawar 2",
+  "Posyandu Model Mawar I",
+  "Puskesmas Jatiwangi"
+ ],
+ "kampus": [
+  "Universitas Majalengka",
+  "Darul Ulum"
+ ],
+ "sekolah": [
+  "SMA Negeri 2 Majalengka",
+  "MTs Al-Hidayah",
+  "SDN 1 PALASAH",
+  "SDN 3 PALASAH",
+  "SDN Sinargalih II",
+  "SDN SINDANGHAJI 1",
+  "SDN SINDANGHAJI 3",
+  "SMKN 1 PALASAH",
+  "SDN CIKEUSIK II",
+  "SMKN 1 Leuwimunding",
+  "SMP DAN SMA AL HIKMAH",
+  "Pondok Diaz",
+  "pondok Pesantren Al Ishlah",
+  "Pondok Pesantren Daarul Ulum Majalengka",
+  "SD SINDANGHAJI 2",
+  "SDN Majalengka Kulon I",
+  "SDN MUNJUL II KEC MAJALENGKA",
+  "SMA Negeri 1 Majalengka",
+  "SMAN 1 Talaga",
+  "SMK Wahana Bhakti",
+  "SMP Negeri 4 Majalengka",
+  "SMPN 1 Sumberjaya",
+  "SMPN 1 Talaga",
+  "SMPN 3 Sumberjaya",
+  "Universitas Majalengka",
+  "UPTD PENDIDIKAN KECAMTAN DAWUAN"
+ ],
+ "bank": [
+  "bank bjb kantor cabang Majalengka",
+  "BNI KCP Majalengka"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Bakso Solo",
+  "Kedai Neng Geulis",
+  "Kyo Space",
+  "Seblak Teh Ucu",
+  "Bakso Legi",
+  "Warung Sate",
+  "ROAKRAK",
+  "Ambet Kasih Coffe",
+  "Aroma Thai tea",
+  "Ayam Goreng Ceu lin",
+  "Bakso Bandara",
+  "blue sky",
+  "Bubur Sop Ayam Kampung Mang Aca",
+  "Chicco Resto Majalengka",
+  "cilok boga rasa",
+  "Dapoer Sosis, Teh Poci & Suplier Cilok",
+  "Dapur Bakso Jeletot",
+  "Deer Coffe",
+  "DKR majalengka",
+  "DNA KUYA",
+  "Empal Gentong mang muad asli khas cirebon",
+  "ES Kelapa & mie Ayam Rezqya Putra",
+  "Es Klapa Muda",
+  "Ikan Laut Bakar Cipta Rasa Mantap",
+  "Javatos Coffe",
+  "Joneng Sejoli",
+  "Juharajuice",
+  "Kedai Es Kelapa Muda Mang Ndul",
+  "kedai ratu",
+  "Kedai SanesKape",
+  "Kepiting Cihuy",
+  "kopi sandaran hati majalengka",
+  "Kue Balok/ Kue Cubit (Om Kopi Majalengka)",
+  "Kupat tahu dan Soto Ayam Karim Pahlawan",
+  "Lotek Bi Yeni",
+  "Magu- Magu Fried Chicken",
+  "marketduatujuh",
+  "Mie Ayam Bakso Mang MIL",
+  "Mie Ayam Hijau Adiba",
+  "mie bakso selera",
+  "mie sp & sate gule H. kuning",
+  "Nasi Uduk Betawi",
+  "Oak's Cafe & Resto",
+  "Pecel Lele dekat Bengkel Indra Motor",
+  "POP Meals",
+  "Retro chicken",
+  "RM Sae Rasa",
+  "RM. Empal Kepala Kambing Ibu Enok",
+  "Rumah KGW",
+  "Rumah Zena",
+  "saung iga satari 13",
+  "saur sepuh",
+  "Surabi Bandung Boga Rasa",
+  "Surti Sari Ayam Goreng dan bakar",
+  "warkop MANG MAMAT",
+  "waroeng mang indra",
+  "Waroeng Netima",
+  "warung bale2",
+  "warung ceker seuhah",
+  "warung dadan uyup",
+  "Warung kopi ibu idah",
+  "Warung Lotek Ceu Enok",
+  "warung MM empal Gentong Mang Darma",
+  "Warung Nasi Moro Rasa Aneka Makanan",
+  "Warung Pasya",
+  "Kedai Artha",
+  "M maksus",
+  "Rocket Chicken",
+  "Warung Kademangan"
+ ],
+ "supermarket": [
+  "Indomaret Fresh",
+  "Fajar Toserba Talaga",
+  "Toserba Yogya Majalengka"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Internasional Jawa Barat Kertajati",
+  "Pangkalan Udara Sugiri Sukani",
+  "Terminal Bantarujeg",
+  "Terminal Cikijing"
+ ],
+ "pabrik": [
+  "CV SRI ARIFA",
+  "Gilingan Padi",
+  "Pb Bata",
+  "Petani Jamur Merang",
+  "Pb. Tahu Anugrah",
+  "Penggergajian Kayu",
+  "PENGGILINGAN BERAS",
+  "Pabrik Gula",
+  "PT. Leetex Garment Indonesia",
+  "HEULEUR H. MAMAN",
+  "Wings Majalengka"
+ ],
+ "sarana_olahraga": [
+  "Lapang Pasir Kopo",
+  "Sirkuit Cibatu",
+  "Gelanggang Generasi Muda Majalengka"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Al Imam Kabupaten Majalengka",
+  "Mesjid Agung Al Imam"
+ ]
 }

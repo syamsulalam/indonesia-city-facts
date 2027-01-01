@@ -259,6 +259,381 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Gunungkidul",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Daerah_Istimewa_Yogyakarta",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Griya Logandeng Permai"
+ ],
+ "mall": [
+  "Amigo Wonosari",
+  "Warung Bu Marjo"
+ ],
+ "gedung_perkantoran": [
+  "Toserba Sambipitu",
+  "Balai Dusun Saban",
+  "Kapanewon Rongkop",
+  "Tanjung Inn",
+  "Pasar Playen",
+  "rumah dan cuci motor"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Joglo Wediombo",
+  "Hotel Sansha",
+  "Paradiso Hills",
+  "Wulenpari"
+ ],
+ "gedung_pemerintah": [
+  "Dinas Pekerjaan Umum Perumahan Rakyat dan Kawasan Permukiman",
+  "Kantor Pengadilan Negeri Wonosari",
+  "Balai Desa Wiladeg",
+  "Badan Riset dan Inovasi Nasional (BRIN)",
+  "Balai Desa Hargomulyo",
+  "BP3K Playen",
+  "Dinas Tanaman Pangan dan Hortikultura Gunungkidul",
+  "Kantor Kecamatan Gedangsari",
+  "Badan Pelaksana Penyuluhan dan Ketahanan Pangan",
+  "Balai Desa Pengkol",
+  "Balai Dusun Ngepoh",
+  "Balai Penyuluh Pertanian Rongkop",
+  "Bangsal Sewokoprojo",
+  "Dinas Kehutanan dan Perkebunan Gunungkidul",
+  "Dinas Kesehatan Kabupaten Gunungkidul",
+  "Kalurahan Semugih",
+  "Kantor Kapanewon Purwosari",
+  "Kantor Kementrian Agama Gunungkidul",
+  "Kantor Sementara Koramil Gedangsari",
+  "KUA Gedangsari",
+  "Balai Desa Gading",
+  "Balai Desa Jerukwudel",
+  "Balai Desa Kepek",
+  "Balai Dusun Kenteng",
+  "Balai Kalurahan Siraman",
+  "BAPEDA Gunungkidul",
+  "Dinas Lingkungan Hidup Kabupaten Gunungkidul",
+  "Kantor Desa Giripurwo",
+  "Kantor Desa Serut",
+  "Kecamatan Wonosari",
+  "Lembaga Pembinaan Khusus Anak Kelas II",
+  "UPTD Pendidikan",
+  "Balai Desa Bohol",
+  "Balai Desa Logandeng",
+  "Balai Desa Ngawu",
+  "Balai Dusun Pelem Jepitu",
+  "BPBD Gunungkidul",
+  "BPP Kecamatan Girisubo",
+  "Kantor Desa Bandung",
+  "Kantor DPR Gunungkidul",
+  "Kantor Kecamatan Nglipar",
+  "Kantor Kelurahan Kelor"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Wonosari",
+  "RS Umum Nur Rohmah",
+  "RS Umum Pelita Husada",
+  "RS Umum Panti Rahayu",
+  "RS Umum PKU Muhammadiyah Wonosari",
+  "RS Bethesda Wonosari",
+  "RS Ibu dan Anak Allaudya",
+  "RS Umum Daerah Saptosari",
+  "RS Islam Gunungkidul",
+  "RSUD Wonosari",
+  "ABHIPRAYA CENTER (Biro Psikologi Abhipraya)",
+  "Gedung Stella Maris RS Panti Rahayu",
+  "Puskesmas Giripurwo",
+  "Puskesmas Kecamatan Rongkop",
+  "RS Nurrohmah",
+  "Rumah Sakit Panti Rahayu",
+  "RSU Pelita Husada"
+ ],
+ "klinik": [
+  "Puskesmas",
+  "Puskesmas Wonosari",
+  "Bidan Bandi",
+  "Klinik Bakti Husada",
+  "Markas PMI Gunungkidul",
+  "Bidan Desa",
+  "Puskesmas Gedangsari",
+  "Wizula Medica"
+ ],
+ "kampus": [
+  "Universitas Negeri Yogyakarta Gunungkidul"
+ ],
+ "sekolah": [
+  "SDN Purwodadi Tepus",
+  "SMP Muhammadiyah 2 Tepus",
+  "SMP N 1 Playen",
+  "SD Muhamadiyah Al Mujahidin",
+  "SMA N 1 Wonosari",
+  "SMK 1 Gedangsari",
+  "SMK Maarif Wonosari",
+  "TK ABA Karangmojo",
+  "MTs N Karangmojo",
+  "SD Gedangan",
+  "SD Gedangan 2",
+  "SD JEPITU 1",
+  "SD N Mijahan I",
+  "SD Negeri Karangnongko II",
+  "SD Negeri Pilangrejo",
+  "SD Negeri Sendang Ponjong",
+  "SD Negeri Tileng II",
+  "SDN jatisari I",
+  "SDN Karangwuni I. Rongkop",
+  "SMA Muhammadiyah Wonosari",
+  "SMA N 2 Playen",
+  "SMK Muhammadiyah 2 Playen",
+  "SMK N 1 GIRISUBO",
+  "SMK N 2 Wonosari",
+  "SMK Negeri 1 Nglipar",
+  "TK ABA Gading 3",
+  "MAN Wonosari",
+  "Mts N 9 Gunungkidul",
+  "Pondok darusasholihin",
+  "SD Bendogede",
+  "SD Hargomulyo",
+  "SD Kanisius Beji",
+  "SD KARANGMOJO 1",
+  "SD N Baran 2",
+  "SD N Kerdonmiri 2",
+  "SD N PAKEL",
+  "SD Negeri Petir III",
+  "SD Sayangan",
+  "SD Serut",
+  "SD Siraman",
+  "SD siyono III",
+  "SD Wonosari",
+  "SD Wonosari Baru",
+  "SDN 2 Hargomulyo",
+  "SDN Klampok",
+  "Sekolah Dasar",
+  "SLTP Taman Dewasa",
+  "SMA 2 Wonosari",
+  "SMA N 1 KARANGMOJO",
+  "SMA N 1 Rongkop",
+  "SMA Tanjungsari",
+  "SMK Muhammadiyah Wonosari",
+  "SMK N 1 Wonosari",
+  "SMK Yappi Wonosari",
+  "SMP Muhammadiyan Al Mujahidin",
+  "SMP N 1 Girisubo",
+  "SMP N 1 KARANGMOJO",
+  "SMP N 1 Ponjong",
+  "SMP N 1 Wonosari",
+  "SMP N 2 GIRISUBO",
+  "SMP N 2 Wonosari",
+  "SMP N RONGKOP",
+  "SMP Negeri 1 Purwosari",
+  "SMP Taman Dewasa Petir",
+  "SMPN 2 Playen"
+ ],
+ "bank": [
+  "Bank BDG Gunungkidul",
+  "Bank BPD DIY",
+  "BRI",
+  "Kantor Cabang BRI Wonosari",
+  "Bank BRI Gading",
+  "Bank BRI Paliyan",
+  "Bank BRI Patuk"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Kanca Curhat Snack 🥨 Cafe",
+  "KALIKCA Ayam Geprek & Rice Bowl",
+  "The Angkringan Resto KANATA BEEBAKARANT",
+  "Kopi Kenangan",
+  "Resto HeHa sky view",
+  "Warung HL KopilanbrongkoS",
+  "Kandang Ogut",
+  "Mixue",
+  "Raye Coffee",
+  "Sender",
+  "South Shore",
+  "Timber Coffee",
+  "Haiwang Chinese Food",
+  "Homwok",
+  "Katamata",
+  "Pule",
+  "Aroem Gendhis",
+  "Cething Jawa Tea & Resto",
+  "empat%",
+  "SEBLAK CORNER",
+  "Bakso Urat Kampung Emas",
+  "Belikopi",
+  "Haes Coffee",
+  "Kedai Picpic",
+  "Kuliner Kampung Emas",
+  "Mie Ayam Bakso",
+  "Momoyo",
+  "Nitik Coffee",
+  "Omah Godhong Kelor",
+  "Roetin Caffee",
+  "Roha Coffee Books & Creative Space",
+  "Semesta Coffee",
+  "Zarvé Coffee by Alzara",
+  "Angkringan Pak Siwo",
+  "Ayam Geprek Sa'i",
+  "Bakso Lek No",
+  "Bakso Mie Ayam",
+  "Bakso Mie Ayam Cak Irin",
+  "Bale Ngaso",
+  "Baskom",
+  "Bu Shinta",
+  "Foodtosyntesa",
+  "Griya Dahar Mbah Bagong",
+  "Griya Dhahar",
+  "Kedai Lobster Pak Sis Timang",
+  "Lek Dar",
+  "Lesehan Dinda Dewi",
+  "Lesehan Dua Kembar",
+  "Omah Tabon",
+  "Pawon Alas",
+  "Rest Area Tombo Ngelih",
+  "Rm. Tuah Sayo",
+  "Rocket Chicken",
+  "Rumah Indah",
+  "Rumah Makan Berlian",
+  "SalSari Resto & Cafe",
+  "Sani Rasa",
+  "Sate Kambing",
+  "Sego Berkat",
+  "Soto",
+  "Soto Mbah Prapto",
+  "Teras Coffee Fruit juice",
+  "Un Caffe & Resto",
+  "Warung",
+  "Warung lek karni",
+  "Warung Makan",
+  "Warung Makan Mie Ayam Goreng",
+  "Warung Makan Penyetan",
+  "Warung Makan Trimo Mie Ayam Bakso",
+  "Warung Pecel Lele Mbak Novi",
+  "Warung Simbok",
+  "Warung Sri Agung",
+  "Warungs",
+  "Yu Djum Pusat"
+ ],
+ "supermarket": [
+  "Kompleks Javenir Gunung Kidul",
+  "Warung Kemasan",
+  "Pamela 9 Supermarket",
+  "Toserba Sambipitu",
+  "Sayur, buah dan frozen Mbak Lussy"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Gading",
+  "Terminal Dhaksinarga",
+  "Loket Perahu"
+ ],
+ "pabrik": [
+  "Jenang Barokah"
+ ],
+ "sarana_olahraga": [
+  "Stadion Gelora Handayani"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Al Ikhlas"
+ ]
 }

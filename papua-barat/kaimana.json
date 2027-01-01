@@ -235,6 +235,146 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Kaimana",
     "catatan": ""
    }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Kaimana",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "PASAR BARU KAIMANA"
+ ],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Bicari",
+  "Hotel Grand Kaimana",
+  "Kaimana Beach Hotel"
+ ],
+ "gedung_pemerintah": [
+  "Gedung DPRD Kaimana",
+  "Kantor Bupati Kabupaten Kaimana",
+  "Gedung Pertemuan Krooy",
+  "Balai Kampung Werua"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Kaimana",
+  "BALAI PENGOBATAN ST. MARTINUS",
+  "PUSKESMAS KOTA",
+  "Puskesmas Pembantu",
+  "Rumah Sakit Umum Daerah"
+ ],
+ "klinik": [
+  "Puskesmas Pembantu (PUSTU)"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "Madrasah Ibtidaiyah Negeri Kaimana",
+  "SMP Negeri 2 Kaimana",
+  "SD YPPK St. Fransiskus Kaimana",
+  "SMA Negeri 1 Kaimana",
+  "Pondok Pesantren Hidayatullah Kaimana",
+  "SD Negeri Matoa Kaimana",
+  "SMA Negeri 2 Kaimana",
+  "SMA YPPK ST. THOMAS AQUINO KAIMANA",
+  "SMK Negeri 2 Kaimana",
+  "SD INPRES 2",
+  "SD INPRES Sisir II",
+  "SD Negeri 1 Kaimana",
+  "SD NEGERI JARATI",
+  "SD NEGERI KROOY",
+  "SD Negri Tarwata",
+  "SD Yapis Kaimana",
+  "SD YPK",
+  "SMK YPK EFATA KAIMANA",
+  "SMP NEGERI 1 KAIMANA",
+  "SMP NEGERI 3",
+  "SMP ST. THOMAS AQUINO KAIMANA",
+  "SMP Yapis Kaimana",
+  "SMP YPK"
+ ],
+ "bank": [
+  "Bank Papua Kaimana"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Pujasera Kaimana",
+  "Kopi Janji Jiwa Kaimana",
+  "RM Belia"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Utarom",
+  "Terminal Pasar Baru Kaimana"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "GOR Triton Kaimana",
+  "Stadion Triton"
+ ],
+ "tempat_ibadah_besar": []
 }

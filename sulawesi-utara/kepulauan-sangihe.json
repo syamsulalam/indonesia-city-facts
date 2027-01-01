@@ -219,6 +219,208 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Kepulauan_Sangihe",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Kepulauan_Sangihe",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Apotik Farzana"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Nasional",
+  "Wisma Assalam",
+  "Madina Hotel"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Dinas Pertanian Kabupaten Kepulauan Sangihe",
+  "CLASTER PU SIMUENG",
+  "Kantor Bea cukai",
+  "KANTOR BINA MARGA",
+  "KANTOR BP4K",
+  "Kantor Bupati Kabupaten Kepulauan Sangihe",
+  "Kantor Pembibitan Ikan Laut Kab. Kepulauan Sangihe",
+  "Kantor Perbatasan RI-Filipina",
+  "Pos Imigrasi",
+  "STUDI CENTER SIMUENG",
+  "KANTOR KAPITALAUNG SIMUENG",
+  "KANTOR PELAYANAN PAJAK PRATAMA TAHUNA",
+  "KANTOR PERTANIAN",
+  "KANTOR TPA SANTIAGO",
+  "PENDOPO BALAI DESA NAHA"
+ ],
+ "rumah_sakit": [
+  "RS Umum Liun Kendage",
+  "RS Umum Liung Paduli",
+  "RSUD Liungkendage Tahuna"
+ ],
+ "klinik": [
+  "Puskesdes Beha Baru",
+  "Puskesmas Pembantu Angges",
+  "Pustu Kolongan Mitung",
+  "Polindes Kendahe 1",
+  "Poskesdes Moade",
+  "Puskesmas Kalekube",
+  "Puskesmas Kendahe",
+  "Puskesmas Kuma",
+  "Pos Kesehatan Desa Pempalaraeng",
+  "Puskesmas Pembantu Kampung Lapepahe",
+  "Puskesmas Pembantu Kapitalaung Tariang Lama",
+  "Puskesmas Pembantu Kelurahan Kolongan Beha",
+  "PUSKESMAS PEMBANTU BAHU",
+  "PUSKESMAS PEMBANTU SANTIAGO",
+  "PUSKESMAS SALURANG",
+  "Polindes Talawid",
+  "Polindes Tariang Bru",
+  "Pustu Desa Karatung 1",
+  "Pustu Desa Utaurano",
+  "Pustu Tariang Baru",
+  "Puskesmas Pembantu Kampung Karatung II",
+  "Puskesmas Pembantu Kelurahan Soataloara I",
+  "Puskemas Marore",
+  "PUSKESMAS KALASUGE",
+  "PUSKESMAS PEMBANTU",
+  "PUSKESMAS PEMBANTU KELURAHAN PANANEKENG",
+  "PUSKESMAS PEMBANTU LAINE",
+  "PUSKESMAS PEMBANTU NAHA",
+  "PUSTU SIMUENG"
+ ],
+ "kampus": [
+  "Politeknik Nusa Utara"
+ ],
+ "sekolah": [
+  "SMP Negeri 3 Kolongan Mitung",
+  "MI N 1 Kepulauan Sangihe",
+  "SD Muhammadiyah Tahuna",
+  "SD N Inpres",
+  "SD N Inpres Batulewehe",
+  "SMP Katolik Tahuna",
+  "SMP N 2 Kendahe",
+  "MI Yapist Utaurano",
+  "SDN 2 Marore",
+  "Sekolah Lentera Harapan (SD, SMP, SMA)",
+  "SMA N Marore",
+  "SMA Negeri 1 Tabukan Tengah",
+  "SMK KELAUTAN TABUKAN UTARA",
+  "SMP N 1 Marore",
+  "SMP Negeri 2 Tabukan Tengah",
+  "SD IMPRES KOLONGAN AKEMBAWI",
+  "SD Negeri 1 Tahuna",
+  "SD Negeri 2 Tahuna",
+  "SDG MORIA",
+  "SMP NEGERI 1 TAMAKO"
+ ],
+ "bank": [
+  "Bank Danamon",
+  "Bank BRI",
+  "Bank Dana Raya",
+  "Bank BNI Tahuna",
+  "Bank BRI Tahuna",
+  "BANK Mandiri",
+  "Bank Sulut"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Rumah Makan Tepi Pantai Likuang",
+  "Fish restaurant",
+  "Nice Coffee Shop",
+  "Rumah makan"
+ ],
+ "supermarket": [
+  "Supermarket Megaria"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Naha",
+  "TERMINAL MANENTE",
+  "Terminal Towoe"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Tribun Lapangan Malaesang",
+  "LAPANGAN BOLA KAKI NAHA",
+  "Lapangan Sepak Bola Akengbuala",
+  "Lapangan Sepakbola Bahu",
+  "Lapangan Sepakbola Kalasuge",
+  "LAPANGAN SEPAKBOLA LAINE"
+ ],
+ "tempat_ibadah_besar": []
 }

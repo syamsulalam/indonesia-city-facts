@@ -243,6 +243,205 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Seluma",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Seluma",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Sebelah SMP"
+ ],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Balai Desa Rawa Indah",
+  "Kantor Camat Ilir Talo",
+  "Kantor Camat Semidang Alas",
+  "Kantor Camat Talo",
+  "Kantor Camat Ulu Talo",
+  "Kantor Desa Kampai",
+  "Kantor Desa Kunduran",
+  "Kantor Desa Penago Baru",
+  "Kantor Lurah Kembang Mumpo",
+  "Kantor Lurah Masmambang",
+  "Indomaret Padang Pelasan",
+  "Kantor Camat Semidang Alas Maras"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Arnanda"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Lurah Pasar Tais",
+  "Pos Kamling",
+  "Tempat Pengolahan Sampa 3R",
+  "Kelompok Budidaya Ikan Palua Meradin",
+  "Kantor Desa dan Balai Desa Air Petai",
+  "Badan Pusat Statistik Kabupaten Seluma",
+  "Balai Desa Rawa Indah",
+  "Bappeda Kabupaten Seluma",
+  "Dinas Perikanan Kabupaten Seluma",
+  "Kantor Camat Ilir Talo",
+  "Kantor Camat Semidang Alas",
+  "Kantor Camat Talo",
+  "Kantor Camat Ulu Talo",
+  "Kantor Desa Kampai",
+  "Kantor Desa Kunduran",
+  "Kantor Desa Penago Baru",
+  "Kantor Lurah Kembang Mumpo",
+  "Kantor Lurah Masmambang",
+  "Kantor Pelayanan Terpadu",
+  "Kebun Bibit Desa Gapoktan Sumber Makmur",
+  "Lab Lingkungan Hidup",
+  "Badan Lingkungan Hidup",
+  "Balai Desa",
+  "Balai Desa Kampai",
+  "Balitbang",
+  "Dinas Pertanian Kabupaten Seluma",
+  "Dinas PUPR Kabupaten Seluma",
+  "Inspektorat Daerah",
+  "Kantor Camat Seluma Timur",
+  "Kantor Desa Lubuk Gilang",
+  "Kejaksaan Negeri Seluma",
+  "KesbangPol",
+  "Samsat Kabupaten Seluma",
+  "Seksi Konservasi Wilayah II BKSDA Bengkulu",
+  "Workshop PUPR",
+  "Aula BPBD",
+  "Balai Desa Sukarami",
+  "BKDPSDM",
+  "BPKAD",
+  "BPN Seluma",
+  "BPP Talang Dantuk",
+  "Dinas KB",
+  "Dinas Kesehatan",
+  "Dinas Ketahanan Pangan",
+  "Dinas NakerTrans",
+  "Dinas Pendidikan",
+  "Dinas PMD",
+  "Dinas Sosial",
+  "Disdukcapil",
+  "Diskominfo",
+  "Disperindagkop UKM",
+  "Ex Pol PP Damkar",
+  "Gedung Komisi DPRD",
+  "Gedung Paripurna",
+  "Gedung PU",
+  "Gudang Bumdes Jaya Mandiri",
+  "Gudang Farmasi",
+  "Kantor BPBD",
+  "KANTOR BUPATI SELUMA",
+  "Kantor Camat Seluma",
+  "Kantor Camat Seluma Barat",
+  "Kantor Desa Pasar Ngalam",
+  "Kantor Kemenag Seluma",
+  "Kantor Kepala Desa",
+  "Kantor Kepala Desa Lawang Agung",
+  "Kantor KPU Seluma",
+  "Kantor Lurah Lubuk Lintang",
+  "Kantor Lurah Talang Saling",
+  "Kantor Perpustakaan dan Arsip Daerah",
+  "Sekretariat Dewan",
+  "Sekretariat Kabupaten"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Tais Kabupaten Seluma",
+  "Rumah Sakit Umum Daerah Tais"
+ ],
+ "klinik": [
+  "Puskesmas Padang Mumpo",
+  "Puskesmas Tais",
+  "Polindes",
+  "Puskesmas Pembantu"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "MIN 6 Seluma",
+  "MTs Negeri 3 Seluma",
+  "SDN 62 Seluma",
+  "SMK Negeri 5 Seluma",
+  "SMAN 3 Seluma",
+  "SMAN 5 Seluma",
+  "SDN 143 Seluma",
+  "SD Negeri 88 Seluma",
+  "SDN 09 Seluma",
+  "Madrasah Diniyah Awaliyah Seluma",
+  "MIN 5 seluma",
+  "PAUD Ananda",
+  "SD N 35 Seluma",
+  "SDN 56 Seluma",
+  "SMUN 1 Seluma"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "KKN UGM BKU02 cafe",
+  "Rumah Makan Mak Pono",
+  "Minang Sayo",
+  "RM Serawai"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Kota Agung"
+ ]
 }

@@ -211,6 +211,110 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Pulang_Pisau",
     "catatan": ""
    }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kalimantan_Tengah",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "Kantor Desa Bukit Rawi",
+  "Kantor Desa Henda",
+  "Kantor Desa Petuk Liti",
+  "Kantor Desa Garung",
+  "Kantor Desa Mantaren II",
+  "Kantor Desa Mintin",
+  "Kantor Desa Pahawan",
+  "Kantor Desa Sigi",
+  "Kantor Desa Tahawa",
+  "Kantor Kecamatan Kahayan Hilir",
+  "Kantor Kecamatan Kahayan Tengah",
+  "Kantor Kelurahan Pulang Pisau",
+  "Kantor Desa Tanjung Perawan",
+  "Kantor Pertanahan Kabupaten Pulang Pisau"
+ ],
+ "rumah_sakit": [
+  "RSUD Pulang Pisau",
+  "RSJ Kalawa Atei",
+  "Rumah Sakit Jiwa Kalawa Atei"
+ ],
+ "klinik": [
+  "Puskesmas Pembantu Garung",
+  "Poskesdes Sigi",
+  "Puskesmas Jabiren"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SD Negeri Henda 1",
+  "SD Negeri Mintin 3",
+  "SMA Negeri 2 Kahayan Tengah",
+  "SMP Negeri 2 Kahayan Hilir",
+  "SD Negeri Petuk Liti 1",
+  "SD Negeri Sigi 1",
+  "SD Negeri Trisari 3",
+  "SMA Negeri 1 Jabiren Raya",
+  "SMP Negeri 1 Jabiren Raya",
+  "SMP Negeri 4 Kahayan Hilir",
+  "SMP Negeri Satu Atap 1 Jabiren Raya",
+  "SMA Negeri 1 Kahayan Tengah",
+  "SD Negeri Penda Barania 1",
+  "SMA PGRI Pulang Pisau",
+  "SMK Karya"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [],
+ "pabrik": [
+  "storage"
+ ],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Al-Jabir"
+ ]
 }

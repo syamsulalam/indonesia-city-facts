@@ -243,6 +243,272 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Belitung",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Belitung",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Edelpark"
+ ],
+ "mall": [
+  "Batara Department Store"
+ ],
+ "gedung_perkantoran": [
+  "Kantor Kepala Desa Dukong"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "DK Belstar Hotel Belitung",
+  "Fairfield by Marriott Belitung",
+  "Belitong Inn",
+  "Bahamas Resort & Hotel",
+  "Billiton Hotel & Club",
+  "Hotel Grand Hatika",
+  "Hotel Lux Melati",
+  "Hotel Martani",
+  "Hotel Pondok Impian 2",
+  "Sheraton Belitung Resort",
+  "Arumdalu Resort & Hotel",
+  "Central City Hotel",
+  "Tanjung Tinggi Cottages",
+  "BW Inn",
+  "BW Suite Hotel",
+  "Fairfield by Marriot Belitung",
+  "Golden Tulip",
+  "Grand Orion Hotel",
+  "Grand Puncak Hotel",
+  "Havana Mutiara Hotel",
+  "Hotel Bunga Pantai",
+  "Hotel Mustika",
+  "Pandan Inn",
+  "Penginapan Eka Inn",
+  "Rahat Icon Hotel",
+  "Swiss-BelResort"
+ ],
+ "gedung_pemerintah": [
+  "DINAS Perikanan",
+  "Kantor Lurah Kota",
+  "Dinas Pendidikan dan Kebudayaan",
+  "Kodim 0414 Belitung",
+  "Kantor Kepala Desa Dukong",
+  "PLN Pelayanan Teknik",
+  "Gedung Nasional ( GENAS)",
+  "Kantor Kepala Desa Air Saga",
+  "Badan Pengawas Obat dan Makanan di Belitung",
+  "Badan Pengelolaan Keuangan dan Aset Daerah Kabupaten Belitung",
+  "Balai Karantina Pertanian",
+  "Basarnas",
+  "Bea Cukai Tanjung Pandan",
+  "Belitong Geopark Information Center",
+  "BNN Kabupaten Belitung",
+  "BPJS Ketenagakerjaan",
+  "Coastal Radio Station",
+  "Dinas Kependudukan dan Catatan Sipil",
+  "Dinas Kesehatan Kabupaten Belitung",
+  "Dinas Pariwisata",
+  "KANTOR CAMAT MEMBALONG",
+  "Kantor Desa Tanjong Tinggi",
+  "Kantor Kesehatan Pelabuhan",
+  "Kantor Lurah Kampong Damai",
+  "Kantor Lurah Lesung Batang",
+  "Kantor Lurah Parit",
+  "Kementrian Perhubungan Dirjen Perhubungan Laut",
+  "Palang Merah Indonesia Kabupaten Belitung",
+  "PDAM Tirta Batu Mentas",
+  "Public Safety Center (PSC) 119",
+  "UPT Laboratorium Lingkungan"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah dr. H. Marsidi Judono",
+  "RS Umum Almah",
+  "PUSKESMAS TANJUNG PANDAN",
+  "Klinik Utama Bakti Timah",
+  "RSUD H.M. JUDONO"
+ ],
+ "klinik": [
+  "Klinik Karunia",
+  "Puskesmas Air Saga",
+  "Puskesmas Mampu Salin",
+  "Puskesmas Perawas"
+ ],
+ "kampus": [
+  "SDN 35 Dukong-Pilang"
+ ],
+ "sekolah": [
+  "SDN 23 Tanjung Pandan",
+  "SD Negeri 42 Tanjung Pandan",
+  "SD Negeri 43 Tanjungpandan",
+  "SMA Negeri 1 Tanjungpandan",
+  "SMA Negeri 2 Tanjungpandan",
+  "SMK Negeri 1 Tanjungpandan",
+  "SD Negeri 1 Tanjung Pandan",
+  "SD Negeri 9 Tanjung Pandan",
+  "SDN 5 Tanjung Pandan",
+  "SMA N 1 MEMBALONG",
+  "SMP Negeri 1 Tanjung Pandan",
+  "TK PEMBINA MEMBALONG"
+ ],
+ "bank": [
+  "Bank Mandiri",
+  "BNI",
+  "BRI",
+  "Bank Syariah Indonesia",
+  "Bank BCA",
+  "Bank Muamalat",
+  "Bank Sinarmas",
+  "Bank Sumselbabel",
+  "BPR Ukabima Lestari",
+  "BTN",
+  "Panin Bank"
+ ],
+ "showroom_kendaraan": [
+  "Isuzu & Daihatsu"
+ ],
+ "restoran_kafe": [
+  "House of Mangala",
+  "Berage Restaurant",
+  "Kopi Bang Odjiee",
+  "Makanan Padang",
+  "Warung Kopi Ake",
+  "Be-Tige (big choice of local dishes)",
+  "CAVE SENANG",
+  "Kedai Mak Jannah",
+  "Pizza Hut",
+  "Nelayan Seafood",
+  "Restoran Thai Fa",
+  "Bubur Ayam Mba Rara",
+  "Masakan Khas Belitung",
+  "Pondok Nelayan",
+  "RM Bunga Tanjung (Makanan Padang)",
+  "B Fun",
+  "Bu Tini Masakan Jawa",
+  "Cumi Bambu",
+  "Gimo cafe",
+  "Hola Amigo",
+  "Kedai Titin",
+  "Kong Djie Coffee",
+  "Kopi Kong Djie",
+  "Kumintang",
+  "Lanun Resto",
+  "Loca Loco Caffee",
+  "Mie Belitung Atep",
+  "Pandan House Restaurant",
+  "Super Wang Hotpot and Restro",
+  "Teh Daun Gaharu",
+  "Teluk Gembura Resto",
+  "Tomoro Coffee",
+  "Warung 118"
+ ],
+ "supermarket": [
+  "Nagamart",
+  "Puncak Supermarket",
+  "Asoka",
+  "Asoka Shopping Center"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara H.A.S. Hanandjoeddin",
+  "Tanjung Pandan (Belitung)",
+  "Tanjung Pandan Bus Station",
+  "Terminal Penumpang"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Al-Mabrur"
+ ]
 }

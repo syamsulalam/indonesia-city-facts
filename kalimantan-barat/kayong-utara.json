@@ -259,6 +259,100 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Kayong_Utara",
     "catatan": ""
    }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Kayong_Utara",
+    "catatan": ""
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "LPPL Radio Kayong Utara",
+  "Kantor Kecamatan Pulau Maya",
+  "Kantor Desa Satai Lestari",
+  "Kantor Bupati Kayong Utara"
+ ],
+ "rumah_sakit": [
+  "RSUD Sultan Muhammad Jamaludin I"
+ ],
+ "klinik": [
+  "Klinik Alam Sehat Lestari (ASRI)",
+  "Puskesmas Pulau Kumbang",
+  "Puskesmas Teluk Batang",
+  "Puskesmas Sukadana"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SMP N 3 SEPONTI",
+  "SDN Pulau Kumbang",
+  "SMA N 2 SIMPANG HILIR",
+  "SMP PGRI 01 Pulau Kumbang",
+  "SDN 1 Teluk Batang",
+  "SDN Laut Pulau Kumbang"
+ ],
+ "bank": [
+  "Bank BRI",
+  "Bank KALBAR Teluk Batang",
+  "BRI Teluk Batang"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Warung Rejeki",
+  "Bakso Podomoro",
+  "Lamongan Simpang Tugu"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Sukadana",
+  "Terminal Teluk Batang",
+  "Penyebrangan"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

@@ -227,6 +227,399 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Muara_Enim",
     "catatan": ""
    }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "menara_gedung_tinggi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Muara_Enim",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "Indomaret Simpang Metur",
+  "Indomaret Beringin",
+  "Maya Motor"
+ ],
+ "gedung_perkantoran": [
+  "Central Control Room - CCR",
+  "Pasar Baru",
+  "Kantor Camat Semende Darat Laut",
+  "Terminal Bantingan"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [
+  "Balitas"
+ ],
+ "hotel": [
+  "The Melio Enim Hotel"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Camat Lubai Ulu",
+  "Kantor Lurah Pasar Tanjung Enim",
+  "Pengadilan Agama Muara Enim",
+  "Kantor Kepala Desa Karang Agung",
+  "Kantor Kepala Desa Lecah",
+  "Kantor Camat Lubai",
+  "Kantor Desa Lingga",
+  "Kantor Desa Tegal Rejo",
+  "Kantor Kepala Desa Karang Sari",
+  "Kantor Kepala Desa Sumber Asri",
+  "kantor pemda",
+  "Pemda Muara Enim",
+  "Kantor Camat Gelumbang",
+  "Kantor Kecamatan Muara Enim"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah dr. H. M. Rabain Muara Enim",
+  "RS Umum Daerah Semende Darat Laut",
+  "RS Umum Daerah Gelumbang",
+  "RS Umum Trijaya Medical Center",
+  "RS Umum Bukit Asam Medika",
+  "RS Ibu dan Anak Karunia Indah Medika",
+  "RS Umum Daerah Lubai Ulu",
+  "RSUD LUBAI ULU",
+  "RS Bukit Asam Medika",
+  "RS UD Moh Rabain Muara Enim",
+  "RSUD Gelumbang",
+  "PUSKESMAS GELUMBANG",
+  "Puskesmas Tanjung Enim",
+  "RSUD PRATAMA GLB"
+ ],
+ "klinik": [
+  "PUSKESMAS SUMBER MULIA",
+  "Puskesmas Muara Enim",
+  "Bidan Yuni",
+  "Puskesmas Desa Lecah",
+  "Puskesmas Desa Menanti",
+  "Puskesmas Karang Agung",
+  "Puskesmas Prabu Menang",
+  "Klinik Aslam",
+  "Klinik Bidan Yuyun"
+ ],
+ "kampus": [
+  "SD N 1 Gelumbang",
+  "SD N 2 Gelumbang",
+  "SMN 1 Gelumbang",
+  "SMP N 1 Gelumbang"
+ ],
+ "sekolah": [
+  "SD Negeri 11 Tanjung Agung",
+  "SMPN 1 Panang Enim",
+  "SMAN 1 LUBAI ULU",
+  "SMP NEGERI 1 LUBAI ULU",
+  "SMP PGRI KARANG AGUNG",
+  "MTS ABDUL RAHMAN",
+  "SDN 1 - 2 Lubai Ulu",
+  "SDN 11 LUBAI ULU",
+  "SDN 3/18 LUBAI ULU",
+  "SMP NEGERI 2 LUBAI ULU",
+  "SDN 17 Lawang Kidul",
+  "SDN 8 Lubai ulu",
+  "Ponpes Dhiya' Ussalaf",
+  "SDN 4/16 Lubai Ulu",
+  "SDN 5 Lubai Ulu",
+  "SDN 6 Lubai Ulu",
+  "SDN 7 Lubai Ulu",
+  "SMKN 1 Lubai Ulu",
+  "SMPN 3 Lubai Ulu",
+  "MI IT Izzatul Haq",
+  "SDN 10 Lubai Ulu",
+  "SDN 13 Lubai Ulu",
+  "SDN 15 Lubai Ulu",
+  "SDN 20 Lawang Kidul",
+  "SDN 9 Lubai Ulu",
+  "SMP Muhammadiyyah Tanjung Enim",
+  "SMPN 1 Lawang Kidul",
+  "SMPN 1 Lubai",
+  "SMPN 5 Lubai Ulu",
+  "SD/SMP Xaverius",
+  "SDN 1 Lawang Kidul",
+  "SDN 10 Lawang Kidul",
+  "SDN 12 Lawang Kidul",
+  "SDN 13 Lawang Kidul",
+  "SDN 14 Lubai Ulu",
+  "SDN 15 Lawang Kidul",
+  "SDN 16 Lawang Kidul",
+  "SDN 18 Lawang Kidul",
+  "SDN 19 Lawang Kidul",
+  "SDN 2 Lawang Kidul",
+  "SDN 21 Lawang Kidul",
+  "SDN 23 Lawang Kidul",
+  "SDN 24 Lawang Kidul",
+  "SDN 25 Lawang Kidul",
+  "SDN 26 Lawang Kidul",
+  "SDN 3 Lawang Kidul",
+  "SDN 4 Lawang Kidul",
+  "SDN 5 Lawang Kidul",
+  "SDN 6 Lawang Kidul",
+  "SDN 7 Lawang Kidul",
+  "SDN 8 Lawang Kidul",
+  "SMA N 1 GELUMBANG",
+  "SMA PGRI GELUMBANG",
+  "SMA PTBA",
+  "SMK Bina Mulya",
+  "SMK Mutiara",
+  "SMK PTBA",
+  "SMP Bina Mulya",
+  "SMP Sukacita",
+  "SMP YPITR",
+  "SMPN 2 GELUMBANG",
+  "SMPN 2 Lawang Kidul",
+  "SMPN 4 Lubai Ulu",
+  "TK Antrasita"
+ ],
+ "bank": [
+  "Bank BRI Cabang Beringin",
+  "BNI",
+  "BRI",
+  "Bank Mandiri",
+  "Permata Finance Posko Metur",
+  "bank BRI Gelumbang"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Tahu Bakso Tanjung Enim",
+  "Warung Nasi Ibu Djono",
+  "Anugrah Cafe",
+  "Bakso & Mie Ayam",
+  "Bakso & Mie Ayam Pak Man",
+  "Barokah Pecel Lele",
+  "Mie Ayam Parahiyangan",
+  "Pecel Lele & Ayam Penyet Bude Emi",
+  "Pecel Lele Griyo Kulo",
+  "RM Sari Minang",
+  "RM Siang Malam",
+  "RM Siang Malam METUR",
+  "RM VI-AN",
+  "Sate Kuburan Karang Agung",
+  "Warung Kopi Uni ALA KADAR",
+  "Warung Makan Lesehan Bale Ayu",
+  "Warung Nasi Arya",
+  "Warung Nasi Soto Babat & Tong Seng Bu Yati",
+  "Bakso 88",
+  "Bakso Pandean",
+  "Mbah Gelung",
+  "RM Lestari",
+  "RM Minang Baru",
+  "RM Pecel Lele Mas Gembul",
+  "RM Sari Mulyo",
+  "RM Yakin",
+  "Simpang III TJ",
+  "Warung Mbah Punjul",
+  "ABG STREET",
+  "Bakso Anggrek Jaya",
+  "Kedai Kepiting",
+  "Kopi Bubuk",
+  "Lingzhi Coffee",
+  "Seafood Gebyar",
+  "Warung Basenglah",
+  "Warung Duri Lestari",
+  "Warung Srikandi",
+  "Arimbi Kitchen Muara Enim",
+  "Bakso & Pecel Lele Dugem",
+  "Bakso kayangan",
+  "Bakso Mawar Jaya Karang Endah",
+  "Bakso Mie Ayam Pak De",
+  "Bakso Pad De",
+  "Bakso Rahmat",
+  "Bakso Sahri",
+  "Bakso SR",
+  "Bakso Tresno",
+  "Cafe Aurora",
+  "Cat Man Vape Cafe",
+  "Ceritanya Angkringan",
+  "Dapur Camperik",
+  "Dapur Eva Catering",
+  "Dapur Nenek Terima",
+  "Holly Tea Gelumbang",
+  "Katering Berkah",
+  "Mama Cimo",
+  "Martabak Pak De",
+  "Mie Ayam Bakso",
+  "Mie Ayam Ce Meihua",
+  "Miso Pe'i",
+  "Nasi Goreng Upin Ipin",
+  "Pecel Lele Kak Sidiq",
+  "Pecel Lele Mas Agus",
+  "Pempek Enak'O",
+  "Pempek Muiia",
+  "Pempek Nyai",
+  "Pindang Kopek Icha",
+  "Pondok Makan Ayam Bakar Ayam Penyet",
+  "RM Bagong Rawon",
+  "RM Pak Agus",
+  "RM Suseno Mareko",
+  "Rumah Kulit Lumpia",
+  "Rumah Makan Sumbar Baru 2",
+  "Rumah Makan Tiga Putri",
+  "Sate Goyang Lidah",
+  "Sate Madura",
+  "Sate Madura Cak Yon",
+  "Sel Sel Cheese Tea",
+  "Serba 10 Dewa Car Wash",
+  "Serba 10.000 KETEMU LAGI",
+  "Sop Kaki Kambing",
+  "Talang Gabus",
+  "Thai Tea 555",
+  "Thaitea Muara Enim",
+  "Waroenk Bagoest 1",
+  "Waroenk makan Bude",
+  "Warun Lezat Cak Evi",
+  "Warung Kampoenk",
+  "Warung Kuliner",
+  "Warung Makan Duo Putri",
+  "Warung Makan Maknyuss",
+  "wArung Makan Podomoro",
+  "Warung mbak mira",
+  "Warung Mediting",
+  "Warung Nasi Mama Revin",
+  "Warung Nasi Murah",
+  "Warung Nasi Uduk",
+  "Warung Nasi Uduk Lontong Sayur",
+  "Warung Pecel Lele 3 Saudara",
+  "Wong Lamo Drink"
+ ],
+ "supermarket": [
+  "Indomaret Tegal Rejo",
+  "Indomaret Mandala",
+  "Galeri Ucii",
+  "Indomaret Karang Asem",
+  "Konter Pulsa Aldo",
+  "Putra Kembar",
+  "TELE GELUMBANG",
+  "Tembakau Kito",
+  "Toko Aza MN 2",
+  "TOKO RUMAH BARANG FURNITURE",
+  "Toko Suci",
+  "Toko Yuli"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Muara Enim",
+  "Air Asam",
+  "Belimbing Pendopo",
+  "Glumbang",
+  "Gunung Megang",
+  "Karangenda",
+  "Kotabaru",
+  "Lembak",
+  "Muara Gula",
+  "Niru",
+  "Penanggiran",
+  "Serdang",
+  "Tanjung Enim Baru",
+  "Ujan Mas",
+  "Pagergunung",
+  "Terminal Bus Muara Enim"
+ ],
+ "pabrik": [
+  "TLS I",
+  "TLS II",
+  "TLS III",
+  "TLS IV",
+  "TLS V",
+  "Lumut Balai Geothermal Power Plant"
+ ],
+ "sarana_olahraga": [
+  "Lapangan Golf PTBA"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Karang Agung"
+ ]
 }

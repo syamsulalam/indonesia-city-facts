@@ -259,6 +259,507 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Maros",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Maros",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pertemuan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Pattene Alliri Park",
+  "Pesona Pelangi Residence",
+  "Perumahan Maros Regency"
+ ],
+ "mall": [
+  "Plaza Maros",
+  "Grand Mall"
+ ],
+ "gedung_perkantoran": [
+  "Indomaret",
+  "SD 125 Marampesu",
+  "SDN 243 BARUGA",
+  "Kantor Polisi Kehutanan",
+  "indomaret maccopa",
+  "ONEAL",
+  "PEMBUATAN NISAN DAN MEUBEL",
+  "PT PUTRA SARANA MANDIRI",
+  "ROTI MAROS SANGGALEA",
+  "TOKO CRISNA JAYA",
+  "UD CRISNA JAYA",
+  "USAHA MEUBEL DAN PEMBUATAN BATU NISAN"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Eco Lodge",
+  "Hotel Darma Nusantara",
+  "Ibis Hotel",
+  "OYO 2704 Hotel Sultan Hasanuddin Transit 2 Makassar",
+  "Urbanview hotel Eropa Maros"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Desa A'bulosi Batang",
+  "KANTOR DESA ALATENGAE",
+  "GEDUNG SERBAGUNA MITRA JAYA",
+  "KANTOR DESA BARUGA",
+  "Kantor Desa Boto Lemoangan",
+  "Kantor Desa Tanete",
+  "Kantor Lurah Hasanuddin",
+  "Kantor RW 02 Tompoballang",
+  "VILLA PT SEMEN BOSOWA",
+  "BKKBN Simbang",
+  "GEDUNG PERTEMUAN PT SEMEN BOSOWA",
+  "Kantor Camat Simbang",
+  "KANTOR DESA BONTO MATENE",
+  "KANTOR DESA MINASA BAJI",
+  "Kantor Desa Tukamasea",
+  "Kantor Kecamatan Bontoa",
+  "Kantor Kelurahan Mattiro Deceng",
+  "UPT BPP Simbang",
+  "KANTOR DESA JANETAESA",
+  "UPT Dinas Sosial Makkareso Bantimurung",
+  "Kantor Kelurahan Turikale",
+  "Kantor Bupati Maros",
+  "Kantor Desa Bonto Talasa",
+  "Kantor Desa Simbang",
+  "Kantor Kecamatan Lau",
+  "Kantor Kecamatan Mandai",
+  "Kantor kecamatan Turikale",
+  "KANTOR KELURAHAN ADATONGENG",
+  "Kantor Kelurahan Maccini Baji",
+  "Kantor Kelurahan Soreang",
+  "Kantor Pengadilan Negeri Maros",
+  "KANTOR RW 1/Rumah",
+  "KANTOR RW 2/Rumah",
+  "Kantor Urusan Agama Kec. Camba",
+  "Makassar Air Traffic Service Center",
+  "UPT Pertanian",
+  "UPT Pil KB",
+  "Aula Kecamatan Tompobulu",
+  "Kantor Baru Kecamatan Tompobulu",
+  "Kantor Camat Tompobulu",
+  "Kantor Desa Bontomanurung",
+  "Kantor Desa Moncongloe",
+  "Kantor Desa Moncongloe Bulu",
+  "Kantor Desa Padaelo",
+  "Kantor Desa Pucak",
+  "Kantor Desa Tompobulu",
+  "Kantor Kecamatan Moncongloe",
+  "Kantor Lurah Baju Bodoa",
+  "Kantor Lurah Raya",
+  "Balai Proteksi Tanaman Pangan & Holtikutura",
+  "Kantor Desa Tenrigangkae",
+  "Kantor Pertanahan Kabupaten Maros"
+ ],
+ "rumah_sakit": [
+  "RS TNI AU dr. Dody Sardjoto",
+  "RS Umum Daerah dr. La Palaloi",
+  "Puskesmas Tompobulu",
+  "Rumah Sakit Angkatan Udara dr. Dody Sardjoto",
+  "Rumah Sakit Umum Daerah Camba",
+  "Puskesmas Mandai",
+  "Pustu Bonto Somba",
+  "RSUD SALEWANGANG"
+ ],
+ "klinik": [
+  "POSKESDES BAWALANGIRI/POSYANDU SEJAHTERA",
+  "POSYANDU ANGGREK",
+  "POSYANDU PRIMA",
+  "Puskesmas Majannang",
+  "Puskesmas Melati Marampesu",
+  "Puskesmas Pasandang",
+  "Poasyandu Mekarwangi",
+  "Puskesdes",
+  "PUSKESDES ALATENGAE",
+  "PUSTU",
+  "Pustu Bontomanurung",
+  "POLINDES NURUL IHSAN",
+  "Poskesdes",
+  "Poskeskel",
+  "Posyandu Angkasa",
+  "POSYANDU KAMPALA",
+  "Posyandu Lestari",
+  "Posyandu Mawar Kalbbirang",
+  "Posyandu Mekar",
+  "Posyandu Nusantara",
+  "Posyandu Rampe Baji",
+  "PUSKESDES BONTO MATENE",
+  "Puskesmas Bontoa",
+  "Puskesmas Simbang",
+  "Poskesdes Tanete",
+  "Puskesmas Bantimurung",
+  "Bekas Puskemas Marusu",
+  "Puskesmas Cenrana",
+  "Puskesmas Kecamatan Turikale",
+  "Puskesmas Turikale",
+  "Klinik Kimia Farma",
+  "Poliklinik Tompobulu",
+  "Poskesdes Mattoangin",
+  "Posyandu Aloro",
+  "Posyandu Amssangeng",
+  "Posyandu Anggrek III",
+  "Posyandu Banyo",
+  "Posyandu Dahlia",
+  "Posyandu Dahlia (kena banjir)",
+  "Posyandu Dusun Bonto Paddingin",
+  "Posyandu Kamboja",
+  "Posyandu Kp. Balang-Balang",
+  "Posyandu Kp. Bonto",
+  "Posyandu Latulip",
+  "Posyandu Leang - Leang",
+  "Posyandu Makuring",
+  "Posyandu Manunggal",
+  "Posyandu Mawar",
+  "Posyandu Mawar II",
+  "Posyandu Melati",
+  "Posyandu Melati I",
+  "Posyandu Pandanga",
+  "Posyandu Pccinikang",
+  "Posyandu Pepebulaeang",
+  "Posyandu Rea Rea",
+  "Posyandu Tanalompoa",
+  "Puskesdes Harapan",
+  "Puskesdes Salenrang",
+  "Puskesmas Lau",
+  "Puskesmas Maros Baru",
+  "Puskesmas Mattiro Deceng",
+  "Puskesmas Moncongloe",
+  "Pustu Amarang",
+  "Pustu Bonto Talasa",
+  "Pustu Desa Sambueja",
+  "Pustu Kelurahan Kelurahan Taroada",
+  "PUSTU MINASA BAJI",
+  "Pustu Turikale",
+  "Klinik Drg. Amelia Farida",
+  "KLINIK PT SEMEN BOSOWA",
+  "Polindes Pattene"
+ ],
+ "kampus": [
+  "AKPER YAPENAS",
+  "STIBA",
+  "Universitas Muslim Maros",
+  "Sekolah Tinggi Ilmu Bahasa Arab (STIBA) Makassar",
+  "Akademi Teknik & Keselamatan Penerbangan",
+  "Politeknik Negeri Ujung Pandang (PNUP)"
+ ],
+ "sekolah": [
+  "SMPN 20 Maros (Rawan Banjir)",
+  "SDN 36 TANGAPARANG",
+  "SDN I45 INPRES PAMPANGAN",
+  "SMP NEGERI 141 SATAP",
+  "LOKASI EVAKUASI \\ SD 60",
+  "MTs BARU MAROS",
+  "SDN 105 INPRES ALATENGAE",
+  "SDN 12 PAKALLI",
+  "SDN 209 INPRES GARANTIGA",
+  "SDN 231 INPRES TANAH TEKKO",
+  "SDN 71 INPRES LEMPANGAN",
+  "YAYASAN AL ISLAH (TK, SD, SMP, SMA)",
+  "MA BANTIMURUNG",
+  "MTs BANTIMURUNG",
+  "MTs MDIA SAMARIGA",
+  "SD ALLU",
+  "SD ANGKASAPURA",
+  "SD KADIENG",
+  "SDN 128 INPRES MINASA BAJI",
+  "SDN 162 INPRES KAMPALA",
+  "SDN 166 INPRES MANEMBA",
+  "SDN 189 INPRES CAMBAJAWA",
+  "SDN 191 INPRES BATUNAPARA",
+  "SDN 207 Impres Pajjaiang",
+  "SDN 239 Inpres Nipa",
+  "SDN 243 BARUGA",
+  "SDN 40 JANETAESA",
+  "SDN 57 Bulu-Bulu / SD Inpres 211 Bulu-Bulu",
+  "SDN 61 BATU BASSI",
+  "SDN 81 Bukkamata",
+  "SDN 87 KASSI",
+  "SDN 89 Rumbia",
+  "SDN INPRES 135",
+  "SMA Angkasa",
+  "SMAN 4 Bantimurung",
+  "SD Angkasa 1",
+  "SD JAWI JAWI",
+  "SDN 107 Langkeang",
+  "SDN 110 Impres Galaggara",
+  "SDN 121 Inpres Kallabireng",
+  "SDN 129 INPRES BANTIMURUNG",
+  "SDN 172 Inpres Limanpoccoe",
+  "SDN 174 Impres Bungaeja",
+  "SDN Kaluku",
+  "SMA Pergis",
+  "SMP Angkasa",
+  "SMP N Satap 40 Langkeang",
+  "SMP Pergis",
+  "SMPN 10 Bantimurung",
+  "SMPN 4 Bantimurung",
+  "MTs dan MA Al-Wasi",
+  "SDN 123 Watanbengo (Rawan banjir)",
+  "SDN 72 Pakalu 2",
+  "SMK N 2 MAROS",
+  "SDN Pakalu 1",
+  "SMA Negeri 10 Simbang",
+  "Ex-SMA 10 SIMBANG",
+  "MA aliyah",
+  "MA Belang-belang",
+  "MA/SMK Darul Ulum Amssangeng",
+  "MI ADATONGENG",
+  "MI NU",
+  "MTS Darul Ulum Amsaangeng",
+  "MTS Dasrussalam",
+  "MTS DDI Soreang",
+  "MTS N Belang-belang",
+  "Pesantren Modern Pendidikan Al-Quran IMMIM Putra",
+  "SD 146 BARAMBANG I",
+  "SD Angkasa 3",
+  "SD Impres Turikale",
+  "SD Muhammadiyah",
+  "SDIT AL HIKMAH",
+  "SDN 106 Manarang",
+  "SDN 123 Macua",
+  "SDN 13 Manarang",
+  "SDN 134 Pakere",
+  "SDN 136 Impres Bont Talasa",
+  "SDN 140 Impres Macinna",
+  "SDN 161 Impres Soreang",
+  "SDN 17 Barandasi",
+  "SDN 18 Belang belang",
+  "SDN 188 Impres Bontokapong",
+  "SDN 198 Impres Suli-Suli",
+  "SDN 2 Unggulan Maros",
+  "SDN 234 BARAMBANG 2",
+  "SDN 31 Maros",
+  "SDN 3O Maros",
+  "SDN 5 Barandasi",
+  "SDN 91 Amssangeng",
+  "SDN 93 Impres Soreang",
+  "SDN Lemo lemo",
+  "SMA Darul Ulum Amssangeng",
+  "SMA Negeri 4 Bantimurung",
+  "SMK Tri Darma",
+  "SMP 16 MANDAI",
+  "SMP N Belang-belang",
+  "SMP unggulan Darussalam",
+  "SMPN 23 Simbang (Kena Banjir)",
+  "MA NU",
+  "MA SWASTA AINUS SYAMSI",
+  "MA YADI",
+  "MI dan MTS An Nur",
+  "MTS NU",
+  "MTs YADI",
+  "SD 16 PANGKASALO",
+  "SD 187 Inpres Rumbia",
+  "SD ANGKASA 2",
+  "SD N 11 Leang - Leang",
+  "SD N 221 Inpres Rammang - Rammang",
+  "SD N 63 Sambueja",
+  "SD N Inpres 28 Dulang",
+  "SDN 142 TALAMANGAPE",
+  "SDN 210 Inpres Bontokamase",
+  "SDN 22 MAROS",
+  "SDN 94 MAROS",
+  "SDN BONTOCINA",
+  "SMA 2 PGRI MAROS",
+  "SMA NASIONAL",
+  "SMA Negeri 11 Maros Baru",
+  "SMA Negeri 12 Maros",
+  "SMA Negeri 13 Maros",
+  "SMA Negeri 14 Maros",
+  "SMA Negeri 2 Maros",
+  "SMA Negeri 3 Maros",
+  "SMA Negeri 5 Tanralili",
+  "SMA Negeri 6 Bontoa",
+  "SMA Negeri 9 Maros",
+  "SMAN 32 Cenrana",
+  "SMP 11 MAROS BARU",
+  "SMP AINUS SYAMSI",
+  "SMP PGRI 2 MAROS",
+  "SMPN 15 SIMBANG",
+  "MTs, MA AS SAKINAH",
+  "Pesantren Darul Istiqomah",
+  "RA Darussaada Wassurur Tangkuru dan Madrasyah Diniyah Takmiliyah Darussalam Tangkuru",
+  "SD Inpres 104 Makkaraeng",
+  "SD N 208 Inpres Julu Siri",
+  "SD Negeri 101 Inpres Ujung",
+  "SD Negeri 115 Benteng Gajah",
+  "SD Negeri 127 Inpres Moncongloe",
+  "SD Negeri 3 Maros",
+  "SD Negeri Bontoparang",
+  "SLB MINASA BAJI",
+  "SMA Negeri 1 Maros",
+  "SMA Negeri 8 Maros",
+  "SMK BINA PROFESI",
+  "SMP N 18 Lau",
+  "SMP Negeri 1 Maros",
+  "SMP Negeri Bontoparang",
+  "Yayasan Tigo Putra (SMP/SMA Sanur Maros)",
+  "Madrasah Aliyah DDI, Madrasah Tsanawiah DDI, SMA DDI, SMP DDI",
+  "SD Negeri 200 Masale",
+  "SDN N 1 Marannu",
+  "SMP Negeri 14 Maros",
+  "SMP Negeri 21 Tompobulu"
+ ],
+ "bank": [
+  "Bank BRI",
+  "Bank Muamalat"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Bagas Cafe",
+  "rumah makan padang raya",
+  "warung paskhas wong solo",
+  "Buana Cafe",
+  "RM. Andi Suci",
+  "RM. Cijantung",
+  "RM. Padaelo 1",
+  "Warkop Cijantung",
+  "Warkop Mappesona",
+  "Warkop Salemba",
+  "WARUNG PANGKEP",
+  "Cafe puncak",
+  "Coto Butattoa",
+  "k hj.salma lopilopi",
+  "Kantin goa berlian"
+ ],
+ "supermarket": [
+  "Pasar Batangase",
+  "Alfamidi"
+ ],
+ "gedung_pertemuan": [
+  "Gedung Serbaguna"
+ ],
+ "hub_transportasi": [
+  "Bandar Udara Internasional Sultan Hasanuddin",
+  "Maros",
+  "Mandai",
+  "Rammang-Rammang",
+  "Pangkalan TNI AU Sultan Hasanuddin",
+  "Perahu ke Rammang-rammang",
+  "Terminal Maros"
+ ],
+ "pabrik": [
+  "PT. AERO PRIMA",
+  "SMA NASIONAL",
+  "Batching Plant CV. Sumber Galian",
+  "CV Megatama",
+  "gudang",
+  "Lagerhalle Kohle",
+  "Lagerhaus",
+  "Mischanlage",
+  "Steinmühle",
+  "Zementproduktion"
+ ],
+ "sarana_olahraga": [
+  "PB ALPA ALLEPOLEA",
+  "GEDUNG PJA FUTSAL",
+  "Lapangan Tennis Pemkab Maros",
+  "Lapangan Tenis",
+  "Stadion Kassi Kebo"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Maros"
+ ]
 }

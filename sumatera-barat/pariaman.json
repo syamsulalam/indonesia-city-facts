@@ -259,6 +259,130 @@
     "url": "https://id.wikipedia.org/wiki/Kota_Pariaman",
     "catatan": ""
    }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Kota_Pariaman",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Pariaman",
+    "catatan": ""
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Nan Tongga"
+ ],
+ "gedung_pemerintah": [
+  "Balai Kota Pariaman",
+  "Kantor Pajak Pariaman (KP2KP Pariaman)",
+  "Kantor Kelurahan Taratak",
+  "Dinas Penanaman Modal",
+  "Kantor Desa Pakasai",
+  "Kantor Camat Pariaman Tengah",
+  "Kantor Samsat Kota Pariaman"
+ ],
+ "rumah_sakit": [
+  "RSUD Kota Pariaman",
+  "RSUD Dr. Sadikin",
+  "RS Aisyiyah Pariaman",
+  "RS Tamar Medical Centre",
+  "RSIA Citra Aguswar"
+ ],
+ "klinik": [],
+ "kampus": [
+  "Aula STIT Syekh Burhanuddin"
+ ],
+ "sekolah": [
+  "SMAN 1 Pariaman",
+  "SMA Negeri 1 Nan Sabaris",
+  "MTsn Model Padusunan",
+  "SDN 03 Nan Sabaris",
+  "SDN 11 Nan Sabaris",
+  "SDN 13 Balai Kurai Taji",
+  "SMPN 3 Nan Sabaris"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Warung Ninik Mamak",
+  "Saiyo Sate",
+  "Ampera Bersama Serba 10 rb",
+  "Pondok Nasi Pilubang",
+  "RM Pauh Raya",
+  "Rumah Makan Talao Pauh Piaman"
+ ],
+ "supermarket": [
+  "Plaza Pariaman"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Pariaman",
+  "Cimparuh",
+  "Kurai Taji",
+  "Naras"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Mesjid Raya Kampung Baru",
+  "Masjid Raya An-Nur",
+  "Masjid Raya Marunggi",
+  "Mesjid Raya Pauh"
+ ]
 }

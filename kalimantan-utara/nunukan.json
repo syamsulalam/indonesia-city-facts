@@ -243,6 +243,307 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Nunukan",
     "catatan": ""
    }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kalimantan_Utara",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pertemuan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "City Hotel",
+  "Fortuna Hotel",
+  "Marvell Hotel",
+  "Hotel Heart of Borneo",
+  "Hotel Laura",
+  "Hotel MA",
+  "Hotel Sumber Mulya Syariah",
+  "Akbar Hotel",
+  "Hotel Gida",
+  "Melati Indah"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Kecamatan Nunukan",
+  "Kantor Kelurahan Nunukan Timur",
+  "Kantor Bupati Nunukan",
+  "Kantor Desa Bambangan",
+  "Kantor Desa Samaenre Semaja",
+  "Kantor Desa Sekaduyan Taka",
+  "Kantor Desa Sri Nanti",
+  "Kantor Desa Sungai Pancang",
+  "Kantor Desa Tabur Lestari",
+  "Kantor Kecamatan Krayan",
+  "Kantor Kecamatan Lumbis Ogong",
+  "Kantor Kecamatan Nunukan Selatan",
+  "Kantor Kecamatan Sebatik Utara",
+  "Kantor Kecamatan Sei Menggaris",
+  "Kantor Kecamatan Tulin Onsoi",
+  "Kantor Kelurahan Nunukan Barat",
+  "Kantor Kelurahan Nunukan Selatan",
+  "Kantor Kelurahan Nunukan Tengah",
+  "Kantor Kelurahan Nunukan Utara",
+  "Kantor Kelurahan Selisun",
+  "Kantor Kelurahan Tanjung Harapan",
+  "Balai Desa Mambulu",
+  "Kantor Desa Aji Kuning",
+  "Kantor Desa Atap",
+  "Kantor Desa Balansiku",
+  "Kantor Desa Binalawan",
+  "Kantor Desa Binusan",
+  "Kantor Desa Bukit Aru Indah",
+  "Kantor Desa Bukit Harapan",
+  "Kantor Desa Bulan-Bulan",
+  "Kantor Desa Lapri",
+  "Kantor Desa Liang Bunyu",
+  "Kantor Desa Libang",
+  "Kantor Desa Mansalong",
+  "Kantor Desa Maspul",
+  "Kantor Desa Padaidi",
+  "Kantor Desa Pagaluyon",
+  "Kantor Desa Saduman",
+  "Kantor Desa Seberang",
+  "Kantor Desa Setabu",
+  "Kantor Desa Sungai Limau",
+  "Kantor Desa Sungai Manurung",
+  "Kantor Desa Sungai Nyamuk",
+  "Kantor Desa Tanjung Aru",
+  "Kantor Desa Tanjung Harapan",
+  "Kantor Desa Tanjung Hilir",
+  "Kantor Desa Tanjung Karang",
+  "Kantor Kecamatan Lumbis",
+  "Kantor Kecamatan Sebatik",
+  "Kantor Kecamatan Sebatik Barat",
+  "Kantor Kecamatan Sebatik Tengah",
+  "Kantor Kecamatan Sebatik Timur",
+  "Kantor Kecamatan Sebuku",
+  "Kantor Kecamatan Sembakung Atulai",
+  "Kantor Kelurahan Mansapa",
+  "Dinas Perpustakaan dan Kearsipan Kabupaten Nunukan",
+  "Kantor Desa Pembeliangan",
+  "Kantor DPRD Kab. Nunukan",
+  "Kantor Kecamatan Krayan Barat",
+  "Kantor Kecamatan Krayan Selatan",
+  "Kantor Kecamatan Lumbis Pansiangan",
+  "KP2KP Nunukan",
+  "UPT BPD Kaltara Samsat Nunukan",
+  "Balai Penyuluh Pertanian Kec. Krayan",
+  "Dinas Kependudukan dan Catatan Sipil Kabupaten Nunukan",
+  "Dinas Komunikasi dan Informasi Kabupaten Nunukan",
+  "Dinas Perhubungan Kabupaten Nunukan",
+  "Kantor Desa Long Bawan",
+  "Kantor Unit Penyelenggara Pelabuhan Kelas II Sungai Nyamuk",
+  "Pos Dermaga Bambangan Dinas Perhubungan Kab. Nunukan"
+ ],
+ "rumah_sakit": [
+  "RSUD Nunukan",
+  "RS Pratama Sebatik",
+  "RS Pratama Sebuku",
+  "Rumah Sakit Pratama Krayan",
+  "PUSKESMAS SANUR",
+  "UGD SANUR"
+ ],
+ "klinik": [
+  "Puskesmas Setabu",
+  "Puskesmas Long Bawan",
+  "Puskesmas Nunukan Timur",
+  "Puskesmas Pembantu Kanduangan",
+  "Puskesmas Pembantu Tabur Lestari",
+  "Puskesmas Nunukan",
+  "Puskesmas Sungai Nyamuk",
+  "Puskesmas Pembantu Binusan",
+  "Puskesmas Aji Kuning",
+  "Puskesmas Pembantu Intin",
+  "Puskesmas Sebatik",
+  "Puskesmas Sembakung",
+  "Posyandu Dahlia",
+  "Puskesmas Tanjung Harapan",
+  "Puskesmas Mansalong"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SMA Negeri 1 Sebuku",
+  "SMA Negeri 1 Sembakung",
+  "SMP Negeri 1 Lumbis",
+  "SMP Negeri 2 Sebuku",
+  "SD Negeri 001 Sembakung",
+  "SD Negeri 002 Lumbis",
+  "SD Negeri 004 Lumbis",
+  "SD Negeri 006 Lumbis",
+  "SD Negeri 006 Sembakung",
+  "SMP Negeri 1 Sembakung",
+  "SD Negeri 002 Sebatik Barat",
+  "SMK Negeri 1 Sei Menggaris",
+  "SMP Negeri 1 Sebatik",
+  "MTs dan MA Al Khairaat",
+  "SD Negeri 003 Sebatik Barat",
+  "SD Negeri 004 Sebatik Barat",
+  "SD Negeri 004 Simanggaris",
+  "SD Negeri 005 Sebatik Barat",
+  "SD Negeri 005 Simanggaris",
+  "SMK Nurul Iman",
+  "SMP NEGERI 001 TULIN ONSOI",
+  "SDN 001 Sebatik Tengah",
+  "SMA Negeri 1 Simanggaris",
+  "SMK Negeri 1 Sebatik Barat",
+  "SMP Negeri 1 Sebatik Barat",
+  "SMP Negeri 1 Sebuku",
+  "SMP Negeri 2 Krayan",
+  "SMP Negeri 2 Sei Menggaris",
+  "SD N 4 Nunukan Selatan",
+  "SDN 001 Sebatik Timur",
+  "SMA Negeri 1 Sebatik Tengah",
+  "SMAN 1 Sebatik",
+  "SMP N 3 Nunukan Selatan",
+  "SMP N Mamolo",
+  "SMP Negeri 02 Sebatik Barat"
+ ],
+ "bank": [
+  "BNI",
+  "BRI",
+  "Bankaltim KCP Lumbis",
+  "Bankaltimtara Cabang Nunukan",
+  "Bank Kaltimtara Kas Sembakung",
+  "Bank Mandiri KCP Sebatik",
+  "Bankaltimtara KCPS Nunukan",
+  "Bankaltimtara KK Binalawan",
+  "Bankaltimtara KK Mamolo"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "+62 Coffee",
+  "Ken's",
+  "KUWE IN",
+  "Doyan Ayam Nunukan, Nunukan",
+  "Cafe Taman Perbatasan",
+  "Kedai Canai Xabi",
+  "Kopi Mood",
+  "RM Mangga Dua Bakso",
+  "Warung Sate Kambing Segar Pak Ageng",
+  "Warung Sederhana Gresik Cak Birin",
+  "RM Sari Resto",
+  "Warung Banjar 2"
+ ],
+ "supermarket": [
+  "Kebalen Jaya Supermarket"
+ ],
+ "gedung_pertemuan": [
+  "Balai Pertemuan Umum Baya Intamu",
+  "Balai Pertemuan Umum Sekaduyan Taka",
+  "Gedung Pertemuan Aiman"
+ ],
+ "hub_transportasi": [
+  "Bandar Udara Nunukan",
+  "Bandar Udara Yuvai Semaring",
+  "Bandar Udara Long Layu",
+  "Bandar Udara S. Tipa Padan",
+  "Bandar Udara Long Rungan",
+  "Terminal Penumpang Pelabuhan Tunon Taka",
+  "Bandar Udara Pa Upan",
+  "Pelabuhan Ferry Liang Bunyu",
+  "Pelabuhan Kelas III Sungai Nyamuk",
+  "Pelabuhan Speed Boat Seikitang Baru",
+  "Terminal PLBL Liem Hie Djung",
+  "Lapangan Terbang Berian",
+  "Pelabuhan Ferry Sei Manggaris",
+  "Pelabuhan Penyeberangan Sei Jepun",
+  "Pelabuhan Speed Boat Sei Ular",
+  "Sei Menggaris",
+  "Terminal Nunukan",
+  "Lapangan Terbang Kurid",
+  "Lapangan Terbang Long Padi",
+  "Lapangan Terbang Tau Lumbis"
+ ],
+ "pabrik": [
+  "Gudang"
+ ],
+ "sarana_olahraga": [
+  "Stadion Sungai Bilal"
+ ],
+ "tempat_ibadah_besar": [
+  "Islamic Center Nunukan",
+  "Masjid Agung Al Mujahidin"
+ ]
 }

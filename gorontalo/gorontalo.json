@@ -383,6 +383,441 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Gorontalo",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Citimall_Gorontalo",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.nwpproperty.com/citimall-bontang/?lang=id",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Grand_Q_Hotel_Gorontalo",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.nwpproperty.com/citimall-bontang/?lang=id",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Gorontalo",
+    "catatan": ""
+   },
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Gorontalo",
+    "catatan": ""
+   },
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Gorontalo",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Taman Ria Residence Blok C No 3"
+ ],
+ "mall": [
+  "Citimall Gorontalo",
+  "Citimall Gorontalo 2",
+  "Gorontalo Mall",
+  "Santika Mall",
+  "Mall Karsa Utama",
+  "Matahari Department Store",
+  "Mega Zanur Mall (KFC)"
+ ],
+ "gedung_perkantoran": [
+  "Bank",
+  "Kantor",
+  "Perusahaan"
+ ],
+ "apartemen": [
+  "Bele li Uci wau Le Nafal"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Grand Q Hotel Gorontalo",
+  "Fox Hotel Gorontalo",
+  "Harry & Mimin Homestay",
+  "Citimall",
+  "Hotel Grand Q",
+  "Home Stay",
+  "Hotel Imam Bonjol",
+  "Amaris Hotel Gorontalo",
+  "Crystal Harmony Hotel",
+  "Ferryzon Hotel",
+  "Gorontalo inn Hotel",
+  "Grand City Hotel",
+  "Guest House",
+  "Hotel GRANDE BISTRO GORONTALO",
+  "Hotel Horizon",
+  "Hotel imperial",
+  "Hotel Karawang Gorontalo",
+  "Hotel Kasuari",
+  "Hotel Liberty",
+  "HOTEL SMK NEGERI 2 GORONTALO",
+  "Hotel Varia",
+  "Mess imperial",
+  "Penginapan",
+  "Penginapan Otanaha",
+  "The Garden Hotel",
+  "Yulia Hotel Managed by HIG",
+  "Hotel Karina",
+  "Hotel Melati",
+  "Hotel Oasis",
+  "Hotel Saronde",
+  "Hotel Yulia",
+  "Karina hotel",
+  "UTC Damhil UNG"
+ ],
+ "gedung_pemerintah": [
+  "LLDikti Wilayah XVI",
+  "Kantor Camat Dumbo Raya",
+  "Kantor Lurah Limba U Satu",
+  "Stasiun Geofisika Gorontalo",
+  "Kantor Desa Talumelito",
+  "Radar Cuaca BMKG",
+  "Dinas Pekerjaan Umum",
+  "Kantor Lurah Botu",
+  "Kantor Lurah Bugis",
+  "Kantor Lurah Buladu",
+  "Kantor Lurah Dembe I",
+  "Kantor Lurah Donggala",
+  "Kantor Lurah Huangobotu",
+  "Kantor Lurah Leato Selatan",
+  "Kantor Lurah Leato Utara",
+  "Kantor Lurah Lekobalo",
+  "Kantor Lurah Libuo",
+  "Kantor Lurah Molosipat W",
+  "Kantor Lurah Pilolodaa",
+  "Kantor Lurah Pohe",
+  "Kantor Lurah Siendeng",
+  "Kantor Lurah talumolo",
+  "Kantor Lurah Tanjung Kramat",
+  "Kantor Lurah Tenda",
+  "Kantor Lurah Tenilo",
+  "Kantor Lurah Tomulabutao",
+  "Kantor Lurah Tomulabutao Selatan",
+  "Kantor Lurah Tuladenggi",
+  "Balai Penyuluhan KB Kecamatan Dumbo Raya",
+  "Kantor Bahasa Provinsi Gorontalo",
+  "Kantor DPRD Propinsi Gorontalo",
+  "Kantor Imigrasi",
+  "Kantor Lurah Buliide",
+  "Kompleks Kantor BPK RI Perwakilan Provinsi Gorontalo",
+  "Palang Merah Indonesia",
+  "Asrama Haji",
+  "Badan Pemeriksa Keuangan Perwakilan Provinsi Gorontalo",
+  "Balai Penyuluhan KB",
+  "BALAI PENYULUHAN PERTANIAN",
+  "BAWASLU KOTA GORONTALO",
+  "Gudang Arsip Kanwil DItjen Perbendaharaan Negara Gorontalo",
+  "Kantor",
+  "Kantor Bupati Gorontalo",
+  "Kantor Camat Kota Selatan",
+  "Kantor Desa",
+  "Kantor DUSUN",
+  "Kantor Kelurahan Biawu",
+  "Kantor Kesehatan Pelabuhan (KKP) Kelas III Gorontalo",
+  "Kantor Pengawasan dan Pelayanan Bea Cukai Tipe Madya Pabean C Gorontalo",
+  "Kantor PUPR Bidang Tata Ruang Gorontalo",
+  "Kantor Redaksi",
+  "Kantor SDI",
+  "Kementrian Perhubungan",
+  "KONI Gorontalo",
+  "Kua Kecamatan Kota Timur",
+  "Masjid Al Irsyad",
+  "Rumah Jabatan Wakil Walikota Gorontalo",
+  "UPT Tempat Pembuagan Akhir Talumelito",
+  "GCC - Gorontalo Convention Center",
+  "Gorontalo Convention Hall",
+  "Graha Azizah",
+  "GRAHA NADIA",
+  "Kantor BPP Kecamatan Sipatama",
+  "kantor Kejaksaan",
+  "Kantor Kepala Desa Hayahaya",
+  "Kanwil Kementrian Agama",
+  "Kelurahan"
+ ],
+ "rumah_sakit": [
+  "RSUD Prof. Dr. H. Aloei Saboe",
+  "RS Multazam",
+  "RSIA Sitti Khadijah",
+  "RS Umum Daerah dr. M. Mohammad Dunda",
+  "RS Umum Daerah Boliyohuto",
+  "RS Bhayangkara Gorontalo",
+  "RS Umum Daerah dr. Hasri Ainun Habibie",
+  "Rumkit Tk. IV dr. Eddy Kounang Gorontalo",
+  "RS Bhayangkara Polda Gorontalo",
+  "RS TK IV dr. Eddy Kounang Korem Gorontalo",
+  "RS Umum Daerah Prof. Dr. dr. H. Aloei Saboe",
+  "RS Islam",
+  "RS Ibu dan Anak Siti Khadidjah",
+  "RS Umum Daerah Otanaha",
+  "RS Bunda",
+  "RS Umum Bioklinik",
+  "Apotik",
+  "Puskesmas"
+ ],
+ "klinik": [
+  "PUSKESMAS Tamalate",
+  "Puskesmas Hulonthalangi",
+  "PUSKESMAS Kota Selatan",
+  "Puskesmas Pembantu",
+  "Puskesmas Pembantu Donggala (Pustu)",
+  "Ex Puskesmas Tamalate",
+  "Laboratoium Pro Us",
+  "BENING'S KLINIK",
+  "Klinik Mata SMEC",
+  "Klinik",
+  "Poskesdes Hayahaya",
+  "Puskesmas",
+  "Puskesmas Pembantu Kelurahan Pohe"
+ ],
+ "kampus": [
+  "MTS",
+  "SMP",
+  "Universitas",
+  "Universitas Negeri Gorontalo",
+  "University of Gorontalo"
+ ],
+ "sekolah": [
+  "SMAN 1 Gorontalo",
+  "SDN 41 Hulonthalangi",
+  "SDN 8 Kota Barat",
+  "SDN 14 Kota Barat",
+  "SDN 40 Hulonthalangi",
+  "SDN 42 Hulonthalangi",
+  "SDN 50 Dumbo Raya",
+  "SDN 51 Dumbo Raya",
+  "SMPN 15 Kota Gorontalo",
+  "Madrasah Aliyah Negeri 1 Kota Gorontalo",
+  "SMP Negeri 1 Gorontalo",
+  "SMK",
+  "SMP",
+  "Pondok Pesantren",
+  "SMA",
+  "SD Negeri",
+  "SDN 12 Limboto Barat",
+  "SDN 15 Limboto Barat",
+  "SDN 49 DUMBO RAYA"
+ ],
+ "bank": [
+  "BNI",
+  "BTN",
+  "BRI",
+  "Bank Central Asia",
+  "Bank Mandiri",
+  "Bank Mega",
+  "Bank",
+  "Bank BRI",
+  "Bank BRI Telaga",
+  "Bank Sinarmas Cab. Gorontalo",
+  "Bank SulutGo Capem Psr Sentral",
+  "DIVA CASH & CREDIT",
+  "Pegadaian Syariah",
+  "PHINTRACO SEKURITAS",
+  "Danamon"
+ ],
+ "showroom_kendaraan": [
+  "Suzuki Nenggapratama Internusa Gorontalo",
+  "Dealer Honda Nengga Mobilindo",
+  "Hasjrat Toyota Gorontalo",
+  "Indomobil Nissan - Datsun Gorontalo"
+ ],
+ "restoran_kafe": [
+  "UNDER PREDICTION",
+  "DenBagus",
+  "Janji Jiwa",
+  "Cafe Alfamin",
+  "RM Dapur SaUli",
+  "Indonesian Restaurant",
+  "teman nongki",
+  "Ajama Kopitiam",
+  "Catering",
+  "Catering Santika",
+  "D'Cozy",
+  "Dapur LA",
+  "Depot",
+  "Double Dipps",
+  "Double Dipps Coffee",
+  "Genk seafood",
+  "Kedai ILABULO BAKAR panegoro",
+  "Kingdom Foodcourt & Coffee Toffee",
+  "Mawar Sharron",
+  "PECEL LELE",
+  "PONDOK MAKAN GREEN HOUSE 2",
+  "R.M Nurani",
+  "Restoran",
+  "RM Aziziah",
+  "RM IKAN BATU TALUMOLO",
+  "RM Karebosi Daeng Baji",
+  "RM NOYAME",
+  "RM ONI PELITA",
+  "Rm Umi Della",
+  "RM. Adams homemade",
+  "RM. Jogja Mas Lukman",
+  "RM. New Viskana",
+  "Rm. Nyiur Indah",
+  "Rumah Makan",
+  "Rumah Makan Oasis",
+  "Rumah Makan Ohara",
+  "Rumah Makan Olami",
+  "SANTORINI Cafe",
+  "Star Chicken",
+  "Warung",
+  "Warung Kaledo Dan Sate Sapi",
+  "Warung Kopi",
+  "Warung Makan",
+  "Angelato",
+  "Brazil",
+  "Coto Daeng Jeneberang",
+  "J.COFFEE",
+  "Manna Bakery & Cafe",
+  "Perumahan Alya Residence 2 Blok A30"
+ ],
+ "supermarket": [
+  "MariMart",
+  "Supermarket",
+  "Toko",
+  "Fathan Vape Shop",
+  "Indomaret"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Djalaluddin",
+  "Pelabuhan Gorontalo",
+  "Terminal Angkutan Kota Gorontalo",
+  "TPI Gorontalo",
+  "Pelabuhan Perikanan Tenda",
+  "Port Of Gorontalo",
+  "PT Pelindo Regional 4 Cabang Gorontalo",
+  "Terminal",
+  "Terminal Bis",
+  "Terminal Dungingi",
+  "Bus to Marisa (Mikrolet)",
+  "Pt Persero Pelabuhan Indonesia",
+  "Terminal from-to Manado"
+ ],
+ "pabrik": [
+  "Pabrik",
+  "Pabrik Kerupuk",
+  "Pabrik tahu"
+ ],
+ "sarana_olahraga": [
+  "Gelora 23 Januari",
+  "Lapangan Bongo",
+  "Stadium"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Baiturrahim"
+ ]
 }

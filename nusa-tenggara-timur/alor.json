@@ -259,6 +259,128 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Alor",
     "catatan": ""
    }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Alor",
+    "catatan": ""
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [
+  "KANTOR DESA LEMBUR TENGAH"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Simfony Hotel Alor",
+  "Bintang Homestay",
+  "Cantik Homestay"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Kepala Desa Mawar",
+  "Kecamatan Kabola",
+  "Kantor Desa",
+  "Kantor Desa Kopidil",
+  "kantor Desa Wolwal"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Kalabahi",
+  "RS Umum Kelas D Pratama Mola"
+ ],
+ "klinik": [
+  "Puskesmas Bakalang",
+  "Puskesmas Pembantu Desa Wolwal",
+  "Posyandu Tifitaria",
+  "Balai Penyuluhan KB, Kecamatan Kabola",
+  "Posyandu",
+  "Posyandu Dusun A",
+  "Posyandu Irama Pelita",
+  "Posyandu Rasa Bersama",
+  "PUSTU Naumang"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SD Negeri Lakapu",
+  "SD Gereja Masehi Injili di Timor",
+  "SMA Negeri 2 Kabola",
+  "SMP Negeri Wolwal",
+  "MIS Nurul Islamiyah Wolwal",
+  "SD GMIT Naumang",
+  "SD Negri Kunatena",
+  "SD Negri Naumang",
+  "SMPN Naumang"
+ ],
+ "bank": [
+  "Bank NTT"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Cafe Delima (halal)",
+  "Café Celyn",
+  "Rumah Makan Hosana",
+  "Salt and spice Cafe",
+  "White cafe KBC"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Mali",
+  "Bandar Udara Kabir",
+  "Terminal Penumpang Pelabuhan Dulionong"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

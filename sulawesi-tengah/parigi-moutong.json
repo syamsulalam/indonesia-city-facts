@@ -227,6 +227,173 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Parigi_Moutong",
     "catatan": ""
    }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Parigi_Moutong",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Horison",
+  "Lebo Beach Hotel",
+  "Pelawi Hotel",
+  "Penginapan Fatima 2",
+  "Grand Mitra Beach Hotel",
+  "Grant Hotel Mitra Masigi",
+  "Oktaria Hotel"
+ ],
+ "gedung_pemerintah": [
+  "RT 02 RW 01",
+  "BPJS Ketenagakerjaan",
+  "RT 11 RW 6",
+  "RT 12 RW 6",
+  "RT 13 RW 7",
+  "RT 3 RW 2",
+  "RT 4 RW 2",
+  "RT 5 RW 3",
+  "RT 6 RW 3",
+  "RT 8 RW 4",
+  "RT 9 RW 5",
+  "Dinas Penanaman Modal PTSP",
+  "RT 01 RW 01",
+  "RT 10 RW 5",
+  "Balai Benih Tanaman Pangan Dolago",
+  "Dinas Kelautan dan Perikanan",
+  "RT 14 RW 7",
+  "RT 15 RW 8",
+  "RT 16 RW 8",
+  "RT 7 RW 4"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Anuntaloko Parigi",
+  "RS Umum Daerah Raja Tombolotutu",
+  "RS Umum Daerah Buluye Napoae Moutong",
+  "RS Ibu dan Anak Defina",
+  "RSU Daerah Anuntaloko"
+ ],
+ "klinik": [
+  "Pustu",
+  "POSKESDES Petapa",
+  "Puskesmas Parigi"
+ ],
+ "kampus": [
+  "ST Ilmu Hukum dan Ham"
+ ],
+ "sekolah": [
+  "SD ALHARAT BANTAYA",
+  "SD IMPRES 2 BANTAYA",
+  "SDN Inti Dolago",
+  "SD Inpres Inti Lebo",
+  "SMP Negeri 2 Parigi",
+  "SDN No 3 Parigi",
+  "SMP Negeri 1 Parigi",
+  "SD Inpres 1 Bantaya",
+  "SD Inpres Dolago",
+  "SD Negeri Petapa",
+  "SMA Negeri 1 Parigi",
+  "SMK Negeri 1 Parigi Selatan",
+  "SMP Negeri 1 Parigi Selatan",
+  "SMP Negeri 1 Parigi Tengah",
+  "SMPN 2 Bolano",
+  "SDN 1 Torue"
+ ],
+ "bank": [
+  "BRI",
+  "Bank Mega",
+  "BPR",
+  "Pegadaian",
+  "PT BFI Finance",
+  "Bank BNI",
+  "Bank BRI"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Indonesia",
+  "Rumah Makan Lebo",
+  "Warung Makan"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Terminal Lama"
+ ],
+ "pabrik": [
+  "Gilingan Padi Gapoktan"
+ ],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Gereja Santo Petrus, Kotaraya"
+ ]
 }

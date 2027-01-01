@@ -219,6 +219,273 @@
     "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=14&pemda=14",
     "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
    }
+  ],
+  "perumahan_elit": [
+   {
+    "url": "https://www.lamudi.co.id/journal/perumahan-mewah-di-pontianak/",
+    "catatan": ""
+   }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Kubu_Raya",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [
+  "Citra Garden Aneka"
+ ],
+ "perumahan": [
+  "Perumahan Teluk Mulus",
+  "Citra Garden Aneka"
+ ],
+ "mall": [
+  "Gaia Bumi Raya City",
+  "Transmart Kubu Raya"
+ ],
+ "gedung_perkantoran": [
+  "Gaia Bumi Raya City",
+  "RM. FAMILY SAIYO 2",
+  "Dinas Kepemudaan, Olahraga dan Pariwisata Kabupaten Kubu Raya",
+  "Dinas Pekerjaan Umum dan Penataan Ruang Kab. Kubu Raya",
+  "Graha Teddy Kustari",
+  "Inspektorat Daerah Kabupaten Kubu Raya",
+  "Kantor Balai Penyuluh Pertanian Kec. Sungai Raya",
+  "Kantor Bupati Kubu Raya",
+  "Kantor Dinas Ketahanan Pangan dan Pertanian Kabupaten Kubu Raya",
+  "Satuan Polisi Pamong Praja Kabupaten Kubu Raya",
+  "Donut Yoga",
+  "RM. ADELIA",
+  "SITRAM PONSEL",
+  "Warung Kak Linda"
+ ],
+ "apartemen": [
+  "Citra Garden Aneka"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Dangau Hotel Kubu Raya",
+  "Four Points Hotel",
+  "Hotel Harmony",
+  "Srikandi Hotel"
+ ],
+ "gedung_pemerintah": [
+  "Balai Diklat Keuangan Pontianak",
+  "DINAS PERHUBUNGAN PROVINSI KALIMANTAN BARAT",
+  "Kantor Bupati Kubu Raya",
+  "Graha Pramuka",
+  "Kantor Camat Sungai Raya",
+  "Kantor Desa Sungai Kakap",
+  "Kantor Dinas Perhubungan Rasau Jaya",
+  "PolRes Kubu Raya"
+ ],
+ "rumah_sakit": [
+  "RS Tk.II Kartika Husada Kesdam XII Tanjungpura",
+  "RSAU dr. Mohammad Sutomo",
+  "RSIA Anugrah",
+  "RS TK II Kartika Husada",
+  "pustu pinang dalam",
+  "pustu pinang luar",
+  "polindes kampung baru"
+ ],
+ "klinik": [
+  "IPW Plastic Surgery & Aesthetic Clinic",
+  "Klinik Pengobatan",
+  "Apotek Agung"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "Sekolah Tinggi Bahasa Harapan Bangsa",
+  "SMP Negeri 1 Sungai Kakap",
+  "SMP / SMA Adisucipto",
+  "SMP Negeri 3 Sungai Kakap",
+  "SD Negeri 29 Sungai Ambawang",
+  "SD Negeri 58 Sungai Raya",
+  "SD Negeri 59",
+  "SD Santa Monika",
+  "SDN38 Sungai Raya",
+  "Sekolah Dasar Tunas Bangsa",
+  "SMA Kemala Bhayangkari",
+  "SMA Negeri 1 Sungai Raya",
+  "SMA Taruna Bumi Katulistiwa",
+  "SMP Negeri 1 Sungai Raya",
+  "SMP Negeri 7 Sungai Ambawang",
+  "SMP Santa Monika",
+  "STP St. Agustinus Kubu Raya",
+  "TK Kristen Immanuel II"
+ ],
+ "bank": [
+  "Bank BRI",
+  "PT. BPR LOkadana",
+  "Bank KalBar"
+ ],
+ "showroom_kendaraan": [
+  "Toyota Auto 2000 Supadio"
+ ],
+ "restoran_kafe": [
+  "Pizza Hut",
+  "RUMAH MAKAN MELAYU",
+  "RM Anyun (Kwe Tiau Ayam 32)",
+  "RUMAH MAKAN SIMPANG AMPEK",
+  "Rumah Soto",
+  "Dennys Coffee & Eatery",
+  "Bakmie Batara 2 (Anyen)",
+  "Crunch N Crunch",
+  "Hoky",
+  "Bakso 77",
+  "Nasi Ayam & Nasi Kari Hengky",
+  "RM. FAMILY SAIYO 2",
+  "TOSS Cafe",
+  "Kedai Porky",
+  "Unyuk-Unyuk Ambawang",
+  "Donut Yoga",
+  "Periuk",
+  "WARKOP JAMAL",
+  "ABAD BARU",
+  "RM. ADELIA",
+  "TOKO BUAH BBN",
+  "WARKOP JUMADI",
+  "Warung Kopi Afi",
+  "RM. Padang Tikar",
+  "Warung Dangau",
+  "1 Point Cafe",
+  "Ahian Food Favorite",
+  "Aming Coffee",
+  "Ayam Betutu",
+  "Bubur Singkawang Ahonk",
+  "Gold Bean",
+  "Kopikoe Avenue",
+  "SSuper Star Cafe",
+  "Bakaran ACI",
+  "Bakmie siaga",
+  "Bakso 29",
+  "Fresh Resto",
+  "LIMBOENG COFFE",
+  "RM Melda",
+  "Super Star Cafe"
+ ],
+ "supermarket": [
+  "Room Thrift",
+  "WeSale by Ririnkaa",
+  "99 Market",
+  "Anggrek Swalayan"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Internasional Supadio",
+  "Parit Salem",
+  "Pinang Luar",
+  "Rasau Jaya",
+  "Sungai Nipah",
+  "Terminal Bis Sudarso",
+  "Terminal ALBN Sungai Ambawang"
+ ],
+ "pabrik": [
+  "PT. PUNDI LAHAN KHATULISTIWA",
+  "PT.STAR RUBBER",
+  "PLN Wilayah V",
+  "Bumi Raya Gruop",
+  "New Kalbar Processor",
+  "Warehouse"
+ ],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Gereja Pemberita Injil (Gapembri) Sungai Raya",
+  "Majelis Agama Budha Tantrayana"
+ ]
 }

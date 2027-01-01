@@ -243,6 +243,473 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Kampar",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_pusat_perbelanjaan_di_Indonesia",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Labersa_Grand_Hotel_%26_Convention_Center",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Kampar",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Anugerah Residence 3",
+  "Anugerah Teropong Residence",
+  "Berkah Family Residence 7",
+  "Bintang Perwira Residence",
+  "Madani Residence",
+  "Permata Garden 1",
+  "Perumahan Abid Putra Nusa 4",
+  "Perumahan Adhitama Regency",
+  "Perumahan Alifa Teropong Indah",
+  "Perumahan Arengka Lestari",
+  "Perumahan Assalam 1",
+  "Perumahan Berkah Family Residence 6",
+  "Perumahan Berkah Family Village",
+  "Perumahan Berlian Residence",
+  "Perumahan Bintugan",
+  "Perumahan Buana",
+  "Perumahan Bumi Mandala 3",
+  "Perumahan Dwi Satria",
+  "Perumahan Fath Residence",
+  "Perumahan Ginting Tahap 1",
+  "Perumahan Ginting Tahap 2",
+  "Perumahan Graha Bertuah",
+  "Perumahan Graha Rara 2",
+  "Perumahan Green Madina",
+  "Perumahan Green Teropong",
+  "Perumahan Griya Cantika",
+  "Perumahan Griya Hijrah",
+  "Perumahan Griya Kenari",
+  "Perumahan Griya Mayang Asri 1",
+  "Perumahan Griya Putra Anugerah",
+  "Perumahan Griya Radisya",
+  "Perumahan Griya Sedayu Sentosa",
+  "Perumahan Hariguna",
+  "Perumahan Hasanah Residence 3",
+  "Perumahan Inara Asri",
+  "Perumahan Inara Regency",
+  "Perumahan Jannati Teropong",
+  "Perumahan Karya Mandiri",
+  "Perumahan Mutiara Kubang",
+  "Perumahan Mutiara Kubang Raya",
+  "Perumahan Mutiara Residence",
+  "Perumahan Nadya Regency",
+  "Perumahan Nuansa Dua Permai",
+  "Perumahan Nuansa Putra Ihsan 2",
+  "Perumahan Perdana Kubang Raya",
+  "Perumahan Permata Teropong 1",
+  "Perumahan Permata Teropong 2",
+  "Perumahan Permata Teropong 3",
+  "Perumahan Putra Kubang Permai",
+  "Perumahan Putra Kubang Permai 5",
+  "Perumahan Rindang Jaya",
+  "Perumahan Senapelan Asri",
+  "Perumahan Setia Pratiwi",
+  "Perumahan Setia Pratiwi 3",
+  "Perumahan Surya Graha",
+  "Perumahan Taman Bunga",
+  "Perumahan Taman Cemerlang Damai",
+  "Perumahan Taman Putra",
+  "Perumahan Taman Putra 6",
+  "Perumahan Taman Putra 9",
+  "Perumahan Teropong Permai",
+  "Perumahan Teropong Residence",
+  "Perumahan Thalita House 3",
+  "Perumahan Tya 2",
+  "Ufaira Residence 1",
+  "citra damai",
+  "PERUM KARYA CEMERLANG REGENCY",
+  "Perumahan",
+  "Perumahan Amanah Darussalam",
+  "Perumahan Bella Berlian 2",
+  "Perumahan Bumi Tarai Damai",
+  "Perumahan Griya Kubang Lestari",
+  "Perumahan Griya Nazwa Aulia",
+  "Perumahan Griya Tika Purwosari",
+  "Perumahan Kak Tuti Polkam",
+  "Perumahan Kalimasa Permai",
+  "PERUMAHAN MAHKOTA RIAU",
+  "Perumahan Mandala Garden 2",
+  "Perumahan Mandala Garden 3",
+  "Perumahan Mitra Garden II",
+  "Perumahan Nuansa Putra Ihsan",
+  "Perumahan Pagar Nusalima",
+  "Perumahan Putra Kubang Permai 3",
+  "Perumahan Surya Jingga",
+  "Perumahan Taman Nusa V"
+ ],
+ "mall": [
+  "Plaza Bangkinang",
+  "Pasar Inpres Bangkinang"
+ ],
+ "gedung_perkantoran": [
+  "Pasar KUD",
+  "Kantor Desa Tambang",
+  "Kantor Kepala Desa Balam Jaya",
+  "Kantor Kepala Desa Tanjung Belit",
+  "Kantor KUA Koto Kampar Hulu",
+  "Kantor Penyuluhan Pertanian Koto Kampar Hulu",
+  "msglowbeauty,rumbio",
+  "Perum Darco lestari",
+  "Perumahan Diamon",
+  "SMPN 6 Siak Hulu"
+ ],
+ "apartemen": [
+  "bengkel las madi"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Labersa Grand Hotel & Convention Center",
+  "Bangkinang Baru Wisma",
+  "Hotel Alta",
+  "Labersa Hotel",
+  "Wisma Angga"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Desa Teratak",
+  "Kantor Desa Petapahan Jaya",
+  "Kantor Dinas Kependudukan Dan Catatan Sipil Kabupaten Kampar",
+  "Kantor Kepala Desa Penghidupan",
+  "Aula Serbaguna Desa Tearatak",
+  "Kantor Kepala Desa Tarai Bangun",
+  "Dinas Pendidikan",
+  "Aula Serbaguna Desa Teratak",
+  "Balai Penyuluhan Keluarga Berencana",
+  "Kantor Camaat Rumbio Jaya",
+  "Kantor Urusan Agama",
+  "Kantor Desa Tambang",
+  "Kantor Kepala Desa Balam Jaya",
+  "Kantor Kepala Desa Tanjung Belit",
+  "Kantor Camat Tambang",
+  "Kantor Desa Kemang Indah",
+  "Kantor Desa Palung Raya",
+  "Kantor Kepala Desa Pandau Jaya",
+  "Kantor Bappeda Bangkinang",
+  "Kantor Bupati Bangkinang",
+  "Kantor Samsat Bangkinang",
+  "Kantor Sekretariat Daerah Bangkinang",
+  "Pengadilan Negeri Bangkinang",
+  "toko bangunan"
+ ],
+ "rumah_sakit": [
+  "RS Nurlima",
+  "RS Umum Daerah Bangkinang",
+  "RS Ibu Anak Husada Bunda",
+  "RS Umum Tandun",
+  "RS Umum Mesra",
+  "RS Ibu Anak Bunda Anisyah",
+  "RS Pelita",
+  "RS Ibu Anak Norfa Husada",
+  "BNN Bangkinang",
+  "RS. Sehat Terus",
+  "Rumah Sakit Ibu dan Anak (RSIA) Norfa Husada",
+  "Puskesmas Rumbio Jaya",
+  "Puskesmas Tambang",
+  "Rencana Pembangunan POS YANDU Dusun 1",
+  "rumah sakit mesra"
+ ],
+ "klinik": [
+  "Posyandu",
+  "Posyandu Melati",
+  "Puskesmas",
+  "Praktek Dokter Umum dr. Hesti Razon",
+  "Bidan Erna",
+  "Klinik Batas Kota pekanbaru",
+  "klinik bastian",
+  "Klinik Famela Jaya Medika",
+  "Praktik Dokter",
+  "Klinik SMAN Plus",
+  "Klinik SMAN Plus Propinsi Riau"
+ ],
+ "kampus": [
+  "PDTA Hppi",
+  "SPN Polda Riau",
+  "Sekolah Tinggi Ilmu Kesehatan Hang Tuah",
+  "Stikes"
+ ],
+ "sekolah": [
+  "SD Negeri 15 Palung Raya",
+  "SMP Negeri 1 Tambang",
+  "SMPN 9 Tambang",
+  "UPT SD Negeri 005 Petapahan Jaya",
+  "SDN 036",
+  "PDTA, MTS, MA",
+  "SD IT AL-HIKMAH",
+  "SD Negeri 001 Teratak",
+  "SMK BINA INSAN SIAK HULU",
+  "TK IT AL-HIKMAH",
+  "Yayasan Tahfiz Al-Hidayah",
+  "MDTA YPUI TERATAK",
+  "SMP NEGERI 1 RUMBIO JAYA",
+  "Madrasah Aliah / Tsanawiyah Mu'alimin Bangkinang",
+  "SMA Negeri 1 Kampar",
+  "SMA Negeri 1 Kampar Timur",
+  "SMA Negeri 1 Kampar Utara",
+  "SMA Negeri 1 Koto Kampar Hulu",
+  "SMA Negeri 1 Perhentian Raja",
+  "SMA Negeri 1 Rumbio Jaya",
+  "SMA Negeri 1 Salo",
+  "SMA Negeri 1 Tambang",
+  "SMA Negeri 1 Tapung Hilir",
+  "SMA Negeri 2 Bangkinang Kota",
+  "SMA Negeri 2 Tapung",
+  "SMA Negeri 3 Tapung",
+  "SMA Negeri 4 Tapung",
+  "MDTA Muhammadiyah Sumpadang",
+  "SD Muhammadiyah 19",
+  "SMAN 2 SIAK HULU",
+  "SMPN 4 SIAK HULU",
+  "MDA HR Subrantas",
+  "MTs Daarul Falah Salo Timur",
+  "SD IT LUKMANUL HAKIM",
+  "SMA NEGERI 1 BANGKINANG KOTA",
+  "SMP 4 TAMBANG",
+  "SMP Negeri 2 BANGKINANG",
+  "Taman Kanak-Kanak Aisyiah Bustanul Athfal ABA Bangkinang",
+  "TK Pertiwi",
+  "TPA Al-Hidayah",
+  "Al Azhar",
+  "MA Islamic Centre Al-Hidayah Kampar",
+  "MA Kampar Timur",
+  "Madinatul Qur'an Research Elementary School",
+  "Pesantren Al-Ihsan",
+  "Pesantren Teknology Riau",
+  "Pondok Pesantren Daarun Nahdhah TB",
+  "Pondok Pesantren Hassan Noor",
+  "Pondok Pesantren Imam Dzahabi",
+  "Rumah Tahfidz Haji Ahmad HB",
+  "SD 04 TARAI",
+  "SD Kompleks",
+  "SD Teladan",
+  "SDN 012 Rantau Kasih",
+  "SDN 4 TAMBANG",
+  "SMA 1 Kampar",
+  "SMA Muhammadiyah Bangkinang",
+  "SMAN Plus Propinsi Riau",
+  "SMK Global Cendekia",
+  "SMK Negeri 1 Bangkinang",
+  "SMK YAPIM",
+  "SMK YPLP PGRI BKN",
+  "SMP 1 SIAK HULU",
+  "SMP Negeri 1 Bangkinang"
+ ],
+ "bank": [
+  "BRI",
+  "Bank Mandiri",
+  "Bank BRI",
+  "Bank BNI",
+  "Bank BPR Sari Madu Bangkinang",
+  "Bank Riau Kepri",
+  "Teras BRI Pasar Danau"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Cafe day",
+  "rumah Makan Pintu Rezeky",
+  "Bakso Pak Kiman",
+  "Gazebo",
+  "RM. Cimpago Jaya",
+  "krispy house",
+  "Area Mensha SMAN Plus",
+  "Bungo Tanjung",
+  "Cafe Adan",
+  "Mensha SMAN Plus Propinsi Riau",
+  "Stay Satay Pekanbaru",
+  "Twins Cafe",
+  "Ayam Geprek Gerai Bunda Leli",
+  "Miso Kriuk",
+  "Rotte Bakery",
+  "Rumah Makan Kualu",
+  "Rumah makan sederhana",
+  "TSJ Cafe",
+  "Warung Jogja Panorama",
+  "Ampera Ino",
+  "Bakso Pasar Kaget",
+  "Canai Pak Ndut",
+  "ES Johor",
+  "Sate Anto",
+  "AMPERA",
+  "Ampera Dua Bunda",
+  "ampera pintu rizki",
+  "Ananda Coffee",
+  "Antitesa Coffee & Library",
+  "Ayam Penyet",
+  "Ayam Penyet Syakila",
+  "BLACK&WHITE CAFE",
+  "Cafe 114",
+  "Cafe Coffee Day",
+  "Cafe pucuk",
+  "Cafe SMAN 1 Bangkinang",
+  "Cafeteria ball",
+  "Elza Bakery",
+  "Ferdy",
+  "ikan bakar kopiek indak batulang",
+  "Kafe Fajar",
+  "Kantin",
+  "Kantin Barokah",
+  "Kantin kakak",
+  "Kantin SMAN Plus Propinsi Riau",
+  "lopek bugi bu mira",
+  "lopek bugi bu nita",
+  "Mie Ayam Bakso MORO TRESNO",
+  "MISO KRIUK CABANG DELIMA",
+  "Nasi Uduk",
+  "Puti Buana",
+  "Restaurant seafood",
+  "RM Lado Hijau",
+  "RM Ocu",
+  "ROTI CANAI SEDERHANA",
+  "Rumah Makan",
+  "RUMAH MAKAN AMPERA",
+  "Rumah Makan Cemapgo Jaya",
+  "Rumah Makan Chaniago",
+  "Rumah Makan Puti Buana",
+  "Rumah Makan Uniang",
+  "Sate nantongga",
+  "soto uwuo iwan",
+  "tobokki",
+  "warkop tek roma",
+  "Warteg Bude",
+  "Warung bakso Pakde",
+  "Warung Jus"
+ ],
+ "supermarket": [
+  "Setia Mart",
+  "SembilanSembilan",
+  "Malaya Mart",
+  "Transmart",
+  "Minimarket Idayu",
+  "alfa jaya mart",
+  "Intan swalayan",
+  "Pasar Minggu",
+  "SWALAYAN MUSTAMINDO",
+  "Toko Fajar",
+  "TOKO/SWALAYAN MINI"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "pemberhentian bus SAN",
+  "Bus Station",
+  "Terminal Antar Kota Bangkinang"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Stadion Tuanku Tambusai",
+  "andy binaraga club",
+  "Gor Desa Tanjung",
+  "Kampak Raga Fitness",
+  "Sport Area",
+  "Labersa Golf Course"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Raya Lubuk Sakat",
+  "Masjid Raya Kubang",
+  "Mesjid Raya",
+  "Masjid Raya Muhammadiyah Bangkinang",
+  "Masjid Raya Nurul Islam",
+  "mensjid raya salo"
+ ]
 }

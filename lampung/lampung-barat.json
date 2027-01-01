@@ -227,6 +227,188 @@
     "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=08&pemda=01",
     "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Lampung_Barat",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Dokter"
+ ],
+ "mall": [],
+ "gedung_perkantoran": [
+  "kantor Telkom liwa",
+  "Kantor Peratin Pekon Way Petai",
+  "Kantor Camat Batu Brak",
+  "Kantor Camat Sumber Jaya"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "Kantor Desa Ujung",
+  "KPPN",
+  "Khayat ( Pemangku )",
+  "Kantor Peratin Pekon Way Petai",
+  "Kantor Camat Batu Brak",
+  "Kantor Camat Sumber Jaya",
+  "BALAI PEKON",
+  "Kantor TNBBS Resort Lumbok",
+  "Balai Desa",
+  "Balai Dusun Air Panas"
+ ],
+ "rumah_sakit": [
+  "RS Ibu dan Anak Bunda",
+  "RS Umum Daerah Alimuddin Umar",
+  "Puskesmas Batu Ketulis",
+  "RUMAHSAKIT ALIMUDDIN UMAR"
+ ],
+ "klinik": [
+  "Puskesmas Pembantu",
+  "PUSKESMAS PADANG DALOM",
+  "POSYANDU DAHLIA",
+  "Puskesmas Pembantu Tuguratu",
+  "Puskesmas Desa Sukamarga"
+ ],
+ "kampus": [
+  "STIT Almutazam"
+ ],
+ "sekolah": [
+  "SMA Negeri 1 Batu Brak",
+  "SD Negeri Canggu",
+  "SD Negeri Suka Marga",
+  "SD Negeri 1 Desa Ujung",
+  "SMP Bhakti Mulya",
+  "SMPN 1 LIWA",
+  "SMAN 2 LIWA",
+  "SMPN 4 LIWA",
+  "SMKN 1 LIWA",
+  "SDN 1 Padang Dalom",
+  "MAN 1 LIWA",
+  "MIN 1 WATES",
+  "MTSN 1 LIWA",
+  "PAUD Al Hidayah",
+  "SMAN 1 Lumbok Seminung",
+  "MI Baitul Ulum",
+  "MTS Baitul Ulum",
+  "SD 1 MJ 2",
+  "SD Bhakti Mulya",
+  "SD NEGERI TEBA LIOKH",
+  "SD Negeri Tugu Ratu",
+  "SDN 1 KEAGUNGAN",
+  "SDN 1 Lumbok",
+  "SDN 1 Sukabanjar",
+  "SDN 1 TRIMULYO",
+  "SDN SUKA MULYA",
+  "SMA bhakti Mulya",
+  "SMP Negeri 1 Suoh",
+  "TK Bhakti Mulya",
+  "TK Dharma Wanita"
+ ],
+ "bank": [
+  "BNI"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Ampera Pagar Ruyung",
+  "Bakso Ikan Bagas",
+  "Bakso Lumayan",
+  "Bakso Wonogiri",
+  "Bandrek Susu Jahe Merah",
+  "Centra Kopi Luwak",
+  "CIkwo Coffee",
+  "Gardan Coffee",
+  "Kupi Candik Ghamdo",
+  "Mie Aceh Pak Tengku",
+  "Mie Ayam Kriuk",
+  "Mie Ayam Mang Min",
+  "Mie Ayam Sarka",
+  "Pindang Meranjat Liwa",
+  "RM Gigin Liwa",
+  "RM Madani Alas",
+  "RM Prasmanan",
+  "RM Sate Elok Padang",
+  "Saung Seduh Cafe",
+  "Warung Rendi"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Lapangan Bola Voley",
+  "GOR AJI SAKA",
+  "STADION BUMI SEKALA BEKHAK"
+ ],
+ "tempat_ibadah_besar": [
+  "ISLAMIC CENTER LIWA"
+ ]
 }

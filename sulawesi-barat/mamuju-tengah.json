@@ -211,6 +211,134 @@
     "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=33&pemda=06",
     "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Mamuju_Tengah",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Pasar Baru Topoyo",
+  "Kompleks Pasar Tobadak 2",
+  "Pasar Batu Parigi",
+  "Pasar Budong-Budong",
+  "UD. MAMA UKI",
+  "UD. Putu Puspa"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "Kantor Bupati Mamuju Tengah",
+  "Dinas Kepemudaan, Olahraga",
+  "Dinas Kesehatan Mamuju Tengah",
+  "Dinas Ketahanan Pangan dan Pertanian",
+  "Dinas Perikanan Kab. Mamuju Tengah",
+  "Dinas PU Mamuju Tengah",
+  "DPRD Mamuju Tengah",
+  "Kantor BPP Tappilina",
+  "Kantor BPS",
+  "Kantor Camat Budong-Budong",
+  "Kantor Camat Topoyo",
+  "Kantor Desa Babana",
+  "Kantor Desa Bambadaru",
+  "Kantor Desa Bambamanurung",
+  "Kantor Desa Batu Parigi",
+  "Kantor Desa Budong-Budong",
+  "Kantor Desa Kabubu",
+  "Kantor Desa Mahahe",
+  "Kantor Desa Paraili",
+  "Kantor Desa Polongaan",
+  "Kantor Desa Salulekbo",
+  "Kantor Desa Salupangkang",
+  "Kantor Desa Sinabatta",
+  "Kantor Desa Sulobaja",
+  "Kantor Desa Tabolang",
+  "Kantor Desa Tangkou",
+  "Kantor Desa Tappilina",
+  "Kantor Desa Topoyo",
+  "Kantor Desa Tumbu",
+  "Kantor Desas Kambunong",
+  "Kantor Dinas PMD",
+  "Kantor DUKCAPIL MAMUJU TENGAH",
+  "Kantor Kecamatan Tobadak",
+  "Kantor Pajak Mamuju Tengah",
+  "Kantor Transmigrasi",
+  "KUA Budong-Budong",
+  "KUA. Kecamatan Topoyo",
+  "PPK KEC. BUDONG-BUDONG",
+  "Rumah Gubernur Sulbar",
+  "Samsat Pembantu Mamuju Tengah",
+  "Dinas Transmigrasi dan Tenaga Kerja Kab. Mamuju Tengah"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Kabupaten Mamuju Tengah",
+  "RSUD Mamuju Tengah"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "Pondok Pesantren Ibnu Abbas",
+  "SD N 01 BUDONG-BUDONG",
+  "SD N 1 BUDONG-BUDONG",
+  "SDN Lembah Harapan",
+  "SMP N 1 BUDONG-BUDONG"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [],
+ "pabrik": [
+  "Pabrik Kelapa Sawit",
+  "Pabrik Kelapa Sawit PT. Surya Raya Lestari II",
+  "PABRIK TAHU TrHy JaYa",
+  "PT. Karya Mega Rezky OttiTA",
+  "PT. PRIMANUSA GLOBAL LESTARI",
+  "PT. Trinity Palmas Plantation"
+ ],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Pura Agung Tangkau"
+ ]
 }

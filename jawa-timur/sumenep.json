@@ -259,6 +259,191 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Sumenep",
     "catatan": ""
    }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "menara_gedung_tinggi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Sumenep",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "Toko Gazza"
+ ],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [
+  "Rumah Syem"
+ ],
+ "hotel": [
+  "Family Nur Hotel and Restaurant"
+ ],
+ "gedung_pemerintah": [
+  "BALAI DESA PALASA",
+  "Kantor Desa Campaka",
+  "Kantor Kecamatan Kalianget",
+  "Kantor Kecamatan Sapeken",
+  "Kantor Kepala Desa Sapeken",
+  "Kantor Urusan Agama Kec. Sapeken",
+  "Balai Penyuluhan KB Kec. Sapeken",
+  "Kantor Kecamatan Guluk-Guluk",
+  "Kantor UPP Kelas III Sapeken"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah dr. H. Moh. Anwar",
+  "RS Umum Daerah Abuya Kangean",
+  "RS Umum Sumekar",
+  "RS Islam Garam Kalianget",
+  "RS Ibu dan Anak Esto Ebhu",
+  "BHC Baghraf Health Care",
+  "Puskesmas Ganding",
+  "Puskesmas Ambunten",
+  "RSUD Dr. H. Moh. Anwar"
+ ],
+ "klinik": [
+  "AKJ Beauty Aesthetic Center Sumenep",
+  "Puskesmas Sapeken"
+ ],
+ "kampus": [
+  "Universitas Wiraraja"
+ ],
+ "sekolah": [
+  "PP Al Amien",
+  "PP Al Furqan",
+  "SDN Sapeken II",
+  "SDN Sapeken IV",
+  "SMP Negeri 1 Sapeken",
+  "Madrasah Ibtidaiyah Darun Najah",
+  "MI Nurul Jadid",
+  "Pesantren Darun Najah",
+  "Pondok Pesantren Al Ghurabaa'",
+  "Pondok Pesantren Persis Abu Hurairoh",
+  "SD Negeri Sapeken I",
+  "Sekolah Dasar Negeri (SDN 01 Padangdangan)",
+  "SMA Negeri 1 Sapeken",
+  "SMP Darun Najah",
+  "MI Darussalam"
+ ],
+ "bank": [
+  "BRI"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Doyan Ayam Sumenep, Sumenep",
+  "Family Nur Hotel and Restaurant",
+  "Warunk BSA",
+  "RM Restu Bundo"
+ ],
+ "supermarket": [
+  "Toko Izza"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Trunojoyo",
+  "Bandar Udara Masalembu",
+  "Pelabuhan Sapeken",
+  "Terminal Arya Wiraraja",
+  "Terminal Kalianget",
+  "Bandar Udara Pagerungan"
+ ],
+ "pabrik": [
+  "Mebel Barokah"
+ ],
+ "sarana_olahraga": [
+  "GOR Sapeken"
+ ],
+ "tempat_ibadah_besar": [
+  "Musholla Agung Damar",
+  "Masjid Agung Jami' Sumenep"
+ ]
 }

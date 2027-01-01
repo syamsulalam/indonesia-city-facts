@@ -235,6 +235,345 @@
     "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=18&pemda=09",
     "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Minahasa_Utara",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Cherry Land 6",
+  "PERUMAHAN MALIMBUKAN"
+ ],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Partai Politik",
+  "Perusahaan",
+  "Gedung Radar Cuaca Manado"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Chandra Lestari Hotel Cottage & Restoran",
+  "Cocotinos",
+  "Hotel Pevily",
+  "Hotel Transito",
+  "Kima Bajo Resort & Spa",
+  "Minut Nimau Kering",
+  "Penginapan",
+  "Sutan Raja Hotel",
+  "Nomad resort"
+ ],
+ "gedung_pemerintah": [
+  "Balai Penelitian Tanaman Palma Manado",
+  "Kantor Hukum Tua Kolongan",
+  "Kantor Kecamatan Wori",
+  "Badan Perikanan Budidaya Air Tawar Tatelu",
+  "ATR/BPN Kantah Kab. Minahasa Utara",
+  "Badan Pendidikan Dan Pelatihan Sulawesi Utara",
+  "Balai Desa Kaweruan",
+  "Balai Desa Lumpias",
+  "Balai Desa Pelayanan Tatelu",
+  "Balai Desa Sawangan",
+  "Balai Desa Tanggari",
+  "Balai Pelaksanaan Jalan Nasional XV Sulawesi Utara",
+  "Balai Penyuluhan Keluarga Berencana Kecamatan Kauditan Kabupaten Minahasa Utara",
+  "Bapelitbang Airmadidi Atas",
+  "Denzipur 4/YKN",
+  "Dinas Kesehatan Minahasa Utara",
+  "Dinas Pemadam Kebakaran",
+  "Dinas Pemberdayaan Perempuan Dan Perlindungan Anak",
+  "Dinas Pendidikan Minahasa Utara",
+  "Dinas Perhubungan Minahasa Utara",
+  "Dinas Tenaga Kerja Minahasa Utara",
+  "Direktorat Jendral Kelautan Dan Perikanan",
+  "DPRD Kabupaten Minahasa Utara",
+  "Kantoh Hukum Tua Dan Balai Desa Wasian \"Pasungeudan\"",
+  "Kantor Badan Sar Nasional Manado",
+  "Kantor Balai Pertemuan Umum Wanua Matungkas",
+  "Kantor Bersama Samsat Airmadidi",
+  "Kantor Bupati Minahasa Utara",
+  "Kantor Cabang Dinas Pendidikan Daerah Minahasa Utara Bitung",
+  "Kantor Camat Dimembe",
+  "Kantor Camat Kalawat",
+  "Kantor Camat Kauditan",
+  "Kantor Camat Kema",
+  "Kantor Camat Likupang Timur",
+  "Kantor Desa Suwaan",
+  "Kantor Dinas Pertanian Airmadidi",
+  "Kantor Hukum Toa Kokoleh I",
+  "Kantor Hukum Tua Desa Paniki Baru",
+  "Kantor Hukum Tua Desa Tatelu Rondon",
+  "Kantor Hukum Tua Paniki Atas",
+  "Kantor Hukum Tua Talawaan",
+  "Kantor Lurah Airmadidi Atas",
+  "Kantor Lurah Sarongsong II",
+  "Kantor Sekretariat Pamwaslu Kecamatan Kalawat",
+  "Kantor Urusan Agama Kecamatan Kauditan",
+  "Komando Daerah Militer XIII Merdeka",
+  "Kompi Kavaleri Panser",
+  "Kompi Senapan-B",
+  "Koramil 04 Dimembe",
+  "Koramil 1309 Wori",
+  "KUA Kec Wori",
+  "Pengadilan Negeri Airmadidi",
+  "Pusat Informasi Pariwisata Daerah",
+  "Pusat Penanggulangan Krisis Departemen Kesehatan RI Regional Sulawesi Utara"
+ ],
+ "rumah_sakit": [
+  "Sentra Medika Hospital Minahasa Utara",
+  "RS Umum Daerah Maria Walanda Maramis",
+  "RS Hermana",
+  "RS Umum GMIM Tonsea Airmadidi",
+  "RS Hermana Lembean",
+  "RS Sentra Medika Minahasa Utara",
+  "RS WALANDA MARAMIS"
+ ],
+ "klinik": [
+  "Puskesmas Air Madidi",
+  "Puskesmas Batu",
+  "Puskesmas Kalianaun",
+  "Puskesmas Kauditan",
+  "Puskesmas Kema",
+  "Puskesmas Kinabohutan",
+  "Puskesmas Kolongan",
+  "Puskesmas Libas",
+  "Puskesmas Lihunu",
+  "Puskesmas Talawaan",
+  "Puskesmas Wori",
+  "Pos Kesehatan Desa Watudambo II",
+  "Poskesdes Tiwoho",
+  "Poskesdes Watutumou Ii",
+  "Praktek Bidan Restuti"
+ ],
+ "kampus": [
+  "Gedung Kuliah 1 Universitas Klabat Airmadidi",
+  "Sekolah Tinggi Teologi Anderson Manado (STTAM)",
+  "Yayasan UNKLAB - Airmadidi",
+  "Gedung Kuliah - 3",
+  "Universitas Klabat Airmadidi"
+ ],
+ "sekolah": [
+  "SMA Negeri 1 Guru Lombok Kalawat",
+  "SD Inpres Treman",
+  "SMA N 1 Airmadidi",
+  "SD Inpres 2 Airmadidi Atas",
+  "SD Inpres Wasian",
+  "SD Katolik Watudambo",
+  "Balai Kelurahan Sarongaong II",
+  "GPDI Jemaat Lembean",
+  "Manado Independent School Bitung",
+  "Pelita Tumou Tou Homeschooling",
+  "SD Advent Universitas Klabat Airmadidi",
+  "SD Alkhairaat Airmadidi",
+  "SD GMIM 37 Karegesan",
+  "SD GMIM 51 Paniki Atas",
+  "SD Gmim 65 Winuri",
+  "SD Gmim Tiwoho",
+  "SD GP Klabat",
+  "SD Inpres I Airmadidi Atas",
+  "SD Inpres Kaleosan",
+  "SD Inpres Kauditan II",
+  "SD Inpres Kawangkoan",
+  "SD Inpres Kawiley",
+  "SD Inpres Kema",
+  "SD Inpres Kokoleh",
+  "SD Inpres Laikit",
+  "SD Inpres Likupang I",
+  "SD Inpres Sarongsong I",
+  "SD Inpres Suwaan",
+  "SD Inpres Tatelu",
+  "SD Inpres Tatelu Rondor",
+  "SD Inpres Tontalete",
+  "SD Inpres V / 81 Sawangan",
+  "SD Inpres Warukapas",
+  "SD Inpres Watudambo",
+  "SD Inpres Watutumou",
+  "SD Katolik I Sta Theresia Laikit",
+  "SD Katolik Santa Antonius",
+  "SD Katolik Santa Ignatius Kaleosan",
+  "SD Katolik St Agustinus Lumpias",
+  "SD Katolik ST Nikolaus Talawaan",
+  "SD N Kaweruan",
+  "SD Negeri 1 Airmadidi",
+  "SD Negeri 1 Kema",
+  "SD Negeri 2 Airmadidi",
+  "SD Negeri 3 Airmadidi",
+  "SD Negeri Inpres Kolongan",
+  "SD Negeri Kawangkoan",
+  "SD Negeri Matungkas",
+  "SD Negeri Sawangan Airmadidi",
+  "SD Negeri Tatelu",
+  "SD Negeri Tetey",
+  "SD Negeri Treman",
+  "SDN 1 Talawaan",
+  "SDN 2 Talawaan",
+  "SDN Inpres Karegesan",
+  "SDN Inpres Rap Rap",
+  "SDN Kaasar",
+  "SDN Kolongan",
+  "SDN Paslaten",
+  "SDN Suwaan",
+  "SDN Tumaluntung",
+  "SDN Watutumou II",
+  "Sekolah Madrasah An Nur Kalawat",
+  "Sekolah Mutiara Bagi Bangsa",
+  "Sekolah Tinggi Alkitab Ginosko",
+  "SLB GMIM Maranatha Airmadidi",
+  "SMA Katolik Don Bosco Lembean",
+  "SMA Kristen Airmadidi",
+  "SMA Negeri 1 Kauditan",
+  "SMA PGRI Kolongan",
+  "SMA Swasta Kristen Yobel Kema",
+  "SMK PGRI Wori",
+  "SMK Yadika Manado",
+  "SMP Advent Universitas Klabat Airmadidi",
+  "SMP Kristen Karegesan",
+  "SMP Kristen Yerusalem Kalawat",
+  "SMP N 1 Liksel",
+  "SMP Negeri 1 Dimembe",
+  "SMP Negeri 1 Kalawat",
+  "SMP Negeri 1 Kauditan",
+  "SMP Negeri 2 Airmadidi",
+  "SMP Negeri 2 Kalawat",
+  "SMP Negeri 2 Kauditan Treman",
+  "SMP Negeri 6 Satap Wori",
+  "SMPN 1 Talawaan",
+  "SD Katolik Santa Maria Goretti Wori",
+  "SD Negeri Bulo",
+  "SD Negeri Kolongan",
+  "SD SMP Advent Kolongan",
+  "SMA Katolik St Fransiscus Xaverius Kema",
+  "SMA UNKLAB",
+  "SMAN 1 Wori",
+  "SMKN 1 Wori",
+  "SMP Muhammadiyah Nain - Wori",
+  "SMP N 1 AIRMADIDI",
+  "SMP Negeri 1 Wori"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [
+  "Wuling Motors Kumala Minahasa"
+ ],
+ "restoran_kafe": [
+  "Kedabar",
+  "Jojo Jo Coffee & Iced Drink",
+  "Restauran",
+  "Kios Lily",
+  "Kios MM",
+  "Warkop Poleko",
+  "Warung",
+  "Warung Makan",
+  "3R Cafetaria",
+  "Pondok Teterusan"
+ ],
+ "supermarket": [
+  "Alfamidi Tatelu",
+  "Citiemart Kauditan",
+  "Freshmart Express Airmadidi",
+  "Corner"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Pelabuhan Rakyat Likupang",
+  "Terminal Likupang",
+  "Terminal Maudit",
+  "Gangga Satu",
+  "Halte Maumbi Arah Watutumou",
+  "Terminal Bis Airmadidi"
+ ],
+ "pabrik": [
+  "Pabrik Roti Aa Bakery",
+  "PT Cahaya Murni Raya Industri (Bigland)",
+  "Pabrik"
+ ],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Pangeran Diponegoro"
+ ]
 }

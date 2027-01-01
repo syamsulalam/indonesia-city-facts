@@ -227,6 +227,209 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Rokan_Hilir",
     "catatan": ""
    }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Suzuya_Bagan_Batu",
+    "catatan": ""
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Rokan_Hilir",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "Suzuya Bagan Batu"
+ ],
+ "gedung_perkantoran": [
+  "Kantor Kecamatan Tanah Putih Tanjung Melawan",
+  "Kantor Bupati Kabupaten Rokan Hilir",
+  "Kantor Camat Batu Hampar",
+  "Kantor Camat Kubu",
+  "Kantor Camat Kubu Babussalam",
+  "Kantor Camat Pujud",
+  "Kantor Camat Rantau Kopar",
+  "Kantor Camat Balai Jaya",
+  "Kantor Camat Bangko Pusako",
+  "Kantor Camat Pekaitan",
+  "Kantor Camat Tanjung Medan"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Bintang Mulia Hotel",
+  "Bit Hotel",
+  "Department Store SUZUYA & hotel",
+  "Hotel Mulia"
+ ],
+ "gedung_pemerintah": [
+  "STO Telkom Bagansiapiapi",
+  "Kantor Kecamatan Tanah Putih Tanjung Melawan",
+  "Badan Pusat Statistik Kab. Rokan Hilir",
+  "Kantor Bupati Kabupaten Rokan Hilir",
+  "Kantor Camat Batu Hampar",
+  "Kantor Camat Kubu",
+  "Kantor Camat Kubu Babussalam",
+  "Kantor Camat Pujud",
+  "Kantor Camat Rantau Kopar",
+  "Kantor Penghulu Kepenghuluan Melayu Tengah",
+  "Kantor Camat Balai Jaya",
+  "Kantor Camat Bangko Pusako",
+  "Kantor Camat Pekaitan",
+  "Kantor Camat Tanjung Medan",
+  "Kantor Penghulu Kepenghuluan Mesah",
+  "Kantor Camat Rimba Melintang",
+  "Kantor Kelurahan Rantau Kopar",
+  "Kepenghuluan Pelita",
+  "LAM (Lembaga Adat Masyarakat) Rokan Hilir",
+  "DEKRANASDA KAB. ROHIL"
+ ],
+ "rumah_sakit": [
+  "RS Umum Indah",
+  "RS Umum Daerah Dr. RM. Pratomo Bagansiapiapi",
+  "RS Umum Awal Bros Bagan Batu",
+  "RS Umum Cahaya",
+  "RS Ibunda",
+  "RS Ibu dan Anak Athaya Medika",
+  "RSU Dr. Protomo Bagansiapiapi",
+  "Puskesmas Rawat Inap Rimba Melintang"
+ ],
+ "klinik": [],
+ "kampus": [
+  "Campus Rokan Hilir"
+ ],
+ "sekolah": [
+  "SMA Negeri 1 Bangko",
+  "SMA Negeri 1 Tanah Putih Tanjung Melawan",
+  "SMA Negeri 1 Bagansinembah",
+  "SMA Negeri 1 Bangko Pusako",
+  "SMA Negeri 1 Batu Hampar",
+  "SMA Negeri 1 Kubu",
+  "SMA Negeri 1 Kubu Babussalam",
+  "SMA Negeri 1 Pasir Limau Kapas",
+  "SMA Negeri 1 Pekaitan",
+  "SMA Negeri 1 Pujud",
+  "SMA Negeri 1 Rimba Melintang",
+  "SMA Negeri 1 Sinaboi",
+  "SMA Negeri 1 Tanah Putih",
+  "SMA Negeri 2 Bagan Sinembah",
+  "SMA Negeri 2 Bangko",
+  "SMA Negeri 2 Bangko Pusako",
+  "SMA Negeri 2 Kubu",
+  "SMA Negeri 2 Kubu Babussalam",
+  "SMA Negeri 2 Pasir Limau Kapas",
+  "SMA Negeri 2 Rimba Melintang",
+  "SMA Negeri 2 Tanah Putih",
+  "SMA Negeri 3 Bagan Sinembah",
+  "SMA Negeri 3 Bangko",
+  "SMA Negeri 3 Bangko Pusako",
+  "SMA Negeri 3 Tanah Putih",
+  "SMA Negeri 4 Bagan Sinembah",
+  "SMA Negeri 4 Tanah Putih",
+  "SMA Negeri 5 Bagan Sinembah",
+  "SMA Negeri 6 Pujud",
+  "SMP N 5 Rimba Melintang",
+  "SMPN 1 Tanah Putih Tanjung Melawan",
+  "Perguruan Wahidin",
+  "SDN 1 Melayu Besar",
+  "Perguruan Methodish",
+  "Sekolah Dasar Negeri 001 Rantau Kopar",
+  "Sekolah Dasar Negeri 002 Rantau Kopar",
+  "Sekolah Dasar Negeri 002 Sintong",
+  "Sekolah Dasar Negeri 005 Bagan Cempedak",
+  "Sekolah Dasar Negeri 013 Sintong",
+  "Sekolah Menengah Atas Negeri 1 Rantau Kopar",
+  "Sekolah Menengah Pertama 001 Rantau Kopar",
+  "SMPN 1 Bagansiapiapi",
+  "SMPN 2 Bangko"
+ ],
+ "bank": [
+  "Bank Mandiri Syariah"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Bit Cafe Resto Conversation",
+  "Ikan Bakar Wak Ujang",
+  "Rumah Makan Mitra Rasa",
+  "Seafood Pathir",
+  "Ampera Rizki",
+  "PUJASERA (Pusat Jajanan Selera Rakyat)"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [],
+ "pabrik": [
+  "BANGKO FIELD"
+ ],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Raya Manggala Kota",
+  "Mesjid Raya Bagansiapiapi",
+  "Masjid Raya Al-Munawaroh",
+  "Masjid Raya Rimba Melintang",
+  "Masjid Raya Ujung Tanjung"
+ ]
 }

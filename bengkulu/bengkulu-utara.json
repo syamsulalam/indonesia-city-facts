@@ -227,6 +227,227 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Bengkulu_Utara",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Bengkulu_Utara",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Kepala Desa Lubuk Mindai",
+  "Kantor Bupati Bengkulu Utara",
+  "Kantor Camat Batik Nau",
+  "Kantor Camat Giri Mulya",
+  "Kantor Camat Ketahun",
+  "Kantor Camat Napal Putih",
+  "Kantor Camat Padang Jaya",
+  "Kantor Camat Pinang Raya",
+  "Kantor Camat Putri Hijau",
+  "Kantor Desa Air Muring",
+  "Kantor Desa Air Petai",
+  "Kantor Desa Arga Mulya",
+  "Kantor Desa Bukit Makmur",
+  "Kantor Desa Cipta Mulya",
+  "Kantor Desa Karang Pulau",
+  "Kantor Desa Karya Bhakti",
+  "Kantor Desa Karya Jaya",
+  "Kantor Desa Marga Bakti",
+  "Kantor Desa Padang Jaya",
+  "Kantor Desa Sido Luhur",
+  "Kantor Desa Suka Makmur",
+  "Kantor Desa Suka Medan",
+  "Kantor Desa Suka Merindu",
+  "Kantor Desa Suka Negara",
+  "Kantor Desa Talang Tua",
+  "Kantor Desa Tanah Tinggi",
+  "Kantor Kepala Desa Bintunan",
+  "Kantor Kepala Desa Bukit Berlian",
+  "Kantor Kepala Desa Bumi Harjo",
+  "Kantor Kepala Desa Dusun Raja",
+  "Kantor Kepala Desa Fajar Baru",
+  "Kantor Kepala Desa Giri Mulya",
+  "Kantor Kepala Desa Kota Bani",
+  "Kantor Kepala Desa Melati Harjo",
+  "Kantor Kepala Desa Pasar Sebelat",
+  "Kantor Kepala Desa Samban Jaya",
+  "Kantor Kepala Desa Suka Makmur",
+  "Kantor Kepala Desa Tanjung Dalam",
+  "Kantor Kepala Desa Tanjung Raman",
+  "Kantor Kepala Desa Tebing Kaning",
+  "Kantor Kepala Desa Urai",
+  "Kantor Kepala Desa Wono Harjo",
+  "Kantor Pos Ketahun",
+  "Yeni Mart",
+  "Koramil Ketahun"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Kusuma Hotel"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Desa Marga Sakti",
+  "Kantor Kepala Desa Lubuk Mindai",
+  "Kantor Bupati Bengkulu Utara",
+  "Kantor Camat Batik Nau",
+  "Kantor Camat Giri Mulya",
+  "Kantor Camat Ketahun",
+  "Kantor Camat Napal Putih",
+  "Kantor Camat Padang Jaya",
+  "Kantor Camat Pinang Raya",
+  "Kantor Camat Putri Hijau",
+  "Kantor Desa Air Muring",
+  "Kantor Desa Air Petai",
+  "Kantor Desa Arga Mulya",
+  "Kantor Desa Bukit Makmur",
+  "Kantor Desa Cipta Mulya",
+  "Kantor Desa Karang Pulau",
+  "Kantor Desa Karya Bhakti",
+  "Kantor Desa Karya Jaya",
+  "Kantor Desa Marga Bakti",
+  "Kantor Desa Padang Jaya",
+  "Kantor Desa Sido Luhur",
+  "Kantor Desa Suka Makmur",
+  "Kantor Desa Suka Medan",
+  "Kantor Desa Suka Merindu",
+  "Kantor Desa Suka Negara",
+  "Kantor Desa Talang Tua",
+  "Kantor Desa Tanah Tinggi",
+  "Kantor Kepala Desa Bintunan",
+  "Kantor Kepala Desa Bukit Berlian",
+  "Kantor Kepala Desa Bumi Harjo",
+  "Kantor Kepala Desa Dusun Raja",
+  "Kantor Kepala Desa Fajar Baru",
+  "Kantor Kepala Desa Giri Mulya",
+  "Kantor Kepala Desa Kota Bani",
+  "Kantor Kepala Desa Melati Harjo",
+  "Kantor Kepala Desa Pasar Sebelat",
+  "Kantor Kepala Desa Samban Jaya",
+  "Kantor Kepala Desa Suka Makmur",
+  "Kantor Kepala Desa Tanjung Dalam",
+  "Kantor Kepala Desa Tanjung Raman",
+  "Kantor Kepala Desa Tebing Kaning",
+  "Kantor Kepala Desa Urai",
+  "Kantor Kepala Desa Wono Harjo",
+  "Balai Desa Air Pandan"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Arga Makmur",
+  "RS Umum Daerah Lagita",
+  "Charitas Hospital Arga Makmur",
+  "RS Bergerak Enggano",
+  "RSUD Arga Makmur",
+  "RSUD Lagita"
+ ],
+ "klinik": [
+  "Puskesmas Enggano",
+  "Puskesmas Karang Pulau"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SD Negeri 37 Bengkulu Utara",
+  "SMK Negeri 5 Bengkulu Utara",
+  "SMP Negeri 13 Bengkulu Utara",
+  "MTs Babussalam",
+  "SMK Negeri 1 Bengkulu Utara",
+  "SD Negeri 101 Bengkulu Utara",
+  "SD Negeri 110 Bengkulu Utara",
+  "SD Negeri 178 Bengkulu Utara",
+  "SD Negeri 214 Bengkulu Utara",
+  "SD Negeri 215 Bengkulu Utara",
+  "SD Negeri 218 Bengkulu Utara",
+  "SD Negeri 223 Bengkulu Utara",
+  "SDN 159 Bengkulu Utara",
+  "SMA Negeri 15 Bengkulu Utara",
+  "SMA Negeri 7 Bengkulu Utara",
+  "SMAN 11 Bengkulu Utara",
+  "SMK IT Darul Fikri",
+  "SMK Negeri 10 Bengkulu Utara",
+  "SMP Negeri 31 Bengkulu Utara",
+  "SMP Negeri 32 Bengkulu Utara",
+  "SMP Negeri 54 Bengkulu Utara",
+  "SMP Negeri 62 Bengkulu Utara",
+  "SMP Negeri 65 Bengkulu Utara",
+  "SMPN 2 Arga Makmur"
+ ],
+ "bank": [
+  "Bank Bengkulu KCP Giri Mulya"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "RM Tepian Samudera"
+ ],
+ "supermarket": [
+  "Warung Mak Yanti"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Enggano"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

@@ -243,6 +243,122 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Ogan_Komering_Ilir",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Ogan_Komering_Ilir",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Camat Lempuing",
+  "Desa Pematang Jaya",
+  "Kantor Bupati Ogan Komering Ilir",
+  "Kantor Camat Tulung Selapan",
+  "Kantor Desa Karya Usaha",
+  "Kantor Desa Tegal Sari",
+  "Kantor Kepala Desa Tulung Selapan",
+  "Kantor Lurah Tulung Selapan Ulu"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "Kantor Camat Lempuing",
+  "Desa Pematang Jaya",
+  "Dukcapil OKI",
+  "Kantor Bupati Ogan Komering Ilir",
+  "Kantor Camat Tulung Selapan",
+  "Kantor Desa Karya Usaha",
+  "Kantor Desa Tegal Sari",
+  "Kantor Kepala Desa Tulung Selapan",
+  "Kantor Lurah Tulung Selapan Ulu",
+  "Kades Lubuk Seberuk"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Kayuagung",
+  "RS Safira Pasa",
+  "RS Umum Daerah Tugu Jaya",
+  "Rumah Sakit Pratama Tugu Jaya",
+  "Klinik Spesialis Mega Maharani Medika (M3M",
+  "Klinik Tsuraya Lubuk Seberuk",
+  "RSU Kayu Agung"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "MAS As-Shiddiqiyah",
+  "SMP Negeri 1 Lempuing Jaya",
+  "SMP Negeri 2 Lempuing Jaya",
+  "SD Negeri 2 Tulung Selapan",
+  "SD Negeri 4 Tulung Selapan",
+  "SMA Negeri 1 Lempuing Jaya",
+  "SMK Al-Kautsar Sriwijaya",
+  "SMK As-Shiddiqiyah",
+  "SMP As-Shiddiqiyah",
+  "IAI Nusantara As-Shiddiqiyah",
+  "SDN 2 Talang Jaya"
+ ],
+ "bank": [
+  "BNI 46",
+  "Muamalat Bank"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "RUMAH MAKAN TIGA SAUDARA - Dabuk Rejo"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Dermaga Negeri Sakti",
+  "Dermaga Pangkalan Sakti",
+  "Dermaga Rantau Karya"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

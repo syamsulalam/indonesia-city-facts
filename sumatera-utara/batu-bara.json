@@ -219,6 +219,136 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Batu_Bara",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Batu_Bara",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Sumatera_Utara",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan INALUM Tanjung Gading"
+ ],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Wisma HKBP Tanah Datar"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "Kantor DPRD Kabupaten Batu Bara",
+  "Kantor Bupati Kabupaten Batu Bara",
+  "Balai Desa Guntung",
+  "Dinas Kesehatan Kabupaten Batubara",
+  "Dinas Perpustakaan",
+  "BPS Kabupaten Batu Bara",
+  "Kantor Camat Air Putih",
+  "Kantor Urusan Agama Kec. Talawi",
+  "DInas Pendidikan Kabupaten Batubara"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Batu Bara",
+  "Puskesmas Pembantu",
+  "Puskesmas Tanjung Tiram",
+  "RSUD Batubara"
+ ],
+ "klinik": [
+  "Puskesmas Labuhan Ruku"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "MA Al-Washliyah",
+  "Yayasan Sekolah Sei Bejangkar"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "kuliner kimmy kitchen",
+  "Waroeng bambu ayam penyet",
+  "Warkop Geho"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Kuala Tanjung",
+  "Lalang",
+  "Laut Tador",
+  "Tanjung Gading",
+  "Dusun",
+  "Lima Puluh",
+  "Sei Bejangkar"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "PSTG TRAINING CENTER"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid raya Lima Puluh",
+  "Masjid Raya Ar Rahman"
+ ]
 }

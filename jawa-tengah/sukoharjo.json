@@ -251,6 +251,560 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Sukoharjo",
     "catatan": ""
    }
+  ],
+  "perumahan_elit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Solo_Baru",
+    "catatan": ""
+   }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_pusat_perbelanjaan_di_Indonesia",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_gedung_tertinggi_di_Jawa_Tengah",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "menara_gedung_tinggi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_gedung_tertinggi_di_Jawa_Tengah",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_gedung_tertinggi_di_Jawa_Tengah",
+    "catatan": ""
+   },
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Sukoharjo",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [
+  "Solo Baru"
+ ],
+ "perumahan": [
+  "Kawasan Perumahan Bengawan",
+  "Kawasan Perumahan Taman Anggrek",
+  "Lor Inn Residence",
+  "Solo Residence",
+  "TirtaMaya Residence"
+ ],
+ "mall": [
+  "Pakuwon Mall Solo Baru",
+  "The Park Mall Solo Baru",
+  "The Park Mall",
+  "Metro Department Store",
+  "Laris Supermarket",
+  "Mitra Toserba Swalayan"
+ ],
+ "gedung_perkantoran": [
+  "Kahyangan Solo Baru Office",
+  "McDonald's",
+  "Hotel Mulia",
+  "The Park Mall",
+  "Gedung Perkantoran The Kahyangan",
+  "Nissan Datsun Solo Baru",
+  "TOKO BESI SUMBER HARAPAN - GROSIR DAN ECERAN",
+  "Kantor Kepala Desa Karangasem",
+  "Kantor Kepala Desa Lengking",
+  "Kantor Kepala Desa Ngasinan",
+  "Pakuwon Mall Solo Baru",
+  "Momilk",
+  "ASIA CITRA PLACE",
+  "Bank Jateng PP Baki",
+  "Blok JC",
+  "Ruko Inti Niaga",
+  "Ruko Super Makmur"
+ ],
+ "apartemen": [
+  "Apsara Tower The Kahyangan",
+  "Menara One"
+ ],
+ "menara_gedung_tinggi": [
+  "Hotel Tosan",
+  "Apsara Tower The Kahyangan",
+  "Hotel Grand Mercure Solo Baru",
+  "Gedung Perkantoran The Kahyangan",
+  "Menara One"
+ ],
+ "hotel": [
+  "Grand Mercure Hotel Solo Baru",
+  "Hotel Syariah Sukoharjo",
+  "Fave Hotel Sukoharjo",
+  "Hotel Tosan Sukoharjo",
+  "Hotel Tosan",
+  "Hotel Grand Mercure Solo Baru",
+  "Fave Hotel",
+  "Hotel Grand Amanda",
+  "Hotel Griya Surya Solo",
+  "Hotel Multazam",
+  "Sarila Hotel",
+  "Brother Hotel",
+  "Brother Inn Solo Baru",
+  "Hotel Istana Hapsari",
+  "Hotel Kendedes",
+  "Hotel Lorin D'Wangsa Solo",
+  "kendedes",
+  "Srikandi Inn",
+  "Syariah Hotel"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Pelayanan Pajak Pratama Sukoharjo",
+  "DPUPR Sukoharjo",
+  "Kantor Kepala Desa Tiyaran",
+  "SAMSAT Sukoharjo",
+  "Kantor Kecamatan Baki",
+  "Kantor Kepala Desa Karangasem",
+  "Kantor Kepala Desa Kedungsono",
+  "Kantor Kepala Desa Lengking",
+  "Kantor Kepala Desa Malangan",
+  "Kantor Kepala Desa Ngasinan",
+  "Kantor Kepala Desa Puron",
+  "Balai Desa Palur",
+  "Bulog Telukan",
+  "Kantor Kecamatan Bulu",
+  "Kantor Kecamatan Gatak",
+  "Kantor Kepala Desa Bulu",
+  "Kantor Kepala Desa Gentan",
+  "Kantor Kepala Desa Kamal",
+  "Kantor Kepala Desa Kunden",
+  "Kantor Kepala Desa Sanggang",
+  "Kantor Kepala Desa Tangkisan",
+  "Balai Desa Gonilan",
+  "balai desa kelurahan joho",
+  "Gedung A Pemkab Sukoharjo",
+  "Gedung B Pemkab Sukoharjo",
+  "Gedung Lantai 10",
+  "Kantor Dinas Bupati",
+  "Kantor Kelurahan & Balai Desa Nguter",
+  "Kantor Kelurahan Desa Kagokan",
+  "Kantor Kelurahan Wonorejo",
+  "Kantor Urusan Agama Kecamatan Nguter",
+  "Kelurahan pondok",
+  "Pendopo Graha Satya Praja",
+  "BPN Sukoharjo",
+  "Kantor Desa Jangglengan",
+  "Kantor Kepala Desa Pengkol",
+  "Kantor Kepala Desa Serut",
+  "Kelurahan Langenharjo",
+  "Unit Layanan Paspor Kantor Imigrasi Surakarta"
+ ],
+ "rumah_sakit": [
+  "RS Orthopedi Prof. Dr. R. Soeharso",
+  "RS Islam Surakarta YARSIS",
+  "RS Umum Daerah Ir. Soekarno Kabupaten Sukoharjo",
+  "RS Umum Universitas Sebelas Maret",
+  "RS Umum Indriati",
+  "RS Umum Dr. Oen Solo Baru",
+  "RS Khusus Orthopedi Karima Utama",
+  "RS PKU Muhammadiyah Kartasura",
+  "RS Umum PKU Muhammadiyah Sukoharjo",
+  "RS Umum Nirmala Suri",
+  "RS. Indriati Sukoharjo",
+  "Royal Baby Spa",
+  "Puskesmas Tawangsari (inap)",
+  "RSU Indriati Solo Baru",
+  "RS Ortopedi Dr. Soeharso",
+  "Joyo Alkes",
+  "RS Dr. Oen Solo Baru",
+  "RSI Surakarta",
+  "Kompleks RSUD DKR Sukoharjo",
+  "KartasuraKartas, NgadirejoNgadireGempol,",
+  "Polindes",
+  "RS PKU Muhammadiyah Surakarta",
+  "Rumah Sakit Nirmala Suri",
+  "Rumah Sakit Patah Tulang Karima Utara",
+  "Rumah Sakit UNS",
+  "AFIYAH INSANI - IBU HARTINI"
+ ],
+ "klinik": [
+  "Bidan Suryanti",
+  "i-Food",
+  "Klinik Annisa Husada",
+  "Klinik Auliya Husada",
+  "Klinik Putra Wirra Husada",
+  "Puskesmas Blimbing",
+  "PUSKESMAS Kartasura Unit 1",
+  "SKD",
+  "Seira Skin Care"
+ ],
+ "kampus": [
+  "IAIN Surakarta",
+  "Universitas Veteran Sukoharjo",
+  "Fakultas Farmasi UMS",
+  "Sekolah Tinggi Teknologi Warga Surakarta",
+  "Universitas Muhammadiyah Surakarta",
+  "Fakultas Agama Islam UMS",
+  "Ma'had Abu Bakar As-Shiddiq Putra",
+  "Ma'had Abu Bakar As-Shidiq Solo Putri",
+  "STIE AAS",
+  "STIE STEKOM",
+  "STIE Surakarta",
+  "STIKES Nasional Surakarta",
+  "STMIK Cipta Darma Surakarta",
+  "Universitas Muhammadiyah Surakarta, Kampus 04",
+  "Universitas Sebelas Maret Surakarta - Kampus 5"
+ ],
+ "sekolah": [
+  "SDN Kwarasan 03",
+  "MI Muhammadiyah Syafaat",
+  "MI At Taqwa Nguter",
+  "Pondok Pesantren Darul Arqom",
+  "TK RA Sabilul Falah",
+  "MI Gotong Royong",
+  "MI Muhammadiyah Godog",
+  "SDN Nguter 03",
+  "SMA Negeri 1 Sukoharjo",
+  "SMP Negeri 1 Sukoharjo",
+  "SMP Negeri 2 Sukoharjo",
+  "SD Negeri Gayam I",
+  "SD Negeri Gentan III",
+  "SDN Juron 2",
+  "SMA IT Nur Hidayah Sukoharjo",
+  "SMA Muhammadiyah Al Kautsar PK Kartasura",
+  "SMK Bina Patria 1 Sukoharjo",
+  "SMP 2 Nguter Sukoharjo",
+  "SMP Negeri 7 Sukoharjo",
+  "SD Negeri Gayam 03",
+  "SMA IT NUR HIDAYAH",
+  "SMK Muhammadiyah 1 Sukoharjo",
+  "Pondok Pesantren Assalam",
+  "SD Negeri Purbayan 01",
+  "SDN 3 Bulu",
+  "SDN Jangglengan 01",
+  "SMA Negeri 1 Bulu",
+  "SMAN 02 Sukoharjo",
+  "SMK Negeri 1 Sukoharjo",
+  "SMKN 4 Sukoharjo",
+  "SMKN 6 Sukoharjo",
+  "SMP Yayasan Lembaga Pendidikan Al Firdaus",
+  "SMPN 1 Bulu",
+  "SMPN 2 GROGOL",
+  "SMPN 3 Bulu",
+  "Akademi Keperawatan Panti Kosala",
+  "Al-Azhar Solo Baru",
+  "Ma'had Putri Muhammad Natsir",
+  "Madrasah Diniyyah Masjid Jami' Tunggulsari",
+  "MI Darussalam 01 Kartasura",
+  "MI MPK Kertonatan",
+  "MI Muhammadiyah Gonilan",
+  "MIM PK Kartasura",
+  "MIM PK Wirogunan Gedung II",
+  "Pondok Permata Qur'an Putri 02",
+  "Pondok Pesantren Man Syaur Ridhlo",
+  "Pondok Tahfidz Rumah Setia Unit 3",
+  "PONPES Al-Muayyad",
+  "PONPES Yatim Darul Ihsan",
+  "PPTQ Al-Rasyid Kartasura",
+  "PTNH Pondok Tahfidz Nurul Huda",
+  "SD Islam Al-Hilal",
+  "SD IT Al-Kautsar",
+  "SD IT Ar-Risalah",
+  "SD Kristen Widya Wacana 10 Kartasura",
+  "SD N 01 Gonilan",
+  "SD N 01 Kertonatan",
+  "SD N 01 Makamhaji",
+  "SD N 01 Ngadirejo",
+  "SD N 01 Pabelan",
+  "SD N 01 Singopuran",
+  "SD N 01 Wirogunan",
+  "SD N 02 Gonilan",
+  "SD N 02 Gumpang",
+  "SD N 02 Kartasura",
+  "SD N 02 Ngabeyan",
+  "SD N 02 Ngadirejo",
+  "SD N 02 Pucangan",
+  "SD N 02 Singopuran",
+  "SD N 03 Gumpang",
+  "SD N 03 Ngadirejo",
+  "SD N 03 Pucangan",
+  "SD N 03 Wirogunan",
+  "SD N 04 Kartasura",
+  "SD N 04 Makamhaji",
+  "SD N 04 Ngadirejo",
+  "SD N 04 Pucangan",
+  "SD N 05 Pucangan",
+  "SD N 06 Kartasura",
+  "SD N 06 Pucangan",
+  "SD Negeri 1 Kagokan",
+  "SD Negeri Kagokan 2",
+  "SD Negeri Nguter 2",
+  "SD Negeri Nguter I",
+  "SDIP Al-Madinah Kartasura",
+  "SDN Jangglengan 02",
+  "SDN Juron 1",
+  "SDN Pengol 01",
+  "Sekolah CT ARSA Sukoharjo",
+  "Singapore Piaget Academy",
+  "SMA 01 Kartasura",
+  "SMA IT Nur Hidayah Kartosuro Gedung Timur",
+  "SMA Prawira Marta Kartasura",
+  "SMK Harapan Kartasura",
+  "SMK Muhammadiyah Kartasura",
+  "SMK Pelayaran Pancasila",
+  "SMP Al-Islam Kartasura",
+  "SMP IT Taqiyya Rasyida",
+  "SMP Muhammadiyah 01 Kartasura",
+  "SMP Muhammadiyah 04 Al-Kautsar",
+  "SMP N 02 Kartasura",
+  "SMP Negeri 1 Kartasura",
+  "SMP Negeri 1 Mojolaban",
+  "SMP Negeri 1 Nguter",
+  "SMP Negeri 3 Sukoharjo",
+  "SMP Widya Wacana Kartasura",
+  "SMPN 1 Baki",
+  "Tarakanita School",
+  "TK Desa Jangglengan",
+  "TPA Madani",
+  "Wisma Al-Qur'an & PONPES Nur Hidayah",
+  "Wisma Tahfidz SMA Nur Hidayah"
+ ],
+ "bank": [
+  "Bank Pasar Sukoharjo",
+  "BCA",
+  "BNI",
+  "BRI",
+  "Bank Mandiri",
+  "CIMB Niaga",
+  "Bank Jateng KC Sukoharjo",
+  "Bank Jateng KCP Mojolaban",
+  "Bank Jateng PP Baki",
+  "BNI KCP UMS",
+  "BRI Kantor Cabang Sukoharjo",
+  "Bank JATENG",
+  "Bank Jateng PP Gatak",
+  "TULUS SRI KUNCORO"
+ ],
+ "showroom_kendaraan": [
+  "Nissan Datsun Solo Baru",
+  "Astra Daihatsu",
+  "Honda Solo Baru",
+  "Toyota Nasmoco"
+ ],
+ "restoran_kafe": [
+  "Papan Dahar",
+  "Ayam Goreng Karto Tembel",
+  "Ayam Goreng Mbak Mul Tawangsari",
+  "Kyn Eatery",
+  "Soto Carikan",
+  "Maglev Cafe",
+  "Soto Gerabah Mbah Min",
+  "RM. Ombak Piaman",
+  "Warung Makan",
+  "Gudeg mBok Sugiyo",
+  "Bu Rosa",
+  "Soto Ayam \"Pak Harto\"",
+  "Mangano Sushi",
+  "Mie Gacoan",
+  "Ayam Goreng Mbah Karto",
+  "Griyane Mbah Wongso",
+  "KEDAI KAMPUS",
+  "Nasi Liwet Bu Anik",
+  "SBC kangkung",
+  "Ta Wan",
+  "Amanah",
+  "Boga Restaurant",
+  "Bu Evi",
+  "Cold N Brew",
+  "Dapur Bunda",
+  "Geprek Kumlot",
+  "Mas Moer Chinese Food Halal",
+  "MOSLIM CHICKEN",
+  "my Kopi O",
+  "Pabelan Food Truck",
+  "Seowiwi",
+  "Soto Kwali Pak Djumadi",
+  "Soto Kwali Pak Djumadi 2",
+  "Taman Ratu Maulidya",
+  "Warisan Resto",
+  "warung gongso",
+  "warung makan mak nyus",
+  "warung makan mbak Ita",
+  "WR MAKAN BURJO DO'A ABAH",
+  "Ayam Goreng Sambal Blondo",
+  "Bakmi Jawa Mbah Blangkon",
+  "Bakmie Jowo Mbah Blangkon",
+  "Bakso Kenyil-kenyil",
+  "Bakso Mie Ayam Wong Wonogiri",
+  "Crepzy Steak & Milk",
+  "Dali Gelato & Mediteranean Kitchen",
+  "Foodpedia UMS",
+  "HIK KECUK",
+  "KASDI RESTAURANT MEWAH",
+  "La Jawa",
+  "Mie Pangsit Kuah",
+  "Mlyeong Dae Korean Street Food",
+  "NARJO CAFE",
+  "Popeye Chicken Express",
+  "Rasa Mirasa",
+  "Rumah Makan Embun Pagi",
+  "Salad Nyoo UMS",
+  "Seblak Street Kitchen UMS",
+  "Solo Steak & Resto \"4\" Sapen",
+  "Soto Ngasem Guntur",
+  "Steak Moen-Moen",
+  "Sumber Bestik Pak Darno",
+  "Susu Segar Jack Milk",
+  "Warung Omah Q",
+  "Wedangan Eyang UYUT cafe",
+  "Wedangan Mbah Bayan",
+  "YATNO RESTAURANT"
+ ],
+ "supermarket": [
+  "Iswan mart",
+  "Transmart",
+  "Luwes Kartasura",
+  "Super Indo",
+  "Lotte Mart",
+  "Alfamidi Super",
+  "Luwes",
+  "MINI MARKET ASIH",
+  "Sentra Niaga",
+  "Toko Bagus",
+  "Toko Herbal Griya Aasiyah",
+  "Toko Kue ASSYFA CAKE & COOKIES",
+  "Ud. Gadung Manis peternak",
+  "Warung",
+  "Warung Ijo"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Pasarnguter",
+  "Sukoharjo",
+  "Gawok",
+  "Terminal Kartasura",
+  "Terminal Sukoharjo"
+ ],
+ "pabrik": [
+  "Pabrik Kain",
+  "Pabrik",
+  "Pabrik Pupuk",
+  "Pioneer Beton",
+  "PT BAT KAREB"
+ ],
+ "sarana_olahraga": [
+  "Solo Sehat Indoor Soccer",
+  "Gelora Merdeka Sukoharjo",
+  "GOR MICHAEL COLLEGA",
+  "Kolam Renang Tlogo Asri",
+  "Pandawa Waterwold"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Sukoharjo",
+  "Masjid Islamic Center"
+ ]
 }

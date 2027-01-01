@@ -267,6 +267,325 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Demak",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Demak",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Jasmine Park",
+  "Cluster G",
+  "Perumahan Kalikondang Pesona Asri",
+  "Perum Grand Cataleya 2",
+  "Perum Grand Cataleya 3",
+  "Perum Grand Cataleya 5",
+  "Perum Ivory Park"
+ ],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Odelia Spa Jleper",
+  "Rumah rikan",
+  "TOKO Murah al halim"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Relax In Hotel"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Desa Bandungrejo",
+  "kua kecamatan mranggen",
+  "Bailai Desa Tedunan",
+  "Kantor Kelurahan Kedondong",
+  "Tambakbulusan Village Office",
+  "ATR/BPN Demak",
+  "Balai desa Kembangan",
+  "Kantor Bupati Demak",
+  "Kantor Desa Mulyorejo",
+  "TVRI Jawa Tengah",
+  "ATR/BPN",
+  "BPBD Demak",
+  "Dinas Pariwisata Demak",
+  "Kajari Demak",
+  "Kantor Desa Ngaluran",
+  "Kantor Desa Turirejo"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Sultan Fatah Karangawen Demak",
+  "RS Umum Pelita Anugerah",
+  "RS Umum Daerah Sunan Kalijaga",
+  "RS Hj. Fatimah Sulhan PKU Muhammadiyah Demak",
+  "RS Umum Islam NU Demak",
+  "RSU Pelita Anugrah",
+  "RSUD Sunan Kalijaga Demak",
+  "KLINIK PRATAMA KHOIR AKBAR",
+  "medical center",
+  "PUSKESMAS BILO PUNDENARUM",
+  "PUSKESMAS GUNTUR 1",
+  "PUSKESMAS GUNTUR 2",
+  "Puskesmas Karangawen II",
+  "RSUD Sultan Fatah Demak",
+  "Rumah Sakit Hj. Fatimah Sulhan Muhammadiyah Demak"
+ ],
+ "klinik": [
+  "Posyandu Wijayakusuma",
+  "Ploklinik Kesehatan Desa Bandungrejo",
+  "klinik lestari husada",
+  "Puskesmas Demak II",
+  "Puskesmas Mijen II",
+  "Odelia Spa Jleper",
+  "Puskesmas Pembantu Tambakbulusan",
+  "Klinik Dr. Shofiyana"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "Yayasan Nurussalam",
+  "Madrasah Diniyah Nurul Falah Kembangan",
+  "MI Nurul Huda Kembangan",
+  "TK Mardisiwi Kembangan",
+  "MTs Irsyaduth Thullab",
+  "MI Irsyaduth Thullab",
+  "SMP Negeri 2 Demak",
+  "TPQ-PAUD Nurul Furqon",
+  "SMK Negeri 2 Demak",
+  "SMP N 3 Bonang",
+  "SMA Negeri 1 Demak",
+  "SMP N 1 Demak",
+  "MA NU 1 Demak",
+  "SMK Al Maarif Demak",
+  "SDN 1 Geneng",
+  "SDN 2 Geneng",
+  "SDN Ngelo Wetan",
+  "SDN2 Mijen",
+  "SMAN 1 Mijen",
+  "SMAN 3 Demak",
+  "SMP Negeri 3 Demak",
+  "SMPN1 Mijen",
+  "MA Al-Ahrom",
+  "MA Manbaul Ulum",
+  "MA NU Demak",
+  "MI BABUL ULUM",
+  "MI Nahdlatussuban",
+  "MI Sabilul Muttaqin Trimulyo",
+  "Mts Al mabrur",
+  "MTs Al-Hasaniyyah",
+  "MTs Fathul Huda",
+  "MTs HIDAYATULLAH PUNDENARUM",
+  "MTs Manbaul Ulum Tlogorejo",
+  "MTs Miftahul Ulum Jragung",
+  "MTs Nahdlatusysyubban",
+  "MTs SABILUL HUDA",
+  "MTsN 2 Demak",
+  "Pondok Pesantren Al-Falah",
+  "RA Sirojul Muta'allimin",
+  "Rumah Sakit Charlie Hospital Demak",
+  "SD N Bintoro 4",
+  "SD NEGERI RIMBUKIDUL1",
+  "SD Negeri Sedo 2 Demak",
+  "SDN 1 dan 2 Padang",
+  "SDN 1 Dukun",
+  "SDN 1 Tlogorejo",
+  "SDN Bakalrejo 1",
+  "SDN Bakalrejo 2",
+  "SDN Banjarsari 1",
+  "SDN BOGOSARI 1",
+  "SDN BOGOSARI 2",
+  "SDN Bumiharjo 2",
+  "SDN BUMIREJO 2",
+  "SDN Donorejo 1",
+  "SDN Donorejo 2",
+  "SDN Grogol 1",
+  "SDN Grogol 2",
+  "SDN GUNTUR 1",
+  "SDN GUNTUR 2",
+  "SDN GUNTUR 3",
+  "SDN Jragung 1",
+  "SDN Jragung 2",
+  "SDN Jragung 3",
+  "SDN Kalikondang 1",
+  "SDN Karangawen1",
+  "SDN Karangsari",
+  "SDN Karangsari 1",
+  "SDN Karangsari 2",
+  "SDN Karangsari 3",
+  "SDN Krembangan",
+  "SDN PAMONGAN 2",
+  "SDN Ploso 1 Karangtengah",
+  "SDN Pulosari",
+  "SDN PUNDENARUM",
+  "SDN Rejosari 1",
+  "SDN RIMBU KIDUL 2",
+  "SDN Sidoharjo 1",
+  "SDN Sidoharjo 2",
+  "SDN Sidorejo",
+  "SDN TEGOWANU 1",
+  "SDN TEGOWANU 2",
+  "SDN TEGOWANU 3",
+  "SDN TEGOWANU 4",
+  "SDN TLOGOREJO 2",
+  "SDN Tlogorejo 3",
+  "SDN TLOGOWERU 2",
+  "SDN Trimulyo 1",
+  "SDN Trimulyo 2",
+  "SDN WONOSEKAR",
+  "SDN Wonowoso 2",
+  "SMA Abdi Negara",
+  "SMA ITB REJOSARI KARANGAWEN",
+  "SMA Nahdlatusysyubban",
+  "SMA Negeri 1 Karanganyar",
+  "SMA Negeri 2 Demak",
+  "SMA PGRI Demak",
+  "SMA/SMP Al-Hasanyyah",
+  "SMAN 1 GUNTUR",
+  "SMAN 1 Karangtengah Demak",
+  "SMAN 2 Mranggen",
+  "SMK Negeri 1 Demak",
+  "SMK PATI UNUS KARANGAWEN",
+  "SMKN 1 Karangawen",
+  "SMP Fathul Huda",
+  "SMP Negeri 1 Mijen",
+  "SMP Negeri 2 Karanganyar",
+  "SMP-SMA Ma'arif Karangawen",
+  "SMPN 1 GUNTUR",
+  "SMPN 1 Karangawen",
+  "SMPN 1 Karangtengah",
+  "SMPN 2 Demak",
+  "SMPN 2 Guntur",
+  "SMPN 2 Karangtengah",
+  "SMPN 3 Mranggen",
+  "SMPN Karangawen"
+ ],
+ "bank": [
+  "Bank BRI KCP Demak",
+  "Bank Jateng Cabang Demak",
+  "BCA",
+  "BNI",
+  "BRI",
+  "Mandiri"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Kedai 'Boemboe Pawon' Demak",
+  "Warung Makan Ijo Bu Siti",
+  "TOMORO Coffee",
+  "Bakso & Mie Ayam Gambreng",
+  "Bu Saini Food Stall",
+  "Rumah rikan",
+  "Bates Pas",
+  "Bebek & Ayam Kampung Mas Budi",
+  "rumah zamzuri",
+  "WM. Sarwo Eco"
+ ],
+ "supermarket": [
+  "Aneka Jaya",
+  "Swalayan Aneka Jaya Demak",
+  "Pasar Bintoro",
+  "Pasar Jebor"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Brumbung",
+  "Terminal Demak"
+ ],
+ "pabrik": [
+  "Pabrik Rokok",
+  "Kantor",
+  "Pabrik Pura",
+  "pos satpam",
+  "PT Indratama Sahitaguna"
+ ],
+ "sarana_olahraga": [
+  "Sport Center Plamongan Indah",
+  "Stadium Pancasila"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Demak",
+  "Masjid Agung Turi Rejo"
+ ]
 }

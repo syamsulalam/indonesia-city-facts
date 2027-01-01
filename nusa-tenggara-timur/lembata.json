@@ -243,6 +243,148 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Lembata",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Lembata",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor BP3K Ile Ape",
+  "Penginapan KOPDIT Ankara",
+  "Rumah Dinas BP3K Ile Ape"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Lembata Indah",
+  "Hotel Olympic",
+  "Lewoleba Hotel",
+  "Palm Indah Hotel",
+  "UB. Felmina Homestay"
+ ],
+ "gedung_pemerintah": [
+  "BPP Nubatukan",
+  "Pegadaian Lembata",
+  "Kantor Bupati Lembata",
+  "Kantor DPRD Kab. Lembata",
+  "Dinas Sosial",
+  "Kantor Pemberdayaan Perempuan dan Keluarga Berencana",
+  "Perpustakaan Daerah",
+  "Kantor Desa Baopana",
+  "Dinas Lingkungan Hidup Kab. Lembata",
+  "Kantor Lurah Lewoleba Barat",
+  "Kantor Kelurahan lewoleba Timur",
+  "Kejaksaan Negeri Lewoleba",
+  "Pengadilan Negeri Lewoleba",
+  "Badan Pendapatan Daerah Kab. Lembata",
+  "Kantor Pengadilan Agama"
+ ],
+ "rumah_sakit": [
+  "RS Bukit Lewoleba",
+  "RS Umum Daerah Lewoleba",
+  "RS Damian Lembata",
+  "Rumah Sakit Bukit",
+  "Rumah Sakit St. Damian",
+  "Rumah Sakit Umum Daerah Lewoleba",
+  "Puskesmas"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "Kantor Guru SMA PGRI Lewoleba",
+  "SMA PGRI Lewoleba",
+  "Paud Maheswari",
+  "SMA Frateran Don Bosco",
+  "SD Impres Lamahora",
+  "SDK Lodoblolong",
+  "SMIP Santus",
+  "MIS Al-hikmah Balauring",
+  "SD Impres Balauring",
+  "SMA 1 Omesuri",
+  "SMP St. Pius Lewoleba",
+  "SMPN 1 Omesuri"
+ ],
+ "bank": [
+  "BRI",
+  "BNI KLN Lewoleba",
+  "Bank NTT",
+  "Bank BNI",
+  "Bank BRI"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Eratawa Hotspot",
+  "Warung",
+  "Warung Bandung Lembata"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Wunopito",
+  "Terminal Penumpang Pelabuhan Lewoleba",
+  "Terminal Timur Lewoleba"
+ ],
+ "pabrik": [
+  "Kantor Koperasi"
+ ],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

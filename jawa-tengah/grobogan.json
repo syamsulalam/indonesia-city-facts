@@ -251,6 +251,244 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Grobogan",
     "catatan": ""
    }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_pusat_perbelanjaan_di_Indonesia",
+    "catatan": ""
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Grobogan",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "JIG Laksana Mall"
+ ],
+ "gedung_perkantoran": [
+  "Sanggar Batik Asri",
+  "Malla Shop"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Kencana",
+  "STAY and lay"
+ ],
+ "gedung_pemerintah": [
+  "KPU Kabupaten Grobogan",
+  "KANTOR DESA TINANDING",
+  "Balai Desa Dapurno",
+  "Balai Desa Ringinharjo",
+  "Balai Desa Medani",
+  "Balai Desa Pulokulon",
+  "BKD Grobogan",
+  "DPRD Kab. Grobogan",
+  "Kantor Bupati",
+  "Kantor Kelurahan"
+ ],
+ "rumah_sakit": [
+  "RS Ortopedi Siaga Utama",
+  "RS Umum Habibullah",
+  "RS Sekar Laras",
+  "RS Umum Panti Rahayu",
+  "RS Marganingsih",
+  "RS Umum Daerah Dr. R.Soedjati Soemodiardjo",
+  "RS Umum Daerah Ki Ageng Selo",
+  "RS Umum PKU Muhammadiyah Gubug",
+  "RS Permata Bunda",
+  "RS Umum Daerah Ki Ageng Getas Pendowo Gubug",
+  "RS Umum Trimedika Ketapang",
+  "RS Umum Islam Purwodadi",
+  "PKU MUHAMMADIYAH GUBUG",
+  "RSUD Ki Ageng Selo Wirosari",
+  "RS Panti Rahayu (60)",
+  "RSUD R. Soedjati Soemodiardjo",
+  "Klinik Telaga Husadah",
+  "puskesmas purwodadi 1",
+  "RSI"
+ ],
+ "klinik": [
+  "Klinik Pratama Ganesha Husada",
+  "Puskesmas Godong 1",
+  "Puskesmas 2 Pulokulon"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "MTs Salafiyah Mrisi",
+  "SMP Negeri 1 Gubug",
+  "SD NEGERI 1 MONGGOT",
+  "SD Negeri 4 Kuwaron",
+  "SD Negeri 7 Gubug",
+  "SD Negeri Medani",
+  "SMP 3 Tegowanu",
+  "MA BANIN TAJUL ULUM BRABO",
+  "SD Ringinharjo",
+  "SDN 1 Banjarejo",
+  "SDN 2 DAN 5 TANGGUNGHARJO",
+  "SMAN 1 Pulokulon",
+  "SMK MUHAMMADIYAH GUBUG",
+  "MAN 2 GROBOGAN",
+  "MIN 1 GROBOGAN",
+  "MTs Al Islah",
+  "MTs BANAT TAHUL ULUM BRABO",
+  "SDN 1 KARANGPASAR",
+  "SDN 1 Kedungwungu",
+  "SDN 1 KUNJENG",
+  "SDN 1 Pepe",
+  "SDN 1 Rowosari",
+  "SDN 1 Sembungharjo",
+  "SDN 1 TEGOWANU KULON",
+  "SDN 1 TEGOWANU WETAN",
+  "SDN 2 & 3 Tlogomulyo",
+  "SDN 2 3 KUWARON",
+  "SDN 2 BRABO",
+  "SDN 2 Mlilir",
+  "SDN 2 Sembungharjo",
+  "SDN 2 TEGOWANU KULON",
+  "SDN 2 TEGOWANU WETAN",
+  "SDN 2 Tlogorejo",
+  "SDN 2Tambakan",
+  "SDN 3 Brabo",
+  "SDN 3 Pulokulon",
+  "SDN 3 TEGOWANU KULON",
+  "SDN 3 Tlogorejo",
+  "SDN 4 Purwodadi",
+  "SDN Brabo 1",
+  "SDN Cangkring 1 -2",
+  "SDN Curug",
+  "SDN Gaji",
+  "SDN GUBUG 2",
+  "SDN KEBONAGUNG 02",
+  "SDN TAJEMSARI",
+  "SDN Tambakan 1",
+  "SDN Tlogomulyo 1",
+  "SMA 1 NEGERI GUBUG",
+  "SMK NUSANTARA GUBUG",
+  "SMK YASIHA GUBUG",
+  "SMP N 02 Tegowanu",
+  "SMPN 1 TEGOWANU"
+ ],
+ "bank": [
+  "BRI",
+  "KPRI SIDOMUNCUL",
+  "Bank BCA",
+  "BRI Cabang Purwodadi"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "mie ayam jasmi",
+  "Swike Cik Ping Purwodadi",
+  "Warung Makan Swieke Asli Purwodadi"
+ ],
+ "supermarket": [
+  "Depo Kencana Purwodadi",
+  "HT CLUB TOROH",
+  "Yulia Berkah",
+  "Pasar Gubug"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Gundih",
+  "Tegowanu",
+  "Gubug",
+  "Tanggung",
+  "Gambringan",
+  "Goprak",
+  "Jambon",
+  "Karangjati",
+  "Karangsono",
+  "Kedungjati",
+  "Kradenan",
+  "Ngrombo",
+  "Padas",
+  "Panunggalan",
+  "Sedadi",
+  "Sulur",
+  "Terminal Godong",
+  "Terminal Gubug",
+  "Terminal Purwodadi"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "GOR"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Purwodadi"
+ ]
 }

@@ -243,6 +243,430 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Lombok_Timur",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Lombok_Timur",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Historic village"
+ ],
+ "mall": [
+  "Pasar Aikmel",
+  "Ruby"
+ ],
+ "gedung_perkantoran": [
+  "Kantor Desa Suralaga",
+  "Kantor Desa Dames Damai",
+  "Kantor BKD Selong",
+  "Dinas PPKA Kab. Lombok Timur",
+  "Kantor Camat Masbagik",
+  "Dikpora Lotim",
+  "Birrul Walidain Building"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Panorama Ekas",
+  "Rinjani Family Homestay",
+  "Green Hayaq Hotel",
+  "Green Orry Iin",
+  "Kondo Villa",
+  "Montain Resort",
+  "Pondok Siola",
+  "Sembalun Agro Villa",
+  "Tetebatu Riverside Bungalows",
+  "Wisma Haji Selong",
+  "Ananda bungalows",
+  "Ariel Bungalow Tetebatu",
+  "Bidara Cottage",
+  "Dewi Tunjung Biru Hotel",
+  "Dira Bungalows Lombok",
+  "East Lombok Dive Hotel",
+  "Hotel Melati",
+  "Panorama Cottages Beach Village",
+  "Penginapan namiahmad",
+  "Pondok Bulan",
+  "Rinjani Hill",
+  "Rinjani Ranch",
+  "Syariah Lombok Hotel",
+  "Tira Villa"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Desa Dames Damai",
+  "Kantor Desa Suralaga",
+  "Kantor Desa Aik Prapa",
+  "Kantor Desa Belanting",
+  "Kantor Desa Dadap",
+  "Kantor Desa Kalijaga Baru",
+  "Kantor Desa Kalijaga Tengah",
+  "Kantor Desa Labuhan Lombok",
+  "Kantor Desa Puncak Jeringo",
+  "Kantor Desa Selaparang",
+  "Kantor Desa Teko",
+  "Kantor Desa Telaga Waru",
+  "Kantor Desa Pandan Wangi",
+  "Balai Dusun Sukadamai",
+  "Kantor Desa Batu Putik",
+  "Kantor Desa Borok Toyang",
+  "Kantor Desa Darmasari",
+  "Kantor Desa Perian",
+  "Kantor Desa Rarang Selatan",
+  "Kantor Desa Sukadana",
+  "Kantor Desa Kembang Kuning",
+  "Kantor Desa Paok Lombok",
+  "Gedung Wanita",
+  "Kantor Bupati Lombok Timur",
+  "Kantor Desa Banjar Sari",
+  "Kantor Camat Masbagik",
+  "Kantor BASDA Lotim",
+  "Kantor Camat Labuhan Haji",
+  "Kantor Desa Tanjung Luar",
+  "Kantor Desa Tetebatu Selatan",
+  "Kantor Kecamatan Suralaga",
+  "Balai Desa",
+  "KANTOR DESA PEMONGKONG",
+  "Kantor Telkom",
+  "Keneterian Kelautan Dan Perikanan",
+  "KUA Suralaga",
+  "Pos Polisi Suralaga",
+  "Wisma Haji Selong",
+  "BPPI (Balai Penggembangan Perikanan)",
+  "Bulog Cabang Lombok Timur",
+  "Kantor Camat Montong Gading",
+  "Kantor Camat Suralaga",
+  "Kantor Desa Madayin",
+  "Kantor Desa Montong Betok",
+  "Kantor Desa Pengadangan",
+  "Kantor Desa Terara",
+  "Kantor PPS Kec. Masbagik",
+  "Pendopo Selong"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Dr. R. Soedjono Selong",
+  "RS Islam Namira",
+  "RS Umum Daerah Lombok Timur",
+  "RS Lotim Medical Center",
+  "RS Ibu dan Anak Kuncup Bunga",
+  "RS Ibu dan Anak Permata Hati Lombok Timur",
+  "RS Islam S. Anggoro",
+  "RS Umum Daerah Patuh Karya",
+  "RS Umum Daerah Selaparang",
+  "RSU Dr Raden Sodjono",
+  "Puskesmas Labuhan Haji",
+  "Pukesmas pembantu Bangle",
+  "Polindes Taman Sari",
+  "POSKESDES Dames Damai",
+  "Posyandu Pelita Harapan",
+  "Puskesmas Aikmel",
+  "Puskesmas Montong Betok",
+  "Puskesmas Wanasaba",
+  "RSUD. dr. Raden Soedjono Selong",
+  "Lombok Hospital",
+  "Puskesmas Batuyang",
+  "Puskesmas Lendang Nangka"
+ ],
+ "klinik": [
+  "Pustu Tanjung Luar",
+  "Polindes Desa TBS",
+  "Polindes Tanjung Luar",
+  "POLINDES PEMONGKONG",
+  "Poskesdes Suralaga",
+  "Praktek Dokter",
+  "Puskesmas",
+  "Puskesmas Masbagik"
+ ],
+ "kampus": [
+  "Sekolah Tinggi Teknologi Hamzanwadi",
+  "Institut Sunan Doe",
+  "STKIP Hamzanwadi",
+  "Universitas Gunung Rinjani",
+  "UNW"
+ ],
+ "sekolah": [
+  "SD Negeri 01 Suralaga",
+  "Pondok Pesantren Syaikh Zainuddin NW Anjani",
+  "SDN Dames Damai",
+  "SMK NEGERI 1 JEROWARU",
+  "Pondok Pesantren Darul Yatama Wal-Masakin",
+  "SD Negeri 7 Suralaga",
+  "SMA Negeri 2 Selong",
+  "YPP Darussalam NW",
+  "MAN Selong",
+  "SDN 1 Selagik",
+  "SDN 4 Rarang Selatan",
+  "SMP Tanakkaken",
+  "TK Al-Muttaqin Bilakembar",
+  "MTs. Mu'allimin NW PAncor",
+  "SMA Negeri 1 Labuhan Haji",
+  "Seabreeze kite club",
+  "MA NW Dames",
+  "MI NW Dames",
+  "MI NW Ld. Penyonggok",
+  "MTs AL-Ijtihad",
+  "MTS Almansyuriyah NW",
+  "MTS Nurussalam Tetebatu",
+  "MTs NW Dames",
+  "Ponpes AL-Hasaniyah NW Jenggiik",
+  "RA Mi'rajussyibyan",
+  "SDN 04 Pancor",
+  "SDN 1 Tetebatu",
+  "SDN 4 Tetebatu",
+  "SMA Negeri 1 Keruak",
+  "SMA Negeri 1 Masbagik",
+  "SMA Negeri 1 Montong Gading",
+  "SMA Negeri 1 Pringgabaya",
+  "SMA Negeri 1 Sakra",
+  "SMA Negeri 1 Sambelia",
+  "SMA Negeri 1 Selong",
+  "SMA Negeri 1 Sembalun",
+  "SMA Negeri 1 Sikur",
+  "SMA Negeri 1 Suela",
+  "SMA Negeri 1 Sukamulia",
+  "SMA Negeri 1 Suralaga",
+  "SMA Negeri 1 Terara",
+  "SMA Negeri 1 Wanasaba",
+  "SMA Negeri 2 Aikmel",
+  "SMA Negeri 2 Masbagik",
+  "SMA Negeri 3 Selong",
+  "MA Nurussalam",
+  "Madrasah Aliyah NW Suralaga",
+  "Madrasah Ibtidaiyah Al-Istiqomah NW Suralaga",
+  "MTS",
+  "PKBM Mawar Rindang",
+  "Pondok Pesantren Darul Iman wattaqwa NW Boro' Tumbuh",
+  "SD N 1 Teros",
+  "SD N 5 Teros",
+  "SDI Yaqin",
+  "SDN 1 Anjani",
+  "SDN 1 Kembang Kuning",
+  "SDN 1 Kerongkong",
+  "SDN 1 Suralaga",
+  "SDN 1 Tanjung Luar",
+  "SDN 12 Pemongkong",
+  "SDN 2 Bagik Payung",
+  "SDN 3 Selong",
+  "SDN 3 Suralaga",
+  "SDN 4 Suralaga",
+  "SDN 4 Tanjung Luar",
+  "SDN 5 Suralaga",
+  "SDN 6 Anjani",
+  "SDN 6 Suralaga",
+  "SDN 6 Tanjung Luar",
+  "SMK 1 Kelautan Keruak",
+  "SMP 4 Keruak",
+  "SMP Negeri 1 Terara",
+  "SMPN 3 Sikur",
+  "TK Islam",
+  "BLK Internasional Lombok",
+  "Maderasah Aliyah Terara",
+  "Madrasah NW Teros",
+  "MTs NW PANCOR",
+  "MTs NW Rempung",
+  "Pesantren",
+  "PONPES ANJANI",
+  "SD Inpres Teros",
+  "SD N 2 Teros",
+  "SD Negeri 1 Aikmel",
+  "SD Negeri 1 Apitaik",
+  "SD Negeri 1 Korleko",
+  "SD Negeri 1 Pancor",
+  "SD Negeri 1 Pohgading",
+  "SD Negeri 2 Apitaik",
+  "SD Negeri 2 Bagek Papan",
+  "SD Negeri 2 Rakam",
+  "SD Negeri 3 Apitaik",
+  "SD Negeri 3 Masbagik Selatan",
+  "SD Negeri 4 Apitaik",
+  "SD Negeri 6 Sakra",
+  "SDN",
+  "SDN (Elementary School) Teros",
+  "SDN 1 Selong",
+  "SDN 5 Rarang Selatan",
+  "SDN Perian",
+  "SDN REMPUNG",
+  "SLTA",
+  "SMA N 1 Aikmel",
+  "SMK Negeri 1 Pringgabaya",
+  "SMK Negeri 1 Sukur",
+  "SMKN",
+  "SMP N 1 Aikmel",
+  "SMP N 1 Sakra",
+  "SMP Negeri 1 Pringgabaya",
+  "SMP Negeri 1 Selong",
+  "SMP Negeri 1 Wanasaba",
+  "SMP Negeri 5 Pringgabaya",
+  "SMPN 2 Sakra",
+  "SMU NW Pancor"
+ ],
+ "bank": [
+  "BNI",
+  "Teras BRI",
+  "Kementrian Keuangan",
+  "Bank NTB",
+  "Bank Rakyat Indonesia",
+  "Bank BNI",
+  "BRI",
+  "Mandiri",
+  "Teras BRI PPU Tanjung Luar"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Bale Kembang Kuning Restaurant",
+  "Warung Monkey Forest",
+  "Warung Rizky",
+  "lesehan cahaya",
+  "Oktavia warung",
+  "Warung rasbani",
+  "Dapur Dankong",
+  "Kedai Bamboo",
+  "Lawang Coffee",
+  "Montain Resort",
+  "rumah makan kasih",
+  "Warung Mardiana",
+  "warung yiyik 79",
+  "Anakampung restaurant",
+  "Angkringan Selong",
+  "Aunt Noy's bar, pizza, resto",
+  "bakso and mie ayam",
+  "Balenta",
+  "café",
+  "Canvas coffee",
+  "Dongklos cafe",
+  "Durian Indah",
+  "Ekas Kongkong paradise",
+  "Ekas rising",
+  "Feby's",
+  "Hideaway coffee",
+  "Lesehan Rempung",
+  "Local food",
+  "Restaurant with nice view Kedai Sewah",
+  "Rumah Kafe",
+  "Sate Kelinci",
+  "Twin's resto",
+  "Warung Arsya",
+  "warung bakso ganti rasa",
+  "Warung Dzaka",
+  "Warung Julia",
+  "warung nasi sinar rinjani",
+  "Warung Sasak",
+  "Wawan's restaurant",
+  "Zilpa seafood restaurant"
+ ],
+ "supermarket": [
+  "Pasar Rarang"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Kayangan",
+  "TERMINAL BUS PANCOR"
+ ],
+ "pabrik": [
+  "BS. Berkah mandiri",
+  "BS. Karya Semarang",
+  "BS.Al Fadhila",
+  "BS.Embang-Embang",
+  "BS. Karya Mandiri TJ",
+  "Bengkel dan Las",
+  "BS. Karya Mandiri",
+  "BS.Apitaik",
+  "Pasar Tanjung"
+ ],
+ "sarana_olahraga": [
+  "Gelora Selaparang Selong",
+  "Lapangan Bola Tanjung Teros"
+ ],
+ "tempat_ibadah_besar": []
 }

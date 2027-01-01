@@ -235,6 +235,125 @@
     "url": "https://id.wikipedia.org/wiki/Kota_Tual",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Tual",
+    "catatan": ""
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Islamic Centre"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "Kantor Desa Taar",
+  "Kantor Kecamatan Pulau Dullah Selatan",
+  "Kantor Balai Desa Dullah Laut",
+  "Kantor Lurah Masrum",
+  "Kantor Walikota Tual",
+  "Customs"
+ ],
+ "rumah_sakit": [
+  "RSUD Maren"
+ ],
+ "klinik": [
+  "Puskesmas Dullah Laut",
+  "Posyandu",
+  "Posyandu Zahara",
+  "Puskesmas Taar"
+ ],
+ "kampus": [
+  "STKIP Persada Evav Tual"
+ ],
+ "sekolah": [
+  "Naskat",
+  "MIN Dullah Laut",
+  "MTS",
+  "SD Naskat Duroa",
+  "SD Negeri Tamedan",
+  "SMA Negeri 4",
+  "SMA Terpadu Al-Ikhlas",
+  "SMK Negeri 1 Kota Tual",
+  "SMP Negeri 2 Dullah",
+  "SMP Terpadu Al-Ikhlas"
+ ],
+ "bank": [
+  "ATM BNI SPBU Erwin Timex"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Fadol",
+  "Kaimear"
+ ],
+ "pabrik": [
+  "MTJ Maritim Timur Jaya"
+ ],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Majid Raya Tual"
+ ]
 }

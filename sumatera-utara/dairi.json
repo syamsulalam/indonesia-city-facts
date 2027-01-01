@@ -235,6 +235,98 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Dairi",
     "catatan": ""
    }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Dairi",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Dairi",
+    "catatan": ""
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Angkasa Raya",
+  "Berristra Hotel",
+  "Debang Resort",
+  "Hotel Cendrawasih 1",
+  "Penginapan Martabe Bona-rest",
+  "Risto Cafe",
+  "UD Lau Raja Hotel"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Bupati Dairi",
+  "Kantor DPRD Kabupaten Dairi",
+  "Desa Sumbul",
+  "Kantor Kepala Desa Silalahi II",
+  "Kantor Kepala Desa Silalahi III"
+ ],
+ "rumah_sakit": [
+  "RS Umum Serenapita",
+  "RS Umum Daerah Sidikalang"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "SD Negeri 030342 Silalahi"
+ ],
+ "bank": [
+  "Bank Sumut"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "ASIA BARU 2"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Cv. Dr. Himpak"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

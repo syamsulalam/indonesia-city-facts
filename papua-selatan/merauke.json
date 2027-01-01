@@ -227,6 +227,219 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Merauke",
     "catatan": ""
    }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Merauke",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "Sumber Jaya",
+  "Toko Prima"
+ ],
+ "gedung_perkantoran": [
+  "IKIOS_NET",
+  "Kantor Kampung Boha",
+  "I Fish Animha",
+  "Kantor Pelabuhan Perikanan Merauke",
+  "LPSPL Sorong Satker Merauke",
+  "Satker PSDKP Merauke",
+  "Sekretariat PSKPT Merauke"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Penginapan Yestoya",
+  "Coreinn",
+  "Swissbell Hotel"
+ ],
+ "gedung_pemerintah": [
+  "Balai Monitor Spektrum Frekuensi RadioKelas II Merauke",
+  "Kantor Distrik Muting",
+  "Kantor Kelurahan Bambu Pemali",
+  "Kantor Kelurahan Karang Indah",
+  "Kantor Kelurahan Kelapa Lima",
+  "Kantor Kelurahan Mandala",
+  "Kantor Kelurahan Maro",
+  "Kantor Kelurahan Seringgu Jaya",
+  "Departemen Agama",
+  "Kantor Kampung Boha",
+  "Dinas Pemberdayaan Masyarakat Kampung",
+  "Dinas Pendidikan PPS",
+  "Kantor Imigrasi Merauke",
+  "Kantor Pengawas",
+  "Kantor Pertanahan Kabupaten Merauke",
+  "Kejaksaan Negeri",
+  "KPKN",
+  "Bapenda",
+  "Bapperida",
+  "Kantor Balai Pelaksanaan Jalan Nasional Merauke",
+  "Kantor kampung Sidomulyo",
+  "Sekretariat DPRD"
+ ],
+ "rumah_sakit": [
+  "RS Umum Merauke",
+  "RS TNI Angkatan Laut Merauke",
+  "RS Umum Bunda Pengharapan",
+  "RS Umum Daerah Kabupaten Mappi",
+  "Rumah Sakit Umum Daerah Merauke",
+  "Puskesmas Wayau",
+  "RS. Angkatan Laut, Merauke",
+  "RS Muting 2"
+ ],
+ "klinik": [
+  "Pratama Bunda Hati Kudus (PBHK)",
+  "Puskesmas Muting"
+ ],
+ "kampus": [
+  "Universitas Musamus Merauke",
+  "SMA Negeri 1 Merauke"
+ ],
+ "sekolah": [
+  "SMA YPPK Yoanes XXIII",
+  "SMA Negeri 1 Muting",
+  "SD YPPK Don Bosco Muting",
+  "SD YPPK St. Lukas Boha",
+  "TK Bernadetha",
+  "SMP Negeri 1 Muting",
+  "SD YPPK St. Lukas Kolam",
+  "SMA Negeri 1 Kurik",
+  "SMA Negeri 1 Merauke",
+  "SMA Negeri 1 Okaba",
+  "SMA Negeri 1 Tanah Miring",
+  "SMA Negeri 2 Merauke",
+  "SMA Negeri 3 Merauke",
+  "SMA Negeri Plus Satap 1 Merauke",
+  "SMA Negeri Plus Satap 4 Senayu",
+  "SMA Negeri Plus Urumb",
+  "SMK NEGERI 3 MERAUKE",
+  "SMP YPPK Yoanes 23"
+ ],
+ "bank": [
+  "BRI Kurik"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Valentine",
+  "Ayam geprek",
+  "RM Aditya",
+  "warung makan",
+  "Warung Simpati"
+ ],
+ "supermarket": [
+  "Orange"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Internasional Mopah",
+  "Bandar Udara Okaba",
+  "Pelabuhan Merauke",
+  "Bandar Udara Kimaam",
+  "Bandar Udara Keisah",
+  "Mina Wanam"
+ ],
+ "pabrik": [
+  "UPI PT. Sino Indonesia"
+ ],
+ "sarana_olahraga": [
+  "Stadion Katalpal Merauke",
+  "Sirkuit Balap Waninggap Sai Gau Tak"
+ ],
+ "tempat_ibadah_besar": [
+  "Katedral Santo Fransiskus Xaverius",
+  "Gereja Katedral St. Fransiskus Xaverius",
+  "Masjid Raya Al-Aqsha Merauke"
+ ]
 }

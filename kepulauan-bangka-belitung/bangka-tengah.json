@@ -211,6 +211,174 @@
     "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=29&pemda=05",
     "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Novotel_Bangka_Golf_%26_Convention",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Bangka_Tengah",
+    "catatan": ""
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Telaga Murni Estate",
+  "Villa Bangka Asri Estate"
+ ],
+ "mall": [
+  "Hypermart Pangkalpinang"
+ ],
+ "gedung_perkantoran": [
+  "PT PLN Wilayah Bangka Belitung",
+  "PT. PLN (Persero) Rayon Koba"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Novotel Bangka Golf & Convention",
+  "Novotel Bangka",
+  "Aston Soll Marina"
+ ],
+ "gedung_pemerintah": [
+  "Balai Latihan Kerja",
+  "Gedung Pelayanan BPKB Polda Bangka Belitung",
+  "Kantor Camat Koba",
+  "Kantor Camat Lubuk Besar",
+  "Kantor Desa Mangkol"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Dr. Ir. H. Ibnu Saleh, MM",
+  "RS Siloam Bangka Belitung",
+  "RS Umum Daerah Drs. H. Abu Hanifah",
+  "RS Bhayangkara Polda Kep. Bangka Belitung"
+ ],
+ "klinik": [],
+ "kampus": [
+  "Universitas Muhammadiyah Bangka Belitung",
+  "Poltekkes Kemenkes Pangkalpinang"
+ ],
+ "sekolah": [
+  "Balai Latihan Kerja Industri Bangka Belitung",
+  "SD Stannia Kobatin",
+  "Balai Latihan Kerja Bangka Belitung",
+  "SD 014 Lubuk Besar",
+  "SD 03 Lubuk Besar",
+  "SD Berok",
+  "SD Negeri 1 Arung Dalam",
+  "SD Negeri 12 Pangkalan Baru",
+  "SD Negeri 13 Pangkalan Baru",
+  "SD Negeri 20 Sungai Selan",
+  "SD Negeri Tanjung Tedung",
+  "SMA Negeri 1 Koba",
+  "SMK Negeri 1 Simpang Katis",
+  "SMP Negeri 1 Koba"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Doyan Ayam Pangkalan Baru, Bangka Tengah",
+  "Restoran Martabak Alim",
+  "Warung Gale-Gale"
+ ],
+ "supermarket": [
+  "Toko 21"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Depati Amir",
+  "Terminal Baru Bandar Udara Depati Amir",
+  "Terminal Koba"
+ ],
+ "pabrik": [
+  "Asia Furniture",
+  "Kantor"
+ ],
+ "sarana_olahraga": [
+  "Girimaya Golf Course"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Dusun Pangkal Raya",
+  "Surau Pangkal Raya"
+ ]
 }

@@ -259,6 +259,389 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Sumedang",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_pusat_perbelanjaan_di_Jakarta",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_gedung_tertinggi_di_Sumedang",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "menara_gedung_tinggi": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_gedung_tertinggi_di_Sumedang",
+    "catatan": ""
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Sumedang",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pertemuan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Easton Park",
+  "Ambar Tanjungsari Residence",
+  "Angkrek Regency",
+  "Janati Park Residence",
+  "Perumahan Bumi Karya Indah",
+  "Perumahan IKOPIN",
+  "Puri Indah Residence"
+ ],
+ "mall": [
+  "Jatinangor Town Square",
+  "Plaza Asia Sumedang",
+  "Duta Family Estate"
+ ],
+ "gedung_perkantoran": [
+  "Lawson",
+  "Shell Advance Oil Change / Motocare Express",
+  "Graha Insun Medal (GIM)",
+  "Jatinangor Town Square",
+  "Brimob Polda Jawa Barat",
+  "Gedung Utama Rektorat ITB Jatinangor",
+  "Scarlet Skyland Jatinangor",
+  "KPP Pratama Sumedang",
+  "Marketing Office Puri Indah Residence",
+  "RM. Ayam Goreng Suharti",
+  "Samsat Sumedang",
+  "Sekre SAR UNPAD"
+ ],
+ "apartemen": [
+  "Easton Park Apartment",
+  "Apartemen The Pinewood",
+  "Taman Melati Apartment",
+  "Apartemen The Edge Cimahi",
+  "Apartment @Jatinangor I",
+  "Apartemen Cibiru",
+  "Gapura Residence Jatinangor",
+  "Cimahi Edge Apartment I",
+  "Cimahi Edge Apartment II",
+  "Cimahi Edge Apartment III",
+  "Cimahi Edge Apartment IV",
+  "Cimahi Edge Apartment V",
+  "Cimahi Edge Apartment VI",
+  "Cimahi Edge Apartment VII",
+  "Cimahi Edge Apartment VIII",
+  "Cimahi Edge Apartment IX",
+  "Cimahi Edge Apartment X",
+  "Cimahi Edge Apartment XI",
+  "Cimahi Edge Apartment XII",
+  "Cimahi Edge Apartment XIII",
+  "Cimahi Edge Apartment XIV",
+  "Cimahi Edge Apartment XV",
+  "Easton Park",
+  "Louvin",
+  "Awani Studento",
+  "Skyland Jatinangor",
+  "Taman Melati Jatinangor",
+  "Apartemen Skyland",
+  "Apartemen Taman Melati Jatinangor",
+  "Pinewood Apartment",
+  "Pondok Passpudd"
+ ],
+ "menara_gedung_tinggi": [
+  "Jatos Extension Pinewood I",
+  "Skyland City Education I",
+  "Skyland City Education II",
+  "Skyland City Education III",
+  "Skyland City Education IV",
+  "Skyland City Education V",
+  "Cimahi"
+ ],
+ "hotel": [
+  "Hotel Puri Katulistiwa",
+  "Scarlet Skyland Jatinangor",
+  "Hotel Jatinangor"
+ ],
+ "gedung_pemerintah": [
+  "KPP Pratama Sumedang",
+  "Kantor Desa Cikeruh",
+  "Kantor Kecamatan Jatinangor",
+  "Diklat Kementrian Dalam Negeri",
+  "Lembaga Administrasi Negara",
+  "Kantor Desa Sayang",
+  "Dinas Pertambangan dan Energi",
+  "Kantor Desa Ranggon",
+  "Kantor Desa Wargaluyu",
+  "Kantor Kecamatan Darmaraja",
+  "Pegadaian Darmaraja",
+  "Posko Madara, PSBD",
+  "wisma gending",
+  "Dinas Kependudukan dan Catatan Sipil",
+  "Kantor Desa Sukamaju",
+  "Kelurahan Kota Kaler",
+  "Kelurahan Kota Kulon",
+  "Kelurahan Situ",
+  "KPU Sumedang",
+  "Polres Sumedang",
+  "Pusat Pemerintahan"
+ ],
+ "rumah_sakit": [
+  "RS Umum Harapan Keluarga",
+  "RS Umum Daerah Kabupaten Sumedang",
+  "RS Umum Pakuwon",
+  "Klinik Padjadjaran",
+  "RSU Harapan Keluarga",
+  "RSUD Kabupaten Sumedang",
+  "Pakuwon",
+  "Puskesmas Jatinangor"
+ ],
+ "klinik": [
+  "Puskesmas Cisempur",
+  "Puskesmas Pembantu Selaawi"
+ ],
+ "kampus": [
+  "Universitas Padjadjaran",
+  "Institut Teknologi Bandung, Jatinangor",
+  "Diklat Kementrian Dalam Negeri",
+  "Universitas Pendidikan Indonesia Kampus Sumedang",
+  "Institut Manajemen Koperasi Indonesia",
+  "Institut Pemerintahan Dalam Negeri",
+  "Pusat Studi Bahasa Jepang"
+ ],
+ "sekolah": [
+  "SMKN 2 SUMEDANG",
+  "PAUD AL-AMANAH Jatiroke",
+  "SMP Negeri 3 Jatinangor",
+  "MAN Sumedang",
+  "SMAN 1 Cimalaka",
+  "Institut Koperasi Indonesia",
+  "SMAN Jatinangor",
+  "SMP N 3",
+  "SMP Negeri 1 Jatinangor",
+  "SMPN 1 Ujungjaya",
+  "SD Cikeruh 1 & 2, SD Ciawi",
+  "SD INPRES Mekarsari",
+  "SD Negeri Sayang",
+  "SDN 1 Ujungjaya",
+  "SDN Jatihurip",
+  "SDN Margamukti",
+  "SDN Pande",
+  "Sekolah",
+  "Sekolah Tinggi Yayasan Sebelas April -",
+  "SLBN B Pembina Sumedang",
+  "SLBN B Sumedang",
+  "SMAN 2 Cimalaka",
+  "SMK PP Negeri Sumedang",
+  "SMP N 3 Cimalaka",
+  "UPI PGSD Kampus Sumedang"
+ ],
+ "bank": [
+  "Bank Syariah Indonesia",
+  "Bank Mandiri KCP jatinangor",
+  "BNI KCP Jatinangor",
+  "Bank Rakyat Indonesia Regol",
+  "Bank Sumedang BPR",
+  "BCA",
+  "Mandiri",
+  "Bank BRI Sumedang",
+  "Bank Jabar Banten",
+  "BNI",
+  "BTN",
+  "CIMB Niaga",
+  "Danamon",
+  "Panin",
+  "Bank Tabungan Pensiunan Negara",
+  "Sinar Mas"
+ ],
+ "showroom_kendaraan": [
+  "Rejeki"
+ ],
+ "restoran_kafe": [
+  "Dapur Passpudd",
+  "Warung Mang Ail",
+  "Starbucks",
+  "Rumah Makan Kabita",
+  "Surya Moeda Kopi",
+  "Gg Coffee",
+  "Point Coffee",
+  "Fore Coffee",
+  "Warung Nasi Ibu Yuyu",
+  "Griya Food Court",
+  "SAUNG ASEP WAHYU",
+  "Barokah Jaya",
+  "Devila Etong",
+  "Haji Mariyah",
+  "Harvard University Cabang Sumedang",
+  "Rizqi",
+  "RM Saung Lembu",
+  "Saung Bambu Parahiangan",
+  "Studento Cafe",
+  "Aji Sari Rasa",
+  "Arosa",
+  "Bungkeng",
+  "Kantin FKG",
+  "Lesehan 999",
+  "Mirasa",
+  "Pusat Jajanan Serba Ada Sawo Polo",
+  "Sambalado",
+  "Sate Iting",
+  "Sentra Oleh-oleh Tahu",
+  "Soto Edo",
+  "Tasya Asri",
+  "Yoe Foe",
+  "Ayam Goreng Suharti",
+  "Ceu Itoh",
+  "cinta",
+  "dunkin Donuts",
+  "Gerimis",
+  "Ojo Lali",
+  "Simpang Raya",
+  "Sono Creative Space",
+  "Waroeng Steak and Shake",
+  "Warung",
+  "Warung Makan"
+ ],
+ "supermarket": [
+  "Griya",
+  "Nizer",
+  "Alfamidi",
+  "Jatinangor Town Square",
+  "Kantin Biru (Kabir)",
+  "Pasar Darmaraja"
+ ],
+ "gedung_pertemuan": [
+  "Gedung Serba Guna"
+ ],
+ "hub_transportasi": [
+  "Pangkalan Damri Jatinangor",
+  "Terminal Ciakar Sumedang",
+  "Subterminal Ketib Sumedang",
+  "Terminal Ojolali Sumedang",
+  "Angkot UNPAD"
+ ],
+ "pabrik": [
+  "pabrik",
+  "Rancaekek 150 KV Switch Yard Main Building"
+ ],
+ "sarana_olahraga": [
+  "Lapang Bola",
+  "gending",
+  "Hall Basket Bale Santika",
+  "Hall Futsal Bale Santika",
+  "Tajimalela",
+  "Lapangan Sepak Bola Unpad",
+  "Bandung Giri Gahana Golf & Resort"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Tegalkalong",
+  "Masjid Raya Unpad",
+  "Masjid Agung Sumedang"
+ ]
 }

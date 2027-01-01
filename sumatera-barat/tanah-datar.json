@@ -259,6 +259,223 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Tanah_Datar",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Tanah_Datar",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Tanah_Datar",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Golden House"
+ ],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Sumpur Singkarak Hotel",
+  "Hotel Pagaruyung 2",
+  "Hotel Paharuyung 1",
+  "Singkarak Sumpur Hotel",
+  "Yoherma"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Bupati Tanah Datar",
+  "Balai Penyuluhan Pertanian Tanjung Emas",
+  "Kantor Wali Nagari Taluak",
+  "Kantor Camat Rambatan",
+  "Kantor Camat Tanjuang Ameh",
+  "Wali Nagari Pagaruyung"
+ ],
+ "rumah_sakit": [
+  "RS Ibu dan Anak Sayang Ibu",
+  "RS Umum Harapan Ibunda",
+  "RS Ibu dan Anak Fadhila Batusangkar",
+  "RS Umum Daerah Prof. Dr. M.A. Hanafiah",
+  "Puskesmas Lima Kaum II",
+  "Poskasri Talang Tangah",
+  "Poskesri Baringin",
+  "Poskesri Gurun",
+  "Poskesri Koto Gadih",
+  "Postu Gurun",
+  "Puskesmas Lima Kaum",
+  "Puskesmas Tanjung Emas",
+  "RSUD Batusangkar"
+ ],
+ "klinik": [
+  "Puskesmas X Koto",
+  "Klinik Umum Sakato"
+ ],
+ "kampus": [
+  "AKPER",
+  "STAIN Batusangkar"
+ ],
+ "sekolah": [
+  "MAN 2 Padang Panjang",
+  "SD Negeri 7 Tanjung Barulak",
+  "SMA Negeri 3 Batu Sangkar",
+  "MTsn Padang Panjang",
+  "SD 05 Kampung Baru",
+  "SMP 5 Batusangkar",
+  "Komplek SD Batusangkar",
+  "SD 06 Koto Nan Gadang",
+  "SDN 30 Kayu Tanduk",
+  "SMA Negeri 1 Sungayang",
+  "Madrasah Tsanawiyah Negeri Batusangkar",
+  "Pondok Pesantren Nurul Ikhlas",
+  "SDN 02 Pandai Sikek",
+  "SMA Muhamadiyah Batusangkar",
+  "SMA Negeri 1 Lintau Buo",
+  "SMA Negeri 1 Padang Ganting",
+  "SMA Negeri 1 Pariangan",
+  "SMA Negeri 1 Rambatan",
+  "SMA Negeri 1 Salimpaung",
+  "SMA Negeri 1 Sungai Tarab",
+  "SMA Negeri 1 X Koto",
+  "SMA Negeri 2 Batu Sangkar",
+  "SMA Negeri 2 Lintau Buo",
+  "SMA Negeri 2 Sungai Tarab",
+  "UPT SDN 16 Pandai Sikek",
+  "MAN 2 Batusangkar",
+  "MTsN Tanjung Emas",
+  "SD N. 01 Balai Batu Kec. Lima Kaum",
+  "SD N. 01 Sungai Tarab",
+  "SD N. 05 Koto Tangah",
+  "SD N. 05 Talang Tangah",
+  "SD N. 09 Sungai Tarab Simpuruik",
+  "SD N. 13 Sungai Tarab",
+  "SD N. 17 Saruaso",
+  "SD N. 19 Piliang Lima Kaum",
+  "SD N. 24 Baringin",
+  "SD N. 25 Silabuk Parambahan Kec. Lima Kaum",
+  "SD N. 26 Kampung Baru",
+  "SD N. 27 DUSUN TUO Kec. Lima Kaum",
+  "SD N. 29 Sungai Tarab",
+  "SD N. 34 Sungai Tarab",
+  "SD N. 6 Saruaso",
+  "SDN 031 Lintau Buo",
+  "SDN 14 kampuang baru",
+  "SMA N 2 Batusangkar",
+  "SMA N. 1 Batusangkar",
+  "SMAN 1 Batipuh",
+  "SMK N 1 Batusangkar",
+  "SMP N. 3 Batusangkar",
+  "SMP N. 4 Sungai Tarab",
+  "SMP N.1 Batusangkar",
+  "SMP N.2 Batusangkar",
+  "SMPN 2 Batipuh",
+  "Yayasan Insan Madani"
+ ],
+ "bank": [
+  "Bank Syariah Indonesia"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Warung Baruah",
+  "Kedai Nasi",
+  "Kiniko",
+  "Rumah Makan Pangek Ikan Sasau",
+  "Ampera Arumba",
+  "Katupek Gulai & Pempek Sari Bundo",
+  "Pondok Bika Kayu Tanduak",
+  "Purnama rumah makan",
+  "RM Ampera Celok",
+  "RM Tanjung Indah",
+  "Rumah Makan & Restaurant Aie Badarun",
+  "Rumah Makan Sambalado",
+  "Tourist Restaurant"
+ ],
+ "supermarket": [
+  "PND JOHAN"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Terminal Jati",
+  "Terminal Bus Dobok"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Raya Rao-Rao",
+  "Masjid Raya Batu Taba",
+  "Masjid Raya Taluk",
+  "masjid raya tanjung"
+ ]
 }

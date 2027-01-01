@@ -251,6 +251,222 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Bangli",
     "catatan": ""
    }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Bangli",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Pandawa Glamping Kintamani",
+  "The Cave Hotel",
+  "The Lakeview Hotel Bali",
+  "De Klumpu Bali",
+  "Lake Batur Cottage",
+  "Batur Sunrise Guesthouse",
+  "Volcano 2 Guesthouse",
+  "batur montáin view",
+  "Batur Panorama",
+  "Caldera",
+  "Desa Oculus",
+  "Guesthouse",
+  "Lava Bali and Hot Spring",
+  "Manik Tirta Cabin's",
+  "Segara Hotel",
+  "The Volcania Guesthouse",
+  "Toya Devasya Resort",
+  "Umah Bali",
+  "Villa Jempana",
+  "Volcano Hostel"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Bupati Bangli",
+  "Sekretariat Daerah Kabupaten Bangli",
+  "Dinas Pekerjaan Umum dan Perumahan Rakyat Kabupaten Bangli",
+  "Dinas Pemberdayaan Masyarakat dan Desa Kabupaten Bangli",
+  "Dinas Pertanian, Ketahanan Pangan, dan Perikanan Kabupaten Bangli",
+  "Guides office",
+  "Rumah Jabatan Bupati Bangli",
+  "Badan Keuangan Daerah Kabupaten Bangli",
+  "Badan Pertanahan Nasional Kabupaten Bangli",
+  "Badan Pusat Statistik Kabupaten Bangli",
+  "Dinas Kesehatan Kabupaten Bangli",
+  "Dinas Komunikasi, Informatika, dan Persandian Kabupaten Bangli",
+  "Dinas Pariwisatan dan Kebudayaan Kabupaten Bangli",
+  "Kantor Kecamatan Bangli",
+  "Rumah Jabatan Ketua DPRD Kabupaten Bangli",
+  "Satuan Polisi Pamong Praja Kabupaten Bangli",
+  "Kantor Desa Buahan",
+  "Kantor DPRD Kabupaten Bangli",
+  "Kantor SAMSAT Bersama Kabupaten Bangli"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Bangli",
+  "RS Jiwa Provinsi Bali",
+  "RS Umum Bangli Medika Canti",
+  "Pusksesmas Kintamani I",
+  "Rumah Sakit Jiwa Provinsi Bali",
+  "RSUD Bangli"
+ ],
+ "klinik": [
+  "Puskesmas Bangli",
+  "UPTD Puskesmas Bangli Utara"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SD Negeri 5 Songan",
+  "Bali International Tourism School (BITS) Bali",
+  "SD Negeri 2 Kawan",
+  "SMA Negeri 1 Bangli"
+ ],
+ "bank": [
+  "BNI Kintamani"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Rejeng Restaurant",
+  "Cager Coffee",
+  "Starbucks Kintamani",
+  "El Lago",
+  "Pulu Mujung Warung",
+  "Tegukopi & Eatery",
+  "Warung D Payuk",
+  "ACK",
+  "Warung Kadek",
+  "Warung Makan Suarmi",
+  "Kintamani coffee (balcony with view)",
+  "Warung Mailaku",
+  "Warung Makan Boga Sari good food",
+  "Warung Makan Lastri",
+  "Wayan kitchen and bar",
+  "Batur Sari Buffet",
+  "Batur Sari Buffet Indian",
+  "Blue Mountains Bali",
+  "Cafe Batur 1926",
+  "Din Din Warung",
+  "Naomi Kitchen",
+  "Nukad",
+  "Paperhills",
+  "Pineh Colada Organic Farm",
+  "Volcano I",
+  "Warung Makan Telaga Biru",
+  "Warung Mina Kedisan",
+  "Akasa",
+  "Amerta Sari",
+  "Amora",
+  "Arlina's restaurant",
+  "BD Resto & Bar",
+  "Cafe Kebun Penglipuran",
+  "Dapur88",
+  "Dcarik Tibumana",
+  "Floating Restaurant Kedisan",
+  "Grand Pucak Sari",
+  "KAVA café",
+  "kopi.danu",
+  "La Vista",
+  "Mahen Café",
+  "Mbok Nyoman",
+  "Montana",
+  "Montana Del Cafe",
+  "Ococulus Cafe",
+  "Oemah kitchen",
+  "Pahdi Specialty Coffee Kintamani",
+  "Resto Apung (Floating Restaurant)",
+  "Ritatkala",
+  "Sari Dharma",
+  "Segara Restaurant",
+  "Susan warung",
+  "The Cintamani kitchen and bar",
+  "The Lookout Resto & Bar",
+  "warung",
+  "Warung Makan",
+  "Warung Makan Seked",
+  "Warung Mujair Kenali"
+ ],
+ "supermarket": [
+  "Alfamart",
+  "Indomaret",
+  "UD Merta Asih"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Terminal Loca Crana Bangli"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Pura Bale Agung Manikliyu",
+  "Pura Pasar Agung",
+  "Pura Bale Agung Tamanbali",
+  "Pura Penataran Agung Dalem Dimade",
+  "Pura Penataran Agung Tamanbali",
+  "Masjid Agung Bangli",
+  "Pura Bale Agung Desa Bantang"
+ ]
 }

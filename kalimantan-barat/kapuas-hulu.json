@@ -251,6 +251,280 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Kapuas_Hulu",
     "catatan": ""
    }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Kapuas_Hulu",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Aman Sentosa",
+  "Hotel Marisa",
+  "Hotel Permata Bunda",
+  "Hotel Uncak Lestari",
+  "Losmen Merpati Indah",
+  "Wisma Uncak Kapuas",
+  "LONGHOUSE KHLE"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Desa Titian Kuala",
+  "Kantor Imigrasi Kelas III TPI Kapuas Hulu",
+  "Dinas Sosial, Pemberdayaan Perempuan dan Perlindungan Anak",
+  "Kantor Desa Nanga Suhaid",
+  "Kantor Kecamatan Bunut Hulu",
+  "Kantor Kecamatan Embaloh Hulu",
+  "Kantor Kecamatan Selimbau",
+  "Kantor Kecamatan Silat Hilir",
+  "Kantor Kecamatan Suhaid",
+  "Kantor Kecamatan Boyan Tanjung",
+  "Kantor Kecamatan Empanang",
+  "Kantor Kecamatan Kalis",
+  "Kantor Kecamatan Puring Kencana",
+  "Kantor Kecamatan Semitau",
+  "Pos Lintas Batas Negara Badau",
+  "Resort TNBK Sadap",
+  "Taman Nasional Betung Kerihun Office",
+  "Dinas Cipta Karya dan Tata Ruang Kabupaten Kapuas Hulu",
+  "Dinas Kesehatan Pusat Rehabilitasi Gizi Buruk Kabuapten Kapuas Hulu",
+  "Dinas Lingkungan Hidup Kabupaten Kapuas Hulu",
+  "Dinas Pendidikan Pemuda dan Olahraga Kabupaten Kapuas Hulu",
+  "Badan Kepegawaian Daerah Kabupaten Kapuas Hulu",
+  "Badan Pertanahan Nasional (BPN)",
+  "Badan Pusat Statistik Kabupaten Kapuas Hulu",
+  "BAPPEDA Kapuas Hulu",
+  "Departemen Agama Kabupaten Kapuas Hulu",
+  "Dinas Bina Marga dan Pengairan Kabupaten Kapuas Hulu",
+  "Dinas Kebudayaan dan Pariwisata Kabupaten Kapuas Hulu",
+  "Dinas Kependudukan dan Pencacatan Sipil Kabupaten Kapuas Hulu",
+  "Dinas Kesehatan",
+  "Dinas Pendapatan Daerah dan Kantor Samsat Kabupaten Kapuas Hulu",
+  "Dinas Pendapatan Pengelolaan Keuangan dan Aset Daerah",
+  "Dinas Perhubungan Kabupaten Kapuas Hulu",
+  "Dinas Perikanan Kabupaten Kabupaten Kapuas Hulu",
+  "Dinas Perikanan Kabupaten Kapuas Hulu",
+  "Dinas Perkebunan dan Kehutanan",
+  "Dinas Perlindungan Perindustrian, Perdagagan",
+  "Dinas Pertabangan dan Energi Kabupaten Kapuas Hulu",
+  "Dinas Pertanian Tanaman Pangan dan Peternakan",
+  "Dinas Tenaga Kerja Transmigrasi dan Sosial",
+  "Inspektorat Kabupaten Kapuas Hulu",
+  "Kamar Dagang dan Industri",
+  "Kantor Badan Meteorologi dan Geofisika - Stasiun Meterologi",
+  "Kantor BP4K",
+  "Kantor Bupati",
+  "Kantor Camat Embaloh Hulu",
+  "Kantor Departemen Kehutanan PHKA (BPTN wilayah 2)",
+  "Kantor Desa Labian",
+  "Kantor Desa Pulau Manak",
+  "Kantor Desa Sungai Abau",
+  "Kantor Kebidanan",
+  "Kantor Kesatuan Bangsa dan Perlindungan Masyarakat",
+  "Kantor Pajak Kabupaten Kapuas Hulu",
+  "Kantor Pemberdayaan Perempuan dan Keluarga Berencana",
+  "Kantor TNBK",
+  "Kejaksaan Negeri Putussibau",
+  "Komisi Pemilihan Umum Kapuas Hulu",
+  "KPPN",
+  "Pusat Pengembangan Sumber Daya Manusia"
+ ],
+ "rumah_sakit": [
+  "RSUD dr. A. Diponegoro Putussibau",
+  "RSUD Semitau",
+  "RS Bergerak Badau Kapuas Hulu",
+  "RSUD Dr. Achmad Diponegoro"
+ ],
+ "klinik": [
+  "Klinik Bersalin Nur Annisa",
+  "Puskesmas Labian",
+  "Puskesmas Puring Kencana"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SMP NEGERI 3 SATAP SUHAID",
+  "SD NEGERI 11 NANGA EMPANANG",
+  "Madrasah Aliyah Negeri (MAN) Putussibau",
+  "SD 10 Nanga Sambus",
+  "SD Karya Budi",
+  "SD Nahdlatul Wathan",
+  "SD No. ???",
+  "SD Terpadu Insan Mulia",
+  "SDN 01 Kedamin Hilir",
+  "SDN 01 Putussibau",
+  "SDN 02 Putussibau",
+  "SDN 03 Kedamin",
+  "SDN 03 Kelayam",
+  "SDN 03 Putussibau",
+  "SDN 04 Kedamin Darat",
+  "SDN 04 Putussibau",
+  "SDN 05 Engko'Tambe",
+  "SDN 05 Pinjawan",
+  "SDN 06 Putussibau",
+  "SDN 08 Sibau Hilir",
+  "SDN 09 Sibau Hulu",
+  "SDN 1 Teluk Sindur",
+  "SDN 13 Jaras",
+  "SDN 13 Ukit-ukit",
+  "SDN 14 Semangkok",
+  "SDN 14 Suai",
+  "SDN 15 Pulau Sayut",
+  "SDN 15 Putussibau",
+  "SDN 15 Sadap",
+  "SDN 17 Palapulau",
+  "SDN 18 Sibau Hilir",
+  "SDN 22 Kedamin",
+  "SDN 23 Kedamin Hilir",
+  "SDN 24 Sungai Uluk",
+  "SDN 27 Melapi",
+  "SDN 28 Desa Tanjung Jati",
+  "SDN 28 Kedamin",
+  "SDN 7 Putussibau",
+  "SDN 9 Ukit-Ukit",
+  "SDN Iftidaiyah",
+  "SDN Ngaung Keruh",
+  "SDN No.? Sayut",
+  "SDN Sungai Sedik",
+  "SMA Karya Budi",
+  "SMAN 01 Putussibau",
+  "SMAN 02 Putussibau",
+  "SMKN 01 Putussibau",
+  "SMKN 02 Putussibau",
+  "SMP 06 Kedamin Darat",
+  "SMP Karya Budi",
+  "SMP Kristen Setia Putussibau",
+  "SMP Panca Utama",
+  "SMP PGRI Putussibau",
+  "SMPN 01 Putussibau",
+  "SMPN 02 Putussibau",
+  "SMPN 05 Putussibau",
+  "SMPN 07 Putussibau",
+  "SMPN 2 Batang Lupar",
+  "SMPN 3 Sayut",
+  "SPPN Uncak Kapuas Putussibau"
+ ],
+ "bank": [
+  "BRI Putussibau",
+  "BNI",
+  "BRI Pasar Merdeka",
+  "Mandiri",
+  "Bank Kalbar"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Pakdhe Mie Ayam & Bakso Solo",
+  "Aban",
+  "Bukit Tinggi",
+  "Café Bunga",
+  "Danau Sentarum",
+  "Depot Cak Nur",
+  "Depot Suka Ungu",
+  "Dua Putri",
+  "Fajar",
+  "Family",
+  "Greenaya",
+  "Halelluya",
+  "Hidayah",
+  "Padang 2",
+  "Pondok 'ADN",
+  "Pondok Flamboyan",
+  "Pondok Makan 168",
+  "Pondok Meranti",
+  "Rafly",
+  "RM Ajo",
+  "RM Citra Kasih",
+  "Rumah Makan Sate Gule",
+  "Selera Nuan",
+  "Siti Nurhayati",
+  "Suroboyo",
+  "Upik Minang",
+  "Akbar and Annisa",
+  "Cafe Rasa",
+  "DERMAGA SEMITAU"
+ ],
+ "supermarket": [
+  "Mini Market Tita"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Pangsuma",
+  "Terminal Bis Putussibau"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "GOR Uncak Kapuas"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung"
+ ]
 }

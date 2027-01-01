@@ -235,6 +235,328 @@
     "url": "https://jambi.bps.go.id/id/statistics-table/2/MjE2NiMy/x.html",
     "catatan": "BPS table: Jumlah Perjalanan Wisatawan Nusantara Menurut Kabupaten/Kota Tujuan (Perjalanan); jumlah 12 bulan (Januari-Desember)"
    }
+  ],
+  "perumahan_elit": [
+   {
+    "url": "https://citrarayajambi.com/faq",
+    "catatan": ""
+   }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Muaro_Jambi",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [
+  "CitraRaya Jambi"
+ ],
+ "perumahan": [
+  "Perumahan Hamenda",
+  "Florina Hills"
+ ],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Alfamart",
+  "Kantor Desa Petaling Jaya",
+  "Kantor BPD Petaling Jaya",
+  "Kantor Camat Sekernan",
+  "Kantor Camat Sungai Gelam",
+  "Kantor Kepala Desa Kemingking Dalam",
+  "Kantor Kepala Desa Mendalo Darat",
+  "Kantor Kepala Desa Suka Damai",
+  "Kantor Kepala Desa Talang Duku",
+  "Kantor Camat Bahar Utara",
+  "Kantor Camat Kumpeh",
+  "Kantor Camat Kumpeh Ulu",
+  "Kantor Camat Maro Sebo",
+  "Kantor Camat Mestong",
+  "Kantor Camat Taman Rajo",
+  "Kantor Desa Betung",
+  "Kantor Desa Bukit Baling",
+  "Kantor Desa Kebon IX",
+  "Kantor Desa Mekar Jaya",
+  "Kantor Desa Nagasari",
+  "Kantor Desa Parit",
+  "Kantor Desa Pelempang",
+  "Kantor Desa Suka Maju",
+  "Kantor Desa Suka Makmur",
+  "Kantor Desa Sumber Agung",
+  "Kantor Desa Talang Belido",
+  "Kantor Desa Tangkit",
+  "Kantor Desa Tangkit Baru",
+  "Kantor Desa Tanjung Pauh Km. 39",
+  "Kantor Kepala Desa Bakung",
+  "Kantor Kepala Desa Danau Kedap",
+  "Kantor Kepala Desa Ibru",
+  "Kantor Kepala Desa Jambi Tulo",
+  "Kantor Kepala Desa Kasang Lopak Alai",
+  "Kantor Kepala Desa Kota Karang",
+  "Kantor Kepala Desa Kunangan",
+  "Kantor Kepala Desa Ladang Panjang",
+  "Kantor Kepala Desa Muara Kumpeh",
+  "Kantor Kepala Desa Muaro Sebapo",
+  "Kantor Kepala Desa Niaso",
+  "Kantor Kepala Desa Pondok Meja",
+  "Kantor Kepala Desa Pulau Mentaro",
+  "Kantor Kepala Desa Setiris",
+  "Kantor Kepala Desa Solok",
+  "Kantor Kepala Desa Sungai Gelam",
+  "Kantor Kepala Desa Sungai Landai",
+  "Kantor Kepala Desa Talang Kerinci",
+  "Kantor Kepala Desa Tanjung Katung",
+  "Kantor Kepala Desa Tanjung Pauh Km. 32",
+  "Kantor Lurah Sengeti",
+  "Kantor Lurah Tanjung",
+  "Kantor Lurah Tempino",
+  "Toko Nazwa",
+  "Toko Pakan Ayam Dua Putra",
+  "Balai Desa",
+  "Kantor Desa",
+  "Kantor Desa Muhajirin",
+  "Kantor Kepala Desa Pematang Gajah",
+  "KUA Jaluko",
+  "Telkom STO Mendalo",
+  "Kantor Desa Pinang Tinggi",
+  "Kantor PKK Desa Betung",
+  "Office Pertamina"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "Stasiun Klimatologi Muaro Jambi",
+  "Kantor Desa Petaling Jaya",
+  "Kantor Desa Ujung Tanjung",
+  "Kantor BPD Petaling Jaya",
+  "Kantor Camat Jambi Luar Kota",
+  "Kantor Camat Sekernan",
+  "Kantor Camat Sungai Gelam",
+  "Kantor Kepala Desa Kemingking Dalam",
+  "Kantor Kepala Desa Mendalo Darat",
+  "Kantor Kepala Desa Suka Damai",
+  "Kantor Kepala Desa Talang Duku",
+  "Balai Desa Pemunduran",
+  "Kantor Bupati Muaro Jambi",
+  "Kantor Camat Bahar Utara",
+  "Kantor Camat Kumpeh",
+  "Kantor Camat Kumpeh Ulu",
+  "Kantor Camat Maro Sebo",
+  "Kantor Camat Mestong",
+  "Kantor Camat Taman Rajo",
+  "Kantor Desa Betung",
+  "Kantor Desa Bukit Baling",
+  "Kantor Desa Kebon IX",
+  "Kantor Desa Mekar Jaya",
+  "Kantor Desa Nagasari",
+  "Kantor Desa Parit",
+  "Kantor Desa Pelempang",
+  "Kantor Desa Suka Maju",
+  "Kantor Desa Suka Makmur",
+  "Kantor Desa Sumber Agung",
+  "Kantor Desa Talang Belido",
+  "Kantor Desa Tangkit",
+  "Kantor Desa Tangkit Baru",
+  "Kantor Desa Tanjung Pauh Km. 39",
+  "Kantor Kepala Desa Bakung",
+  "Kantor Kepala Desa Danau Kedap",
+  "Kantor Kepala Desa Ibru",
+  "Kantor Kepala Desa Jambi Tulo",
+  "Kantor Kepala Desa Kasang Lopak Alai",
+  "Kantor Kepala Desa Kota Karang",
+  "Kantor Kepala Desa Kunangan",
+  "Kantor Kepala Desa Ladang Panjang",
+  "Kantor Kepala Desa Muara Kumpeh",
+  "Kantor Kepala Desa Muaro Sebapo",
+  "Kantor Kepala Desa Niaso",
+  "Kantor Kepala Desa Pondok Meja",
+  "Kantor Kepala Desa Pulau Mentaro",
+  "Kantor Kepala Desa Setiris",
+  "Kantor Kepala Desa Solok",
+  "Kantor Kepala Desa Sungai Gelam",
+  "Kantor Kepala Desa Sungai Landai",
+  "Kantor Kepala Desa Talang Kerinci",
+  "Kantor Kepala Desa Tanjung Katung",
+  "Kantor Kepala Desa Tanjung Pauh Km. 32",
+  "Kantor Lurah Sengeti",
+  "Kantor Lurah Tanjung",
+  "Kantor Lurah Tempino",
+  "Koperasi Unit Desa - KUD Akso Dano",
+  "Balai Desa",
+  "Kantor Desa Berembang"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Sungai Bahar",
+  "RS Umum Daerah Ahmad Ripin",
+  "RS Umum Daerah Sungai Gelam",
+  "RSUD Ahmad Rifin",
+  "RSUD Sungai Gelam",
+  "Praktik Mandiri Bidan RINI KUSNAWATI",
+  "Klinik Mifta",
+  "Puskesmas Desa Petaling Jaya",
+  "Polindes Petaling Jaya",
+  "POLINDES Desa Betung"
+ ],
+ "klinik": [
+  "Posyandu Kusuma 1 Petaling Jaya",
+  "Puskesmas Kasang Pudak",
+  "Puskesmas Pir II Bajubang",
+  "Puskesmas Simpang Sungai Duren",
+  "Puskesmas Suko Awin Jaya",
+  "Puskesmas Sungai Bahar VII",
+  "Puskesmas Talang Bukit",
+  "Puskesmas Pembantu Talang Kerinci",
+  "Pustu Mendalo Darat",
+  "Puskesmas Kebon IX",
+  "Puskesmas Penyengat Olak",
+  "Puskesmas Pondok Meja",
+  "Puskesmas Sekernan Ilir",
+  "Pustu Kota Karang",
+  "Puskesmas Pembantu Desa Suka Damai",
+  "Puskesmas Tampino"
+ ],
+ "kampus": [
+  "Universitas Negeri Jambi",
+  "Universitas Islam Negeri Sulthan Thaha Saifuddin",
+  "Fakultas Teknologi Pertanian Universitas Jambi",
+  "Universitas Jambi Kampus Pondok Meja"
+ ],
+ "sekolah": [
+  "SD Negeri 148 Petaling",
+  "SMP Negeri 40 Muaro Jambi",
+  "MAN Insan Cendekia Jambi",
+  "SD Negeri 126 Sungai Beluru",
+  "SD Negeri 165 Talang Bandung",
+  "SD Negeri 180 Berkah",
+  "SD Negeri 181 Berkah",
+  "SD Negeri 35 Tanjung",
+  "SD Negeri 61 Kasang Pudak",
+  "MTs Negeri 4 Muaro Jambi",
+  "SD Negeri 102 Sogo",
+  "SD Negeri 111 Muhajirin",
+  "SD Negeri 145 Muhajirin",
+  "SD Negeri 156 Muhajirin",
+  "SD Negeri 19 Gedong Karya",
+  "SD Negeri 20 Tarikan",
+  "SD Negeri 224 Awin Jaya",
+  "SD Negeri 26 Sungai Aur",
+  "SD Negeri 4 Mudung Darat",
+  "SD Negeri 53 Kenali Kecil",
+  "SD Negeri 76 Mendalo Darat",
+  "SD Negeri 82 Pijoan",
+  "SD Negeri 83 Talang Belido",
+  "SD Negeri 89 Jebus",
+  "SMA 11 Muaro Jambi",
+  "SMA Negeri 1 Muaro Jambi",
+  "SMA Negeri Titian Teras",
+  "SMK Negeri 2 Muaro Jambi",
+  "SMK Negeri 4 Muaro Jambi",
+  "SMP Negeri 3 Muaro Jambi",
+  "SMP Negeri 7 Muaro Jambi",
+  "MTs Iftihadul Muhajirin",
+  "SMA Negeri 5 Muaro Jambi",
+  "SMA Negeri 9 Muaro Jambi",
+  "SMK Negeri 1 Muaro Jambi",
+  "SMK Negeri 10 Muaro Jambi",
+  "SMK Negeri 9 Muaro Jambi",
+  "SMP Negeri 17 Muaro Jambi",
+  "SMP Negeri 19 Muaro Jambi",
+  "SMP Negeri 22 Muaro Jambi",
+  "SMP Negeri 29 Muaro Jambi",
+  "SMP Negeri 30 Muaro Jambi",
+  "SMP Negeri 39 Muaro Jambi",
+  "MAN 3 Muaro Jambi",
+  "SMP Negeri 1 Muaro Jambi",
+  "SMP Negeri 25 Muaro Jambi",
+  "Madrasah Al Ikhlas",
+  "KB AL-NAINA",
+  "MDTA Dinniyah",
+  "MTS N 5 Muaro Jambi",
+  "SDN 17/IX BETUNG"
+ ],
+ "bank": [
+  "BRI Unit Mendalo Indah",
+  "Bank 9 Jambi"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Mendalo Corner",
+  "Dendeng Batokok Pusako Pak Wo",
+  "Nyaman Hati",
+  "RM Pita Bunga",
+  "Hidangan Soto Betawi",
+  "Mie Aceh",
+  "Pojok Kopi Dusun",
+  "RM Ajo & Uni",
+  "RM Kamila",
+  "RM Mbak Maya",
+  "RM Riski Makmur"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [],
+ "pabrik": [
+  "PT. Merlung Inti Lestari"
+ ],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

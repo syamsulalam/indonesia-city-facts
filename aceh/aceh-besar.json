@@ -243,6 +243,298 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Aceh_Besar",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://id.wikipedia.org/wiki/The_Pade_Hotel_Aceh_Besar",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Aceh_Besar",
+    "catatan": ""
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Asian Development Bank",
+  "Perumahan Cinta Kasih Tzu Chi",
+  "Perumahan Nurani Dunia",
+  "Perumahan Saudi Charity Campaign",
+  "Perumahan United Methodist"
+ ],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Aula LRSAMPK Darussa'adah di Aceh",
+  "Kantin",
+  "Kantor LRSAMPK Darussa'adah di Aceh"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "The Pade Hotel Aceh Besar",
+  "The Pade Hotel",
+  "Yudi's Place"
+ ],
+ "gedung_pemerintah": [
+  "BPP peukan bada",
+  "DIREKTORAT SUMBER DAYA AIR",
+  "Gedung Wali Nanggroe Aceh",
+  "KANTOR CAMAT KRUENG BARONA JAYA",
+  "Kantor Camat Peukan Bada",
+  "kantor keuchik desa lam geu eu",
+  "kantor keuchik gampong baro",
+  "kantor keuchik gampong lambaro",
+  "KANTOR KEUCHIK SANTAN",
+  "KUA KRUENG BARONA JAYA",
+  "KUA peukan bada",
+  "Lembaga Administrasi Negara",
+  "PDAM TIRTA MOUNTALA ACEH BESAR",
+  "PUSPELKESSOS Peukan bada",
+  "UPTD dukcapil zona II peukan bada",
+  "KANTOR DESA MENASAH BAET",
+  "Kantor Camat Darul Imarah",
+  "TERMINAL MOBIL BARANG SANTAN KOTA BANDA ACEH",
+  "Aula Mpu Aceh",
+  "Badan Kepegawaian Negara",
+  "Majelis Permusyawaratan Ulama",
+  "BAPPEDA Aceh Besar",
+  "Kejaksaan Tinggi Aceh",
+  "Samsat Aceh"
+ ],
+ "rumah_sakit": [
+  "RS Umum Ibnu Sina",
+  "RS Umum Daerah Kabupaten Aceh Besar",
+  "RS Hermina Aceh"
+ ],
+ "klinik": [
+  "Klinik Bunda Warni",
+  "KLINIK LATIFAH",
+  "Klinik Yasmin",
+  "POS PIN",
+  "POSYANDU MEULIGO",
+  "Puskesmas Darulimarah",
+  "PUSKESMAS KRUENG BARONA JAYA",
+  "puskesmas peukan bada"
+ ],
+ "kampus": [
+  "Institut Seni Budaya Indonesia Aceh",
+  "Politeknik Pelayaran Malahayati Aceh",
+  "Akademi Akupunktur Aceh",
+  "Politeknik Kesehatan Banda Aceh",
+  "STIES Kota Jantho"
+ ],
+ "sekolah": [
+  "SD 1 PAGAR AIR",
+  "SD NEGERI GAROT",
+  "SD Negeri Unggul Lampeuneurut",
+  "SMA Negeri 1 Unggul Darul Imarah",
+  "taman pendidikan alqur'an",
+  "SDIK NURUL QURAN",
+  "Dayah Mulia",
+  "MIS MEUNARA BARO",
+  "SD Negeri 1 Lamcot",
+  "SD Negeri 2 Lambheu",
+  "SD Negeri Lamreung",
+  "SD NEGERI LAMTEH",
+  "SDN 44 BANDA ACEH",
+  "SMA NEGERI 1 PEUKAN BADA",
+  "SMP Negeri 1 Darul Imarah",
+  "SMP Negeri 1 Peukan Bada",
+  "SMP NEGERI 2 PEUKAN BADA",
+  "SD Negeri 1 Lambheu",
+  "SDN Lamgeueu",
+  "SMKN 1 Mesjid Raya",
+  "SMP PKPU",
+  "SMPN 1 Mesjid Raya",
+  "MIN Sungai Makmur",
+  "SDIT Nurul Fikri",
+  "SDN 3 Neuheun",
+  "SDN Perumnas Neuheun",
+  "SMPN 2 Mesjid Raya",
+  "Dayah Manbaul Ulum",
+  "SMA Negeri 1 Baitussalam",
+  "SMA Negeri 1 Indrapuri",
+  "SMA Negeri 1 Ingin Jaya",
+  "SMA Negeri 1 Krueng Barona Jaya",
+  "SMA Negeri 1 Kuta Baro",
+  "SMA Negeri 1 Lembah Seulawah",
+  "SMA Negeri 1 Leupung",
+  "SMA Negeri 1 Lhoknga",
+  "SMA Negeri 1 Lhoong",
+  "SMA Negeri 1 Mesjid Raya",
+  "SMA Negeri 1 Montasik",
+  "SMA Negeri 1 Pulo Aceh",
+  "SMA Negeri 1 Seulimeum",
+  "SMA Negeri 1 Simpang Tiga",
+  "SMA Negeri 2 Lhoknga",
+  "SMA Negeri 2 Pulo Aceh",
+  "SMA Negeri 2 Seulimeum",
+  "SMA Negeri 2 Unggul Ali Hasjmy",
+  "SMA Negeri 3 Indrapuri",
+  "SMA Negeri Modal Bangsa",
+  "MIN 45 Aceh Besar",
+  "Pesantren Teknologi MSBS",
+  "Pondok Modern Gontor 10 Seulimum",
+  "SD Negeri 2 Lamteuba",
+  "SD Negeri Monsinget",
+  "SDN 3 Kota Jantho",
+  "SDN 5 Kota Jantho",
+  "SDN 7 Kota Jantho",
+  "Sekolah Dasar",
+  "SMAN 1 Kota Jantho",
+  "SMKN 1 Kota Jantho",
+  "SMP Negeri 2 Seulimeum",
+  "SMPN 2 Kota Jantho",
+  "SMPN 3 Mesjid Raya"
+ ],
+ "bank": [
+  "Bank ACEH",
+  "BANK BRI",
+  "BANK BNI LAMBARO",
+  "BANK BRI KCP Lambaro",
+  "bpr syariah hikmah wakilah",
+  "KBPR Ingin Jaya",
+  "Bank Aceh Cabang Lambaro",
+  "BRI",
+  "Mandiri"
+ ],
+ "showroom_kendaraan": [
+  "Daihatsu Aceh",
+  "Isuzu Aceh",
+  "Honda Ariesta",
+  "Suzuki Armada Jaya"
+ ],
+ "restoran_kafe": [
+  "Ayam Pramugari",
+  "Warkop S Om",
+  "Kulam Kupi",
+  "De’Yus Coffee Ulee Kareng",
+  "Bindaud Kopi",
+  "Ibnu abbas roti selai Samahani legend",
+  "Warkop Dua Saudara Samahani",
+  "Dian's kitchen, local food",
+  "Joyu's Surfer's Rest",
+  "Kedai Kopi Barika",
+  "Minang Maimbau",
+  "Tahu Bang Agam",
+  "Trienggadeng",
+  "Cafe Air Terjun Kuta Malaka",
+  "Rumah Makan Hasan 2",
+  "Saho Coffee&Roastery",
+  "Specific Aceh",
+  "Warung",
+  "Warung Mie Aceh"
+ ],
+ "supermarket": [
+  "FZ Mart",
+  "Ruko Milik Gampong",
+  "Toko Proyek Mart"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Internasional Sultan Iskandar Muda"
+ ],
+ "pabrik": [
+  "Solusi Bangun Andalas",
+  "Curigai"
+ ],
+ "sarana_olahraga": [
+  "KONI ACEH BESAR",
+  "Jantho Sport City",
+  "Lapangan Golf Lhoknga"
+ ],
+ "tempat_ibadah_besar": [
+  "Meunasah Raya Gampong Lamgeu Eu"
+ ]
 }

@@ -227,6 +227,115 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Labuhanbatu_Selatan",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Labuhanbatu_Selatan",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Kepala Desa Tanjung Selamat",
+  "Kantor Desa Tanjung Medan",
+  "Kantor Kepala Desa Pekan Tolan",
+  "Kantor Kepala Desa Perkebunan Teluk Panji"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Istana IX"
+ ],
+ "gedung_pemerintah": [],
+ "rumah_sakit": [
+  "RS Sri Pamela Torgamba",
+  "RS Umum Nuraini",
+  "RS Umum Daerah Kota Pinang",
+  "Rumah Sakit Umum Kotapinang",
+  "R.S Sri Torgamba"
+ ],
+ "klinik": [
+  "Puskesmas Tanjung medan"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SEKOLAH MAN PGRI",
+  "SDN Tanjung Medan",
+  "MIS Tarbiyah Islamiyah Lohsari",
+  "MTs Negeri 1 Lohsari",
+  "SMK PGRI 17 LOHSARI",
+  "SMP Negeri 1 Kotapinang"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Warung Miso Bima Bu Kasmi"
+ ],
+ "supermarket": [
+  "Alfamidi Langga Payung"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Landasan Pacu Perkebunan Normark"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Agung"
+ ]
 }

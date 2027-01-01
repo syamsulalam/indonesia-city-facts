@@ -235,6 +235,114 @@
     "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=19&pemda=03",
     "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Buol",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Pertanahan Kabupaten Buol"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "Kantor Desa Mooyong",
+  "ASRAMA POLRES",
+  "BAPPEDA",
+  "BPM-PEMDES",
+  "DIKBUD",
+  "DINAS KESEHATAN",
+  "DINAS NAKERTRANS",
+  "DINAS PERHUBUNGAN",
+  "DINAS PERTANIAN",
+  "DINAS PU",
+  "DINAS SOSIAL",
+  "GEDUNG PKK",
+  "KANTOR BPM-PEMDES",
+  "KANTOR BUPATI BUOL",
+  "KANTOR CAMAT BIAU",
+  "KANTOR DEWAN BUOL",
+  "KANTOR INSPEKTORAT",
+  "KANTOR KEJAKSAAN NEGERI BUOL",
+  "Kantor Kepala Desa Guamonial",
+  "Kantor Pertanahan Kabupaten Buol",
+  "KANTOR PKK",
+  "POLRES BUOL",
+  "Pos Meteorologi Pogogul Buol",
+  "RUTAN BUOL",
+  "SAMSAT BERSAMA",
+  "SAT POL PP",
+  "ULP BUOL",
+  "UPT FARMASI",
+  "PENGADILAN AGAMA",
+  "PENGADILAN NEGERI BUOL"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Mokoyurli Kabupaten Buol",
+  "RS Umum Daerah Pratama Buol",
+  "RSU Mokoyurli Buol"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "SDN 10 BUKAL",
+  "SMKN 1 BUKAL"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Sukha Café",
+  "Rumah Makan",
+  "Rumah Makan Airlangga Boulevar Kec. Palbar",
+  "Warung Makan Tamalatea"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Pogogul Buol"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

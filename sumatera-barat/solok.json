@@ -387,6 +387,212 @@
     "url": "https://id.wikipedia.org/wiki/Kota_Solok",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Kota_Solok",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Solok",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Camat Gunung Talang",
+  "Kantor Wali Nagari Surian",
+  "Kantor Wali Nagari Aie Batumbuak",
+  "Kantor Wali Nagari Aie Dingin",
+  "Kantor Wali Nagari Koto Gadang Guguk",
+  "Kantor Wali Nagari Koto Gaek Guguak",
+  "Kantor Wali Nagari Lolo",
+  "Kantor Wali Nagari Nagari Sarik Alahan Tigo",
+  "Kantor Wali Nagari Salimpek",
+  "Kantor Wali Nagari Simpang Tanjung Nan IV",
+  "Kantor Wali Nagari Sungai Nanam",
+  "Kantor Wali Nagari Talang",
+  "Kantor Walikota Solok",
+  "ATR BPN",
+  "Bappeda"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Green Hill Hotel",
+  "Palapa Prima"
+ ],
+ "gedung_pemerintah": [
+  "Balai Kota Solok",
+  "Kantor DPRD Kota Solok",
+  "Kantor Camat Gunung Talang",
+  "Kantor Wali Nagari Surian",
+  "Kantor Wali Nagari Aie Batumbuak",
+  "Kantor Wali Nagari Aie Dingin",
+  "Kantor Wali Nagari Koto Gadang Guguk",
+  "Kantor Wali Nagari Koto Gaek Guguak",
+  "Kantor Wali Nagari Lolo",
+  "Kantor Wali Nagari Nagari Sarik Alahan Tigo",
+  "Kantor Wali Nagari Salimpek",
+  "Kantor Wali Nagari Simpang Tanjung Nan IV",
+  "Kantor Wali Nagari Sungai Nanam",
+  "Kantor Wali Nagari Talang",
+  "Kantor Walikota Solok",
+  "Kantor Camat Koto Singkarak",
+  "Kotu Hanu"
+ ],
+ "rumah_sakit": [
+  "RSUD Mohammad Natsir",
+  "RS Tentara Solok",
+  "RSIA Ananda Solok",
+  "RSIA Permata Bunda",
+  "RSIA Yasmin Solok",
+  "RSUD Solok Serambi Madinah",
+  "RSUD M. Natsir Solok",
+  "RSIA Ananda"
+ ],
+ "klinik": [
+  "Puskesmas Gunung Talang",
+  "Puskesmas Jua Gaek",
+  "Puskesmas Tanjuang Bingkuang",
+  "Klinik & Apotik Assabil",
+  "Klinik & Apotik Mitra Ptimura",
+  "Puskesmas Pembantu Lubuk Selasih",
+  "Puskesmas Salayo"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SMK Negeri 1 Gunung Talang",
+  "SMA Negeri 1 Gunung Talang",
+  "SMA Negeri 1 X Koto Diatas",
+  "SD Muhammadiyah",
+  "SMA Muhammadiyah",
+  "SMP N 2 Gunung Talang",
+  "SD Negeri 06 Sumani",
+  "SMA N 1 Gunung Talang",
+  "SMP Negeri 1 Gunung Talang",
+  "SDN 01 Tanah Garam",
+  "SD Negeri 23 Tanjuang Bingkuang",
+  "SD Negeri 34 Air Dingin",
+  "SMP N Gunung Talang",
+  "SD Negeri 08 Cupak",
+  "SDN 02 Tanjuang Bingkuang",
+  "SMA 1 Singkarak",
+  "SMA Negeri 1 Bukit Sundi",
+  "SMA Negeri 1 Hiliran Gumanti",
+  "SMA Negeri 1 Lembah Gumanti",
+  "SMA Negeri 1 Lembang Jaya",
+  "SMA Negeri 2 Lembang Jaya",
+  "SMPN 3 Pantai Cermin",
+  "SD negeri 03 air dingin",
+  "sd negeri 25 air dingin",
+  "SDN 01 dan 06 Tanjung Paku",
+  "SMAN 1 Kota Solok",
+  "SMKN 1 Kota Solok",
+  "smp negeri 3 air dingin",
+  "SMPN 2 Kota Solok"
+ ],
+ "bank": [
+  "BTN",
+  "BTPN",
+  "BRI",
+  "BNI",
+  "Bank Mandiri"
+ ],
+ "showroom_kendaraan": [
+  "Huller Mama Motor",
+  "Tabek Raya Motor"
+ ],
+ "restoran_kafe": [
+  "Kubang Chennai",
+  "Lapau Nasi Bunga Raya",
+  "Sup Abang",
+  "Katupek Pitalah Ni Jun Salayo",
+  "Kedai Syaira",
+  "Pondok Bakso Urat Ratu 25",
+  "Rumah Makan Huller Mama",
+  "Rumah Makan Palapa",
+  "Satu Satu Sembilan Coffee House"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "360 meters"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Al Munawarah Talang",
+  "Masjid Agung Al-Muhsinin Solok",
+  "Masjid Raya Sulit Air",
+  "Masjid Raya Sumani",
+  "Masjid Raya Talang"
+ ]
 }

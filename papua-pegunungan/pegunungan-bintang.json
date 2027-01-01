@@ -203,6 +203,133 @@
     "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=37&pemda=03",
     "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
    }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Pegunungan_Bintang",
+    "catatan": ""
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "Kantor Bupati",
+  "Kantor Balai Desa Delpem",
+  "Kantor Kampung Kiwi"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Oksibil"
+ ],
+ "klinik": [],
+ "kampus": [],
+ "sekolah": [
+  "Hufi Primary School",
+  "SD Inpres Suntamon",
+  "SD YPPG Kiwi",
+  "SMP YPPG Theo Pigai"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Oksibil",
+  "Bandar Udara Batom",
+  "Alemson",
+  "Tanime",
+  "Bandar Udara Kiwirok",
+  "BInban",
+  "Mewengde",
+  "Sumtamon",
+  "Bandara Borome",
+  "Bime Near",
+  "Dumpasik",
+  "Hangmata",
+  "Lapangan Terbang Apmisibil",
+  "Lapangan Terbang Supleyu",
+  "Lundo",
+  "Okbape",
+  "Okhika",
+  "Youlban",
+  "Amanab",
+  "Asua",
+  "Bandar Udara Okyap",
+  "Bime",
+  "Borme Valley2",
+  "Kaklup",
+  "Kamume",
+  "Keisenar",
+  "Luban",
+  "Okyago",
+  "Suaka6",
+  "Teli",
+  "Terablu",
+  "Tinibil",
+  "Ubrub 1",
+  "Aboyi",
+  "Awimbon",
+  "Bandar Udara Iwur",
+  "Bandar Udara Kiwi",
+  "Bandar Udara Omban",
+  "Basir",
+  "Bias",
+  "Bordamban",
+  "Hulu Atas",
+  "Kyotobakon",
+  "Maksum",
+  "Milki",
+  "Okpahik",
+  "Pending",
+  "Sekame",
+  "Tarup Airstrip",
+  "Terponis",
+  "Bandar Udara Oklip",
+  "Bandar Udara Sape",
+  "Dulis",
+  "Kavor",
+  "Kubibkop",
+  "Lapangan Udara Binsari",
+  "Mindiptana",
+  "Mot",
+  "Nongme",
+  "Okbap",
+  "Okbem",
+  "Peper",
+  "Seradala",
+  "Tauban",
+  "Weime",
+  "Laydamban",
+  "Onya",
+  "Suaka2",
+  "Suaka5",
+  "Tumdungbon"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

@@ -235,6 +235,533 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Banjar",
     "catatan": ""
    }
+  ],
+  "perumahan_elit": [
+   {
+    "url": "https://djatgo.id/perumahan-elit-di-banjarmasin-dengan-fasum-yang-nyaman/",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.lamudi.co.id/journal/perumahan-elit-di-banjarmasin/",
+    "catatan": ""
+   }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "menara_gedung_tinggi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_hotel_di_Kalimantan_Selatan",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kalimantan_Selatan",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [
+  "Citraland Banjarmasin",
+  "Cluster Magnolia"
+ ],
+ "perumahan": [
+  "Citraland",
+  "Dzaky Residence",
+  "Komplek Bumi Citra Permai"
+ ],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Business Center UNU"
+ ],
+ "apartemen": [
+  "Sky Pavilion Apartment & Mayapada Office Tower 24 Lt. + The Galeria Shopping Mall & Cinema ( U/C )"
+ ],
+ "menara_gedung_tinggi": [
+  "Grand Tan Hotel and Convention Center",
+  "Sky Pavilion Apartment & Mayapada Office Tower 24 Lt. + The Galeria Shopping Mall & Cinema ( U/C )"
+ ],
+ "hotel": [
+  "Hotel Amaris Banjar",
+  "Grand Tan Hotel and Convention Center",
+  "Wisma Bahagia Banjarmasin",
+  "Tree Park Hotel Banjarmasin",
+  "Amaris Hotel Banjar"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Badan Kepegawaian Daerah dan Pengembangan Sumber Daya Manusia (BKDPSDM) Kabupaten Banjar",
+  "Kantor Desa Alalak Padang",
+  "Kantor Desa Makmur Karya",
+  "Kantor Desa Abirau",
+  "Kantor Desa Antasan Senor Ilir",
+  "Kantor Desa Aranio",
+  "Kantor Desa Astambul Kota",
+  "Kantor Desa Astambul Seberang",
+  "Kantor Desa Awang Bangkal Timur",
+  "Kantor Desa Balau",
+  "Kantor Desa Balimau",
+  "Kantor Desa Banua Anyar Danau Salak",
+  "Kantor Desa Banua Hanyar",
+  "Kantor Desa Batu Balian",
+  "Kantor Desa Bawahan Pasar",
+  "Kantor Desa Bawahan Seberang",
+  "Kantor Desa Berkat Mulya",
+  "Kantor Desa Cabi",
+  "Kantor Desa Cintapuri",
+  "Kantor Desa Danau Salak",
+  "Kantor Desa Garis Hanyar",
+  "Kantor Desa Jambu Raya",
+  "Kantor Desa Jati Baru",
+  "Kantor Desa Keliling Benteng Ilir",
+  "Kantor Desa Keramat Mina",
+  "Kantor Desa Kiram",
+  "Kantor Desa Loktamu",
+  "Kantor Desa Loktanah",
+  "Kantor Desa Loktangga",
+  "Kantor Desa Mali-Mali",
+  "Kantor Desa Mandi Angin Barat",
+  "Kantor Desa Mandi Angin Timur",
+  "Kantor Desa Mandi Kapau Timur",
+  "Kantor Desa Mangkalawat",
+  "Kantor Desa Mataraman",
+  "Kantor Desa Mekar",
+  "Kantor Desa Melayu Ulu",
+  "Kantor Desa Padang Panjang",
+  "Kantor Desa Paku",
+  "Kantor Desa Pasar Jati",
+  "Kantor Desa Pasayangan Selatan",
+  "Kantor Desa Pekauman",
+  "Kantor Desa Pemangkih Tengah",
+  "Kantor Desa Penyambaran",
+  "Kantor Desa Pindahan Baru",
+  "Kantor Desa Pulau Nyiur",
+  "Kantor Desa Rampah",
+  "Kantor Desa Rantau Bujur",
+  "Kantor Desa Salat Makmur",
+  "Kantor Desa Simpang Tiga",
+  "Kantor Desa Sungai Alat",
+  "Kantor Desa Sungai Arfat",
+  "Kantor Desa Sungai Asam",
+  "Kantor Desa Sungai Lakum",
+  "Kantor Desa Sungai Landas",
+  "Kantor Desa Surian",
+  "Kantor Desa Surian Hanyar",
+  "Kantor Desa Tambak Anyar",
+  "Kantor Desa Tambak Anyar Ulu",
+  "Kantor Desa Tambak Sirang Baru",
+  "Kantor Desa Tambak Sirang Laut",
+  "Kantor Desa Tanah Abang",
+  "Kantor Desa Tatah Bangkal",
+  "Kantor Desa Telaga Baru",
+  "Kantor Desa Tiwingan Lama",
+  "Kantor Kelurahan Sungai Paring",
+  "Kantor Desa Abumbun Jaya",
+  "Kantor Desa Antasan Senor",
+  "Kantor Desa Antasan Sutun",
+  "Kantor Desa Awang Bangkal Barat",
+  "Kantor Desa Baliangin",
+  "Kantor Desa Batang Banyu",
+  "Kantor Desa Bawahan Selan",
+  "Kantor Desa Benua Anyar",
+  "Kantor Desa Bi'ih",
+  "Kantor Desa Gudang Hirang",
+  "Kantor Desa Gudang Tengah",
+  "Kantor Desa Guntung Papuyu",
+  "Kantor Desa Guntung Ujung",
+  "Kantor Desa Gunung Batu",
+  "Kantor Desa Gunung Ulin",
+  "Kantor Desa Handil Purai",
+  "Kantor Desa Haur Kuning",
+  "Kantor Desa Jawa Laut",
+  "Kantor Desa Kampung Baru",
+  "Kantor Desa Karang Intan",
+  "Kantor Desa Karya Makmur",
+  "Kantor Desa Kayu Bawang",
+  "Kantor Desa Keladan Baru",
+  "Kantor Desa Keliling Benteng Tengah",
+  "Kantor Desa Keliling Benteng Ulu",
+  "Kantor Desa Keramat",
+  "Kantor Desa Keramat Baru",
+  "Kantor Desa Lihung",
+  "Kantor Desa Lokbaintan Dalam",
+  "Kantor Desa Madurejo",
+  "Kantor Desa Makmur",
+  "Kantor Desa Malintang",
+  "Kantor Desa Malintang Baru",
+  "Kantor Desa Mandi Kapau Barat",
+  "Kantor Desa Mangkauk",
+  "Kantor Desa Mekar Raya",
+  "Kantor Desa Mekar Sari",
+  "Kantor Desa Murung Kenanga",
+  "Kantor Desa Paku Alam",
+  "Kantor Desa Pandak Daun",
+  "Kantor Desa Pandan Sari",
+  "Kantor Desa Pasar Baru",
+  "Kantor Desa Pasar Kamis",
+  "Kantor Desa Pasar Lama",
+  "Kantor Desa Pasayangan Barat",
+  "Kantor Desa Pasayangan Utara",
+  "Kantor Desa Pasiraman",
+  "Kantor Desa Pekauman Dalam",
+  "Kantor Desa Pemakuan",
+  "Kantor Desa Pemangkih Baru",
+  "Kantor Desa Pemangkih Darat",
+  "Kantor Desa Pematang Hambawang",
+  "Kantor Desa Pembantanan",
+  "Kantor Desa Pingaran Ilir",
+  "Kantor Desa Pingaran Ulu",
+  "Kantor Desa Simpang Empat",
+  "Kantor Desa Sindang Jaya",
+  "Kantor Desa Sumber Sari",
+  "Kantor Desa Sungai Alang",
+  "Kantor Desa Sungai Bakung",
+  "Kantor Desa Sungai Bangkal",
+  "Kantor Desa Sungai Besar",
+  "Kantor Desa Sungai Kitano",
+  "Kantor Desa Sungai Kupang",
+  "Kantor Desa Sungai Lurus",
+  "Kantor Desa Sungai Pinang Baru",
+  "Kantor Desa Sungai Rangas",
+  "Kantor Desa Sungai Rangas Tengah",
+  "Kantor Desa Sungai Rangas Ulu",
+  "Kantor Desa Sungai Sipai",
+  "Kantor Desa Sungai Tabuk Keramat",
+  "Kantor Desa Sungai Tabuk Kota",
+  "Kantor Desa Sungai Tandipah",
+  "Kantor Desa Tajau Landung",
+  "Kantor Desa Takuti",
+  "Kantor Desa Tambak Baru",
+  "Kantor Desa Tambak Baru Ilir",
+  "Kantor Desa Tambak Baru Ulu",
+  "Kantor Desa Tambak Sirang Darat",
+  "Kantor Desa Tampang Awang",
+  "Kantor Desa Tanjung Rema",
+  "Kantor Desa Tatah Bangkal Tengah",
+  "Kantor Desa Tatah Jaruju",
+  "Kantor Desa Tatah Layap",
+  "Kantor Desa Tatah Pemangkih Laut",
+  "Kantor Desa Teluk Selong",
+  "Kantor Desa Teluk Selong Ulu",
+  "Kantor Desa Thaibah Raya",
+  "Kantor Desa Tungkaran",
+  "Kantor Kecamatan Aranio",
+  "Kantor Kecamatan Cintapuri Darussalam",
+  "Kantor Kecamatan Mataraman",
+  "Kantor Kecamatan Tatah Makmur",
+  "Kantor Kelurahan Gambut Barat",
+  "Kantor Kelurahan Kertak Hanyar I",
+  "Kantor Kelurahan Tanjung Rema Darat",
+  "Kantor Desa Akar Bagantung",
+  "Kantor Desa Akar Baru",
+  "Kantor Desa Aluh-Aluh Besar",
+  "Kantor Desa Banua Anyar ST",
+  "Kantor Desa Kertak Hanyar II",
+  "Kantor Desa Lokgabang",
+  "Kantor Desa Muara Halayung",
+  "Kantor Desa Pematang Panjang",
+  "Kantor Desa Penggalaman",
+  "Kantor Desa Simpang Lima",
+  "Kantor Desa Simpang Warga Dalam",
+  "Kantor Desa Sungai Batang",
+  "Kantor Desa Sungai Batang Ilir",
+  "Kantor Desa Sungai Jati",
+  "Kantor Desa Sungai Rangas Hambuku",
+  "Kantor Desa Sungai Tuan Ilir",
+  "Kantor Desa Sungai Tuan Ulu",
+  "Kantor Desa Tambangan",
+  "Kantor Desa Tangkas",
+  "Kantor Kecamatan Astambul",
+  "Kantor Kecamatan Beruntung Baru",
+  "Kantor Kecamatan Gambut",
+  "Kantor Kecamatan Karang Intan",
+  "Kantor Kecamatan Martapura Barat",
+  "Kantor Kecamatan Martapura Timur",
+  "Kantor Kecamatan Paramasan",
+  "Kantor Kecamatan Sambung Makmur",
+  "Kantor Kecamatan Sungai Tabuk",
+  "Kantor Kecamatan Telaga Bauntung",
+  "Kantor Kelurahan Gambut",
+  "Kantor Kelurahan Mandar Sari",
+  "Kantor Kelurahan Murung Keraton",
+  "Kantor Kelurahan Pasayangan",
+  "Kantor Desa Kaliukan",
+  "Kantor Desa Kelampaian Tengah",
+  "Kantor Desa Limamar",
+  "Kantor Desa Sungkai Baru",
+  "Kantor Desa Tambak Danau",
+  "Kantor Kecamatan Kertak Hanyar",
+  "Kantor Kelurahan Manarap Lama",
+  "Kantor Kelurahan Sekumpul",
+  "Kantor Kelurahan Sungai Lulut",
+  "Kantor Desa Dalam Pagar",
+  "Kantor Desa Dalam Pagar Ulu",
+  "Kantor Desa Manarap Baru",
+  "Kantor Desa Manarap Tengah",
+  "Kantor Desa Melayu Ilir",
+  "Kantor Kelurahan Keraton",
+  "Kantor Pambakal",
+  "Kantor Pemerintah Kabupaten Banjar",
+  "Dinas Tanaman Pangan Dan Holtikultura",
+  "Kantor Camat Astambul",
+  "Kantor Camat Martapura Timur",
+  "Lapas Narkotika Kelaa II Karang Intan"
+ ],
+ "rumah_sakit": [
+  "RSUD Ratu Zalecha",
+  "RSJD Sambang Lihum",
+  "RS PTPN XIII Danau Salak",
+  "RS Pelita Insani",
+  "RS Aveciena Medika",
+  "RSIA Mutiara Bunda",
+  "RS Umum Ciputra Mitra Hospital",
+  "Puskesmas Lama Sungai Tabuk 1",
+  "Rumah Sakit Danau Salak"
+ ],
+ "klinik": [
+  "Puskesmas Kertak Hanyar",
+  "Puskesmas Dalam Pagar",
+  "Puskesmas Paramasan",
+  "Puskesmas Pembantu Keliling Benteng Ilir",
+  "Puskesmas Pembantu Malintang",
+  "Puskesmas Pembantu Tatah Layap",
+  "UPT Puskesmas Sungai Tabuk 3",
+  "Puskesmas Aranio",
+  "Puskesmas Beruntung Baru",
+  "Puskesmas Cintapuri",
+  "Puskesmas Telaga Bauntung"
+ ],
+ "kampus": [
+  "Universitas Nahdhatul Ulama Kalimantan Selatan",
+  "Sekolah Tinggi Ilmu Kesehatan Cahaya Bangsa"
+ ],
+ "sekolah": [
+  "SDN Gambut 7",
+  "SD Negeri Gudang Tengah",
+  "SD Negeri Remo",
+  "SD Negeri Sungai Asam",
+  "SD Negeri Tatah Jaruju",
+  "Ma. Ar-Rahmah",
+  "MTs. Ar-Rahmah Sungai Tabuk",
+  "SD Negeri Abumbun Jaya",
+  "SD Negeri Aranio 2",
+  "SD Negeri Cabi",
+  "SD Negeri Sungai Alang 1",
+  "SD Negeri Sungai Tabuk Keramat 2",
+  "SD Negeri Tiwingan Lama",
+  "SMK Negeri 1 Sungai Tabuk",
+  "Tk. Ra Rahmah",
+  "SDN Sungai Tabuk Kota 1",
+  "MI Negeri 8 Banjar",
+  "SD Negeri Gambut 1",
+  "SD Negeri Manarap Tengah",
+  "Panti Rehabilitasi Sosial Penyandang Disabilitas Netra dan Fisik Fajar Harapan",
+  "PAUD Ar-Raudah",
+  "SD Negeri Sungai Lulut 1",
+  "SMP Negeri 2 Sambung Makmur",
+  "TPA",
+  "MA Negeri 2 Martapura",
+  "MI Negeri Sungai Lulut",
+  "SD Negeri",
+  "SD Negeri Biih",
+  "SD Negeri Cintapuri 1",
+  "SD Negeri Keramat Mina",
+  "SDN Tambak Padi 2",
+  "SMA Negeri 1 Aluh-Aluh",
+  "SMA Negeri 1 Beruntung Baru",
+  "SMA Negeri 1 Gambut",
+  "SMA Negeri 1 Karang Intan",
+  "SMA Negeri 1 Martapura",
+  "SMA Negeri 1 Mataraman",
+  "SMA Negeri 1 Pengaron",
+  "SMA Negeri 2 Martapura",
+  "SMA Negeri Banua Kalsel",
+  "SMA PGRI Martapura",
+  "SMK Negeri 1 Martapura",
+  "SMK Negeri 2 Sungai Pinang",
+  "SMP Negeri 1 Astambul",
+  "SMP Negeri 1 Martapura",
+  "SMP Negeri 2 Cintapuri Darussalam",
+  "Madrasah Diniyah Awaliyah Tarbiyatul Islamiyah",
+  "MI Negeri 16 Banjar",
+  "MI Nurul Islam",
+  "Mitra Kasih School",
+  "SD Negeri Keliling Benteng Ilir",
+  "SD Negeri Loktanah 2",
+  "SDN Banua Anyar ST",
+  "SDN Bawahan Selan 1",
+  "SDN Dalam Pagar",
+  "SDN Dalam Pagar Ulu 2",
+  "SDN Gudang Hirang 1",
+  "SDN Gudang Hirang 4",
+  "SDN Kaliukan 2",
+  "SDN Kelampaian Ilir 2",
+  "SDN Kelampaian Tengah",
+  "SDN Limamar",
+  "SDN Lokgabang",
+  "SDN Pematang Danau",
+  "SDN Sungai Batang Ilir 1",
+  "SDN Sungai Kitano 2",
+  "SDN Sungai Tabuk Keramat 1",
+  "SDN Surian",
+  "SDN Tambak Padi 1",
+  "SMA Negeri 1 Sungai Tabuk",
+  "SMP .. Gambut",
+  "SMP Negeri 1 Martapura Barat",
+  "SMP Negeri 1 Sungai Tabuk",
+  "SMP Negeri 2 Astambul",
+  "SMP Negeri 2 Gambut",
+  "SMP Negeri 3 Astambul",
+  "SMP Negeri 3 Sungai Tabuk",
+  "SMP Negeri 4 Martapura"
+ ],
+ "bank": [
+  "BRI",
+  "Bank Mitra"
+ ],
+ "showroom_kendaraan": [
+  "Toyota",
+  "Chevrolet",
+  "Kia",
+  "Mitsubishi",
+  "Hyundai",
+  "TRIO MOTOR",
+  "Daihatsu",
+  "HINO"
+ ],
+ "restoran_kafe": [
+  "Angkringan Aulia",
+  "RM Tenda Biru",
+  "Ayam Goreng Mega",
+  "Kedai Berkah",
+  "RM SAMBAL ACAN RAJA BANJAR",
+  "Warung Batu Ampat",
+  "Warung Makan 2R",
+  "Warung Makan Assifa",
+  "Warung Makan Papadaan Gambut"
+ ],
+ "supermarket": [
+  "Giant Ekstra",
+  "Indogrosir",
+  "Senwell"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Terminal Gambut Barakat",
+  "Pelabuhan Tiwingan",
+  "Apuai",
+  "Belangian",
+  "Benua Riam",
+  "Bunglai",
+  "Bunglai 2",
+  "Kalaan",
+  "Paau",
+  "Pulau Pinus",
+  "Rantau Bujur",
+  "Tiwingan Baru",
+  "Rumah ku",
+  "Pulau Indah Jaya Bus Station"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Stadion Demang Lehman"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Al-Karomah"
+ ]
 }

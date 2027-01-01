@@ -227,6 +227,319 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Barru",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Barru",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pertemuan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Babana Permai",
+  "Perumahan Graha Mirdin Kasim",
+  "Villa Permata Hijau"
+ ],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Mushollah SMA NEGERI 2 BARRU"
+ ],
+ "apartemen": [
+  "Asrama Putra SMA NEGERI 2 BARRU",
+  "Asrama Putri SMA NEGERI 2 BARRU",
+  "Asrama SMA NEGERI 2 BARRU"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "Badan Kepegawaian Daerah Kab. Barru",
+  "Masjid DPRD Kantor DPRD Barru",
+  "Masjid Pengadilan Negeri Barru",
+  "Kantor Desa Balusu",
+  "Kantor Desa Lompo Tengah",
+  "Kantor DPRD Kab. Barru",
+  "Darma Wanita, Progran dan Kesra",
+  "Dinas PKD Kab. Barru",
+  "Kantor Desa Lalabata",
+  "Kantor Kejaksaan Negeri Barru",
+  "Kantor Kel. Sepee",
+  "Pertanahan, Asisten 1",
+  "Ruang Pola Colli Pujie",
+  "Rumah Dinas Kep. BRI Kab. Barru",
+  "Rumah Jabatan Wakil Ketua 1 DPRD Barru",
+  "Kantor Bupati Barru",
+  "Badan Pertanahan Nasional Kab. Barru",
+  "Kantor Camat Barru",
+  "Badan Pusat Statistik Kab. Barru",
+  "Dinas PUTR & Perkim Kab. Barru",
+  "Kantor Camat Balusu",
+  "Kantor DAN RAMIL Kec. Barru",
+  "Kantor Desa Bojo",
+  "Kantor Desa Kupa",
+  "Kantor Kelurahan Sumpang Binangae",
+  "Kantor Urusan Agama Kec. Balusu",
+  "Kantor Urusan Agama Kec. Barru3",
+  "Rumah Dinas DAN RAMIL Kec. Barru",
+  "Badan Perencanaan, Penelitian, dan Pengembangan Daerah Kab. Barru",
+  "Dan Ramil Kec. Barru",
+  "Dinas Koperasi, UMKM, dan Perdagangan Kab. Barru",
+  "Dinas Lingkungan Hidup Kab. Barru",
+  "Dinas Perhubungan Kab. Barru",
+  "Gedung Arsip Dinas Perpustakaan dan Kearsipan Kab. Barru",
+  "Inspektorat Daerah Kab. Barru",
+  "Kantor Camat Soppeng Riaja",
+  "Kantor Desa Anabanua",
+  "Kantor Desa Tompo",
+  "Kantor Gabungan Dinas-dinas Kab. Barru",
+  "Kantor Kel. Mangempang",
+  "Kementerian Agama Kab. Barru",
+  "Pusat Layanan Haji dan Umrah Terpadu Kab. Barru",
+  "SAMSAT Kab. Barru",
+  "UPT. Labkesda Kab. Barru",
+  "UPT. Metrologi Legal",
+  "Kantor Kel. Tanete"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah La Patarai Kabupaten Barru",
+  "Puskesmas Mangkoso",
+  "RSUD La Patarai"
+ ],
+ "klinik": [
+  "Puskesmas Pembantu Lalabata",
+  "PUSTU Lapasu",
+  "POLINDES Desa Lompo Tengah",
+  "Posyandu Berlian",
+  "Puskesmas Madello",
+  "Puskesmas Padongko",
+  "Posyandu Dahliah Botto Lampe",
+  "Bidan",
+  "Pustu Lompo Tengah",
+  "Posyandu Jeppe'e",
+  "posyandu surga dunia"
+ ],
+ "kampus": [
+  "Universitas Hasanuddin Kampus Vokasi Barru",
+  "STIA ALGAZALI BARRU"
+ ],
+ "sekolah": [
+  "SMA Negeri 3 Barru",
+  "SD Inpres 19 Botto Lampe",
+  "SD. Bacu-Bacu",
+  "SDN Lapasu",
+  "MI, MTS, MA Attaufik Lisu",
+  "MIS DDI Batu Bessi",
+  "SD Inpres 17 Lalabata",
+  "SD Inpres Lempang",
+  "SD Neg. Kiru - Kiru",
+  "SD. Inpres Matajang",
+  "SMA Negeri 2 Barru",
+  "SMP N 4 Tanete Rilau",
+  "SMP Neg. 1 Soppeng Riaja",
+  "SDI Polewali",
+  "SDN Pettung Unit 1",
+  "SDN Pettung Unit 2",
+  "MIS DDI Ance",
+  "SD Inpres Ance",
+  "MTsN Barru",
+  "SD Negeri 16 Barru",
+  "SD Negeri Wiring Tasi",
+  "SMK. Negeri 1 Barru",
+  "MAN 1 Barru",
+  "SD Inpres 27 Gempunge",
+  "SD Negeri 188 Barru",
+  "SDI Jolenge",
+  "SDI LAPAO",
+  "SDI Madello",
+  "SDI Pacciro",
+  "SDI Temmireng",
+  "SDN 1 Takkalasi",
+  "SDN AJJAKKANG BARAT",
+  "SMA Negeri 1 Barru",
+  "SMA Negeri 4 Barru",
+  "SMA Negeri 5 Barru",
+  "SMA Negeri 6 Barru",
+  "SMP 3 Balusu",
+  "SMP Negeri 1 Barru",
+  "SMP Negeri 2 Barru",
+  "SD Inpres Jeppe'e",
+  "sd joncongan",
+  "SD Negeri 124 Kupa",
+  "SD Pute Angimg",
+  "SD Sepe'e",
+  "SD. Barang",
+  "SD. Batulappa",
+  "SD. Camming",
+  "SD. Cenne",
+  "SD. N. Batu Bessi",
+  "SD. Palakka",
+  "SD. Tompo",
+  "SDN 29 BARRU",
+  "SDN AJJAKKANG TIMUR",
+  "SDN Baera",
+  "SDN Balusu",
+  "SDN Centre Mangkoso",
+  "SDN KAMARA",
+  "SDN Lampoko",
+  "SDN MADELLO",
+  "SDN Pallae",
+  "SLB Negeri 1 Barru",
+  "SMA GUPPI MADELLO",
+  "SMK 5 BARRU",
+  "SMP Banga-Banga",
+  "SMP MUHAMMADIYAH AJJAKKANG",
+  "SMP NEG 1 BALUSU",
+  "SMP NEGERI 3 BARRU",
+  "PONPES AL–IKHLAS DDI Takkalasi",
+  "SD, SMP, SMA Muhammadiyah Takkalasi"
+ ],
+ "bank": [
+  "BRI",
+  "Bank BRI Unit Takkalasi",
+  "Bank BRI",
+  "Bank Sulselbar Cab. Barru"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "WARKOP MALLURU",
+  "Helkibiang",
+  "cafe",
+  "palekko",
+  "Pantry SMA NEGERI 2 BARRU",
+  "RM. KARYA WAJO",
+  "Rona Coffee",
+  "rumah makan",
+  "warkop",
+  "warung",
+  "Warung Sari Laut Mbak Siti Lamongan",
+  "Roadside Restaurant"
+ ],
+ "supermarket": [
+  "TOSERBA DIANA"
+ ],
+ "gedung_pertemuan": [
+  "Islamic Center"
+ ],
+ "hub_transportasi": [
+  "Barru",
+  "Garongkong",
+  "Tanete Rilau",
+  "Mangkoso",
+  "Takkalasi",
+  "Palanro",
+  "Terminal Mattirowalie",
+  "Terminal Pekkae"
+ ],
+ "pabrik": [
+  "Pabrik Gabah",
+  "Pabrik Beras",
+  "Pengering Gabah",
+  "gudang",
+  "Pabrik dan Gudang Padi",
+  "Pabrik Padi",
+  "Pabrik Pakan Ayam",
+  "pabrik tahu",
+  "pabrik tempe",
+  "Somel"
+ ],
+ "sarana_olahraga": [
+  "Lapangan Tennis Kantor Bupati Barru"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Nurul Iman"
+ ]
 }

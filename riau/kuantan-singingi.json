@@ -251,6 +251,393 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Kuantan_Singingi",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Kabupaten_Kuantan_Singingi",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Kuantan_Singingi",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kedai Kopi Harum Baru",
+  "Kedai Kopi Bersama",
+  "Kedai Kopi Sinar Bali",
+  "Korwil Disdikpora Kecamatan Singingi",
+  "Kantor Bupati Kuantan Singingi",
+  "Kantor Lurah Pasar Taluk",
+  "Kantor Camat Cerenti",
+  "Kantor Desa Tanjung Pauh",
+  "Toko Jaya II",
+  "Indrako Toserba",
+  "Kantor Camat Benai",
+  "Kantor Camat Gunung Toar",
+  "Kantor Camat Kuantan Hilir",
+  "Kantor Camat Kuantan Tengah",
+  "Kantor Camat Sentajo Raya",
+  "Kantor Camat Singingi",
+  "Kantor Camat Singingi Hilir",
+  "Kantor Desa Bukit Raya",
+  "Kantor Desa Kampung Medan",
+  "Kantor Desa Kompe Berangin",
+  "Kantor Desa Pasar Inuman",
+  "Kantor Kelurahan Muara Lembu",
+  "Kantor Kelurahan Pasar Baru Baserah",
+  "Kantor Kepala Desa Benai Kecil",
+  "Kantor Kepala Desa Geringging Baru",
+  "Kantor Kepala Desa Geringging Jaya",
+  "Kantor Kepala Desa Gunung",
+  "Kantor Kepala Desa Gunung Kesiangan",
+  "Kantor Kepala Desa Kampung Baru Sentajo",
+  "Kantor Kepala Desa Kampung Baru Timur",
+  "Kantor Kepala Desa Kampung Madura",
+  "Kantor Kepala Desa Kebun Lado",
+  "Kantor Kepala Desa Kepala Pulau",
+  "Kantor Kepala Desa Koto Baru",
+  "Kantor Kepala Desa Koto Kari",
+  "Kantor Kepala Desa Koto Rajo",
+  "Kantor Kepala Desa Koto Sentajo",
+  "Kantor Kepala Desa Koto Tuo Baserah",
+  "Kantor Kepala Desa Logas",
+  "Kantor Kepala Desa Lubuk Terentang",
+  "Kantor Kepala Desa Lumbok",
+  "Kantor Kepala Desa Marsawa",
+  "Kantor Kepala Desa Muara Bahan",
+  "Kantor Kepala Desa Muaro Sentajo",
+  "Kantor Kepala Desa Padang Tanggung",
+  "Kantor Kepala Desa Parit Teratak Air Hitam",
+  "Kantor Kepala Desa Pauh Angit",
+  "Kantor Kepala Desa Pauh Angit Hulu",
+  "Kantor Kepala Desa Pesikaian",
+  "Kantor Kepala Desa Petai",
+  "Kantor Kepala Desa Petai Baru",
+  "Kantor Kepala Desa Petapahan",
+  "Kantor Kepala Desa Pintu Gobang Kari",
+  "Kantor Kepala Desa Pisang Berebus",
+  "Kantor Kepala Desa Pulau Banjar Kari",
+  "Kantor Kepala Desa Pulau Godang-Kari",
+  "Kantor Kepala Desa Pulau Kopung Sentajo",
+  "Kantor Kepala Desa Pulau Padang",
+  "Kantor Kepala Desa Sako",
+  "Kantor Kepala Desa Siberakun",
+  "Kantor Kepala Desa Simpang Pulau Beralo",
+  "Kantor Kepala Desa Simpang Raya",
+  "Kantor Kepala Desa Simpang Tanah Lapang",
+  "Kantor Kepala Desa Sukadamai",
+  "Kantor Kepala Desa Sukamaju",
+  "Kantor Kepala Desa Sumber Datar",
+  "Kantor Kepala Desa Sumber Jaya",
+  "Kantor Kepala Desa Sungai Bawang",
+  "Kantor Kepala Desa Sungai Buluh",
+  "Kantor Kepala Desa Sungai Langsat",
+  "Kantor Kepala Desa Sungai Paku",
+  "Kantor Kepala Desa Tanjung Medan",
+  "Kantor Kepala Desa Teluk Pauh",
+  "Kantor Lurah Benai",
+  "Kantor Lurah Beringin Jaya",
+  "Kantor Lurah Pasar Usang",
+  "Kantor Lurah Simpang Tiga",
+  "Kantor Lurah Sungai Jering",
+  "Kepala Desa Koto Pangean",
+  "Tabek Mainan",
+  "Kantor Pos Teluk Kuantan",
+  "PLN Rayon Taluk Kuantan",
+  "BUMDes Berkah Desa Sungai Paku",
+  "BUMDes Bimajaya",
+  "Kantor Kepala Desa Pasar Baru Pangian"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Wisma Jalur",
+  "Angela Hotel",
+  "Hotel Ade",
+  "Hotel Pujangga",
+  "Hotel Shinta"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Bupati Kuantan Singingi",
+  "Korwil Disdikpora Kecamatan Singingi",
+  "Kantor Lurah Pasar Taluk",
+  "Kompleks Pemerintah Kabupaten Kuantan Singingi",
+  "KUA Muaralembu",
+  "Kantor Camat Cerenti",
+  "Kantor Desa Tanjung Pauh",
+  "Badan Penanggulangan Bencana Daerah Kabupaten Kuantan Singingi",
+  "Dinas Kehutanan Kabupaten Kuantan Singingi",
+  "Dinas Kesehatan Kabupaten Kuantan Singingi",
+  "Dinas Komunikasi Informatika Statistik dan Persandian Kabupaten Kuantan Singingi",
+  "Dinas Koperasi Industri dan Perdagangan Kabupaten Kuantan Singingi",
+  "Dinas Pengendalian Penduduk Keluarga Berencana Pemberdayaan Perempuan dan Perlindungan Anak Kabupaten Kuantan Singingi",
+  "Dinas Tanaman Pangan, Hortikultura, dan Ketahanan Pangan Kabupaten Kuantan Singingi",
+  "Kantor Camat Benai",
+  "Kantor Camat Gunung Toar",
+  "Kantor Camat Kuantan Hilir",
+  "Kantor Camat Kuantan Tengah",
+  "Kantor Camat Sentajo Raya",
+  "Kantor Camat Singingi",
+  "Kantor Camat Singingi Hilir",
+  "Kantor Desa Beringin Jaya",
+  "Kantor Desa Bukit Raya",
+  "Kantor Desa Kampung Medan",
+  "Kantor Desa Kompe Berangin",
+  "Kantor Desa Pasar Inuman",
+  "Kantor Desa Sangau",
+  "Kantor Kelurahan Muara Lembu",
+  "Kantor Kelurahan Pasar Baru Baserah",
+  "Kantor Kepala Desa Benai Kecil",
+  "Kantor Kepala Desa Geringging Baru",
+  "Kantor Kepala Desa Geringging Jaya",
+  "Kantor Kepala Desa Gunung",
+  "Kantor Kepala Desa Gunung Kesiangan",
+  "Kantor Kepala Desa Kampung Baru Sentajo",
+  "Kantor Kepala Desa Kampung Baru Timur",
+  "Kantor Kepala Desa Kampung Madura",
+  "Kantor Kepala Desa Kebun Lado",
+  "Kantor Kepala Desa Kepala Pulau",
+  "Kantor Kepala Desa Koto Baru",
+  "Kantor Kepala Desa Koto Kari",
+  "Kantor Kepala Desa Koto Rajo",
+  "Kantor Kepala Desa Koto Sentajo",
+  "Kantor Kepala Desa Koto Tuo Baserah",
+  "Kantor Kepala Desa Logas",
+  "Kantor Kepala Desa Lubuk Terentang",
+  "Kantor Kepala Desa Lumbok",
+  "Kantor Kepala Desa Marsawa",
+  "Kantor Kepala Desa Muara Bahan",
+  "Kantor Kepala Desa Muaro Sentajo",
+  "Kantor Kepala Desa Padang Tanggung",
+  "Kantor Kepala Desa Parit Teratak Air Hitam",
+  "Kantor Kepala Desa Pauh Angit",
+  "Kantor Kepala Desa Pauh Angit Hulu",
+  "Kantor Kepala Desa Pesikaian",
+  "Kantor Kepala Desa Petai",
+  "Kantor Kepala Desa Petai Baru",
+  "Kantor Kepala Desa Petapahan",
+  "Kantor Kepala Desa Pintu Gobang Kari",
+  "Kantor Kepala Desa Pisang Berebus",
+  "Kantor Kepala Desa Pulau Banjar Kari",
+  "Kantor Kepala Desa Pulau Godang-Kari",
+  "Kantor Kepala Desa Pulau Kopung Sentajo",
+  "Kantor Kepala Desa Pulau Padang",
+  "Kantor Kepala Desa Sako",
+  "Kantor Kepala Desa Siberakun",
+  "Kantor Kepala Desa Simpang Pulau Beralo",
+  "Kantor Kepala Desa Simpang Raya",
+  "Kantor Kepala Desa Simpang Tanah Lapang",
+  "Kantor Kepala Desa Sukadamai",
+  "Kantor Kepala Desa Sukamaju",
+  "Kantor Kepala Desa Sumber Datar",
+  "Kantor Kepala Desa Sumber Jaya",
+  "Kantor Kepala Desa Sungai Bawang",
+  "Kantor Kepala Desa Sungai Buluh",
+  "Kantor Kepala Desa Sungai Langsat",
+  "Kantor Kepala Desa Sungai Paku",
+  "Kantor Kepala Desa Tanjung Medan",
+  "Kantor Kepala Desa Teluk Pauh",
+  "Kantor Lurah Benai",
+  "Kantor Lurah Beringin Jaya",
+  "Kantor Lurah Pasar Usang",
+  "Kantor Lurah Simpang Tiga",
+  "Kantor Lurah Sungai Jering",
+  "Kepala Desa Koto Pangean",
+  "Badan Kontak Majeli Taklin",
+  "Balai Desa Giri Sako",
+  "Kantor Desa Koto Taluk",
+  "Kepala Desa Muara Petai",
+  "Komisi Pemilihan Umum Kabupaten Kuantan Singingi"
+ ],
+ "rumah_sakit": [
+  "RS Ibu dan Anak Milano",
+  "RS Umum Daerah Teluk Kuantan",
+  "Rumah Sakit Ibu dan Anak Milano",
+  "RSUD Teluk Kuantan"
+ ],
+ "klinik": [
+  "Pos Kesehatan Desa Pulau Kedundung",
+  "Klinik Dokter Taswin",
+  "Puskesmas Teluk Kuantan",
+  "Puskesmas Kampung Medan",
+  "BIDAN",
+  "Klinik",
+  "Puskesmas Muara Lembu"
+ ],
+ "kampus": [
+  "Universitas Islam Kuantan Singigi"
+ ],
+ "sekolah": [
+  "SD Negeri 2 Muara Lembu",
+  "SMA Negeri 1 Singingi",
+  "SMP Negeri 1 Singingi",
+  "SD Negeri 1 Simpang Tanah Lapang",
+  "SDN 002 Simpang Tiga Teluk Kuantan",
+  "SD Negeri 15 Jake",
+  "SD Negeri 27 Jake",
+  "SD Negeri 3 Pulau Padang",
+  "SD Negeri 7 Sungai Kuning",
+  "SD Negeri 8 Kompe Berangin",
+  "SD Negeri 8 Sungai Kuning",
+  "SMA Negeri 1 Cerenti",
+  "SMA Negeri 1 Inuman",
+  "SMA Negeri 1 Sentajo Raya",
+  "SMA Negeri 2 Teluk Kuantan",
+  "SMA Negeri 3 Singingi Hilir",
+  "SMP Negeri 1 Kuantan Hilir",
+  "SMP Negeri 1 Sentajo Raya",
+  "MAS PP KH. Ahmad Dahlan",
+  "MTs PP KH Ahmad Dahlan",
+  "SD Negeri 2 Lumbok",
+  "SD Negeri 3 Sungai Paku",
+  "SD Negeri 6 Pisang Berebus",
+  "SD Negeri 7 Kampung Baru",
+  "SMA Negeri 1 Gunung Toar",
+  "SMA Negeri 1 Kuantan Hilir",
+  "SMA Negeri 1 Singingi Hilir",
+  "SMAN Pintar",
+  "SMK Negeri 1 Singingi Hilir",
+  "SMKN 1 Teluk Kuantan",
+  "SMKN 2 Teluk Kuantan",
+  "SMP Negeri 1 Gunung Toar",
+  "SMP Negeri 1 Pangean",
+  "SMP Negeri 1 Singingi Hilir",
+  "SMP Negeri 2 Kuantan Hilir",
+  "SMP Negeri 2 Singingi",
+  "SMP Negeri 2 Singingi Hilir",
+  "SMP Negeri 3 Singingi Hilir",
+  "SMP Negeri 5 Singingi",
+  "SMP Negeri 5 Teluk Kuantan",
+  "SMPN 1 Teluk Kuantan",
+  "SD Negeri 011 Pulau Kedundung",
+  "MI Muhammadiyah Taluk Kuantan",
+  "Pondok Pesantren KH Ahmad Dahlan",
+  "SMA Negeri 1 Kuantan Mudik",
+  "SMA Negeri 2 Sentajo Raya",
+  "SMA Negeri 2 Singingi",
+  "SMP Negeri 8 Singingi",
+  "SMAN 1 Teluk Kuantan",
+  "SDN 001 Koto Taluk",
+  "SDN 003 Pasar Taluk",
+  "SDN 009 Seberang Taluk",
+  "SMPN 02 Teluk Kuantan",
+  "SD 002 KOTOBARU",
+  "SDN 009 Kampung Medan",
+  "SDN 009 Sangau"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Kedai Kopi Harum Baru",
+  "Bakso Tenis Solo",
+  "Kedai Kopi Bersama",
+  "Kedai Kopi Sinar Bali",
+  "Rumah Makan Kuantan Jaya",
+  "Sate Pariaman",
+  "Es Teh Indonesia",
+  "The Zona Coffe",
+  "RM Putri Bungsu"
+ ],
+ "supermarket": [
+  "Indrako Toserba"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Terminal Bus Teluk Kuantan"
+ ],
+ "pabrik": [
+  "PKS PT. Sinar Utama Nabati"
+ ],
+ "sarana_olahraga": [
+  "Kuantan Singingi Sport Centre Stadium",
+  "GOR A",
+  "GOR B",
+  "Sport Centre Kuantan Singingi"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Kuantan Singingi",
+  "Masjid Raya Teluk Kuantan",
+  "Masjid Raya At-Taqwa Baserah"
+ ]
 }

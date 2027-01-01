@@ -251,6 +251,374 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Pati",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "menara_gedung_tinggi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_gedung_tertinggi_di_Jawa_Tengah",
+    "catatan": ""
+   },
+   {
+    "url": "https://id.wikipedia.org/wiki/Hotel_Graha_Dewata",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_gedung_tertinggi_di_Jawa_Tengah",
+    "catatan": ""
+   },
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Pati",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Dayan",
+  "Perumahan Multazam Residence",
+  "Perumahan Graha Jaya Kusuma",
+  "Perumahan Green Harmony Wonosekar",
+  "Perumahan Greenland",
+  "Perumahan Griya Harmoni",
+  "Perumahan Griya Kirana Mas",
+  "Perumahan Griya Lestari",
+  "Perumahan Kajar Residence 1",
+  "Perumahan Kajar Residence 2",
+  "Perumahan Saung Mas 2",
+  "Perumahan Sidokerto Pesona Asri"
+ ],
+ "mall": [
+  "ADA SWALAYAN"
+ ],
+ "gedung_perkantoran": [
+  "Kantor Bupati Pati",
+  "DPRD Pati",
+  "Bank AHA",
+  "Kantor Satuan Pelayanan Pemenuhan Gizi",
+  "plaza zalza",
+  "Balai Desa Sukobubuk"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [
+  "Safin Hotel",
+  "Balai Desa Caba"
+ ],
+ "hotel": [
+  "Hotel The Safin",
+  "Hotel Graha Dewata",
+  "Hotel Winong Asri",
+  "Hotel Sartika",
+  "Pati Hotel"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Kecamatan Tlogowungu",
+  "Badan Pusat Statistik (BPS) Pati",
+  "Dinas Kelautan dan Perikanan Pati",
+  "Dinas Kepemudaan Olahraga dan Pariwisata Pati",
+  "Dinas Pendidikan dan Kebudayaan Pati",
+  "Dinas Perhubungan Pati",
+  "Kantor BAPPEDA Pati",
+  "Kementerian Agama Kabupaten Pati",
+  "Pengadilan Negeri Pati Kelas IA",
+  "PERUM BULOG Pati",
+  "ATR/BPN Kab. Pati",
+  "Kantor Kepala Desa Regaloh",
+  "Mal Pelayanan Publik Pati",
+  "Badan Meteorologi Wilayah Pati",
+  "Dinas Lingkungan Hidup Pati",
+  "Kantor Balai Latihan Kerja (BLK) Pati",
+  "Kantor BKSDA Jawa Tengah - RKW Pati Barat",
+  "Kantor Polisi Sektor Margorejo",
+  "PLN ULP Pati",
+  "Dinas Pengelolaan Jalan Bina Marga Wilayah Pati",
+  "Dinas Perdagangan dan Perindustrian (Disperindag) Pati",
+  "Dinas Perumahan dan Kawasan Permukiman Kabupaten Pati",
+  "Kantor Bupati Pati",
+  "Kantor Imigrasi Kelas I Non TPI Pati",
+  "Labkesda Pati",
+  "Dinas Komunikasi dan Informatika Kabupaten Pati",
+  "Kantor Kecamatan Wedarijaksa",
+  "Balai Desa Payang",
+  "Cabang Dinas Pendidikan Wilayah III Provinsi Jawa Tengah",
+  "Dinas Kependudukan dan Pencatatan Sipil Kabupaten Pati",
+  "Gedung Pertemuan Penjawi, Bagian Pengadaan Barang",
+  "Balai Desa Tegalarum",
+  "Dinas Pertanian",
+  "Kantor Desa Tluwuk",
+  "Dinas Kearsipan dan Perpustakaan Kabupaten Pati",
+  "Disnakertrans",
+  "Kantor Kecamatan Gembong",
+  "Kantor Kecamatan Jaken",
+  "Kantor Kepala Desa Kayen",
+  "Kantor Kepala Desa Tajungsari",
+  "Kantor Perhutani BKPH Regaloh"
+ ],
+ "rumah_sakit": [
+  "RS Umum Budi Agung Pati",
+  "RS Umum Daerah RAA Soewondo",
+  "RS Umum Keluarga Sehat",
+  "RS Umum Mitra Bangsa Pati",
+  "RS Ibu dan Anak Ultima",
+  "RS Umum Daerah Kayen Pati",
+  "RS Umum Fastabiq Sehat PKU Muhammadiyah Pati",
+  "RS Umum Islam Pati",
+  "RS Umum As-Suyuthiyyah",
+  "RS Umum Sebening Kasih",
+  "RS Keluarga Sehat Tayu",
+  "RS KSH (KSH ToWer)",
+  "RS Fastabiq",
+  "RS mitra Bangsa",
+  "RS Keluarga Sehat Pati",
+  "RSUD Soewondo Pati",
+  "RSU Fastabiq Sehat PKU Muhammadiyah",
+  "Rumah Sakit As-Suyuthiyyah Pati",
+  "Rumah Sakit Ibu dan Anak Ultima",
+  "Rumah Sakit Keluarga Sehat"
+ ],
+ "klinik": [
+  "Puskesmas Jaken",
+  "Puskesmas Margorejo",
+  "Puskesmas Trangkil",
+  "Puskesmas Wedarijaksa",
+  "Klinik Pratama Bhayangkara Pati",
+  "Apotik Sehati",
+  "Puskesmas Gembong"
+ ],
+ "kampus": [
+  "Ma'had Aly Pesantren Maslakul Huda fi Ushul al-Fiqh",
+  "Perguruan Islam Mathali'ul Falah",
+  "Pesantren Maslakul Huda Lil al-Mubtadiat",
+  "Madrasah Diniyah Durrotul Ulum",
+  "TPQ Durrotul Ulum",
+  "Sekolah Tinggi Teknik Pati"
+ ],
+ "sekolah": [
+  "SMK Terpadu Nusantara",
+  "MI Hidayatul Islam",
+  "SMK Negeri 4 Pati",
+  "SMK Negeri 2 Pati",
+  "SD Negeri Dadirejo",
+  "SMP 2 Juwana",
+  "SD Negeri Dukuhseti 02",
+  "SMA NEGERI 3 PATI",
+  "SD Negeri Tlogowungu 01",
+  "SD Negeri Tlogowungu 02",
+  "SD Negeri Tlogowungu 03",
+  "Yayasan Miftahul Huda",
+  "SMP Negeri 1 Kayen",
+  "SD Sukoharjo 1",
+  "SMA N 1 Pati",
+  "Madrasah Aliyah Daarul Ulum",
+  "SD Negeri Bumiayu 02",
+  "SMK Nasional Pati",
+  "MI Nabaul Ulum",
+  "MTs Asy'ariyyah",
+  "SDN Tluwuk",
+  "SMK Farming Pati",
+  "SMK Tunas Harapan Pati",
+  "TPQ Al-Ikhlas",
+  "MA Al Ikhlas Tlogowungu",
+  "Madrasah Tsanawiyah Naba'ul Ulum",
+  "MI Metaraman",
+  "MI Randugunting",
+  "MMH",
+  "MTsN Gembong",
+  "Pondok Pesantren",
+  "Pondok Pesantren Ahbabuz Zahro",
+  "Pondok Pesantren Darul Falah",
+  "Pondok Pesantren Yanbu'ul Qur'an 1 Pati",
+  "SD Islam Terpadu Tlogowungu",
+  "SD Negeri Kajar 01",
+  "SD Negeri Pasucen 01",
+  "SD Negeri Pati Kidul Kompleks",
+  "SD Negeri Sambirejo 02",
+  "SD Negeri Semampir",
+  "SD Negeri Trangkil 01",
+  "SD Negeri Trangkil 04",
+  "SDN 02 Banyuurip",
+  "SDN Cabak 03",
+  "SDN Klumpit 1",
+  "SDN Ngarus 02 Pati",
+  "SDN Ngarus 2 Pati",
+  "SDN PURI 3",
+  "SDN Tajungsari 1",
+  "SLB Bina Citra Yoga Tuna",
+  "SMA N 2 PATI",
+  "SMA NASIONAL PATI",
+  "SMA PGRI 1 PATI",
+  "SMK",
+  "SMK Bani Muslim Pati",
+  "SMK N 1 PATI",
+  "SMK N 3 PATI",
+  "SMKN Jateng di Pati",
+  "SMP IT Insan Mulia Boarding School Pati",
+  "SMP N 2 PATI",
+  "SMP N 4 PATI",
+  "SMP N 6 PATI",
+  "SMP Negeri 1 Wedarijaksa",
+  "SMP Negeri 2 Trangkil",
+  "SMP Negeri 3 Pati",
+  "SMP Negeri 5 Pati",
+  "SMP Negeri 8 Pati",
+  "SMPN 1 Tlogowungu",
+  "SMPN 2 Gembong",
+  "Yayasan Al-Karnadiyah Gus Aka"
+ ],
+ "bank": [
+  "ATM BNI",
+  "BRI",
+  "BCA",
+  "Bank BNI",
+  "Bank Mandiri",
+  "Bank AHA",
+  "Bank BTPN",
+  "BKK Tlogowungu",
+  "Danamon",
+  "Bank BKK Wedarijaksa",
+  "Bank Jateng KC Pati",
+  "KSPPS Anugraah"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Juwana Town Cafe & Resto",
+  "Gerobak Tuan Cireng",
+  "Pizza Hut",
+  "Rocket Chicken Tlogowungu",
+  "Masda Catering",
+  "Bollo Coffe Space",
+  "Warung Makan Sederhana Bu Marni (Mangut Kepala Manyung)",
+  "Warung Nasi Gandul Soto dan Sop Bu Tun",
+  "Bakso & Mie Ayam \"Mantul\"",
+  "Jahe Rempah Tempo Doeloe",
+  "Aqeela Cafe",
+  "Kedai DW",
+  "Lontong Tahu Bu Jum",
+  "Mie Ayam & Bakso Pak Mani",
+  "Warung Mbak Asih",
+  "Angkringan Pak Danar",
+  "Bakso dan Mie Ayam Berkah Wonogiri",
+  "Belikopi",
+  "Kafe",
+  "Mie Ayam Lek Kidi",
+  "Sari udang",
+  "Sewelas Coffee",
+  "Warung Makan Bu Hj. Siti Aminah",
+  "Warung Makan Bu Jojok",
+  "Warung Makan Bu Tatik"
+ ],
+ "supermarket": [
+  "Pusat Retail Ikan Segar Bapak Alkin",
+  "Luwes Pati",
+  "Pasar Baru juwana",
+  "Plaza Puri",
+  "Toko Swalayan Panthes Toserba"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Terminal Kembang Joyo"
+ ],
+ "pabrik": [
+  "PTP Jollong Pengolahan Kopi",
+  "Pabrik Garuda Food"
+ ],
+ "sarana_olahraga": [
+  "Stadion Joyo Kusumo",
+  "GOR Tlogorejo",
+  "AUDITORIUM SMAGA PATI",
+  "Kolam Renang Al -AZhar"
+ ],
+ "tempat_ibadah_besar": []
 }

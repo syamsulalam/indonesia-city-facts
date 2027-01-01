@@ -243,6 +243,163 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Mamasa",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Mamasa",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Kelurahan Nosu"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Dian Satria",
+  "Hotel Na Raya",
+  "Hotel Sajojo",
+  "Hotel Tongkonan Mamasa"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Bupati Mamasa",
+  "Kantor Urusan Agama Kec. Mambi",
+  "Kantor Urusan Agama Kec. Tandukkalua",
+  "Badan Pusat Statistik Kab. Mamasa",
+  "DPRD Kabupaten Mamasa",
+  "Kantor Camat Mambi",
+  "Kantor Camat Sumarorong",
+  "Kantor Desa Malabo",
+  "Kantor Desa Salurano",
+  "Kantor Kelurahan Mamasa",
+  "Kantor Kelurahan Nosu",
+  "Kantor Lurah Mambi",
+  "Kantor Urusan Agama Kec. Mamasa",
+  "Kantor Urusan Agama Kec. Sumarorong",
+  "KP2KP Mamasa",
+  "Bappeda Kab. Mamasa",
+  "Bawaslu Kab. Mamasa",
+  "BPKAD Kab. Mamasa",
+  "Dinas Kependudukan dan Catatan Sipil Kab. Mamasa",
+  "Dinas Kesehatan dan Instalasi Farmasi Kab. Mamasa",
+  "Dinas Pemuda dan Olahraga Kab. Mamasa",
+  "Dinas Pertanian Kab. Mamasa",
+  "Dinas Sosial Kab. Mamasa",
+  "Kantor Desa Lambanan",
+  "Kantor Gabungan Dinas Kab. Mamasa",
+  "Satuan Polisi Pamong Praja Kab. Mamasa",
+  "UPT Mamasa Tengah Dinas Kehutanan Prov. Sulawesi Barat",
+  "SAMSAT Mamasa"
+ ],
+ "rumah_sakit": [
+  "RS Banua Mamase",
+  "RS Umum Daerah Kondosapata Kabupaten Mamasa",
+  "Rumah Sakit Umum Daerah Kondosapata",
+  "Rumah Sakit Banua Mamase"
+ ],
+ "klinik": [
+  "Pustu Sasakan",
+  "Puskesmas Malabo",
+  "Puskesmas Mamasa",
+  "Puskesmas Sumarorong",
+  "Puskesmas Tabang"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SMA Negeri 1 Nosu",
+  "SMA Negeri Masewe",
+  "SMP Negeri 1 Nosu",
+  "MI Al Hidayah",
+  "SD Negeri 001 Mamasa",
+  "SD Negeri 002 Mamasa",
+  "SD Negeri 002 Tabone",
+  "SD Negeri 5 Pambe",
+  "SMK Negeri 1 Mamasa",
+  "SMP Negeri 1 Balla",
+  "SMP Negeri 1 Tandukkalua",
+  "SMP Negeri 2 Sumarorong",
+  "SMP Negeri 5 Mamasa",
+  "SD Negeri 001 Sumarorong",
+  "SD Negeri 005 Sumarorong",
+  "SD Negeri 006 Tabone",
+  "SLB Negeri Mamasa",
+  "SMK PGRI Sumarorong",
+  "SMP Frater Mamasa",
+  "SMP Negeri 1 Sumarorong",
+  "SMP Negeri 2 Mamasa",
+  "SDN 006 Botteng",
+  "SMP Negeri 002 Satap Mahalaa"
+ ],
+ "bank": [
+  "BRI",
+  "Bank Sulselbar Cab. Mamasa"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Sumarorong"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Nurul Yaqin"
+ ]
 }

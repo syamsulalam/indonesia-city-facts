@@ -345,6 +345,311 @@
     "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=26&pemda=10",
     "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Kota_Jayapura",
+    "catatan": ""
+   },
+   {
+    "url": "https://id.wikipedia.org/wiki/Mal_Jayapura",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "menara_gedung_tinggi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Jayapura",
+    "catatan": ""
+   },
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Jayapura",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan MAF"
+ ],
+ "mall": [
+  "Mal Jayapura",
+  "Saga Mall",
+  "Mega Mall",
+  "Ramayana Mall",
+  "Sagu Indah Plaza",
+  "Mega Mall Waena",
+  "Jaya Mart Youtefa",
+  "Aneka",
+  "Borobodur",
+  "Hola Plaza",
+  "Matahari"
+ ],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [
+  "Hotel Suni Abepura"
+ ],
+ "hotel": [
+  "Hotel Jasmine Jayapura",
+  "Grand Allison Hotel Sentani",
+  "Hotel 777 Abepura",
+  "Hotel Cycloop",
+  "Hotel Talenta",
+  "Swiss Belhotel",
+  "Four Season",
+  "Horex Hotel",
+  "SIP Azana Hotel Jayapura",
+  "Suni Garden Lake Hotel & Resort",
+  "@HOM Premiere",
+  "Yoyo"
+ ],
+ "gedung_pemerintah": [
+  "Polda Papua Koya Koso",
+  "Balai Kampung Nendali",
+  "Customs",
+  "BAPEDA, Disdik & DPMPK Kab. Jayapura",
+  "BNN Kabupaten Jayapura",
+  "BPN/ATR Kab. Jayapura",
+  "BPS Kabupaten Jayapura",
+  "Dinas Kependudukan dan Catatan Sipil Kabupaten Jayapura",
+  "Kantor Bupati Kab. Jayapura",
+  "AMA",
+  "Gakkum SW3 Jayapura",
+  "Kantor Distrik Jayapura Selatan"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Jayapura",
+  "RS Jiwa Abepura",
+  "RS Bhayangkara Jayapura",
+  "RS Umum Daerah Abepura",
+  "RS Pusat TNI Angkatan Darat Marthen Indey Jayapura",
+  "RS Umum Daerah Ramela Muara Tami",
+  "RS Dian Harapan Jayapura",
+  "RS TNI Angkatan Laut dr. Soedibjo Sardadi",
+  "RS Provita Jayapura",
+  "RS Umum Daerah Yowari Sentani",
+  "RS AU Tkt. IV Lanud Silas Papare",
+  "RSUD ABEPURA",
+  "RSUD Papua",
+  "Dian Harapan",
+  "Rumah Sakit Yowari",
+  "Puskesmas Genyem",
+  "Rumah Sakit Jiwa",
+  "PUSKESMAS HAMADI",
+  "Puskesmas Kemtuk",
+  "Puskesmas Namblong",
+  "RSUD Jayapura",
+  "UGD Rumah Sakit Bhayangkara"
+ ],
+ "klinik": [
+  "Poliklinik Polres Jayapura",
+  "Pustu Landasan Papua",
+  "UDD PMI Kabupaten Jayapura"
+ ],
+ "kampus": [
+  "STIE Port Numbay Jayapura",
+  "Sekolah Tinggi Teologi Walter Post",
+  "Universitas Cenderwasih, Waena",
+  "FKIP UNCEN",
+  "IPDN Papua",
+  "STAIN Al-Fatah Jayapura",
+  "STAKIN",
+  "STT GIDI"
+ ],
+ "sekolah": [
+  "Ponpes Al-Kautsar YPKP Sentani",
+  "SMA Negeri 1 Jayapura",
+  "SMA Negeri 1 Nimboran",
+  "SMA Negeri 1 Sentani",
+  "SMA Negeri 2 Sentani",
+  "SMA Negeri 3 Jayapura",
+  "SMA Negeri 3 Sentani",
+  "SMA Negeri 4 Jayapura",
+  "SMA Negeri 6 Skouw Jayapura",
+  "SMA Negeri Demta",
+  "SMA Negeri Kaureh",
+  "SMA Negeri Yokiwa",
+  "sekolah tunas ilmu islam",
+  "SMAK Teruna bakti",
+  "Auditorium UNCEN",
+  "Hillcrest School",
+  "P3W",
+  "TITIP"
+ ],
+ "bank": [
+  "BRI",
+  "Panin Bank",
+  "Bank Papua",
+  "BANK BPR Nusa Intim",
+  "Bank Mandiri",
+  "ATM Bank Papua dan Bank BRI",
+  "Bank Papua Cabang Hamadi",
+  "Bank BRI",
+  "BNI Bank"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Kopu Kopi Café (Coffee & Eatery)",
+  "Mickey",
+  "Starbucks",
+  "RM Jam Gadang",
+  "Flamboyan",
+  "Hans Cafe",
+  "Haven Cafe",
+  "Horeg Papua Culinary",
+  "Mansapur rani",
+  "Papa Ron's Pizza",
+  "Rumah Makan Lily",
+  "Rumah Makan Padang Jaya",
+  "Rumah Makan Sari",
+  "Nusantara",
+  "Saga Bakery Cafe",
+  "Sundshine",
+  "Angasa cafe",
+  "cafe diary",
+  "Hj diana",
+  "Papua Arabica Coffee",
+  "RM A-Six",
+  "Solaria Restro & Lounge",
+  "Warung Abadi",
+  "Warung Arema",
+  "Cafe Gloria",
+  "Eating courts",
+  "Ruma kopi",
+  "Warung Noken",
+  "Yougwa Restaurant"
+ ],
+ "supermarket": [
+  "RAMAYANA SUPERMARKET",
+  "SAGA Fresh",
+  "Hollandia Deli",
+  "Hypermart Abepura",
+  "PTC (Papua Trade Center)",
+  "Toko Victory",
+  "Indomaret Doyo Baru",
+  "Mega",
+  "Mega supermarket",
+  "Sentani Hypermarket",
+  "super",
+  "Topaz",
+  "Hypermart"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Internasional Sentani",
+  "Pasar Lama",
+  "Doyo Baru",
+  "Lapangan Udara Lereh",
+  "Pasar Baru",
+  "Bandar Udara Lereh",
+  "Terminal Angkot Entrop",
+  "Abepura - Merpati",
+  "Ayapo",
+  "Dermaga Patouw",
+  "Kalkhote",
+  "Padang Bulan",
+  "Pulau Ase",
+  "Waena expo"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Stadion Lukas Enembe",
+  "Mandala Stadium",
+  "Arena Akuatik",
+  "Istora Papua Bangkit",
+  "Lapangan Tembak Indoor",
+  "Kompleks Stadion Lukas Enembe",
+  "Stadion Barnabas Youwe"
+ ],
+ "tempat_ibadah_besar": [
+  "Katedral Kristus Raja",
+  "Victory Agung Jayapura",
+  "Masjid Raya"
+ ]
 }

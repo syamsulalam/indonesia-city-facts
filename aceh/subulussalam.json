@@ -227,6 +227,161 @@
     "url": "https://id.wikipedia.org/wiki/Kota_Subulussalam",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Subulussalam",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Amira Residence",
+  "Perumahan Taman Bidadari"
+ ],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Abadi",
+  "Hotel Khairulsyah",
+  "Hotel Hermes One Subulussalam"
+ ],
+ "gedung_pemerintah": [
+  "Gedung Dewan Perwakilan Rakyat Kota Subulussalam",
+  "Kantor Camat Penanggalan",
+  "Kantor Kepala Gampong Penanggalan Kota",
+  "Kompleks Pemkot Subulussalam",
+  "KPH Wilayah 6",
+  "Kantor Camat Simpang Kiri",
+  "Kantor Kepala Gampong Penanggalan Bharat",
+  "Kantor PKK Penanggalan",
+  "Satpol PP Kota Subulussalam"
+ ],
+ "rumah_sakit": [
+  "RSUD Kota Subulussalam",
+  "Puskesmas Penanggalan"
+ ],
+ "klinik": [
+  "Klinik Mutia Medika",
+  "Klinik Bidan Khairuna"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SMA Negeri 1 Sultan Daulat",
+  "SD Negeri No. 2 Penanggalan",
+  "SDN 4 Simpang Kiri",
+  "SDN 1 Penanggalan",
+  "SMA Plus Muhammadiyah",
+  "Taman Baca Alquran",
+  "SMP Negeri 1 Simpang Kiri",
+  "Pesantren Jannatul Firdaus",
+  "SMA Negeri 2 Simpang Kiri",
+  "SMA Negeri Unggul Subulussalam",
+  "SMAN 1 Simpang Kiri",
+  "MAN Subulussalam",
+  "MIN Simpang Kiri",
+  "Pondok Pesantren Ad-Drajat",
+  "Pondok Pesantren Almansuriyah",
+  "Ponpes Al-Ikhlas Penanggalan",
+  "SD Negeri Dasan Raja",
+  "SDN 3 Penanggalan",
+  "SDN Lae Mbersih",
+  "SMKN 1 Penanggalan",
+  "SMPN 1 Penanggalan",
+  "TK Alfalah Penanggalan Timur",
+  "TK Dharma Wanita"
+ ],
+ "bank": [
+  "Bank BRI Subulussalam",
+  "Bank BRI kcp Tapak Tuan",
+  "Bank Mandiri Syariah"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Mie Ayam Jogja",
+  "BARAK (Bakso Raksasa)",
+  "Harmes One Restaurant",
+  "RM. Muslim Favorite",
+  "Rumah Makan Azizah",
+  "Rumah Makan Garuda Duo"
+ ],
+ "supermarket": [
+  "Sejahtra Swalayan"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [],
+ "pabrik": [
+  "Benkel LAS Toga Togu"
+ ],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Subulussalam"
+ ]
 }

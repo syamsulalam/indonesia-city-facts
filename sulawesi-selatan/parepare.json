@@ -243,6 +243,536 @@
     "url": "https://id.wikipedia.org/wiki/Kota_Parepare",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Parepare",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pertemuan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Aufaa Residence",
+  "Bukit Lompoe Residence",
+  "Bumi Nagari Residence",
+  "Maraja Residence",
+  "Millenial Residence",
+  "Mutiara Residence",
+  "Nugraha Permata Residence",
+  "Perumahan Bukit Harapan Indah",
+  "Perumahan Bukit Sahara Lompoe",
+  "Perumahan Citra Buana Mas",
+  "Perumahan Griya Permata Sari Galung Maloang",
+  "Perumahan Pondok Bahagia Indah",
+  "Perumahan Sawitto Indah 3",
+  "Perumahan Sunrise City",
+  "Perumahan Villa Taman Sari",
+  "The Hilal Residence",
+  "BTN Grand Zam Zam",
+  "Perumahan Cempaka Putih",
+  "Perumahan Grand Sulawesi",
+  "Perumahan Lompoe Mas I",
+  "Perumahan Nur Qisya",
+  "Perumahan Puri Edelweiss",
+  "Perumahan Ruby Zamzam",
+  "Syakirah Residence"
+ ],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Satlantas Polres Parepare",
+  "PT. HADJI LATUNRUNG",
+  "Hotel Kenari",
+  "Unit Donor Darah PMI Parepare",
+  "BNI",
+  "Badan Karantina Kelas 1 Pare Pare",
+  "Badan Pendapatan Daerah",
+  "Badan Pusat Statistik Parepare",
+  "Dinas Perhubungan Kota Parepare",
+  "kantor adila",
+  "Kantor Imigrasi",
+  "Kantor Imigrasi Parepare",
+  "Kantor Kelurahan Bumi Harapan",
+  "Kantor Kelurahan Kampung Pisang",
+  "Kantor Kelurahan Labukkang",
+  "Masjid Nurul Askar",
+  "BPJS Kesehatan Parepare",
+  "Mal Pelayanan Publik Parepare",
+  "Pare Pos",
+  "Pengadilan Agama Kelas 1B Parepare",
+  "Satuan Brimob Batalyon B Pelopor",
+  "ADRENALINE DISTRO",
+  "Anteraja Parepare",
+  "ATR/BPN Kantah Kota Parepare",
+  "Bank BNI",
+  "Corporajasa Management Parepare",
+  "Dream Studio",
+  "G20 Indonesia 2020",
+  "Gudang Badan Karantina Pertanian",
+  "Hj. Kama",
+  "Kantor BKKBN Kota Parepare",
+  "Kantor KPU Kota Parepare",
+  "Kaos ta'",
+  "Kicap Karan",
+  "Koperasi Bakti Huraira Syariah",
+  "Notaris PPAT",
+  "Pesantren Hidayatullah Parepare",
+  "Rujab",
+  "SDIT Bina Insan Parepare",
+  "Sekretariat Forum anak Parepare",
+  "Sekretariat Panitia IOF Merdeka",
+  "Zarindah Group"
+ ],
+ "apartemen": [
+  "Pare Beach Hotel"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Pare Wisata",
+  "Hotel Siswa",
+  "Hotel Kenari",
+  "Hotel Lotus",
+  "RedDoorz Hotel Bugis",
+  "Hotel Musa Pratama",
+  "Hotel 88 Parepare",
+  "Hotel Ashar",
+  "Hotel Bugis",
+  "Hotel Delima Sari",
+  "Hotel Fortuna",
+  "Hotel Graha Indah",
+  "Hotel Grand Star",
+  "Hotel Permata Sari",
+  "Hotel Puri Gandaria",
+  "Hotel Rich",
+  "Pare Beach Hotel"
+ ],
+ "gedung_pemerintah": [
+  "Balai Ainun Habibie",
+  "Kantor Kelurahan Lakessi",
+  "Kantor Kelurahan Ujung Sabbang",
+  "Hotel Pare Wisata",
+  "Kantor Kelurahan Tiro Sompe",
+  "Dinas Pendudukan dan Catatan Sipil Kota Parepare",
+  "Kantor Kelurahan Lumpue",
+  "Kantor Walikota Parepare",
+  "Layanan Terpadu Satu Atap Pekerja Migran Indonesia Prov. Sulawesi Selatan",
+  "Balai Kota Pare-pare",
+  "Bappeda Kota Parepare",
+  "Dinas Pemberdayaan Perempuan dan Perlindungan Anak Kota Parepare",
+  "Dinas Pendidikan Kota Parepare",
+  "Dinas Perdagangan Kota Parepare",
+  "Dinas Pertanian, Kelautan, dan Perikanan Kota Parepare",
+  "Kantor Kelurahan Lompoe",
+  "Kantor Urusan Agama Kec. Ujung",
+  "KPP Pratama Parepare",
+  "KPPN Parepare",
+  "Badan Karantina Kelas 1 Pare Pare",
+  "Badan Pendapatan Daerah",
+  "Badan Pusat Statistik Parepare",
+  "Balai Penyuluh Pertanian Kec. Bacukiki",
+  "BRIN Kawasan Parepare",
+  "Cabang Dinas Pendidikan Wil. VIII Prov. Sulawesi Selatan",
+  "Dinas Kelautan dan Perikanan Provinsi Sulawesi Selatan Cabang Dinas Kelautan Ajatappareng",
+  "Dinas Kesehatan Kota Parepare",
+  "Dinas Ketahanan Pangan Kota Parepare",
+  "Dinas Komunikasi dan Informatika Kota Parepare",
+  "Dinas Pekerjaan Umum Kota Parepare",
+  "Dinas Perhubungan Kota Parepare",
+  "Inspektorat Kota Parepare",
+  "Jembatan Timbang Parepare",
+  "Kantor Bidang Perikanan Dinas Pertanian, Kehutanan, Perikanan dan Kelautan Kota Parepare",
+  "Kantor DPRD Kota Parepare",
+  "Kantor Imigrasi",
+  "Kantor Imigrasi Parepare",
+  "Kantor Kecamatan Bacukiki",
+  "Kantor Kecamatan Bacukiki Barat",
+  "Kantor Kecamatan Soreang",
+  "Kantor Kecamatan Ujung",
+  "Kantor Kelurahan Bukit Harapan",
+  "Kantor Kelurahan Bukit Indah",
+  "Kantor Kelurahan Bumi Harapan",
+  "Kantor Kelurahan Cappa Galung",
+  "Kantor Kelurahan Galung Maloang",
+  "Kantor Kelurahan Kampung Baru",
+  "Kantor Kelurahan Kampung Pisang",
+  "Kantor Kelurahan Labukkang",
+  "Kantor Kelurahan Lapadde",
+  "Kantor Kelurahan Lemoe",
+  "Kantor Kelurahan Sumpang Minangae",
+  "Kantor Kelurahan Ujung Baru",
+  "Kantor Kelurahan Ujung Bulu",
+  "Kantor Kelurahan Ujung Lare",
+  "Kantor Kelurahan Watang Bacukiki",
+  "Kantor Kelurahan Watang Soreang",
+  "Kantor Kesehatan Pelabuhan Wilker Parepare",
+  "Kantor Lurah Mallusetasi",
+  "Kantor Pelayanan Kekayaan Negara dan Lelang Parepare",
+  "kantor RW",
+  "Kantor Urusan Agama Kec. Bacukiki",
+  "Kantor Urusan Agama Kec. Soreang",
+  "Kanwil DJKN Sulselrabar",
+  "Kesbangpol Kota Parepare",
+  "Balai Konservasi SDA Sulsel",
+  "BPBD Kota Parepare",
+  "Dinas Bina Marga dan Bina Konstruksi Prov. Sulawesi Selatan UPT. Penyelenggaraan Jalan dan Jembatan Wilayah III Parepare",
+  "Dinas Lingkungan Hidup Kota Parepare",
+  "Dinas Pendidikan, Olahraga, dan Pariwisata Kota Parepare",
+  "Dinas Sosial Kota Parepare",
+  "Dinas Tenaga Kerja Kota Parepare",
+  "Dirjen Perhubungan Laut Kantor Kesyahbandaran Parepare",
+  "Kantor Bulog Subdivre Parepare",
+  "Kantor Satpol PP Parepare",
+  "Kementerian Agama Kota Parepare",
+  "LAPAN",
+  "Mal Pelayanan Publik Parepare",
+  "UPTD Sanggar Kegiatan Belajar Parepare",
+  "DKP Hutbun",
+  "KODIM"
+ ],
+ "rumah_sakit": [
+  "RSUD Andi Makkasau",
+  "RSAL dr. Sumantri",
+  "RS Fatima Parepare",
+  "RSIA Ananda Trifa",
+  "RS Regional dr. Hasri Ainun Habibie",
+  "Rumah Sakit Dr. Sumantri",
+  "RS. Fatima",
+  "Rumah Sakit Regional dr Hasri Ainun Habibie"
+ ],
+ "klinik": [
+  "Puskemas Lakessi",
+  "Posyandu Flamboyan",
+  "Puskesmas Lompoe",
+  "Puskesmas Madising na Mario",
+  "Puskesmas Pembantu Kampung Baru",
+  "Posyandu Sumber Kasih I",
+  "Puskesmas Lauleng",
+  "Puskesmas Lumpue",
+  "Posyandu Mattirodeceng I",
+  "Posyandu",
+  "Facial Merdeka",
+  "Mulia Medica Clinic",
+  "Puskesdes"
+ ],
+ "kampus": [
+  "Universitas Muhammadiyah Parepare",
+  "Politeknik Kesehatan Makassar Program Studi Keperawatan Parepare",
+  "AKBID Andi Makkasau",
+  "Balai Latihan Kerja Kota Parepare",
+  "IAIN Parepare",
+  "STIKES Fatima Parepare",
+  "Institut Teknologi Baharuddin Jusuf Habibie",
+  "Universitas Negeri Makassar Kampus V Parepare"
+ ],
+ "sekolah": [
+  "SD dan SMK Farmasi Yasari",
+  "SMP Kristen Parepare",
+  "SMP Muhammadiyah Parepare",
+  "SD Muhammadiyah 3 Parepare",
+  "SDN 3 Parepare",
+  "SMA Negeri 1 Parepare",
+  "SMA Negeri 2 Parepare",
+  "SMA Negeri 4 Parepare",
+  "SMA Negeri 5 Parepare",
+  "SMP dan SMA PGRI Parepare",
+  "Kompleks SD Negeri 1, 5, dan 55 Parepare",
+  "MI DDI Ujung Lare",
+  "Pondok Pesantren Al Badar",
+  "Pondok Pesantren Zubdatul Asrar",
+  "SD Negeri 2, 19, & 38 Parepare",
+  "SD Negeri 27 Parepare",
+  "SD Negeri 37 Parepare",
+  "SD Negeri 4 dan 18 Parepare",
+  "SD Negeri 44 Parepare",
+  "SD Negeri 47 Parepare",
+  "SD Negeri 48 Parepare",
+  "SD Negeri 51 Parepare",
+  "SD Negeri 62 Parepare",
+  "SD Negeri 76 Parepare",
+  "SD Negeri 84 Parepare",
+  "SD Negeri 89 Parepare",
+  "SD Negeri 9 Parepare",
+  "SMP Negeri 10 Parepare",
+  "SMP Negeri 11 Parepare",
+  "SMP Negeri 7 Parepare",
+  "MTs dan MA DDI Al Furqan",
+  "Pondok Pesantren Al Fatah Darussalam",
+  "SD Negeri 10 Model Parepare",
+  "SD Negeri 11 Parepare",
+  "SD Negeri 16 Parepare",
+  "SD Negeri 22 Parepare",
+  "SD Negeri 23 & 53 Parepare",
+  "SD Negeri 24 Parepare",
+  "SD Negeri 25 Parepare",
+  "SD Negeri 28 Parepare",
+  "SD Negeri 29 & 30 Parepare",
+  "SD Negeri 31 Parepare",
+  "SD Negeri 32 Parepare",
+  "SD Negeri 34 dan 52 Parepare",
+  "SD Negeri 45 dan 66 Parepare",
+  "SD Negeri 56 Parepare",
+  "SD Negeri 58 Parepare",
+  "SD Negeri 64 dan 67 Parepare",
+  "SD Negeri 68 Parepare",
+  "SD Negeri 7 dan 8 Parepare",
+  "SD Negeri 71 Parepare",
+  "SD Negeri 75 Parepare",
+  "SD Negeri 77 Parepare",
+  "SD Negeri 85 Parepare",
+  "SD Negeri 88 Parepare",
+  "SMA Negeri 3 Parepare",
+  "SMK Negeri 3 Parepare",
+  "SMP Negeri 1 Parepare",
+  "SMP Negeri 12 Parepare",
+  "SMP Negeri 13 Parepare",
+  "SMP Negeri 2 Parepare",
+  "SMP Negeri 4 Parepare",
+  "SMP Negeri 8 Parepare",
+  "SMP Negeri 9 Parepare",
+  "Yayasan Pendidikan Amsir",
+  "Kompleks DDI Ujung Baru Parepare",
+  "MA Negeri 2 Parepare",
+  "MAN 1 Parepare",
+  "Pondok Pesantren Al Munawwarah",
+  "Pondok Pesantren Al-Mustaqim",
+  "Pondok Pesantren Darud Da'wah wal-Irsyad",
+  "SD Negeri 39 Parepare",
+  "SD Negeri 46 Parepare",
+  "SD Negeri 50 Parepare",
+  "SD Negeri 59 Parepare",
+  "SD Negeri 65 Parepare",
+  "SD Negeri 86 Parepare",
+  "SDN 20 Parepare",
+  "SMK Negeri 1 Parepare",
+  "SMP Negeri 3 Parepare",
+  "SMP Negeri 5 Parepare",
+  "Yayasan Pesantren Hafidziyah"
+ ],
+ "bank": [
+  "BTPN",
+  "Bank Mandiri",
+  "Bank Danamon",
+  "BRI",
+  "BTN",
+  "BNI",
+  "Bank Central Asia",
+  "Panin Bank",
+  "Bank Bukopin",
+  "Bank Muamalat",
+  "Bank Sinarmas",
+  "Bank Sulselbar",
+  "BPR Hasamitra"
+ ],
+ "showroom_kendaraan": [
+  "Toyota",
+  "Hino Motors Kumala Parepare",
+  "Honda Pare Indah",
+  "Suzuki",
+  "Hyundai Parepare",
+  "Wuling Motors Parepare"
+ ],
+ "restoran_kafe": [
+  "Cinema Cafe & Resto",
+  "Pizza Hut",
+  "4U Drink",
+  "Alun Alun Cofe",
+  "Banda Ayam Murni",
+  "Baristo Prasmana",
+  "Bubur Ayam Bandung",
+  "Catering Glory",
+  "Coto Makassar Dg. Liwang",
+  "Dapur Alun-alun",
+  "Dua Putri",
+  "Empe-empe Amanda",
+  "Es teh Nusantara",
+  "Esbuah Sanghai",
+  "Gepuk Pedas Manis Bebek-Ayam",
+  "Gorengan",
+  "Jual Cemilan Lengkap",
+  "Kesuma Meat Ball",
+  "Key kopi Parepare",
+  "King Streat",
+  "Kios Muda Mudi Pare-Pare",
+  "Kopi Maiwa",
+  "Kopi Oher",
+  "Kue Tradisional Inces",
+  "Lesehan Mama Aji",
+  "Mantau Makmur Parepare",
+  "Meat Fresh Parepare",
+  "Mokalagi Food Indonesia",
+  "Na' Dcofee",
+  "Najwa Gorengan",
+  "Nasi Kuning",
+  "Nukyah Jaya",
+  "RM, Bumi Harapan",
+  "RM. Serbu",
+  "Rumah Kopi Semesta",
+  "Rumah Makan F three",
+  "Sahabat sate Asis",
+  "Sate Taican Barkobar",
+  "Siaomy Krenyes",
+  "Sokko Dan Kanse",
+  "Sop[ Saudara Marannu",
+  "Sweetness 588 Cofee",
+  "Tanpa Ruang",
+  "The Lucky Cafe",
+  "vitasari tart &pisang kipas",
+  "Warga Cofe",
+  "Warkop Benteng",
+  "Warkopindo Bunda",
+  "Warung Kesuma",
+  "Warung MAakan Payama",
+  "Warung Makan Mie Tulang",
+  "Warung Makan Pak To",
+  "Warung Maspul",
+  "Kanse Paru 22",
+  "Penjual Sayur Masak",
+  "Prasmanan Marjan"
+ ],
+ "supermarket": [
+  "Cahaya Ujung",
+  "Sejahtera"
+ ],
+ "gedung_pertemuan": [
+  "Auditorium IAIN Parepare",
+  "Gedung Serbaguna dan Wisma Thoyyibah Abadi Panti Asuhan Abadi Aisyiyah"
+ ],
+ "hub_transportasi": [
+  "Terminal Induk Parepare",
+  "Pelabuhan Nusantara Parepare",
+  "Terminal Bus Lapadde"
+ ],
+ "pabrik": [
+  "Terminal Bus Lapadde",
+  "Pabrik Es",
+  "Pasar Induk Beras Parepare",
+  "Kejaksaan Negeri Parepare",
+  "Kementerian Agama Kota Parepare",
+  "Pasar UMKM Parepare",
+  "Pengadilan Negeri Parepare Kelas II",
+  "Qiana Carwash",
+  "Toserba Cahaya Ujung Baru",
+  "Djarum",
+  "Gudang",
+  "PT. Panen Mas Surya Abadi",
+  "Remote Offiece Telkomsel Parepare",
+  "SPBBE PT. Luwu Petroleum",
+  "SPBBE PT. Pare Elpiji Pratama",
+  "Workshop Central Teknik"
+ ],
+ "sarana_olahraga": [
+  "Stadion Gelora BJ. Habibie",
+  "Sport Center Grand Sulawesi",
+  "GOR Mandiri"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Raya Parepare",
+  "Masjid Islamic Center"
+ ]
 }

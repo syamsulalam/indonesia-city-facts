@@ -243,6 +243,166 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Sumba_Tengah",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Sumba_Tengah",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "kantor desa anapalu"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [],
+ "gedung_pemerintah": [
+  "Kantor Desa Umbu Langang",
+  "Kantor Kecamatan Mamboro",
+  "Desa Umbu Kawolu",
+  "Kantor Desa",
+  "Kantor Desa Cendana",
+  "Kantor desa mara desa",
+  "Kantor Desa Umbu Pabal",
+  "Kantor Desa Malinjak",
+  "Kantor Desa Manurara",
+  "Kantor Desa Mbilur",
+  "Kantor Desa Praikaroku Jangga",
+  "Kantor Desa Tana Mbanas",
+  "KANTOR DESA WAILAWA",
+  "Kantor Desa Waimanu",
+  "Kantor Samsat Sumba Tengah",
+  "Kecamatan Katiku Tana Selatan",
+  "kampung Dewa Kaworung",
+  "Kantor Desa Anakalang",
+  "Kantor Desa Dameka",
+  "Kantor Desa Padira Tana",
+  "Kantor Desa Tana Modu",
+  "Kantor Kecamatan KT",
+  "Kantor Kecamatan Umbu Ratu Nggay",
+  "Kantor Pemberdayaan Perempuan"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Waibakul",
+  "Puskesmas",
+  "Puskesmas Lendiwacu",
+  "Puskesmas Maradesa",
+  "RS. Katikuloku",
+  "Rumah Sakit Bergerak"
+ ],
+ "klinik": [
+  "Polindes Katoda Okur",
+  "Polindes Waihibur",
+  "Umbu Sulung",
+  "Polindes Soru / Posyandu",
+  "POLINDES TANA MODU",
+  "Polindes Dameka",
+  "Poskedes Kabelwuntu"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SD Inpres Waiwiruk",
+  "SDk waimamongu",
+  "SD & SMP",
+  "SD bolu bokat",
+  "SD Katolik Mata Woga",
+  "SD Maloba",
+  "SD Masehi Parewa Tana",
+  "SD Negeri Liangu Dowu",
+  "SD Negeri Soru",
+  "SD Paralel Maradesa",
+  "SD Paralel Paponggu",
+  "SD praimadeta",
+  "SD WAILAWA",
+  "SDI Lai Luri",
+  "SDI Menanga",
+  "SDI Pahomba",
+  "SDM Matawai Pandang",
+  "SDM Prewa Tana",
+  "SDM Tama Au",
+  "SDM. Laigoli",
+  "SDN DAMEKA",
+  "SDN Mambitul",
+  "SDN Manggewar",
+  "SKB Wairasa",
+  "SMA",
+  "SMP Bolu Bokat",
+  "SMP Khatolik Mata Woga",
+  "SMP N I Maradesa - Umbu Ratu Nggay Barat",
+  "SMP N Lendiwacu",
+  "SMP Rakyat",
+  "Kompleks sekolah Mr. Sommers",
+  "satap waikajanga",
+  "SD Impres Loka Lalang",
+  "SD Masehi Waibakul",
+  "SD Waimanu",
+  "SD Weluk praimemang",
+  "SDN Laimanjori",
+  "SDN Praimahala",
+  "SLTP TANAMODU",
+  "SMA Kristen Waibakul",
+  "SMA Negeri 1 Waibakul",
+  "SMKN Waihibur",
+  "SMP",
+  "SMP Negeri Katikutana",
+  "SMPN 3 Waibakul"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Rumah padang Pondok salero"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "ASDP",
+  "Terminal Bus Langgaliru"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": []
 }

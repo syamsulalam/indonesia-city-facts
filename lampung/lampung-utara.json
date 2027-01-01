@@ -219,6 +219,292 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Lampung_Utara",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Lampung_Utara",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Jenganan Sikep"
+ ],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Family",
+  "Hotel Cahaya"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Pajak KPP Pratama Kotabumi",
+  "Kantor Kelurahan Rejosari",
+  "Kantor Bersama SAMSAT Kotabumi",
+  "Bapenda Lampung Utara",
+  "Dinas Pariwisata dan Kebudayaan",
+  "Dinas Pendidikan Lampung Utara",
+  "Jasa Raharja Kotabumi",
+  "Kantor Bupati Lampung Utara",
+  "Kantor DPRD Lampung Utara",
+  "Kantor Imigrasi Kelas II Non TPI Kotabumi",
+  "Mall Pelayanan Publik Lampung Utara",
+  "Rupbasan Klas II Kotabumi"
+ ],
+ "rumah_sakit": [
+  "RS Candimas Medical Center",
+  "RS Umum Handayani",
+  "RS Medika Insani",
+  "RS Maria Regina",
+  "RS Umum Daerah May Jen HM Ryacudu",
+  "RS Umum Hi. Muhammad Yusuf",
+  "RSU Mayjend HM Ryacudu",
+  "Puskesmas Ketapang",
+  "RS CMC"
+ ],
+ "klinik": [
+  "Puskesmas Semuli Raya",
+  "Bidan Entin Marlinda",
+  "Klinik Asa medika",
+  "Klinik Pratama",
+  "Puskesmas Desa Pekurun"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SMA Negeri 1 Abung Semuli",
+  "SMP Negeri 1 Abung Semuli",
+  "SD Negeri 1 Bumi Restu",
+  "SD Negeri 2 Bumi Restu",
+  "SD Negeri 1 Rejosari",
+  "Universitas Muhamadiyah Kotabumi (UMKO)",
+  "MTsN 2 Kotabumi",
+  "SDN 1 Kota Alam",
+  "SMPN 7 Kotabumi",
+  "SD N Talang Jembatan",
+  "SDN 1 Bumi Nabung",
+  "SDN 1 Gunung Besar",
+  "SDN 1 Pekurun Tengah",
+  "SDN 1 Simpang Abung",
+  "SDN 6 Kelapa Tujuh",
+  "SMA N 1 Abung Barat",
+  "SMA, SMP, TK Kemala Bhayangkari Kotabumi",
+  "SMP N 1 Abung Pekurun",
+  "SMPN 1 Kotabumi",
+  "SMPN 10 Kotabumi"
+ ],
+ "bank": [
+  "BTN",
+  "SMBC Indonesia",
+  "Bank Syariah Indonesia",
+  "BCA",
+  "BRI",
+  "Bank Mandiri",
+  "Bank Muamalat",
+  "Bank Eka",
+  "Bank Lampung",
+  "BPR Dana Sewu",
+  "BPR Utomo",
+  "BTPN Kotabumi"
+ ],
+ "showroom_kendaraan": [
+  "Toyota"
+ ],
+ "restoran_kafe": [
+  "Utarakan Coffee & Roastery",
+  "Kedai Buron",
+  "Kedai Kopi Ipul Jenggot",
+  "Rumah Makan Cemerlang",
+  "Samoedra Seafood & Steak",
+  "Angkringan Modern",
+  "Ayam Geprek Bang Dzaky",
+  "Bakso & Mie Ayam Lik Min",
+  "Bakso Badarco",
+  "Bakso Goyang Lidah",
+  "Bakso Malang Mangkok Merah",
+  "Bakso Mas Monoxxx",
+  "Bakso Ojolali",
+  "Bakso Solo Pendawa",
+  "Bubur Ayam Kabita",
+  "Cafe Joe",
+  "Callisto Cafe",
+  "Dapur Bunda Tara",
+  "Dapur Mamiya",
+  "Dapur Maryam",
+  "Dapur Mbak Sari",
+  "Darens Pastry 1",
+  "Geprek Duls",
+  "Istana Kue Taman",
+  "Jajanan Kotabumi",
+  "Kafe Lapas Kotabumi",
+  "KAntin Kodim",
+  "Kantin Umi",
+  "Key's Koichen",
+  "Lapo Tuan Satria",
+  "Lesehan bebek Goreng",
+  "Martabak bangka",
+  "Martabak Uda",
+  "Maumau Bakery",
+  "Mie Ayam Bakso Mas Edi",
+  "Mie Ayam Bakso Podomoro",
+  "Mie Galuh",
+  "Mie Khodon Kotabumi",
+  "Mie Sansan 88",
+  "Nasi Goreng Bude",
+  "Nasi Kuning Ibu Lily",
+  "Nasi Uduk Bu Intan",
+  "Nasi Uduk Jakarta",
+  "Nasi Uduk Propau",
+  "Obara Resto",
+  "Pecel Lele Mbak Hera",
+  "Pecel lele Mbak Karina",
+  "Pecel Lele Melaku Alon Alon",
+  "Pecel Lele Putri",
+  "Pempek Edi",
+  "Pempek Mak Uwo",
+  "Pempek Yara",
+  "Pondok Santap Embun Pagi",
+  "Pondok Selero Minang",
+  "RM Ladang Gadang",
+  "RM Lesehan D'Acai",
+  "RM Putri Fajar",
+  "RM Saung Desa",
+  "RM Tongseng Pelangi",
+  "RM. Kampoeng Dalam",
+  "Romansa Bakkery",
+  "Rumah Makan Bu Mar",
+  "Rumah Makan Bu Mar 2",
+  "Rumah Makan Devi",
+  "Rumah Makan Khas Palembang",
+  "Rumah Makan Pacitan Indah",
+  "Rumah Makan Queen",
+  "Rumah Makan Sawah Ladang",
+  "Rumah Makan Soponyono",
+  "Rumah Makan Taruko Jaya",
+  "Rumah Ombai",
+  "RumahMakan Taruko Jaya II",
+  "Sate Ayam 10rb",
+  "SAte Cak Iman",
+  "Siomay Nasi Kuning",
+  "Siomay Pempek Kulit",
+  "Soto Pak Sastro",
+  "Tahu Gila Kotabumi",
+  "Tahu Sumedang",
+  "Warkop Kamu SUka",
+  "Warung Bakso Bentuman",
+  "Warung Bakso Kuah Miko",
+  "Warung Bu Poyo",
+  "Warung Makan Bu Jujuk",
+  "Warung Makan Bunda",
+  "Warung Makan Cakmul",
+  "Warung Makan Indomie Teteh",
+  "Warung Makan Karsim",
+  "Warung Makan Lintang",
+  "Warung Makan Mantappp",
+  "Warung Mkan Bude Sum",
+  "Warung Nasi Fitri",
+  "Warung Nasi Wong Ndeso",
+  "Warung Pecel",
+  "Warung Santoso",
+  "Warung Sate Siang Malam",
+  "Warung Seruit",
+  "Warung Soto Kasiti",
+  "Warung Soto Maryam",
+  "WArung Tari",
+  "Warung Yakim Doang",
+  "WR 10rb",
+  "Zarnov Queen"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Kotabumi",
+  "Blambangan Pagar",
+  "Kalibalangan",
+  "Candimas",
+  "Cempaka",
+  "Ketapang",
+  "Negara Ratu",
+  "Tulungbuyut",
+  "Terminal Induk Kotabumi"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Sri Lestari"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung",
+  "Masjid Agung Kotabumi"
+ ]
 }

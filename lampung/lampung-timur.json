@@ -227,6 +227,237 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Lampung_Timur",
     "catatan": ""
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Lampung_Timur",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Alpha Computer",
+  "Bank EKA cab Way Jepara",
+  "Balai Desa Labuan Ratu",
+  "PT BUDI ACID JAYA"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel & Waterboom Berkah Kembar"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Camat Mataram Baru",
+  "KUA Kecamatan Mataram Baru",
+  "Balai Desa Braja Caka",
+  "BPP Braja Selebah",
+  "Kantor Balai Desa Sumur Kucing",
+  "Kantor Desa Braja Yekti",
+  "Kantor Kecamatan Labuhan Ratu 7",
+  "Balai Desa Braja Indah",
+  "Balai Desa Brajasakti",
+  "Balai Desa Kedung Ringin",
+  "Balai Desa Labuhan Ratu Baru",
+  "Balai Desa Marga Batin",
+  "Balai Desa Sri Rejosari",
+  "Balai Desa Sumber Rejo",
+  "Balai Desa Wonosari",
+  "Kantor Kecamatan Way Jepara",
+  "kantor kepala desa sidorahayu",
+  "LBM Station",
+  "Balai Desa Labuhan Ratu Danau",
+  "Balai desa Sumur Bandung",
+  "Kantor Kecamatan Batanghari Nuban",
+  "Kantor Kecamatan Labuhan Maringgai",
+  "Kantor Kepala Desa Mataram Baru",
+  "KUA Kecamatan Bandar Sribawono"
+ ],
+ "rumah_sakit": [
+  "RS Ibu dan Anak Mawar",
+  "RS Umum Permata Hati",
+  "RS Umum Daerah Sukadana",
+  "RS AKA Medika Sribhawono",
+  "RS Ibu dan Anak Ibunda",
+  "KLINIK AHSAN MEDIKA",
+  "Puskesmas Mataram Baru",
+  "Puskesmas Bumimas",
+  "RS Mawar",
+  "RSIA Bunda",
+  "Rumah Sakit Permata Hati"
+ ],
+ "klinik": [
+  "Puskesmas Brajayekti",
+  "Puskesmas Batanghari Nuban",
+  "KLINIK AHSAN MEDIKA"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SMP Negeri 3 Pekalongan",
+  "SD Negeri 1 Wonosari",
+  "sd margasari",
+  "sd negeri 1 sumberjo",
+  "sd negri 2",
+  "SDN",
+  "SDN Braja Dewa",
+  "smp kebun damar",
+  "SD SUkadana",
+  "sd 2 tegal ombo",
+  "SD Irsyaadul 'Ibaad",
+  "SD n1 tegal ombo",
+  "SD Negeri Purwosari",
+  "Madrsah Ibtidaiyah Nurul Huda",
+  "Madrsah Tsawiyah Nurul Huda 3",
+  "MI Sabilil Huda",
+  "MTS Miftahul Hidayah",
+  "Pon-Pes DARUSSALAM",
+  "SDN 01 Marga Batin",
+  "SDN Kedungringin",
+  "SDN Labuan Ratu",
+  "SDN Sumur Kucing",
+  "Sekolahan",
+  "SMK Miftahul Hidayah",
+  "TPQ",
+  "Pndok Pesantren Darul Quran",
+  "SD Muh Srimenanti",
+  "SD Negeri 1 Braja Sakti",
+  "SD Negeri 3 Brajasakti",
+  "SDN 2 Braja Sakti",
+  "SDN 3 Sripendowo",
+  "SEKOLAH MENENGAH ATAS 1 BATANGHARI",
+  "SMAN 1 Sribawono",
+  "SMK Budi Utomo Way Jepara",
+  "SMP Muhammadiah 1 Way Jepara",
+  "SMP Negeri 1 Way Jepara",
+  "SMP Negeri 3 Way Jepara",
+  "SMPN 1 Sribawono"
+ ],
+ "bank": [
+  "BNI",
+  "BRI",
+  "BANK RAKYAT INDONESIA UNIT SRIBAWONO",
+  "Bank BNI 46",
+  "Bank EKa"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "RM Sidodadi",
+  "Den Coffee",
+  "RM Saung Mas Iwan",
+  "Sedulur Coffee",
+  "SF kopi",
+  "Bakso & Mie Ayam Pak De 2",
+  "Bakso Angga",
+  "Bakso Bunda Sri",
+  "Bakso Mak Pur",
+  "Bakso Mie Ayam Mantep Roso",
+  "Basreng Farrel",
+  "Bubur Ayam Cirebon",
+  "Cafe Raffa",
+  "Kedai Bangun Rasa",
+  "Kedai Mas Judes",
+  "Kuliner Dapur Aziza",
+  "Lesehan Khas Sunda",
+  "Mbak Rini Resto",
+  "Mie Ayam Bu Sri",
+  "Mie Ayam Kamandaka",
+  "Mie Ayam Mbak Rum",
+  "Nartabak Bangka Qins",
+  "Pindang Rose",
+  "Pondok 99",
+  "RM Way Capang",
+  "Rumah Makan Salero Penantian",
+  "Rumah Makan Solo",
+  "Rumah Makan Tiga Jaya",
+  "Sanur Kitchen",
+  "Sate Mbah Darmo",
+  "Saung Triple X",
+  "Soto Ayam Kampung",
+  "Warung Abizar",
+  "Warung Berkah",
+  "Warung Bude",
+  "Warung Kuring",
+  "Warung Makan Surati",
+  "Warung Mk Lilik",
+  "Warung Soto Nasib"
+ ],
+ "supermarket": [],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [],
+ "pabrik": [
+  "Pabrik Padi"
+ ],
+ "sarana_olahraga": [
+  "Lapangan Bola"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Agung Baiturrohim",
+  "Pura Astika Buana Agung"
+ ]
 }

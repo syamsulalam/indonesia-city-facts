@@ -235,6 +235,153 @@
     "url": "https://id.wikipedia.org/wiki/Kota_Kotamobagu",
     "catatan": ""
    }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Kotamobagu",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Senator Resort",
+  "Hotel Ade Irma Kotamobagu",
+  "Hotel Funramah",
+  "Hotel JC House Kotamobagu",
+  "Hotel Sapadia Kotabangon",
+  "Hotel Sutan Raja Kotamobagu",
+  "Hotel Tamasya",
+  "Hotel Tita 2",
+  "Patra Jasa Hotel"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Kelurahan Motoboi Besar",
+  "Kantor DPRD Kotamobagu",
+  "Kantor Walikota Kotamobagu",
+  "Badan Pelaksana Kegiatan Pengembangan Air Tanah Sulawesi Utara",
+  "Badan Pengawas Pemilihan Umum Kota Kotamobagu",
+  "Balai Taman Nasional Bogani Nani Wartabone",
+  "BPBD Kotamobagu Kantor BPBD Disdikpora Disarpus Kotamobagu",
+  "BPS Kotamobagu",
+  "Dinas Pemberdayaan Perempuan Dan Perlindungan Anak Kotamobagu",
+  "Dinas Pendidikan Cabang Kotamobagu",
+  "DISARPUS Kotamobagu Kantor BPBD Disdikpora Disarpus Kotamobagu",
+  "DISDIPORA Kotamobagu Kantor BPBD Disdikpora Disarpus Kotamobagu",
+  "Dispendukcapil Kotamobagu",
+  "Kantor Desa Moyag",
+  "Kantor Dinas Imigrasi Kelas 3",
+  "Kantor Dinas KOMINFO Kotamobagu",
+  "Kantor Dinas Perhubungan Kotamobagu",
+  "Kantor Lurah Matali",
+  "Kantor Lurah Mongkonai",
+  "Kantor Pengadilan Agama Kotamobagu",
+  "Kantor Pertanahan Kota Kotamobagu",
+  "Kejaksaan Negeri Kotamobagu",
+  "KPP Pratama Kotamobagu",
+  "KPPN Kotamobagu",
+  "Pengadilan Negeri Kotamobagu",
+  "PKK Kelurahan Tumobui"
+ ],
+ "rumah_sakit": [
+  "RSUD Kota Kotamobagu",
+  "RS Kinapit Kotamobagu",
+  "RS Monompia",
+  "RSIA Kasih Fatimah",
+  "IGD RRU Monompia GMIBM Kotamobagu",
+  "RS Kinapit",
+  "RSU Monompia Kotamobagu"
+ ],
+ "klinik": [
+  "Poskesdes Moyag"
+ ],
+ "kampus": [
+  "Universitas Dumoga Kotamobagu"
+ ],
+ "sekolah": [
+  "SDN 2 Motoboi Besar",
+  "SDN 1 Motoboi Besar",
+  "SMK TI Cokro Aminoto"
+ ],
+ "bank": [],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "THE PLAYHOUSE KTG"
+ ],
+ "supermarket": [
+  "Apotek Arkan"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [],
+ "pabrik": [],
+ "sarana_olahraga": [
+  "Manggala Sport Hall",
+  "Lapangan Kelurahan Genggulang"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Al Agung"
+ ]
 }

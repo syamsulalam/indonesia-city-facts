@@ -211,6 +211,269 @@
     "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=04&pemda=03",
     "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Indragiri_Hulu",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan karyawan SRJ"
+ ],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Kantor Desa Sungai Akar",
+  "Kantor Camat Batang Cenaku",
+  "Kantor Camat Batang Peranap",
+  "Kantor Camat Kuala Cenaku",
+  "Kantor Camat Peranap",
+  "Kantor Desa Air Molek II",
+  "Kantor Desa Belimbing",
+  "Kantor Desa Bukit Indah",
+  "Kantor Desa Buluh Rampai",
+  "Kantor Desa Candirejo",
+  "Kantor Desa Dusun Tua Pelang",
+  "Kantor Desa Jati Rejo",
+  "Kantor Desa Kelawat",
+  "Kantor Desa Perkebunan Sungai Lala",
+  "Kantor Desa Petonggan",
+  "Kantor Desa Seberida",
+  "Kantor Desa Semelinang Darat",
+  "Kantor Desa Sungai Air Putih",
+  "Kantor Desa Sungai Lala",
+  "Kantor Kepala Desa Lubuk Sitarak",
+  "Kantor Kepala Pondok Gelugur",
+  "Kantor Lurah Air Molek",
+  "Kantor Lurah Peranap",
+  "Kantor Lurah Tanjung Gading",
+  "Kantor Kepala Desa Bukit Lingkar"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Rafana Hotel",
+  "Grand Royal Belilas",
+  "Miki Mutiara"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Camat Kec. Sungai Lala",
+  "Kantor Desa Batu Papan",
+  "Dinas kehutanan dan Badan penanggulangan bencana daerah Indragiri",
+  "Kantor Camat Seberida",
+  "Kantor Desa Sungai Akar",
+  "Kantor Bupati Indragiri Hulu",
+  "Kantor Camat Batang Cenaku",
+  "Kantor Camat Batang Peranap",
+  "Kantor Camat Kuala Cenaku",
+  "Kantor Camat Peranap",
+  "Kantor Desa Air Molek II",
+  "Kantor Desa Belimbing",
+  "Kantor Desa Bukit Indah",
+  "Kantor Desa Buluh Rampai",
+  "Kantor Desa Candirejo",
+  "Kantor Desa Dusun Tua Pelang",
+  "Kantor Desa Jati Rejo",
+  "Kantor Desa Kelawat",
+  "Kantor Desa Perkebunan Sungai Lala",
+  "Kantor Desa Petonggan",
+  "Kantor Desa Seberida",
+  "Kantor Desa Semelinang Darat",
+  "Kantor Desa Sungai Air Putih",
+  "Kantor Desa Sungai Lala",
+  "Kantor Kepala Desa Lubuk Sitarak",
+  "Kantor Kepala Pondok Gelugur",
+  "Kantor Lurah Air Molek",
+  "Kantor Lurah Peranap",
+  "Kantor Lurah Tanjung Gading",
+  "Kantor Camat Batang Gangsal",
+  "Kantor DPRD Kabupaten Indragiri Hulu",
+  "Balai Kelurahan Pematang Reba"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Indrasari Rengat",
+  "RS Umum Kasih Ibu Rengat",
+  "RS Muizzah",
+  "RS Ibu dan Anak Safira",
+  "Apotek RSUD INDRA SARI",
+  "Instalasi Gawat Darurat",
+  "RSUD Indrasari Rengat",
+  "Rumah Sakit Ibnu Sina"
+ ],
+ "klinik": [
+  "Poskesdes Desa Batu Papan",
+  "Poskesdes Batu Papan",
+  "Puskesmas Kecamatan Seberida",
+  "Klinik Khairunnisa",
+  "Puskesmas Pembantu"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SMP Negeri 1 Sungai Lala",
+  "SMAN 1 Peranap",
+  "SMA Negeri 1 Sungai Lala",
+  "SMK Negeri 1 Rengat Barat",
+  "SMA Negeri 1 Pasir Penyu",
+  "SMA Negeri 1 Rengat",
+  "SMK Negeri 1 Pasir Penyu",
+  "SMP Negeri 3 Pasir Penyu",
+  "Pondok Pesantren As-Sabiqunal Awwalun",
+  "SD 003 Batu Papan",
+  "SD Negeri 003 Batu Papan",
+  "MDTA",
+  "SDN 006 Kelawat",
+  "SD Negri 007 Desa Sidomulyo",
+  "SMA Negeri 1 Batang Gansal",
+  "SMA Negeri 2 Kelayang",
+  "SMA Negeri 2 Lubuk Batu Jaya",
+  "Lokasi SDN 006 Kelawat",
+  "MTS/MA ADZQIA",
+  "SMP Negeri 2 Batang Gansal",
+  "SDN 012 Candirejo, Pasir Penyu",
+  "SDN 016",
+  "SMA PGRI Rengat",
+  "SMAN 1 Rengat Barat",
+  "SMAN 1 Seberida",
+  "SMKN 1 Seberida",
+  "SMP N 1 Pasir penyu",
+  "SMP N 2 Rengat",
+  "SMPN 1 SEBERIDA"
+ ],
+ "bank": [
+  "Bank BRI KCP Belilas",
+  "Bank BRI Belilas",
+  "Bank Btpn Belilas",
+  "Bank Riau Kepri"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Sop Tunjang Dwi",
+  "Netral cafe",
+  "Pondok Kayu Resto n Coffeshops",
+  "Bakso Cak Eko",
+  "Martabak Mesir Anggi",
+  "Sate Pak Dono",
+  "Ayam Geprek Sambel Api 2",
+  "Bebek Goreng Lombok Ijo",
+  "Cafe lyly",
+  "Cafe ubur-ubur",
+  "Lawang Top Cafe",
+  "Martabak Om_Cull",
+  "Nasi Goreng Pantura",
+  "Pondok Makan DVD",
+  "Restaurant Sederhana",
+  "RM Della",
+  "RM Karya Baru",
+  "RM Sari Bundo",
+  "Rumah Makan Dua Putri",
+  "Sate Kambing Solo"
+ ],
+ "supermarket": [
+  "Plaza Rengat",
+  "Indomaret Air Molek",
+  "Alief ponsel",
+  "CK JAYA",
+  "Yuyaz Collections"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Bandar Udara Japura",
+  "Terminal Gerbangsari Rengat"
+ ],
+ "pabrik": [
+  "PT Sumber Kencana Indo Palma"
+ ],
+ "sarana_olahraga": [
+  "Kolam Renang Alif Adam",
+  "Lirik Golf Club",
+  "Stadion Batu Canai"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Raya Al Mujahidin",
+  "Masjid Raya Nurul Iman"
+ ]
 }

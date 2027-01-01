@@ -211,6 +211,182 @@
     "url": "https://djpk.kemenkeu.go.id/portal/data/apbd?tahun=2026&provinsi=29&pemda=04",
     "catatan": "Anggaran APBD 2026 menurut DJPK SIKD, diambil dari salinan Kaggle https://www.kaggle.com/datasets/fahmihanafi/indonesia-regional-apbd-dataset"
    }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Bangka_Selatan",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [],
+ "gedung_perkantoran": [
+  "Pencucian Mobil",
+  "Toko Bangunan Sindutama",
+  "Toko Devan"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Grand Marina Hotel"
+ ],
+ "gedung_pemerintah": [
+  "Kantor Bupati Bangka Selatan",
+  "Kantor Desa Panca Tunggal",
+  "Gedung DPRD Bangka Selatan",
+  "Kantor Bappeda Bangka Selatan",
+  "Gedung Serba Guna Desa Gadung",
+  "Kantor Camat Toboali",
+  "Kantor Desa Celagen",
+  "KP2KP penyuluhan perpajakn",
+  "KPU Bangka Selatan",
+  "Balai Desa / Gedung Serbaguna Desa Sebagin",
+  "Kantor Desa Gadung",
+  "Kantor Kepala Desa Sebagin",
+  "Kantor Lurah Tanjung Ketapang",
+  "Dishub Penyelenggara Pelabuhan kelas III Sadai",
+  "Kantor Camat Simpang Rimba",
+  "UPT PAM Kabupaten Bangka Selatan"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Kriopanting Payung",
+  "RS Umum Daerah Kabupaten Bangka Selatan",
+  "RSUD Jujung Besaoh",
+  "Pusyandik Bakti Timah",
+  "Puskesmas Simpang Rimba"
+ ],
+ "klinik": [
+  "POSKESDES",
+  "Posyandu Kencana Ungu",
+  "Puskesmas Toboali",
+  "Klinik & Apotek DRH"
+ ],
+ "kampus": [],
+ "sekolah": [
+  "SDN 4 Pulau Besar",
+  "SD Negeri 16 Toboali",
+  "Pondok Pesantren Modern Al Hidayah",
+  "SD Negeri 13 Toboali",
+  "SD Negeri 15 Toboali",
+  "SMA Negeri 2 Simpang Rimba",
+  "SMA YPK",
+  "Madrasah",
+  "SD Negeri 11 Desa Sebagin",
+  "SLB Negeri",
+  "SMA Negeri 1 Toboali",
+  "SMK Negeri Toboali",
+  "SD Negeri",
+  "SD Negeri 1 Simpang Rimba",
+  "SD Negeri 11 Delas",
+  "SD Negeri 2 Simpang Rimba",
+  "SD Negeri 3",
+  "SD Negeri 6",
+  "SD Negeri Bikang",
+  "SD Negeri Kp. Lalang",
+  "SD Negeri Sukadamai",
+  "SD Negeri Teladan",
+  "SD Negeri Trans",
+  "SMA Negeri 1 Simpang Rimba",
+  "SMP Negeri 2"
+ ],
+ "bank": [
+  "Bank Mandiri",
+  "Bank BCA",
+  "Bank BNI",
+  "BRI",
+  "Bank Syariah Bangka Belitung",
+  "Sumselbabel"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Rumah Makan",
+  "Wendy Coffee"
+ ],
+ "supermarket": [
+  "TJ Mart Toboali"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Terminal Bus Toboali"
+ ],
+ "pabrik": [
+  "Bank Sampah Desa Gadung",
+  "Pabrik Batako"
+ ],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Raya Parit 3"
+ ]
 }

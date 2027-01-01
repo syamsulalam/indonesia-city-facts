@@ -235,6 +235,298 @@
     "url": "https://id.wikipedia.org/wiki/Kabupaten_Siak",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "apartemen": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kabupaten_Siak",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Komplek Perumahan Sei Betung",
+  "Perumahan Kopkar",
+  "Perumahan PT. KTU",
+  "Perumahan SMA 1",
+  "Perumahan Tualang Regency"
+ ],
+ "mall": [
+  "Ramayana"
+ ],
+ "gedung_perkantoran": [
+  "Warkop Pakcik Silam",
+  "Taman Air Mancur Zapin Siak",
+  "LPSE Siak",
+  "UPTD Labkesda Kabupaten Siak"
+ ],
+ "apartemen": [
+  "Rumah Susun Pinang Serumpun"
+ ],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Hotel Grand Mempura",
+  "Hotel Harmonis Utama",
+  "Hotel Winaria 2",
+  "Hotel Grand Royal Siak",
+  "Hotel Winaria",
+  "Hotel WInaria 3",
+  "Hotel Yasmin"
+ ],
+ "gedung_pemerintah": [
+  "Bappeda Siak",
+  "Dinas Perhubungan Kabupaten Siak",
+  "Dinas Peternakan, Perikanan Dan Kelautan Kabupaten Siak",
+  "Inspektorat Kabupaten Siak",
+  "Kantor Bupati Siak",
+  "Kantor DPRD Siak",
+  "Kantor Kelurahan Simpang Belutu",
+  "Kantor Kepala Desa Pauh",
+  "Kantor SAMSAT Kabupaten Siak",
+  "Pusat Pembelajaran Keluarga Kabupaten Siak",
+  "Badan Keuangan Daerah Kabupaten Siak",
+  "BPS Kabupaten Siak",
+  "Dewan Kerajinan Nasional Daerah",
+  "Dinas Kependudukan dan Pencatatan Sipil Kabupaten Siak",
+  "Dinas Kesehatan Kabupaten Siak",
+  "Dinas Pekerjaan Umum (PU) Kabupaten Siak",
+  "Dinas Pendidikan dan Kebudayaan Kabupaten Siak",
+  "Dinas Sosial Tenaga Kerja dan Transmigrasi Kabupaten Siak",
+  "Gudang Farmasi Dinas Kesehatan",
+  "HIMPAUDI Kabupaten Siak",
+  "Kantor Kelurahan Kandis Kota",
+  "Kantor Kelurahan Sungai Mempura",
+  "Kantor Pertanahan Kabupaten Siak",
+  "Pemberdayaan dan Kesejahteraan Keluarga Kabupaten Siak",
+  "Pemeliharaan dan Pelayanan Transportasi Kabupaten Siak",
+  "UPT Perlindungan Perempuan dan Anak Kabupaten Siak",
+  "Kantor Camat Siak",
+  "Kantor Desa Buatan",
+  "Kantor Kecamatan Tualang",
+  "Kantor SATPOL PP SIak"
+ ],
+ "rumah_sakit": [
+  "RS Umum Daerah Tengku Rafi'an Siak Sri Indrapura",
+  "RS Umum Daerah Tualang",
+  "RSUD Tengku Rafi'an Siak",
+  "Puskesmas Siak",
+  "rs bunda",
+  "Posyandu",
+  "Puskesmas",
+  "Puskesmas Minas"
+ ],
+ "klinik": [
+  "Puskesdes Buantan lestari",
+  "Chevron Minas Clinic"
+ ],
+ "kampus": [
+  "STAI Sultan Syarif Hasyim"
+ ],
+ "sekolah": [
+  "SD Negeri 1 Siak",
+  "SMA Negeri 1 Bunga Raya",
+  "SMA Negeri 1 Kandis",
+  "SMA Negeri 1 Koto Gasib",
+  "SMA Negeri 1 Lubuk Dalam",
+  "SMA Negeri 1 Minas",
+  "SMA Negeri 1 Sabak Auh",
+  "SMA Negeri 1 Siak",
+  "SMA Negeri 1 Sungai Mandau",
+  "SMA Negeri 1 Tualang",
+  "SMA Negeri 2 Dayun",
+  "SMA Negeri 2 Kandis",
+  "SMA Negeri 2 Lubuk Dalam",
+  "SMA Negeri 2 Mempura",
+  "SD Negeri 5",
+  "SMA Negeri 1 Mempura",
+  "SMK Negeri 1 Siak",
+  "SMP Negeri 1 Tualang",
+  "SD Negeri 03 Kampung Rempak",
+  "SDN 009 Bukit Raya",
+  "SDS Kimia Tirta Utama",
+  "SMK 1 Bukit Raya",
+  "SMP Negeri 1 Rempak",
+  "SMPS Kimia Tirta Utama",
+  "Islamic Centre",
+  "MAN Negeri Siak",
+  "MDTA Al-Muslimin",
+  "MTS Al-Wathaniyah",
+  "MTS Negeri 1 Siak",
+  "Politeknik Negeri Sriwijaya",
+  "Pondok Pesantren Al-Fatah",
+  "Pondok Pesantren Manbaul Hikmah",
+  "SD Marsudirini",
+  "SD Negeri 20 Lalang",
+  "SDN",
+  "SDN 007 Tualang",
+  "SDN 008 TUALANG",
+  "SDN 01 Tualang",
+  "SDN 02 Tualang",
+  "SDN 11 Pinang Sebatang",
+  "SDS MI Pinang sebatang timur",
+  "SMA N 1 Minas",
+  "SMA Sains Tahfizh Islamic Center",
+  "SMAN 1 Tualang",
+  "SMAN 3 TUALANG",
+  "SMK Negeri 1 Mempura",
+  "SMK Yamatu Tualang",
+  "SMKN 1 Tualang",
+  "SMP N1 Koto Gasib",
+  "SMP Negeri 2 Siak",
+  "SMPN 2 Mempura",
+  "SMPN 7 Tualang"
+ ],
+ "bank": [
+  "Bank BRI",
+  "Bank Mandari Chevron Minas",
+  "Bank Riau Kepri Siak",
+  "sukses"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Pondok Ikan Bakar Melayu Berkah",
+  "Pondok Ikan Bakar Wak Utar Gasib",
+  "Rumah Makan Bersama",
+  "Bersama Rumah Makan",
+  "Masakan Padang - Yessy",
+  "Warkop Pakcik Silam",
+  "Bebek Penyet",
+  "Cafe Bambu",
+  "Kantin Al-Fatah",
+  "RM. nasi padang",
+  "Pasar Tradisional Benteng Hulu",
+  "Resthouse Taman Tasik Seminai",
+  "Rumah Makan Cahaya Minang",
+  "santai dan enak",
+  "WM Suramadu"
+ ],
+ "supermarket": [
+  "Kedai Harian Pak Udin",
+  "Ramayana",
+  "Toko Wahyu"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Segintil",
+  "terminal perawang",
+  "Tanjung Buton Mengkapan",
+  "Perawang"
+ ],
+ "pabrik": [
+  "Minas Area - GS - III - AREA",
+  "ASIH FIELD",
+  "AYU FIELD",
+  "PT IKPP",
+  "SPBU"
+ ],
+ "sarana_olahraga": [
+  "Pt Indah Kiat Swimming Pool",
+  "Siak Sport Hall",
+  "Stadion Sultan Ismail"
+ ],
+ "tempat_ibadah_besar": [
+  "Masjid Raya Syahbuddin",
+  "Masjid Raya Muhajirin",
+  "Masjid Raya Mempura"
+ ]
 }

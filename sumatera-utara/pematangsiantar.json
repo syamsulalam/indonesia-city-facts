@@ -227,6 +227,168 @@
     "url": "https://id.wikipedia.org/wiki/Kota_Pematangsiantar",
     "catatan": ""
    }
+  ],
+  "mall": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_pusat_perbelanjaan_di_Indonesia",
+    "catatan": ""
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Kota_Pematangsiantar",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Pematangsiantar",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "klinik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "showroom_kendaraan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "tempat_ibadah_besar": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [],
+ "mall": [
+  "Siantar City Square"
+ ],
+ "gedung_perkantoran": [
+  "Komite Nasional Lutheran World Federation Indonesia"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Grand Palm Hotel",
+  "Arya Inn Hotel & Library Cafe",
+  "City Hotel",
+  "Sapadia"
+ ],
+ "gedung_pemerintah": [
+  "Balai Kota Pematangsiantar",
+  "Police station"
+ ],
+ "rumah_sakit": [
+  "RSUD Dr. Djasamen Saragih",
+  "RS Harapan Siantar",
+  "RS Horas Insani",
+  "RS Mata Siantar",
+  "RS Rasyida Siantar",
+  "RS Tiara Timbanggalung",
+  "RS Vita Insani",
+  "RSIA Suaka Insan",
+  "RS MURNI TEGUH (Horas Insani)",
+  "Rumah Sakit Vita Insani"
+ ],
+ "klinik": [
+  "Klinik Aisyiyah Pematangsiantar"
+ ],
+ "kampus": [
+  "Universitas Simalungun"
+ ],
+ "sekolah": [
+  "SD NEGERI 11248 SD B",
+  "SMA Budi Mulia Pematangsiantar"
+ ],
+ "bank": [
+  "BCA Siantar"
+ ],
+ "showroom_kendaraan": [
+  "Sanggup Motor"
+ ],
+ "restoran_kafe": [
+  "Angkringan Pak Soe",
+  "Homey Donut",
+  "Panorama",
+  "RM Tapanuli",
+  "Nature Coffee and Tea House",
+  "Soto Medan Kak Willy",
+  "vegetarian"
+ ],
+ "supermarket": [
+  "Ramayana"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Siantar",
+  "terminal Bus"
+ ],
+ "pabrik": [],
+ "sarana_olahraga": [],
+ "tempat_ibadah_besar": [
+  "Masjid Raya"
+ ]
 }

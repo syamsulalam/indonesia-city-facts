@@ -235,6 +235,262 @@
     "url": "https://id.wikipedia.org/wiki/Kota_Lhokseumawe",
     "catatan": ""
    }
+  ],
+  "perumahan": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "mall": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_perkantoran": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hotel": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "gedung_pemerintah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "rumah_sakit": [
+   {
+    "url": "https://id.wikipedia.org/wiki/Daftar_rumah_sakit_di_Kota_Lhokseumawe",
+    "catatan": ""
+   },
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "kampus": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sekolah": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "bank": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "restoran_kafe": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "supermarket": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "hub_transportasi": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "pabrik": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
+  ],
+  "sarana_olahraga": [
+   {
+    "url": "https://www.openstreetmap.org/copyright",
+    "catatan": "OpenStreetMap contributors, lisensi ODbL"
+   }
   ]
- }
+ },
+ "perumahan_elit": [],
+ "perumahan": [
+  "Perumahan Perta Arun Gas"
+ ],
+ "mall": [
+  "Harun Square",
+  "pajak inpres"
+ ],
+ "gedung_perkantoran": [
+  "Sampoerna",
+  "PLN Lhokseumawe",
+  "Telkom",
+  "Graphary Telkomsel",
+  "DPRK",
+  "HOTEL SAMUDERA PASAI"
+ ],
+ "apartemen": [],
+ "menara_gedung_tinggi": [],
+ "hotel": [
+  "Vina Vira Hotel",
+  "Wisma Kuta Karang Baru",
+  "Arun Guest House",
+  "Hotel Lido Graha",
+  "Dormitory Balikpapan",
+  "Hotel Singapore",
+  "Wisma Selat Malaka",
+  "Wimton"
+ ],
+ "gedung_pemerintah": [
+  "KNPI",
+  "DPRK Lhokseumawe",
+  "Kantor Imigrasi",
+  "Kantor Pajak Lhokseumawe",
+  "Balai Kota Lhokseumawe",
+  "Kantor Pertanahan Kota",
+  "Pendopo Bupati Aceh Utara",
+  "Dinas Departement Agama",
+  "Dinas Pekerjaan Umum",
+  "Kantor Camat Banda Sakti,kota Lhokseumawe",
+  "Bulog Regional Lhokseumawe",
+  "Dinas Pendidikan dan Olahraga",
+  "Kantor Kecamatan Muara Satu",
+  "Kantor Pencatatan Sipil"
+ ],
+ "rumah_sakit": [
+  "RSUD Cut Meutia",
+  "RS Arun Lhokseumawe",
+  "RS Bunda Lhokseumawe",
+  "RS Bunga Melati",
+  "RS Islam Materna",
+  "RS Metro Medical Center",
+  "RS PMI Lhokseumawe",
+  "RS Sakinah",
+  "RS Tingkat IV Lhokseumawe",
+  "RS Yayasan Kasih Ibu",
+  "RSIA Abby",
+  "RS Kasih Ibu",
+  "Rumah Sakit Umum Cut Meutia Kabupaten Aceh Utara",
+  "Arun Hospital",
+  "RUMAH SAKIT KESREM",
+  "RUMAH SAKIT PMI",
+  "KANTOR DINAS KESEHATAN KOTA LHOKSEUMAWE",
+  "RUMAH SAKIT BUNDA"
+ ],
+ "klinik": [],
+ "kampus": [
+  "UNIVERSITAS MALIKUSSALEH KAMPUS BUKIT INDAH",
+  "Politeknik Negeri Lhokseumawe",
+  "Universitas Islam Negeri Sultanah Nahrasiyah",
+  "Universitas Al Muslim",
+  "Universitas Malikussah Lancang Garam",
+  "Akademi Keperawatan Lhokseumawe"
+ ],
+ "sekolah": [
+  "SMA Negeri 1 Lhokseumawe",
+  "SDN 1 Blang Mangat",
+  "SDN 2 Blang Mangat",
+  "MTsS Punteuet",
+  "SMAN 6 Lhokseumawe",
+  "SMPN 11 Lhokseumawe",
+  "Dayah Modern Arun",
+  "SMA Modal Bangsa Arun",
+  "SMP Negeri Arun",
+  "MTSN Lhokseumawe",
+  "SDN 1 Lhokseumawe",
+  "SDN 3 Banda Sakti",
+  "SDN 4 Banda Sakti",
+  "SDN 5 Lhokseumawe",
+  "SDN 6 Banda Sakti",
+  "Sekolah Sukma Bangsa",
+  "SMPN 1 Lhokseumawe",
+  "SMPN 5 Lhokseumawe",
+  "TK Keumala BayangKari",
+  "TK Pertiwi",
+  "SMKN 7 Lhokseumawe",
+  "SMA Negeri 2 Lhokseumawe",
+  "SMA Negeri 3 Lhokseumawe",
+  "SMA Negeri 4 Lhokseumawe",
+  "SMA Negeri 5 Lhokseumawe",
+  "SMA Negeri 7 Lhokseumawe",
+  "Yapena",
+  "SD 1 Arun",
+  "SD 4 Arun",
+  "SMP Negeri 6 Muara Satu",
+  "SMPN 8 Lhokseumawe"
+ ],
+ "bank": [
+  "BNI",
+  "Bank BNI",
+  "Bank BRI",
+  "Bank Mandiri",
+  "Bank Mandiri Syariah",
+  "Bank Panin",
+  "Bank BTN Lhokseumawe",
+  "Bank Indonesia",
+  "Bank Aceh Cabang Lhokseumawe",
+  "Bank Aceh Syariah",
+  "Bank Pundi Negara",
+  "KANTOR CAMAT BANDA SKTI",
+  "PENGADILAN NEGERI LHOKSEUMAWE"
+ ],
+ "showroom_kendaraan": [],
+ "restoran_kafe": [
+  "Coffee Street Lhokseumawe",
+  "Pizza Hut",
+  "Lom Kupi",
+  "Arun Basecamp",
+  "Sari Maya",
+  "Ayam Lepas",
+  "Narasa",
+  "Ayam Penyet Pak ulis",
+  "Legend Coffee",
+  "Rumah Makan Aa",
+  "Taufik2 Kopi",
+  "Aduen Coffee",
+  "Cafe Station",
+  "Dhapu Kupi",
+  "Station Coffee Premium"
+ ],
+ "supermarket": [
+  "Supermarket Arun",
+  "Pasar Buah Lhokseumawe",
+  "Supermarket Panggoi",
+  "Suzuya",
+  "Suzuya Kota Lhokseumawe",
+  "ASENG GEMSTONE",
+  "SUMBER GIOK"
+ ],
+ "gedung_pertemuan": [],
+ "hub_transportasi": [
+  "Muara Satu",
+  "Terminal Angkot Lhokseumawe",
+  "Terminal Lama Lhokseumawe",
+  "Terminal Bus Lhokseumawe",
+  "Terminal Tipe A Lhokseumawe"
+ ],
+ "pabrik": [
+  "Maintenance Office",
+  "PT Mount Aqua"
+ ],
+ "sarana_olahraga": [
+  "Stadion Tunas Bangsa",
+  "Arun Golf Course",
+  "GOR Arun",
+  "Arun Tirta",
+  "Stadion Arun"
+ ],
+ "tempat_ibadah_besar": []
 }
